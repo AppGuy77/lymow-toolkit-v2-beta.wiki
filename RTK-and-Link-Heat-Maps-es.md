@@ -151,8 +151,9 @@ Las protecciones que actúan sobre todo esto —pausar y reanudar el corte— es
 5. **Exime los puntos muertos de LoRa confirmados**: los que el Mapa de calor del enlace muestra en rojo siempre, donde
    sabes que el robot sigue funcionando bien. Usa primero *Solo con caída total*; recurre a *Nunca pausar aquí*
    solo donde ni una caída total causa problemas.
-6. **Activa las protecciones** en **[Ajustes](Settings-Tab-es)** para que el robot pause de verdad en lugar
-   de cortar a ciegas.
+6. **Activa las protecciones** en la ventana ⚙️ de cada mapa de calor, para que el robot pause de verdad en lugar de
+   cortar a ciegas. Cada protección funciona por sí sola — no hace falta que nada esté activado en Ajustes, y la
+   ventana muestra en directo lo que la protección ve y haría.
 7. **Revisa el registro de caídas** después de cualquier incidente de «se ha vuelto a desconectar».
 
 ## Relacionado
@@ -169,7 +170,8 @@ posición**. Responden a una pregunta distinta de la de los colores de precisió
 
 - **Posición flotante** — el robot solo consiguió allí una posición parcial, de unos 40 cm en lugar de centímetros.
   Normalmente árboles, un muro o un tejado que reducen su visión del cielo.
-- **Sin posición** — no pudo averiguar en absoluto dónde estaba a partir de los satélites.
+- **Sin fix** — sin solución RTK: o nada en absoluto de los satélites, o solo GPS normal,
+  con precisión de metros — igual de inútil para cortar hasta un límite.
 
 **Los puntos sin posición nunca se registraban antes de la v1.46.** No tienen lectura de precisión que guardar, así que el
 mapa simplemente los descartaba, lo que significaba que lo único que más merecía la pena ver era lo único que faltaba. Ahora se

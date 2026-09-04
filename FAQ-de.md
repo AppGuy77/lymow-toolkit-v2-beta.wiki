@@ -113,10 +113,10 @@ strenger sein; dem Verbindungsschutz kann man sagen, schwache Verbindungen zu ig
 bestätigten LoRa-Funkloch, wo der Mäher per Kamera einwandfrei die Spur hält, gar nicht zu pausieren. Wo sich
 Zonen überlappen, gewinnt die strengste Einstellung. Siehe **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**.
 
-**Meine Ladestation steht in einer Garage, und der Mäher fährt nicht los. Was stelle ich ein?**
-Erhöhe **Nahe der Ladestation überspringen** — verfügbar für Präzisionsschutz und Verbindungsschutz, bis zu
-100 m. Innerhalb dieses Radius bleiben die Schutzfunktionen still, und das ist richtig so: Lymows eigenes
-An- und Abdocken nutzt die Kamera, nicht den Satelliten-Fix.
+**Meine Ladestation steht in der Garage und der Mäher fährt nicht los. Was stelle ich ein?**
+Drehe **Nahe der Ladestation überspringen** hoch — es gibt es für den Präzisionsschutz und den Verbindungsschutz, bis
+15 m. Innerhalb dieses Radius bleiben die Schutzfunktionen still, und das ist richtig: Lymows eigenes Andocken und
+Losfahren nutzen die Kamera, nicht den Satellitenfix.
 
 **Ich habe ein Einstellungsfenster nur zum Nachsehen geöffnet, und jetzt sind meine Einstellungen anders.**
 Nutze **Abbrechen** statt „Fertig“ — jedes Einstellungsfenster hat die Schaltfläche, und sie stellt alles genau

@@ -77,8 +77,10 @@ För att det är olika saker, och siffran klipparen rapporterar är den första.
 **Kan jag ställa in vakterna olika i olika delar av trädgården?**
 Ja — båda två, per zon och per passage. Precisionsgränserna kan vara lösare på öppen mark och strängare vid en väg; länkvakten kan sättas att ignorera svaga länkar, eller att inte pausa alls, i en bekräftad LoRa-dödfläck där klipparen navigerar bra på kameran. Där zoner överlappar vinner den strängaste inställningen. Se **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**.
 
-**Min laddstation står inne i ett garage och klipparen vägrar åka ut. Vad ska jag ställa in?**
-Höj **Hoppa över nära laddstationen** — finns för både precisionsvakten och länkvakten, upp till 100 m. Inom den radien är vakterna tysta, vilket är korrekt: Lymows egen dockning och utfart använder kameran, inte satellitfixen.
+**Min docka står i ett garage och klipparen åker inte ut. Vad ska jag ställa in?**
+Höj **Hoppa över nära dockan** — finns för både precisionsskyddet och länkskyddet, upp till
+15 m. Inom den radien håller skydden tyst, och det är rätt: Lymows egen dockning och avfärd använder kameran, inte
+satellitfixen.
 
 **Jag öppnade ett inställningsfönster bara för att titta och nu har mina inställningar ändrats.**
 Använd **Avbryt** i stället för Klart — varje inställningsfönster har en, och den återställer allt exakt som du fann det, inklusive kartfärger och överläggsomkopplare. (De här fönstren tillämpar ändringar live så att kartförhandsvisningen uppdateras medan du drar, vilket är därför Avbryt finns.)

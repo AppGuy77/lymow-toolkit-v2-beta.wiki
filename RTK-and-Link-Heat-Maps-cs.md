@@ -151,8 +151,9 @@ Pojistky, které na tohle všechno reagují — pozastavují a obnovují sekán�
 5. **Udělejte výjimku pro potvrzená mrtvá místa LoRa** — ta, která Teplotní mapa spojení ukazuje pokaždé
    červeně a o kterých víte, že tam sekačka jede dál bez problémů. Nejdřív použijte *Jen při úplném výpadku*;
    po *Zde nikdy nepozastavovat* sáhněte jen tam, kde ani úplný výpadek nedělá potíže.
-6. **Zapněte pojistky** v **[Nastavení](Settings-Tab-cs)**, aby sekačka skutečně pozastavila, místo aby
-   sekala naslepo.
+6. **Zapněte ochrany** v okně ⚙️ každé tepelné mapy, aby sekačka skutečně pozastavila místo sečení naslepo. Každá
+   ochrana funguje sama o sobě — v Nastavení nemusí být nic zapnuté a okno živě ukazuje, co ochrana vidí a co by
+   udělala.
 7. **Zkontrolujte protokol výpadků** po každém incidentu typu „zase to přešlo do offline“.
 
 ## Související
@@ -169,7 +170,8 @@ fix k dispozici*.
 
 - **Float fix** — sekačka tam zvládla jen částečný fix, zhruba 40 cm místo centimetrů. Obvykle stromy,
   stěna nebo střecha, které jí omezují výhled na oblohu.
-- **No fix** — vůbec nedokázala ze satelitů zjistit, kde je.
+- **Bez fixu** — žádné RTK řešení: buď vůbec nic ze satelitů, nebo jen běžné GPS,
+  přesné na metry — pro sečení až k hranici stejně nepoužitelné.
 
 **Místa bez fixu se před verzí v1.46 nikdy nezaznamenávala.** Nemají žádnou hodnotu přesnosti k uložení,
 takže je mapa prostě zahodila — což znamenalo, že ta jediná věc, kterou by stálo nejvíc za to vidět, byla

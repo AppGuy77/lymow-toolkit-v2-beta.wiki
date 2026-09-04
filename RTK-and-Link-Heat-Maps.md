@@ -152,8 +152,9 @@ The guards that act on all of this — pausing and resuming the mow — are on t
 5. **Exempt the confirmed LoRa dead spots** — the ones Link heat shows red every time, where you
    know the mower carries on fine. Use *Only on a full drop* first; reach for *Never pause here*
    only where even a full drop doesn't cause trouble.
-6. **Turn on the guards** in **[Settings](Settings-Tab)** so the mower actually pauses instead
-   of cutting blind.
+6. **Turn on the guards** in each heat map's ⚙️ window so the mower actually pauses instead of
+   cutting blind. Each guard works on its own — nothing in Settings needs to be on for it, and the
+   window shows live what the guard sees and would do.
 7. **Check the drop log** after any "it went offline again" incident.
 
 ## Related
@@ -170,7 +171,8 @@ areas**. They answer a different question from the precision colors: not *how ti
 
 - **Float fix** — the mower only managed a partial fix there, roughly 40 cm instead of centimeters.
   Usually trees, a wall or a roof cutting down its view of the sky.
-- **No fix** — it could not work out where it was from satellites at all.
+- **No fix** — no RTK solution: either nothing from the satellites at all, or only plain GPS,
+  accurate to meters — just as useless for cutting to a boundary.
 
 **No-fix spots were never recorded before v1.46.** They have no precision reading to store, so the
 map simply dropped them — which meant the one thing most worth seeing was the one thing missing. They

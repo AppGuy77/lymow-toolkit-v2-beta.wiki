@@ -152,8 +152,9 @@ De bewakingen die hierop reageren — de maaibeurt pauzeren en hervatten — sta
 5. **Zonder de bevestigde dode LoRa-plekken uit** — de plekken die de verbindingskaart elke keer rood toont, waar je
    weet dat de maaier gewoon doorgaat. Gebruik eerst *Alleen bij een volledige uitval*; grijp alleen naar *Hier nooit pauzeren*
    waar zelfs een volledige uitval geen problemen geeft.
-6. **Zet de bewakingen aan** in **[Instellingen](Settings-Tab-nl)**, zodat de maaier echt pauzeert in plaats
-   van blind door te maaien.
+6. **Zet de beveiligingen aan** in het ⚙️-venster van elke hittekaart, zodat de maaier echt pauzeert in plaats van
+   blind te maaien. Elke beveiliging werkt op zichzelf — er hoeft niets in Instellingen aan te staan, en het
+   venster laat live zien wat de beveiliging ziet en zou doen.
 7. **Bekijk het uitvallogboek** na elk voorval van het type "hij ging weer offline".
 
 ## Gerelateerd
@@ -170,7 +171,8 @@ tonen**. Ze beantwoorden een andere vraag dan de nauwkeurigheidskleuren: niet *h
 
 - **Float-fix** — de maaier haalde daar maar een gedeeltelijke fix, ruwweg 40 cm in plaats van centimeters.
   Meestal bomen, een muur of een dak die zijn zicht op de hemel beperken.
-- **Geen fix** — hij kon uit de satellieten helemaal niet bepalen waar hij was.
+- **Geen fix** — geen RTK-oplossing: of helemaal niets van de satellieten, of alleen gewone gps,
+  op meters nauwkeurig — net zo onbruikbaar om tot aan een grens te maaien.
 
 **Geen-fix-plekken werden vóór v1.46 nooit vastgelegd.** Ze hebben geen nauwkeurigheidsmeting om op te slaan, dus de
 kaart liet ze gewoon vallen — waardoor juist het ene dat het meest de moeite waard was om te zien, ontbrak. Ze

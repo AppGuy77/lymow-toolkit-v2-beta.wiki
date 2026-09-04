@@ -152,8 +152,9 @@ Vagterne, der handler på alt dette — at sætte klipningen på pause og genopt
 5. **Undtag de bekræftede døde LoRa-pletter** — dem, forbindelsesvarmekortet viser røde hver gang, og hvor du
    ved, at plæneklipperen kører fint videre. Brug *Kun ved fuldt udfald* først; grib kun til *Sæt aldrig på pause her*
    dér, hvor selv et fuldt udfald ikke giver problemer.
-6. **Slå vagterne til** under **[Indstillinger](Settings-Tab-da)**, så plæneklipperen faktisk går på pause i stedet
-   for at klippe i blinde.
+6. **Slå værnene til** i hvert varmekorts ⚙️-vindue, så plæneklipperen faktisk holder pause i stedet for at klippe i
+   blinde. Hvert værn virker af sig selv — intet i Indstillinger behøver at være slået til, og vinduet viser live,
+   hvad værnet ser og ville gøre.
 7. **Tjek udfaldsloggen** efter enhver „den gik offline igen“-hændelse.
 
 ## Relateret
@@ -170,7 +171,8 @@ De besvarer et andet spørgsmål end præcisionsfarverne: ikke *hvor stramt var 
 
 - **Float-fix** — plæneklipperen opnåede kun et delvist fix dér, cirka 40 cm i stedet for centimeter.
   Som regel træer, en mur eller et tag, der skærer ned på dens udsyn til himlen.
-- **Intet fix** — den kunne slet ikke regne ud, hvor den var, ud fra satellitterne.
+- **Intet fix** — ingen RTK-løsning: enten slet intet fra satellitterne eller kun almindelig GPS,
+  præcis på meter — lige så ubrugelig til at klippe til en grænse.
 
 **Intet-fix-steder blev aldrig registreret før v1.46.** De har ingen præcisionsmåling at gemme, så
 kortet smed dem simpelthen væk — hvilket betød, at det, der var allermest værd at se, var det, der manglede. De

@@ -112,7 +112,9 @@ Ochrany, ktoré na základe všetkého tohto konajú — pozastavujú a obnovuj�
 3. **Potom sa pozrite na teplotnú mapu presnosti.** Trvalo slabé miesta pod stromami alebo vedľa domu sú fyzika; naplánujte to okolo nich.
 4. **Nastavte limity presnosti pre jednotlivé zóny** — prísne tam, kde je chyba drahá, voľné tam, kde nie je.
 5. **Vyňmite potvrdené mŕtve miesta LoRa** — tie, ktoré teplotná mapa spojenia zakaždým ukazuje červené a kde viete, že kosačka pokračuje v poriadku. Najprv použite *Iba pri úplnom výpadku*; po *Tu nikdy nepozastaviť* siahnite len tam, kde ani úplný výpadok nespôsobuje problémy.
-6. **Zapnite ochrany** v časti **[Nastavenia](Settings-Tab-sk)**, aby kosačka naozaj pozastavila namiesto kosenia naslepo.
+6. **Zapnite ochrany** v okne ⚙️ každej tepelnej mapy, aby kosačka naozaj pozastavila namiesto kosenia naslepo. Každá
+   ochrana funguje sama o sebe — v Nastaveniach nemusí byť nič zapnuté a okno naživo ukazuje, čo ochrana vidí a čo by
+   urobila.
 7. **Skontrolujte denník výpadkov** po každom incidente „zase to spadlo do offline“.
 
 ## Súvisiace
@@ -126,7 +128,8 @@ Ochrany, ktoré na základe všetkého tohto konajú — pozastavujú a obnovuj�
 Dve ďalšie farby vedľa troch farieb presnosti, zapínané spoločne pomocou **Zobraziť oblasti Float / bez fixu**. Odpovedajú na inú otázku než farby presnosti: nie *aký tesný bol fix*, ale *bol vôbec nejaký použiteľný fix*.
 
 - **Fix Float** — kosačka tam dosiahla len čiastočný fix, zhruba 40 cm namiesto centimetrov. Zvyčajne stromy, stena alebo strecha, ktoré jej obmedzujú výhľad na oblohu.
-- **Bez fixu** — vôbec nedokázala zo satelitov určiť, kde sa nachádza.
+- **Bez fixu** — žiadne RTK riešenie: buď vôbec nič zo satelitov, alebo len bežné GPS,
+  presné na metre — na kosenie až po hranicu rovnako nepoužiteľné.
 
 **Miesta bez fixu sa pred verziou v1.46 nikdy nezaznamenávali.** Nemajú žiadne meranie presnosti, ktoré by sa dalo uložiť, takže ich mapa jednoducho vypustila — čo znamenalo, že tá jedna vec, ktorú sa najviac oplatilo vidieť, bola tou jedinou chýbajúcou. Teraz sa zaznamenávajú a **neovplyvňujú** priemerné ani najhoršie hodnoty presnosti zobrazené v nastaveniach teplotnej mapy, pretože presnosť nikdy nemerali.
 

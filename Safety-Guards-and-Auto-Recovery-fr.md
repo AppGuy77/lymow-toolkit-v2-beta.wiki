@@ -140,11 +140,17 @@ Met la tondeuse en pause quand elle lutte pour se dégager, plutôt que de la la
 Met la tonte en pause quand **la qualité de position se dégrade** — mauvaise vue du ciel, position qui dérive — et reprend
 quand elle se rétablit, pour que la tondeuse ne coupe pas pendant qu'elle ne sait pas bien où elle est.
 
-Vous choisissez les déclencheurs :
+La protection fonctionne seule : rien dans les Réglages n’a besoin d’être activé. Vous choisissez les déclencheurs :
 
 - un curseur de précision **« pire que »**
-- **pause en position flottante**
-- **pause sans position**
+- **pause sur fix Float** (la lecture Float de la tondeuse, environ 40 cm)
+- **pause sur Aucun fix** (aucun fix satellite, ou seulement du GPS ordinaire précis à quelques mètres)
+
+Les deux règles supplémentaires sont grisées tant que la protection elle-même n’est pas activée — une option n’est
+jamais activable sans l’interrupteur dont elle a besoin, et un appui sur une option grisée nomme cet interrupteur. La
+fenêtre montre en direct ce que la protection voit et ferait, chaque pause est confirmée par l’état En pause de la
+tondeuse elle-même, et une pause que la protection a retenue (dans le rayon d’exclusion de la station, pendant
+l’accostage) ou n’a pas pu confirmer est écrite dans le journal des événements.
 
 Les seuils peuvent être définis **par zone ou par passage** — stricts le long d'une route, souples en plein champ —
 avec un **rayon de tolérance autour de la station** où la vérification est ignorée (la position est normalement mauvaise

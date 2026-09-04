@@ -113,10 +113,10 @@ pri ceste prísnejšie; ochrane spojenia možno prikázať, aby slabé spojenie 
 na overenom hluchom mieste LoRa, kde sa kosačka spoľahlivo orientuje kamerou. Tam, kde sa zóny prekrývajú,
 víťazí najprísnejšie nastavenie. Pozrite **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**.
 
-**Moja stanica je v garáži a kosačka z nej nechce vyjsť. Čo mám nastaviť?**
-Zvýšte **Preskočiť blízko stanice** — k dispozícii pre ochranu presnosti aj ochranu spojenia, až do
-100 m. V tomto okruhu ochrany mlčia, čo je správne: vlastné dokovanie a
-odchod Lymow používajú kameru, nie satelitný fix.
+**Moja stanica je v garáži a kosačka nevyjde. Čo mám nastaviť?**
+Zvýšte **Vynechať pri stanici** — je k dispozícii pre ochranu presnosti aj ochranu spojenia, až do
+15 m. Vnútri tohto polomeru ochrany mlčia, a to je správne: vlastné dokovanie a výjazd Lymow používajú kameru, nie
+satelitný fix.
 
 **Otvoril som okno nastavení, len aby som sa pozrel, a teraz sa mi nastavenia zmenili.**
 Použite **Zrušiť** namiesto Hotovo — každé okno nastavení ho má a vráti všetko presne

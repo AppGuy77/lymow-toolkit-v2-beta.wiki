@@ -140,11 +140,16 @@ Aptur pļāvēju, kad tas cīnās, lai atbrīvotos, tā vietā, lai ļautu tam b
 Aptur pļaušanu, kad **pozīcijas kvalitāte pasliktinās** — slikta debesu redzamība, dreifējoša pozīcija — un turpina,
 kad tā atjaunojas, lai tas nepļauj, kamēr nav drošs, kur atrodas.
 
-Jūs izvēlaties trigerus:
+Aizsardzība darbojas patstāvīgi: Iestatījumos nekam nav jābūt ieslēgtam. Izraisītājus izvēlaties jūs:
 
 - slīdnis **“sliktāk nekā” precizitāte**
-- **pauze pie Float** pozīcijas
-- **pauze, ja nav pozīcijas**
+- **pauze pie Float** fiksācijas (pļāvēja Float rādījums, aptuveni 40 cm)
+- **pauze, ja nav fiksācijas** (satelītu fiksācijas nav vispār, vai tikai parasts GPS metru precizitātē)
+
+Abi papildu noteikumi ir pelēki, kamēr nav ieslēgta pati aizsardzība — opciju nekad nevar ieslēgt bez slēdža, kas tai
+vajadzīgs, un pieskāriens pelēkai opcijai nosauc šo slēdzi. Logs tiešraidē rāda, ko aizsardzība redz un ko tā darītu,
+katru pauzi apstiprina paša pļāvēja stāvoklis Pauzē, un pauze, ko aizsardzība aizturēja (stacijas izlaišanas rādiusā,
+dokošanas laikā) vai nevarēja apstiprināt, tiek ierakstīta notikumu žurnālā.
 
 Sliekšņus var iestatīt **katrai zonai vai kanālam** — stingri gar ceļu, vaļīgi atklātā laukā —
 ar **atlaides rādiusu ap staciju**, kurā pārbaude tiek izlaista (pozīcija tieši pie stacijas parasti ir vāja,

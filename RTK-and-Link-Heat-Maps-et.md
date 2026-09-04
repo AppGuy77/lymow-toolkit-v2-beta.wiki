@@ -154,8 +154,8 @@ Kaitsed, mis kõige selle põhjal tegutsevad — niitmise pausimine ja jätkamin
    punasena ja kus tead, et niiduk saab hästi hakkama. Kasuta esmalt valikut *Ainult täieliku
    katkestuse korral*; kasuta *Ära siin kunagi peata* ainult seal, kus isegi täielik katkestus ei
    tekita muret.
-6. **Lülita kaitsed sisse** jaotises **[Seaded](Settings-Tab-et)**, et niiduk tõesti pausile läheks,
-   selle asemel et pimesi niita.
+6. **Lülita kaitsed sisse** kummagi soojuskaardi ⚙️-aknas, et niiduk päriselt peatuks, mitte ei niidaks pimesi. Iga
+   kaitse töötab iseseisvalt — Seadetes ei pea midagi sees olema ja aken näitab otse, mida kaitse näeb ja teeks.
 7. **Kontrolli katkestuste logi** pärast iga „läks jälle võrguühenduseta“ juhtumit.
 
 ## Seotud
@@ -172,7 +172,8 @@ fikseering oli*, vaid *kas kasutatavat fikseeringut üldse oli*.
 
 - **Ujuv fikseering** — niiduk saavutas seal ainult osalise fikseeringu, umbes 40 cm sentimeetrite
   asemel. Tavaliselt puud, sein või katus, mis kärbivad ta vaadet taevale.
-- **Fikseering puudub** — ta ei suutnud satelliitide järgi üldse aru saada, kus ta on.
+- **Fiks puudub** — RTK-lahendust pole: kas satelliitidelt ei tule üldse midagi või on ainult tavaline GPS,
+  meetri täpsusega — piirini niitmiseks sama kasutu.
 
 **Puuduva fikseeringu kohti ei salvestatud enne v1.46 kunagi.** Neil pole täpsusnäitu, mida
 salvestada, nii et kaart lihtsalt loobus neist — mis tähendas, et kõige tähtsam nähtav asi oligi see

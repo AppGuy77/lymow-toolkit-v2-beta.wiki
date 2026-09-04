@@ -141,11 +141,17 @@ Pausiert den Mäher, wenn er sich mühsam freikämpft, statt ihn weiter durchdre
 Pausiert den Mähvorgang, wenn die **Positionsqualität nachlässt** — schlechte Sicht zum Himmel, driftender Fix —
 und setzt fort, wenn sie sich erholt, damit er nicht mäht, während er nicht sicher weiß, wo er ist.
 
-Du wählst die Auslöser:
+Der Schutz arbeitet für sich: nichts in den Einstellungen muss dafür an sein. Du wählst die Auslöser:
 
 - einen Regler **„schlechter als“** für die Präzision
-- **Pausieren bei Float**-Fix
-- **Pausieren bei „kein Fix“**
+- **Pause bei Float**-Fix (die Float-Messung des Mähers, etwa 40 cm)
+- **Pause bei keinem Fix** (gar kein Satellitenfix oder nur einfaches GPS auf Meter genau)
+
+Die beiden Zusatzregeln sind ausgegraut, bis der Schutz selbst an ist — eine Option lässt sich nie ohne den Schalter
+schalten, den sie braucht, und ein Tippen auf eine ausgegraute Option nennt diesen Schalter. Das Fenster zeigt live,
+was der Schutz sieht und tun würde, jede Pause wird über den Pausiert-Zustand des Mähers selbst bestätigt, und eine
+Pause, die der Schutz zurückgehalten hat (im Andock-Sperrradius, beim Andocken) oder nicht bestätigen konnte, landet
+im Ereignisprotokoll.
 
 Grenzwerte lassen sich **pro Zone oder Verbindungsweg** setzen — streng neben einer Straße, locker auf freier
 Fläche — mit einem **Toleranzradius um die Ladestation**, in dem die Prüfung übersprungen wird (direkt an der

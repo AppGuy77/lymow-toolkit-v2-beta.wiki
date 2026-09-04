@@ -77,8 +77,10 @@ Perché sono due cose diverse, e il numero che il robot riporta è la prima. La 
 **Posso impostare le protezioni in modo diverso nelle varie parti del giardino?**
 Sì — entrambe, per zona e per corridoio. I limiti di precisione possono essere più larghi all'aperto e più stretti vicino a una strada; alla protezione collegamento si può dire di ignorare i segnali deboli, o di non mettere affatto in pausa, in una zona morta LoRa confermata dove il robot si orienta bene con la telecamera. Dove le zone si sovrappongono vince l'impostazione più severa. Vedi **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**.
 
-**La mia base è dentro un garage e il robot non esce. Cosa imposto?**
-Alza **Salta vicino alla base** — disponibile sia per la protezione precisione sia per la protezione collegamento, fino a 100 m. Dentro quel raggio le protezioni restano zitte, ed è corretto: il rientro e la partenza di Lymow usano la telecamera, non la posizione satellitare.
+**La mia base è in un garage e il robot non parte. Cosa imposto?**
+Alza **Ignora vicino alla base** — disponibile per la protezione di precisione e per quella del collegamento, fino a
+15 m. Dentro quel raggio le protezioni restano silenziose, ed è corretto: l’aggancio e la partenza propri di Lymow
+usano la telecamera, non il fix satellitare.
 
 **Ho aperto una finestra delle impostazioni solo per guardare e ora le mie impostazioni sono cambiate.**
 Usa **Annulla** invece di Fatto — ogni finestra delle impostazioni ce l'ha, e rimette tutto esattamente com'era, compresi i colori della mappa e gli interruttori dei livelli. (Queste finestre applicano le modifiche in tempo reale, così l'anteprima della mappa si aggiorna mentre trascini: ecco perché esiste Annulla.)

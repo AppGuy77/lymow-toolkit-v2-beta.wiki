@@ -152,8 +152,9 @@ Le protezioni che agiscono su tutto questo — mettere in pausa e riprendere il 
 5. **Esenta i punti morti LoRa confermati** — quelli che la Mappa di calore collegamento mostra rossi ogni volta, dove
    sai che il robot va avanti senza problemi. Usa prima *Solo con perdita totale*; ricorri a *Non mettere mai in pausa qui*
    solo dove nemmeno una perdita totale crea problemi.
-6. **Attiva le protezioni** in **[Impostazioni](Settings-Tab-it)** così il robot si mette davvero in pausa invece
-   di tagliare alla cieca.
+6. **Attiva le protezioni** nella finestra ⚙️ di ogni mappa di calore, così il robot va davvero in pausa invece di
+   tagliare alla cieca. Ogni protezione funziona da sola — nulla nelle Impostazioni deve essere attivo, e la finestra
+   mostra dal vivo cosa la protezione vede e farebbe.
 7. **Controlla il registro cadute** dopo ogni episodio del tipo «è andato di nuovo offline».
 
 ## Correlati
@@ -170,7 +171,8 @@ Rispondono a una domanda diversa dai colori della precisione: non *quanto era pr
 
 - **Posizione Float** — lì il robot è riuscito ad avere solo una posizione parziale, circa 40 cm invece di centimetri.
   Di solito alberi, un muro o un tetto che gli riducono la vista del cielo.
-- **Nessuna posizione** — non è riuscito per niente a capire dove fosse dai satelliti.
+- **Nessun fix** — nessuna soluzione RTK: o nulla dai satelliti, o solo GPS normale,
+  preciso al metro — altrettanto inutile per tagliare fino a un confine.
 
 **I punti senza posizione non venivano mai registrati prima della v1.46.** Non hanno una lettura di precisione da memorizzare, quindi la
 mappa semplicemente li scartava — il che significava che l'unica cosa che valeva più la pena vedere era l'unica che mancava. Ora

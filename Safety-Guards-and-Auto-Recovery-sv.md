@@ -141,11 +141,16 @@ Pausar klippningen när **positionskvaliteten försämras** — dålig sikt mot 
 driver — och återupptar när den återhämtar sig, så att den inte klipper medan den är osäker på var
 den är.
 
-Du väljer utlösarna:
+Skyddet fungerar på egen hand: inget i Inställningar behöver vara på. Du väljer utlösarna:
 
 - ett reglage för **precision ”sämre än”**
-- **pausa vid flytande** fix
-- **pausa vid ingen fix**
+- **paus vid Float**-fix (klipparens Float-avläsning, ungefär 40 cm)
+- **paus vid Ingen fix** (ingen satellitfix alls, eller bara vanlig GPS noggrann på meternivå)
+
+De två extra reglerna är nedtonade tills själva skyddet är på — ett alternativ går aldrig att slå på utan den
+brytare det kräver, och ett tryck på ett nedtonat alternativ namnger den brytaren. Fönstret visar live vad skyddet ser
+och skulle göra, varje paus bekräftas av klipparens eget Pausad-läge, och en paus som skyddet höll tillbaka (inom
+undantagsradien, under dockning) eller inte kunde bekräfta skrivs till händelseloggen.
 
 Tröskelvärden kan ställas in **per zon eller passage** — strikt bredvid en väg, löst på öppna
 fältet — med en **fristradie runt laddstationen** där kontrollen hoppas över (fixen är normalt dålig

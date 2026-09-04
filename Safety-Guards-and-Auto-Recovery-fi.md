@@ -140,11 +140,16 @@ Keskeyttää leikkurin, kun se kamppailee vapauttaakseen itsensä, sen sijaan et
 Keskeyttää leikkuun, kun **sijainnin laatu heikkenee** — huono näkyvyys taivaalle, ajelehtiva paikannus — ja jatkaa,
 kun se palautuu, jotta se ei leikkaa ollessaan epävarma siitä, missä se on.
 
-Valitset laukaisimet:
+Vartija toimii itsenäisesti: Asetuksissa ei tarvitse olla mitään päällä. Valitset laukaisijat:
 
 - **”huonompi kuin” -tarkkuus** -liukusäädin
-- **keskeytä Kelluva-paikannuksessa**
-- **keskeytä, kun ei paikannusta**
+- **tauko Float**-kiinnityksellä (leikkurin Float-lukema, noin 40 cm)
+- **tauko ilman kiinnitystä** (ei lainkaan satelliittikiinnitystä tai vain tavallinen GPS metrien tarkkuudella)
+
+Kaksi lisäsääntöä ovat harmaina, kunnes itse vartija on päällä — asetusta ei koskaan voi kytkeä ilman kytkintä, jota
+se tarvitsee, ja harmaan asetuksen napautus nimeää sen kytkimen. Ikkuna näyttää livenä, mitä vartija näkee ja tekisi,
+jokainen tauko vahvistetaan leikkurin omalla Keskeytetty-tilalla, ja tauko, jonka vartija pidätti (ohitussäteen
+sisällä, telakoitumisen aikana) tai jota se ei voinut vahvistaa, kirjataan tapahtumalokiin.
 
 Rajat voi asettaa **alue- tai käytäväkohtaisesti** — tiukat tien vieressä, löysät avoimella pellolla —
 sekä **suoja-alueen latausaseman ympärillä**, jossa tarkistus ohitetaan (paikannus on yleensä huono

@@ -1,5 +1,17 @@
 # Release History (v2 Beta)
 
+## v2.1.2-beta — 2026-09-04
+
+Safety fixes. **Pause on Float and Pause on No fix now work:** the Toolkit had the mower's fix-quality numbers wrong since
+the precision guard first shipped — a real Float read as "RTK fixed" and showed green, so the Float rule never fired, plain
+GPS was not caught by the No-fix rule, and RTK fault recovery would resume into a Float; every screen, the heat map, the
+Home Assistant RTK sensor and the guard now use the real values (No fix, GPS only, Float fix, RTK fixed). **A guard that is
+on works on its own:** no Settings master is needed, and Cancel Task no longer disarms the guards until the next Resume.
+**Nothing switches on without what it needs:** dependent options are greyed on the same screen, name the switch they need,
+and the Toolkit refuses to store them otherwise; Auto-resume now also sits in the precision window. **Guards act on every
+position report** (within a second), confirm each pause by read-back, report an unconfirmed pause, log a withheld pause by
+gate and a failed guard by name; the precision window shows live what the guard sees. Skip near the dock is capped at 15 m.
+
 ## v2.1.1-beta — 2026-09-04
 
 Fixes and one long-missing piece. **Cross-cut color stays with its zone:** with two or more zones and a cross-cut pass, the

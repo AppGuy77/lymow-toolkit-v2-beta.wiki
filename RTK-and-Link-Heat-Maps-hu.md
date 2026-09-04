@@ -112,7 +112,9 @@ A mindezekre reagáló védelmek – a nyírás szüneteltetése és folytatása
 3. **Aztán nézze meg a Pontossági hőtérképet.** A fák alatt vagy a ház mellett tartósan gyenge foltok fizika kérdései; tervezzen ezek köré.
 4. **Állítson be zónánkénti pontossági határértékeket** – szigorút ott, ahol egy hiba drága, lazát ott, ahol nem.
 5. **Mentesítse a megerősített LoRa holt pontokat** – azokat, amelyeket a Kapcsolati hőtérkép minden alkalommal pirosan mutat, és ahol tudja, hogy a fűnyíró rendben tovább megy. Először a *Csak teljes kiesésnél* opciót használja; az *Itt soha ne szüneteljen* csak ott, ahol még egy teljes kiesés sem okoz gondot.
-6. **Kapcsolja be a védelmeket** a **[Beállítások](Settings-Tab-hu)** között, hogy a fűnyíró tényleg szüneteljen ahelyett, hogy vakon nyírna.
+6. **Kapcsolja be a védelmeket** az egyes hőtérképek ⚙️ ablakában, hogy a fűnyíró tényleg megálljon, ne vakon
+   nyírjon. Minden védelem önállóan működik — a Beállításokban semminek nem kell bekapcsolva lennie, és az ablak élőben
+   mutatja, mit lát a védelem és mit tenne.
 7. **Ellenőrizze a kiesési naplót** minden „megint offline lett” eset után.
 
 ## Kapcsolódó
@@ -126,7 +128,8 @@ A mindezekre reagáló védelmek – a nyírás szüneteltetése és folytatása
 Két további szín a három pontossági szín mellett, amelyek a **Float / nincs fix területek megjelenítése** kapcsolóval együtt jelennek meg. Más kérdésre válaszolnak, mint a pontossági színek: nem arra, hogy *mennyire volt szoros a fix*, hanem arra, hogy *volt-e egyáltalán használható fix*.
 
 - **Float fix** – a fűnyíró ott csak részleges fixet ért el, nagyjából 40 cm-t centiméterek helyett. Általában fák, fal vagy tető takarja el az égre való rálátását.
-- **Nincs fix** – egyáltalán nem tudta a műholdakból megállapítani, hol van.
+- **Nincs fix** — nincs RTK-megoldás: vagy semmi a műholdakról, vagy csak hagyományos GPS,
+  méteres pontossággal — a határig nyíráshoz ugyanúgy használhatatlan.
 
 **A nincs fix pontokat a v1.46 előtt soha nem rögzítette a Toolkit.** Nincs hozzájuk tárolható pontossági érték, így a térkép egyszerűen elhagyta őket – ami azt jelentette, hogy pont a leginkább látni érdemes dolog hiányzott. Most már rögzülnek, és **nem** befolyásolják a hőtérkép beállításaiban látható átlagos és legrosszabb pontossági értékeket, mert soha nem mértek pontosságot.
 

@@ -140,11 +140,17 @@ Pausa o robô quando ele está a lutar para se libertar, em vez de o deixar a ra
 Pausa o corte quando a **qualidade da posição se degrada** — má vista do céu, posição a derivar — e retoma
 quando recupera, para que não esteja a cortar sem ter a certeza de onde está.
 
-Você escolhe os gatilhos:
+A proteção funciona sozinha: nada nas Definições precisa de estar ligado. Você escolhe os gatilhos:
 
 - um cursor de **precisão «pior do que»**
-- **pausar em posição Flutuante**
-- **pausar em Sem posição**
+- **pausar com fix Float** (a leitura Float do robô, cerca de 40 cm)
+- **pausar Sem fix** (nenhum fix de satélite, ou apenas GPS normal com precisão de metros)
+
+As duas regras extra ficam a cinzento até a própria proteção estar ligada — uma opção nunca é ativável sem o
+interruptor de que precisa, e um toque numa opção a cinzento nomeia esse interruptor. A janela mostra em direto o que
+a proteção vê e faria, cada pausa é confirmada pelo estado Em pausa do próprio robô, e uma pausa que a proteção reteve
+(dentro do raio de exclusão da estação, durante o acoplamento) ou não conseguiu confirmar é escrita no registo de
+eventos.
 
 Os limites podem ser definidos **por zona ou corredor** — rigorosos junto a uma estrada, folgados em campo aberto —
 com um **raio de tolerância à volta da estação** onde a verificação é ignorada (a posição costuma ser fraca

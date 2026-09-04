@@ -140,11 +140,17 @@ Pauzeert de maaier als hij vecht om zich los te maken, in plaats van hem te late
 Pauzeert de maaibeurt als de **positiekwaliteit verslechtert** — slecht zicht op de hemel, een wegdrijvende fix — en hervat
 als die herstelt, zodat hij niet maait terwijl hij niet zeker weet waar hij is.
 
-Jij kiest de triggers:
+De beveiliging werkt op zichzelf: er hoeft niets in Instellingen aan te staan. Jij kiest de triggers:
 
 - een schuifregelaar **„slechter dan”** voor de nauwkeurigheid
-- **pauzeren bij Float**-fix
-- **pauzeren bij Geen fix**
+- **pauzeren bij Float**-fix (de Float-meting van de maaier, ongeveer 40 cm)
+- **pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen gewone gps op meters nauwkeurig)
+
+De twee extra regels zijn grijs tot de beveiliging zelf aan staat — een optie is nooit in te schakelen zonder de
+schakelaar die ze nodig heeft, en een tik op een grijze optie noemt die schakelaar. Het venster laat live zien wat de
+beveiliging ziet en zou doen, elke pauze wordt bevestigd door de eigen Gepauzeerd-status van de maaier, en een pauze
+die de beveiliging tegenhield (binnen de overslastraal, tijdens het aankoppelen) of niet kon bevestigen, komt in het
+gebeurtenislog.
 
 Drempels kunnen **per zone of doorgang** worden ingesteld — streng naast een weg, soepel in het open veld —
 met een **uitzonderingsstraal rond het laadstation** waar de controle wordt overgeslagen (de fix is normaal gesproken slecht

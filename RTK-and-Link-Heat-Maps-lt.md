@@ -151,8 +151,9 @@ Apsaugos, kurios veikia pagal visa tai — pristabdo ir tęsia pjovimą — yra
 5. **Padarykite išimtis patvirtintoms LoRa negyvosioms vietoms** — toms, kurias Ryšio žemėlapis kaskart rodo
    raudonai ir kur žinote, kad vejapjovė toliau puikiai važiuoja. Pirmiausia naudokite *Tik visiškai nutrūkus*;
    *Čia niekada nepristabdyti* imkitės tik ten, kur net visiškas nutrūkimas nesukelia bėdų.
-6. **Įjunkite apsaugas** per **[Nustatymai](Settings-Tab-lt)**, kad vejapjovė iš tikrųjų pristabdytų,
-   o ne pjautų aklai.
+6. **Įjunkite apsaugas** kiekvieno šilumos žemėlapio ⚙️ lange, kad vejapjovė tikrai pristabdytų, o ne pjautų aklai.
+   Kiekviena apsauga veikia savarankiškai — Nustatymuose niekas neturi būti įjungta, o langas gyvai rodo, ką apsauga
+   mato ir ką darytų.
 7. **Patikrinkite nutrūkimų žurnalą** po kiekvieno „vėl dingo iš tinklo“ atvejo.
 
 ## Susiję
@@ -169,7 +170,8 @@ plotus**. Jos atsako į kitokį klausimą nei tikslumo spalvos: ne *kiek tiksli 
 
 - **Float pozicija** — vejapjovė ten pasiekė tik dalinę poziciją, maždaug 40 cm vietoj centimetrų.
   Paprastai medžiai, siena ar stogas, ribojantys jos dangaus matomumą.
-- **Nėra pozicijos** — ji apskritai negalėjo iš palydovų nustatyti, kur yra.
+- **Nėra fiksacijos** — nėra RTK sprendimo: arba iš palydovų visai nieko, arba tik įprastas GPS,
+  metrų tikslumu — pjauti iki ribos toks pat nenaudingas.
 
 **Be pozicijos vietos iki v1.46 niekada nebuvo įrašomos.** Jos neturi tikslumo rodmens, kurį būtų galima
 išsaugoti, todėl žemėlapis jas tiesiog atmesdavo — o tai reiškė, kad vienintelis labiausiai vertas dėmesio

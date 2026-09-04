@@ -154,8 +154,9 @@ Die Schutzfunktionen, die auf all das reagieren — den Mähvorgang pausieren un
 5. **Nimm die bestätigten LoRa-Funklöcher aus** — die, die die Verbindungs-Heatmap jedes Mal rot zeigt und wo du
    weißt, dass der Mäher problemlos weiterfährt. Verwende zuerst *Nur bei komplettem Abriss*; greife zu *Hier nie
    pausieren* nur dort, wo selbst ein kompletter Abriss keine Probleme macht.
-6. **Schalte die Schutzfunktionen ein** in den **[Einstellungen](Settings-Tab-de)**, damit der Mäher wirklich
-   pausiert, statt blind zu mähen.
+6. **Schalte die Schutzfunktionen ein** im ⚙️-Fenster der jeweiligen Heatmap, damit der Mäher wirklich pausiert, statt
+   blind zu mähen. Jeder Schutz arbeitet für sich — nichts in den Einstellungen muss dafür an sein, und das
+   Fenster zeigt live, was der Schutz sieht und tun würde.
 7. **Sieh ins Abbruchprotokoll** nach jedem „er ist schon wieder offline gegangen“-Vorfall.
 
 ## Verwandte Themen
@@ -172,7 +173,8 @@ anzeigen**. Sie beantworten eine andere Frage als die Präzisionsfarben: nicht *
 
 - **Float-Fix** — der Mäher hat dort nur einen teilweisen Fix geschafft, grob 40 cm statt Zentimeter.
   Meist Bäume, eine Wand oder ein Dach, die ihm die Sicht auf den Himmel nehmen.
-- **Kein Fix** — er konnte aus den Satelliten überhaupt nicht ermitteln, wo er war.
+- **Kein Fix** — keine RTK-Lösung: entweder gar nichts von den Satelliten oder nur einfaches GPS,
+  auf Meter genau — für das Mähen bis zur Grenze genauso unbrauchbar.
 
 **Kein-Fix-Stellen wurden vor v1.46 nie aufgezeichnet.** Sie haben keinen Präzisionswert, den man speichern
 könnte, also ließ die Karte sie einfach weg — womit ausgerechnet das Sehenswerteste fehlte. Jetzt werden sie

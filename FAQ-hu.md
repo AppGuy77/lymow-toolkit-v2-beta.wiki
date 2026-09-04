@@ -107,9 +107,9 @@ Igen – mindkettőt, zónánként és átjárónként. A pontossági határ leh
 ne szüneteltessen egy igazolt LoRa-holttérben, ahol a fűnyíró a kamerájával jól tájékozódik. Ahol a zónák
 átfedik egymást, a legszigorúbb beállítás nyer. Lásd: **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**.
 
-**A töltőállomás egy garázsban van, és a fűnyíró nem indul el. Mit állítsak be?**
-Növelje a **Kihagyás a töltőállomás közelében** értékét – a pontosságvédelemnél és a kapcsolatvédelemnél is
-elérhető, legfeljebb 100 m-ig. Ezen a sugáron belül a védelmek hallgatnak, ami helyes: a Lymow saját dokkolása és
+**A dokkolóm egy garázsban van, és a fűnyíró nem indul el. Mit állítsak be?**
+Emelje meg a **Kihagyás a dokkoló közelében** értékét — a pontosságvédelemhez és a kapcsolatvédelemhez is elérhető,
+legfeljebb 15 m. Ezen a sugáron belül a védelmek csendben maradnak, és ez így helyes: a Lymow saját dokkolása és
 indulása a kamerát használja, nem a műholdas fixet.
 
 **Csak megnéztem egy beállítási ablakot, és most megváltoztak a beállításaim.**

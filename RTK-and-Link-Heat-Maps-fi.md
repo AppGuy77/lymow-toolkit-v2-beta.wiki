@@ -152,8 +152,9 @@ Vahdit, jotka toimivat kaiken tämän perusteella — keskeyttävät ja jatkavat
 5. **Vapauta vahvistetut LoRa-katvekohdat** — ne, jotka Yhteyskartta näyttää punaisena joka kerta ja joissa
    tiedät leikkurin jatkavan hyvin. Käytä ensin *Vain täydessä katkoksessa* -vaihtoehtoa; turvaudu *Älä koskaan keskeytä tässä* -vaihtoehtoon
    vain siellä, missä edes täysi katkos ei aiheuta ongelmia.
-6. **Kytke vahdit päälle** kohdassa **[Asetukset](Settings-Tab-fi)**, jotta leikkuri oikeasti keskeyttää sen
-   sijaan että leikkaisi sokkona.
+6. **Kytke vartijat päälle** kummankin lämpökartan ⚙️-ikkunassa, jotta leikkuri todella keskeyttää sen sijaan, että
+   leikkaisi sokkona. Jokainen vartija toimii itsenäisesti — Asetuksissa ei tarvitse olla mitään päällä, ja ikkuna
+   näyttää livenä, mitä vartija näkee ja tekisi.
 7. **Tarkista katkosloki** jokaisen ”se meni taas offline-tilaan” -tapauksen jälkeen.
 
 ## Aiheeseen liittyvää
@@ -170,7 +171,8 @@ Kaksi lisäväriä kolmen tarkkuusvärin rinnalla, kytketään päälle yhdessä
 
 - **Kelluva paikannus** — leikkuri sai siinä kohdassa vain osittaisen paikannuksen, noin 40 cm senttimetrien sijaan.
   Yleensä puut, seinä tai katto, joka rajoittaa sen näkymää taivaalle.
-- **Ei paikannusta** — se ei pystynyt lainkaan päättelemään satelliiteista, missä se oli.
+- **Ei kiinnitystä** — ei RTK-ratkaisua: joko ei mitään satelliiteilta tai vain tavallinen GPS,
+  metrien tarkkuudella — yhtä hyödytön rajaan asti leikkaamiseen.
 
 **Ei paikannusta -kohtia ei koskaan kirjattu ennen versiota v1.46.** Niillä ei ole tallennettavaa tarkkuuslukemaa, joten
 kartta yksinkertaisesti pudotti ne — mikä tarkoitti, että se yksi näkemisen arvoisin asia oli juuri se, joka puuttui. Ne

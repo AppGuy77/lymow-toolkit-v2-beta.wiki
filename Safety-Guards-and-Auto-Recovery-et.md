@@ -140,11 +140,16 @@ Paneb niiduki pausile, kui see rabeleb end vabaks, selle asemel et lasta sel eda
 Paneb niitmise pausile, kui **positsiooni kvaliteet halveneb** — kehv taevavaade, triiviv
 fikseering — ja jätkab, kui see taastub, nii et see ei lõika ajal, mil pole kindel, kus ta on.
 
-Sina valid vallandajad:
+Kaitse töötab iseseisvalt: Seadetes ei pea midagi sees olema. Päästikud valid sina:
 
 - **„halvem kui“ täpsuse** liugur
-- **peata ujuva** fikseeringu korral
-- **peata fikseeringu puudumisel**
+- **paus Float**-fiksi korral (niiduki Float-näit, umbes 40 cm)
+- **paus fiksi puudumisel** (satelliidifiksi pole üldse või on ainult meetri täpsusega tavaline GPS)
+
+Kaks lisareeglit on hallid, kuni kaitse ise on sees — valikut ei saa kunagi sisse lülitada ilma lülitita, mida ta
+vajab, ja halli valiku puudutamine nimetab selle lüliti. Aken näitab otse, mida kaitse näeb ja teeks, iga paus
+kinnitatakse niiduki enda olekuga Peatatud ning paus, mille kaitse tagasi hoidis (vahelejäturaadiuse sees, dokkimise
+ajal) või mida ta ei saanud kinnitada, kirjutatakse sündmuste logisse.
 
 Läved saab seada **tsooni või koridori kaupa** — range tee ääres, lõtv lagedal väljal — koos
 **armuraadiusega ümber laadimisjaama**, kus kontroll jäetakse vahele (fikseering on tavaliselt kehv

@@ -113,10 +113,10 @@ tiukemmat tien vieressä; yhteysvahdin voi käskeä jättämään heikot yhteyde
 varmistetussa LoRa-katvealueessa, jossa leikkuri seuraa reittiään hyvin kameran avulla. Missä alueet menevät päällekkäin,
 tiukin asetus voittaa. Katso **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**.
 
-**Latausasemani on autotallissa, eikä leikkuri lähde liikkeelle. Mitä asetan?**
-Nosta **Ohita latausaseman lähellä** -arvoa — se on saatavilla sekä tarkkuusvahdille että yhteysvahdille, enintään
-100 m. Sen säteen sisällä vahdit pysyvät hiljaa, mikä on oikein: Lymow'n oma telakointi ja
-lähtö käyttävät kameraa, eivät satelliittipaikannusta.
+**Latausasemani on autotallissa eikä leikkuri lähde liikkeelle. Mitä asetan?**
+Nosta asetusta **Ohita latausaseman lähellä** — se on sekä tarkkuusvartijalle että yhteysvartijalle, enintään
+15 m. Sen säteen sisällä vartijat pysyvät hiljaa, ja se on oikein: Lymown oma telakoituminen ja lähtö käyttävät
+kameraa, eivät satelliittikiinnitystä.
 
 **Avasin asetusikkunan vain katsoakseni, ja nyt asetukseni muuttuivat.**
 Käytä **Peruuta**-painiketta Valmis-painikkeen sijaan — jokaisessa asetusikkunassa on sellainen, ja se palauttaa kaiken täsmälleen

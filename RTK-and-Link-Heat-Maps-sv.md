@@ -152,8 +152,9 @@ Vakterna som agerar på allt detta — pausar och återupptar klippningen — fi
 5. **Undanta de bekräftade LoRa-döda punkterna** — de som Länkvärme visar röda varje gång, där du
    vet att klipparen fortsätter fint. Använd *Endast vid fullständigt avbrott* först; ta till *Pausa aldrig här*
    bara där inte ens ett fullständigt avbrott orsakar problem.
-6. **Slå på vakterna** i **[Inställningar](Settings-Tab-sv)** så att klipparen faktiskt pausar i stället
-   för att klippa i blindo.
+6. **Slå på skydden** i varje värmekartas ⚙️-fönster så att klipparen faktiskt pausar i stället för att klippa i
+   blindo. Varje skydd fungerar på egen hand — inget i Inställningar behöver vara på, och fönstret visar live vad
+   skyddet ser och skulle göra.
 7. **Kolla avbrottsloggen** efter varje incident med att "den gick offline igen".
 
 ## Relaterat
@@ -170,7 +171,8 @@ flytande/ingen fix**. De svarar på en annan fråga än precisionsfärgerna: int
 
 - **Flytande fix** — klipparen lyckades bara med en delvis fix där, ungefär 40 cm i stället för centimeter.
   Vanligen träd, en vägg eller ett tak som skär ner dess sikt mot himlen.
-- **Ingen fix** — den kunde inte alls räkna ut var den var utifrån satelliter.
+- **Ingen fix** — ingen RTK-lösning: antingen inget alls från satelliterna eller bara vanlig GPS,
+  noggrann på meternivå — lika oanvändbar för att klippa mot en gräns.
 
 **Punkter utan fix registrerades aldrig före v1.46.** De har ingen precisionsavläsning att lagra, så
 kartan släppte dem helt enkelt — vilket innebar att det enda mest sevärda var det enda som saknades. De

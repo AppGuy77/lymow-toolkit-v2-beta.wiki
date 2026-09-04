@@ -140,11 +140,16 @@ Sætter plæneklipperen på pause, når den kæmper for at frigøre sig, i stede
 Sætter klipningen på pause, når **positionskvaliteten forringes** — dårligt udsyn til himlen, driftende fix — og genoptager,
 når den genopretter sig, så den ikke klipper, mens den er usikker på, hvor den er.
 
-Du vælger udløserne:
+Værnet virker af sig selv: intet i Indstillinger behøver at være slået til. Du vælger udløserne:
 
 - en **„dårligere end“-præcisions**skyder
-- **pause ved Float**-fix
-- **pause ved Intet fix**
+- **pause ved Float**-fix (plæneklipperens Float-måling, cirka 40 cm)
+- **pause ved Intet fix** (slet intet satellitfix, eller kun almindelig GPS præcis på meter)
+
+De to ekstra regler er nedtonede, indtil selve værnet er slået til — en indstilling kan aldrig slås til uden den
+kontakt, den kræver, og et tryk på en nedtonet indstilling nævner den kontakt. Vinduet viser live, hvad værnet ser og
+ville gøre, hver pause bekræftes af plæneklipperens egen Pause-tilstand, og en pause, som værnet holdt tilbage (inden
+for undtagelsesradius, under docking) eller ikke kunne bekræfte, skrives i hændelsesloggen.
 
 Tærskler kan sættes **per zone eller kanal** — strenge ved en vej, løse på den åbne mark —
 med en **friradius omkring ladestationen**, hvor kontrollen springes over (fixet er normalt dårligt

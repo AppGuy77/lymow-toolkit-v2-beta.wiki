@@ -113,10 +113,10 @@ más estrictos junto a una carretera; a la protección de enlace se le puede dec
 punto muerto de LoRa confirmado donde el robot se orienta bien con su cámara. Donde las zonas se solapan, gana el
 ajuste más estricto. Consulta **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**.
 
-**Mi estación de carga está dentro de un garaje y el robot no sale. ¿Qué configuro?**
-Sube **Omitir cerca de la estación** — disponible tanto para la protección de precisión como para la de enlace, hasta
-100 m. Dentro de ese radio las protecciones se quedan calladas, y es lo correcto: el propio acoplamiento y la salida
-de Lymow usan la cámara, no la posición por satélite.
+**Mi estación está dentro de un garaje y el robot no sale. ¿Qué configuro?**
+Sube **Omitir cerca de la estación** — disponible para la protección de precisión y la protección de enlace, hasta
+15 m. Dentro de ese radio las protecciones se mantienen calladas, y es correcto: el acoplamiento y la salida propios de
+Lymow usan la cámara, no el fix por satélite.
 
 **He abierto una ventana de ajustes solo para mirar y ahora mis ajustes han cambiado.**
 Usa **Cancelar** en lugar de Hecho — todas las ventanas de ajustes lo tienen, y deja todo exactamente

@@ -140,11 +140,16 @@ Pozastaví sekačku, když se pere o vlastní vyproštění, místo aby ji necha
 Pozastaví sekání, když se **zhorší kvalita polohy** — špatný výhled na oblohu, ujíždějící fix — a pokračuje,
 když se obnoví, takže neseká, dokud si není jistá, kde je.
 
-Spouštěče si volíte vy:
+Ochrana funguje sama o sobě: v Nastavení nemusí být nic zapnuté. Spouštěče si volíte vy:
 
 - posuvník **„horší než“ přesnost**
-- **pozastavit při fixu Float**
-- **pozastavit při No-fix**
+- **pauza při fixu Float** (údaj Float ze sekačky, zhruba 40 cm)
+- **pauza bez fixu** (vůbec žádný satelitní fix, nebo jen běžné GPS přesné na metry)
+
+Dvě doplňková pravidla jsou šedá, dokud není zapnutá samotná ochrana — volbu nikdy nelze zapnout bez přepínače,
+který potřebuje, a klepnutí na šedou volbu tento přepínač pojmenuje. Okno živě ukazuje, co ochrana vidí a co by
+udělala, každá pauza je potvrzena vlastním stavem Pozastaveno sekačky a pauza, kterou ochrana zadržela (uvnitř
+poloměru výjimky u stanice, při dokování) nebo nemohla potvrdit, se zapíše do protokolu událostí.
 
 Prahy lze nastavit **pro každou zónu nebo průchod** — přísně u silnice, volně na otevřeném poli —
 s **tolerančním poloměrem kolem nabíjecí stanice**, kde se kontrola přeskočí (fix je přímo u stanice

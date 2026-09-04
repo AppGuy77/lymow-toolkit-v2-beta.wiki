@@ -114,10 +114,10 @@ plus strictes près d'une route ; la protection de liaison peut être réglée 
 zone morte LoRa confirmée où la tondeuse se repère bien grâce à sa caméra. Là où des zones se chevauchent, le
 réglage le plus strict l'emporte. Voir **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**.
 
-**Ma station est dans un garage et la tondeuse refuse d'en sortir. Que dois-je régler ?**
-Augmentez **Ignorer près de la station** — disponible pour la protection de précision comme pour la protection de liaison, jusqu'à
-100 m. Dans ce rayon, les protections restent silencieuses, ce qui est correct : l'accostage et le départ de Lymow
-utilisent la caméra, pas la position satellite.
+**Ma station est dans un garage et la tondeuse ne part pas. Que régler ?**
+Augmentez **Ignorer près de la station** — disponible pour la protection de précision et la protection de liaison,
+jusqu’à 15 m. Dans ce rayon les protections restent silencieuses, et c’est correct : l’accostage et le départ propres à
+Lymow utilisent la caméra, pas le fix satellite.
 
 **J'ai ouvert une fenêtre de réglages juste pour regarder et mes réglages ont changé.**
 Utilisez **Annuler** au lieu de Terminé — chaque fenêtre de réglages en a un, et il remet tout exactement

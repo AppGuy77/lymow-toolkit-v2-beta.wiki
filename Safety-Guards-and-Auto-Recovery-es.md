@@ -140,11 +140,17 @@ Pausa el robot cuando está luchando por liberarse, en lugar de dejarlo forcejea
 Pausa el corte cuando la **calidad de la posición se degrada** —mala visión del cielo, posición a la deriva— y reanuda
 cuando se recupera, para que no esté cortando mientras no está seguro de dónde está.
 
-Tú eliges los disparadores:
+La protección funciona por sí sola: no hace falta que nada esté activado en Ajustes. Tú eliges los disparadores:
 
 - un deslizador de **precisión «peor que»**
-- **pausar con posición Flotante**
-- **pausar sin posición**
+- **pausar con fix Float** (la lectura Float del robot, unos 40 cm)
+- **pausar Sin fix** (ningún fix de satélite, o solo GPS normal con precisión de metros)
+
+Las dos reglas adicionales están en gris hasta que la propia protección esté activada — una opción nunca se puede
+activar sin el interruptor que necesita, y un toque en una opción en gris nombra ese interruptor. La ventana muestra
+en directo lo que la protección ve y haría, cada pausa se confirma con el estado En pausa del propio robot, y una pausa
+que la protección retuvo (dentro del radio de exclusión de la estación, durante el acoplamiento) o no pudo confirmar se
+escribe en el registro de eventos.
 
 Los umbrales se pueden fijar **por zona o pasillo** —estricto junto a una carretera, laxo en campo abierto—
 con un **radio de gracia alrededor de la estación** donde se omite la comprobación (la posición suele ser mala

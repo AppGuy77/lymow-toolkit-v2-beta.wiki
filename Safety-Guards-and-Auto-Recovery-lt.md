@@ -140,11 +140,16 @@ Pristabdo vejapjovę, kai ji grumiasi bandydama išsilaisvinti, užuot leidusi j
 Pristabdo pjovimą, kai **pozicijos kokybė pablogėja** — blogas dangaus matomumas, dreifuojanti pozicija — ir tęsia,
 kai ji atsigauna, kad nepjautų, kol nėra tikra, kur yra.
 
-Jūs pasirenkate suveikimo sąlygas:
+Apsauga veikia savarankiškai: Nustatymuose niekas neturi būti įjungta. Paleidiklius renkatės jūs:
 
 - **„blogiau nei“ tikslumo** slankiklis
-- **pristabdyti esant Float** pozicijai
-- **pristabdyti nesant pozicijos**
+- **pauzė esant Float** fiksacijai (vejapjovės Float rodmuo, maždaug 40 cm)
+- **pauzė nesant fiksacijos** (visai nėra palydovinės fiksacijos arba tik įprastas GPS metrų tikslumu)
+
+Dvi papildomos taisyklės lieka pilkos, kol neįjungta pati apsauga — parinkties niekada negalima įjungti be jai
+reikalingo jungiklio, o palietus pilką parinktį nurodomas tas jungiklis. Langas gyvai rodo, ką apsauga mato ir ką
+darytų, kiekviena pauzė patvirtinama pačios vejapjovės būsena Pristabdyta, o pauzė, kurią apsauga sulaikė (stotelės
+praleidimo spindulyje, jungiantis prie stotelės) arba negalėjo patvirtinti, įrašoma į įvykių žurnalą.
 
 Slenksčius galima nustatyti **kiekvienai zonai ar koridoriui** — griežtai šalia kelio, laisvai atvirame lauke —
 su **atlaidumo spinduliu aplink stotelę**, kur patikra praleidžiama (pozicija prie pat stotelės paprastai būna

@@ -138,11 +138,17 @@ Szünetelteti a fűnyírót, amikor a kiszabadulásáért küzd, ahelyett hogy h
 Szünetelteti a nyírást, amikor **a pozíció minősége romlik** — rossz égrálátás, elcsúszó fix —, és folytatja,
 amint helyreáll, hogy ne nyírjon akkor, amikor bizonytalan, hol van.
 
-Ön választja meg a kiváltó feltételeket:
+A védelem önállóan működik: a Beállításokban semminek nem kell bekapcsolva lennie. Ön választja ki a kiváltó okokat:
 
 - egy **„rosszabb mint” pontosság** csúszka
-- **szünet Float** fixnél
-- **szünet Nincs fix** esetén
+- **szünet Float** fixnél (a fűnyíró Float mérése, nagyjából 40 cm)
+- **szünet, ha nincs fix** (egyáltalán nincs műholdas fix, vagy csak méteres pontosságú hagyományos GPS)
+
+A két kiegészítő szabály szürke, amíg maga a védelem nincs bekapcsolva — egy beállítás soha nem kapcsolható be a
+szükséges kapcsoló nélkül, és a szürke beállításra koppintva megjelenik, melyik kapcsoló kell hozzá. Az ablak élőben
+mutatja, mit lát a védelem és mit tenne, minden szünetet a fűnyíró saját Szüneteltetve állapota erősít meg, és az a
+szünet, amelyet a védelem visszatartott (a dokkoló kihagyási sugarán belül, dokkolás közben) vagy nem tudott
+megerősíteni, bekerül az eseménynaplóba.
 
 A küszöbök **zónánként vagy átjárónként** állíthatók — szigorúan egy út mellett, lazán a nyílt terepen —, a
 **töltőállomás körüli türelmi sugárral**, ahol az ellenőrzés kimarad (a fix a töltőállomásnál rendszerint gyenge,

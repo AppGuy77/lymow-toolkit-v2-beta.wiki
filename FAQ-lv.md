@@ -113,10 +113,10 @@ stingrākas pie ceļa; savienojuma aizsargam var likt ignorēt vāju savienojumu
 apstiprinātā LoRa mirušajā zonā, kur pļāvējs labi orientējas pēc kameras. Kur zonas pārklājas,
 uzvar stingrākais iestatījums. Skatiet **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**.
 
-**Mana stacija ir garāžā, un pļāvējs no tās neizbrauc. Ko iestatīt?**
-Palieliniet **Izlaist stacijas tuvumā** — pieejams gan precizitātes aizsargam, gan savienojuma aizsargam, līdz
-100 m. Šajā rādiusā aizsargi klusē, un tas ir pareizi: Lymow pašu piestāšana stacijā un
-izbraukšana izmanto kameru, nevis satelītu pozīciju.
+**Mana stacija ir garāžā, un pļāvējs neizbrauc. Ko iestatīt?**
+Palieliniet **Izlaist pie stacijas** — pieejams gan precizitātes aizsardzībai, gan savienojuma aizsardzībai, līdz
+15 m. Šajā rādiusā aizsardzības klusē, un tas ir pareizi: Lymow pašu dokošana un izbraukšana izmanto kameru, nevis
+satelītu fiksāciju.
 
 **Atvēru iestatījumu logu tikai paskatīties, un tagad mani iestatījumi ir mainījušies.**
 Lietojiet **Atcelt**, nevis Gatavs — tā ir katrā iestatījumu logā un atliek visu atpakaļ tieši

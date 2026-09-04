@@ -140,11 +140,16 @@ Pauses the mower when it's fighting to free itself, rather than letting it grind
 Pauses the mow when **position quality degrades** — bad sky view, drifting fix — and resumes
 when it recovers, so it isn't cutting while it's unsure where it is.
 
-You choose the triggers:
+The guard works on its own: nothing in Settings needs to be on for it. You choose the triggers:
 
 - a **"worse than" precision** slider
-- **pause on Float** fix
-- **pause on No-fix**
+- **pause on Float** fix (the mower's Float reading, roughly 40 cm)
+- **pause on No-fix** (no satellite fix at all, or only plain GPS accurate to meters)
+
+The two extra rules are greyed until the guard itself is on — an option is never switchable without
+the switch it needs, and a tap on a greyed option names that switch. The window shows live what the
+guard sees and would do, every pause is confirmed by the mower's own Paused state, and a pause the
+guard held back (inside the dock skip, while docking) or could not confirm is written to the event log.
 
 Thresholds can be set **per zone or channel** — strict beside a road, loose in the open field —
 with a **grace radius around the dock** where the check is skipped (the fix is normally poor

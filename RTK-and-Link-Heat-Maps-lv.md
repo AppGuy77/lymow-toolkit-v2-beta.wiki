@@ -151,8 +151,9 @@ Aizsargi, kas rīkojas ar visu šo — apturot un turpinot pļaušanu — ir
 5. **Atbrīvojiet apstiprinātos LoRa mirušos punktus** — tos, ko savienojuma karte katru reizi rāda sarkanus, kur jūs
    zināt, ka pļāvējs turpina bez problēmām. Vispirms izmantojiet *Tikai pie pilnīga pārrāvuma*; ķerieties pie *Nekad neapturēt šeit*
    tikai tur, kur pat pilnīgs pārrāvums nesagādā nepatikšanas.
-6. **Ieslēdziet aizsargus** sadaļā **[Iestatījumi](Settings-Tab-lv)**, lai pļāvējs patiešām apstātos, nevis
-   pļautu akli.
+6. **Ieslēdziet aizsardzības** katras siltuma kartes ⚙️ logā, lai pļāvējs tiešām apstātos, nevis pļautu akli. Katra
+   aizsardzība darbojas patstāvīgi — Iestatījumos nekam nav jābūt ieslēgtam, un logs tiešraidē rāda, ko aizsardzība
+   redz un ko tā darītu.
 7. **Pārbaudiet savienojuma zudumu žurnālu** pēc jebkura “tas atkal pazuda bezsaistē” gadījuma.
 
 ## Saistīts
@@ -169,7 +170,8 @@ laukumus**. Tās atbild uz citu jautājumu nekā precizitātes krāsas: nevis *c
 
 - **Aptuvena (Float) pozīcija** — pļāvējam tur izdevās tikai daļēja pozīcija, aptuveni 40 cm centimetru vietā.
   Parasti koki, siena vai jumts, kas ierobežo debesu redzamību.
-- **Nav pozīcijas** — tas pēc satelītiem vispār nevarēja noteikt, kur atrodas.
+- **Nav fiksācijas** — nav RTK risinājuma: vai nu no satelītiem nekā, vai tikai parasts GPS,
+  metru precizitātē — pļaušanai līdz robežai tikpat nederīgs.
 
 **Bezpozīcijas vietas pirms v1.46 nekad netika ierakstītas.** Tām nav precizitātes rādījuma, ko saglabāt, tāpēc
 karte tās vienkārši atmeta — kas nozīmēja, ka viena lieta, ko visvairāk vērts redzēt, bija tā vienīgā, kā trūka. Tās

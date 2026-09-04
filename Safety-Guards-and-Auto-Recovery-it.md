@@ -140,11 +140,17 @@ Mette in pausa il robot quando sta lottando per liberarsi, invece di lasciarlo c
 Mette in pausa il taglio quando **la qualità della posizione peggiora** — cielo poco visibile, posizione che deriva — e riprende
 quando si ripristina, così non taglia mentre non è sicuro di dove si trova.
 
-Scegli tu cosa la attiva:
+La protezione funziona da sola: nulla nelle Impostazioni deve essere attivo. Scegli tu gli inneschi:
 
 - un cursore **«precisione peggiore di»**
-- **pausa con posizione Float**
-- **pausa con Nessuna posizione**
+- **pausa su fix Float** (la lettura Float del robot, circa 40 cm)
+- **pausa su Nessun fix** (nessun fix satellitare, o solo GPS normale preciso al metro)
+
+Le due regole aggiuntive sono in grigio finché la protezione stessa non è attiva — un’opzione non è mai attivabile
+senza l’interruttore di cui ha bisogno, e un tocco su un’opzione in grigio nomina quell’interruttore. La finestra
+mostra dal vivo cosa la protezione vede e farebbe, ogni pausa è confermata dallo stato In pausa del robot stesso, e una
+pausa che la protezione ha trattenuto (nel raggio di esclusione della base, durante l’aggancio) o non ha potuto
+confermare viene scritta nel registro eventi.
 
 Le soglie possono essere impostate **per zona o per corridoio** — severe accanto a una strada, permissive in campo aperto —
 con un **raggio di tolleranza attorno alla base** dove il controllo viene saltato (la posizione è normalmente scadente

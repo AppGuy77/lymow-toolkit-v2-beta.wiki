@@ -151,8 +151,9 @@ página **[Proteções de segurança e recuperação automática](Safety-Guards-
 5. **Isente os pontos mortos de LoRa confirmados** — aqueles que o Calor da ligação mostra a vermelho sempre, onde
    sabe que o robô continua bem. Use *Só numa descida completa* primeiro; recorra a *Nunca pausar aqui*
    apenas onde nem sequer uma descida completa causa problemas.
-6. **Ligue as proteções** nas **[Definições](Settings-Tab-pt)** para que o robô pause realmente em vez de
-   cortar às cegas.
+6. **Ligue as proteções** na janela ⚙️ de cada mapa de calor, para que o robô pause mesmo em vez de cortar às
+   cegas. Cada proteção funciona sozinha — nada nas Definições precisa de estar ligado, e a janela mostra em direto o
+   que a proteção vê e faria.
 7. **Consulte o registo de quedas** depois de qualquer incidente do tipo «ficou outra vez offline».
 
 ## Relacionado
@@ -169,7 +170,8 @@ Respondem a uma pergunta diferente das cores de precisão: não *quão apertada 
 
 - **Posição flutuante** — o robô só conseguiu uma posição parcial ali, cerca de 40 cm em vez de centímetros.
   Normalmente árvores, uma parede ou um telhado a reduzir a sua vista do céu.
-- **Sem posição** — não conseguiu de todo determinar onde estava a partir dos satélites.
+- **Sem fix** — sem solução RTK: ou nada dos satélites, ou apenas GPS normal,
+  com precisão de metros — igualmente inútil para cortar até um limite.
 
 **Os pontos sem posição nunca foram registados antes da v1.46.** Não têm nenhuma leitura de precisão para armazenar, por isso o
 mapa simplesmente os descartava — o que significava que a única coisa mais digna de ver era a única coisa em falta. Agora são

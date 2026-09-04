@@ -112,10 +112,10 @@ strenger langs een weg; de verbindingsbewaking kun je zwakke verbindingen laten 
 bevestigd LoRa-dood punt waar de maaier prima op zijn camera navigeert. Waar zones overlappen, wint de
 strengste instelling. Zie **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**.
 
-**Mijn laadstation staat in een garage en de maaier wil niet vertrekken. Wat moet ik instellen?**
-Zet **Bij het laadstation overslaan** hoger — beschikbaar voor zowel de nauwkeurigheidsbewaking als de verbindingsbewaking, tot
-100 m. Binnen die straal houdt de bewaking zich stil, en dat klopt: het aan- en afmeren bij het laadstation van Lymow zelf
-gebruikt de camera, niet de satellietfix.
+**Mijn laadstation staat in een garage en de maaier vertrekt niet. Wat stel ik in?**
+Zet **Overslaan bij het laadstation** hoger — beschikbaar voor de precisiebeveiliging en de verbindingsbeveiliging, tot
+15 m. Binnen die straal blijven de beveiligingen stil, en dat klopt: Lymows eigen aankoppelen en
+vertrekken gebruiken de camera, niet de satellietfix.
 
 **Ik heb een instellingenvenster alleen even opengedaan om te kijken en nu zijn mijn instellingen veranderd.**
 Gebruik **Annuleren** in plaats van Klaar — elk instellingenvenster heeft die knop, en die zet alles precies

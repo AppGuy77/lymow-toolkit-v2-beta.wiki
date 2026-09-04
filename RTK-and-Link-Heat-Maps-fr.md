@@ -152,8 +152,9 @@ Les protections qui agissent sur tout cela — mettre la tonte en pause et la re
 5. **Exemptez les zones mortes LoRa confirmées** — celles que la chaleur de liaison montre rouges à chaque fois, où vous
    savez que la tondeuse continue sans problème. Utilisez d'abord *Seulement sur une coupure totale* ; ne passez à *Ne jamais mettre en pause ici*
    que là où même une coupure totale ne pose aucun problème.
-6. **Activez les protections** dans **[Réglages](Settings-Tab-fr)** pour que la tondeuse se mette réellement en pause au lieu
-   de couper à l'aveugle.
+6. **Activez les protections** dans la fenêtre ⚙️ de chaque carte de chaleur, pour que la tondeuse se mette vraiment
+   en pause au lieu de tondre à l’aveugle. Chaque protection fonctionne seule — rien dans les Réglages n’a besoin
+   d’être activé, et la fenêtre montre en direct ce que la protection voit et ferait.
 7. **Consultez le journal des coupures** après tout incident du type « elle est encore passée hors ligne ».
 
 ## Voir aussi
@@ -170,7 +171,8 @@ position**. Elles répondent à une autre question que les couleurs de précisio
 
 - **Position flottante** — la tondeuse n'a obtenu qu'une position partielle à cet endroit, environ 40 cm au lieu de quelques centimètres.
   En général des arbres, un mur ou un toit qui réduisent sa vue du ciel.
-- **Aucune position** — elle n'a pas pu déterminer du tout où elle était à partir des satellites.
+- **Aucun fix** — pas de solution RTK : soit rien du tout des satellites, soit seulement du GPS ordinaire,
+  précis à quelques mètres — tout aussi inutilisable pour tondre jusqu’à une limite.
 
 **Les points sans position n'étaient jamais enregistrés avant la v1.46.** Ils n'ont aucune mesure de précision à stocker, la
 carte les laissait donc simplement tomber — ce qui signifiait que la chose la plus utile à voir était justement celle qui manquait. Ils

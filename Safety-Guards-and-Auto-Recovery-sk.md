@@ -142,11 +142,16 @@ Pozastaví kosačku, keď zápasí o vlastné vyslobodenie, namiesto toho, aby j
 Pozastaví kosenie, keď sa **zhorší kvalita polohy** — zlý výhľad na oblohu, uplávaný fix — a pokračuje,
 keď sa zotaví, aby nekosila, kým si nie je istá, kde je.
 
-Vyberáte si spúšťače:
+Ochrana funguje sama o sebe: v Nastaveniach nemusí byť nič zapnuté. Spúšťače si volíte vy:
 
 - posúvač **„horšie ako“ presnosť**
-- **pozastaviť pri fixe Float**
-- **pozastaviť pri bez fixu**
+- **pauza pri fixe Float** (údaj Float z kosačky, zhruba 40 cm)
+- **pauza bez fixu** (vôbec žiadny satelitný fix, alebo len bežné GPS presné na metre)
+
+Dve doplnkové pravidlá sú sivé, kým nie je zapnutá samotná ochrana — voľbu nikdy nemožno zapnúť bez prepínača,
+ktorý potrebuje, a ťuknutie na sivú voľbu tento prepínač pomenuje. Okno naživo ukazuje, čo ochrana vidí a čo by
+urobila, každá pauza je potvrdená vlastným stavom Pozastavené kosačky a pauza, ktorú ochrana zadržala (vnútri polomeru
+výnimky pri stanici, pri dokovaní) alebo nemohla potvrdiť, sa zapíše do protokolu udalostí.
 
 Prahy možno nastaviť **pre jednotlivé zóny alebo prechody** — prísne vedľa cesty, voľne na otvorenom
 poli — s **tolerančným polomerom okolo stanice**, kde sa kontrola preskočí (fix je hneď pri stanici
