@@ -26,7 +26,11 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
 
 - **Najprv využíva Wi-Fi** (žiadne mobilné dáta) a sama prejde na 4G, pričom sa vráti na Wi-Fi vo chvíli, keď je tam kosačka opäť dostupná.
 - Stav vám **vždy povie, ktoré práve používate**, takže viete, kedy míňate mobilné dáta.
-- Ovládací prvok **Spojenie kamery** (**Auto / Wi-Fi / 4G**) vám umožní vynútiť si spôsob spojenia. Nechajte ho na **Auto**, alebo zvoľte **4G**, ak vaša kosačka beží výhradne na mobilnej sieti. Je na oboch zobrazeniach kamery aj na celej obrazovke.
+- Ovládací prvok **Spojenie kamery** (**Auto / Wi-Fi / 4G**) vám umožní vynútiť si spôsob spojenia. Nechajte ho
+  na **Auto**, alebo zvoľte **4G**, ak vaša kosačka beží výhradne na mobilnej sieti. Je na oboch zobrazeniach
+  kamery, na celej obrazovke aj pri každej kamere v mriežke — jedno nastavenie pre každú kosačku, uložené na
+  serveri, takže je rovnaké na každom zariadení, z ktorého sa prihlásite, a vždy sa vráti k vašej poslednej
+  voľbe. Kosačka, ktorú ste nikdy nenastavili, používa Auto.
 
 > ### 📍 Na tom, kde Toolkit nainštalujete, záleží — len pri kamere
 > Všetko ostatné beží cez cloud, takže Toolkit môže bežať na **ľubovoľnom stále zapnutom počítači

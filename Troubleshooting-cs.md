@@ -174,7 +174,11 @@ the mower“ se vším, co zóna skutečně použije.
    přístupový bod / opakovač poblíž trávníku, nebo použijte pro kameru 4G. (Telemetrie a příkazy jsou
    drobné a slabé spojení přežijí dlouho poté, co video přestane fungovat.)
 3. **Vynucení.** Ovládací prvek **Spojení kamery** (Auto / Wi-Fi / 4G) vám umožní vybrat. Pokud vaše
-   sekačka běží vždy jen na mobilní síti, nastavte **4G**.
+   sekačka běží vždy jen na mobilní síti, nastavte **4G**. Volba platí pro každou sekačku zvlášť a je společná
+   pro záložku Ovládání, kameru Přehledu i mřížku, na každém zařízení, ze kterého se přihlásíte.
+3b. **Odmítnutý obraz řekne proč.** Když Toolkit WiFi obraz nezobrazí, stav uvede důvod — například že sekačka
+   ještě nenahlásila svou vlastní adresu a záznam v cloudu pro ni je adresou jiné sekačky — a zkusí to znovu sám,
+   jakmile sekačka odpoví. Obecná rada „stejná síť / multicast“ se objeví jen tehdy, když neodpovědělo vůbec nic.
 4. **Na 4G to jednou samo zopakuje** a poté jasně řekne, že se nepodařilo spustit, místo aby se
    točilo donekonečna. Přenos, který vypadne uprostřed streamu, hlásí **„spojení ztraceno“**.
 5. **Na macOS nebo Linuxu před verzí v1.44.0 Wi-Fi kamera nikdy vůbec nefungovala.** Nebyla nainstalována

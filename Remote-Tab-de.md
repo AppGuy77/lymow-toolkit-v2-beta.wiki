@@ -35,8 +35,10 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
 - Der Status **sagt dir immer, auf welcher Verbindung du bist**, damit du weißt, wann du
   Mobilfunkdaten verbrauchst.
 - Mit der Einstellung **Kameraverbindung** (**Auto / WiFi / 4G**) kannst du sie erzwingen. Lass sie auf **Auto**,
-  oder wähle **4G**, wenn dein Mäher ohnehin nur über Mobilfunk läuft. Sie ist in beiden Kameraansichten und im
-  Vollbild vorhanden.
+  oder wähle **4G**, wenn dein Mäher ohnehin nur über Mobilfunk läuft. Sie ist in beiden Kameraansichten, im
+  Vollbild und an jeder Kamera im Raster — eine Einstellung pro Mäher, auf dem Server gespeichert, also auf jedem
+  Gerät gleich, mit dem du dich anmeldest, und immer wieder deine letzte Wahl. Ein nie eingestellter Mäher
+  verwendet Auto.
 
 > ### 📍 Wo du das Toolkit installierst, ist wichtig — aber nur für die Kamera
 > Alles andere läuft über die Cloud, das Toolkit kann also auf **jedem dauerhaft laufenden Computer

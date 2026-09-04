@@ -173,8 +173,13 @@ leikkurilla” kaikkine arvoineen, joita alue oikeasti käyttää.
    WiFi on liian heikko välittämään videokuvaa sieltä, missä se seisoo. Siirrä leikkuri lähemmäs, lisää
    tukiasema/toistin nurmikon lähelle tai käytä kameralle 4G:tä. (Telemetria ja komennot ovat
    pieniä ja kestävät heikon yhteyden vielä pitkään videon katkettua.)
-3. **Pakottaminen.** **Kamerayhteys**-säätimellä (Automaattinen / WiFi / 4G) voit valita. Jos
-   leikkurisi toimii aina vain mobiiliverkossa, aseta **4G**.
+3. **Pakottaminen.** **Kamerayhteys**-valinnalla (Auto / Wi-Fi / 4G) valitset itse. Jos leikkurisi toimii
+   aina vain mobiiliverkossa, aseta **4G**. Valinta on leikkurikohtainen ja sama Kauko-ohjaus-välilehdellä,
+   Yleiskuvan kamerassa ja ruudukossa, jokaisella laitteella jolla kirjaudut sisään.
+3b. **Hylätty kuva kertoo syyn.** Kun Toolkit ei näytä WiFi-kuvaa, tila nimeää syyn — esimerkiksi että leikkuri
+   ei ole vielä ilmoittanut omaa osoitettaan ja pilven tieto siitä on toisen leikkurin osoite — ja se yrittää
+   uudelleen itsestään heti kun leikkuri vastaa. Yleinen neuvo ”sama verkko / multicast” näkyy vain, kun mikään
+   ei vastannut lainkaan.
 4. **Se yrittää itse kerran uudelleen** 4G:llä ja sanoo sitten suoraan, ettei se käynnistynyt, sen sijaan
    että pyörisi loputtomiin. Kesken lähetyksen katkeava kuva ilmoittaa **”yhteys katkesi”**.
 5. **macOS:ssä tai Linuxissa WiFi-kamera ei toiminut ennen versiota v1.44.0 lainkaan.** Sen tarvitsemaa

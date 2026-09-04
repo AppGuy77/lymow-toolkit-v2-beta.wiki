@@ -35,8 +35,10 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
 - El estado **siempre te dice en cuál estás**, para que sepas cuándo estás gastando
   datos móviles.
 - Un control **Enlace de cámara** (**Auto / Wi-Fi / 4G**) te permite forzarlo. Déjalo en **Auto**,
-  o elige **4G** si tu robot solo funciona con datos móviles. Está en ambas vistas de cámara y en
-  pantalla completa.
+  o elige **4G** si tu robot solo funciona con datos móviles. Está en ambas vistas de cámara, en pantalla
+  completa y en cada cámara de la cuadrícula — un ajuste por cortacésped, guardado en el servidor, así que es
+  el mismo en cada dispositivo desde el que inicies sesión y siempre vuelve a tu última elección. Un
+  cortacésped que nunca ajustaste usa Auto.
 
 > ### 📍 Dónde instalas el toolkit importa — solo para la cámara
 > Todo lo demás pasa por la nube, así que el toolkit puede vivir en **cualquier ordenador siempre encendido

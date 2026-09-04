@@ -174,7 +174,12 @@ pļāvējā” ar visu, ko zona patiešām izmantos.
    piekļuves punktu / pastiprinātāju pie zāliena vai kamerai lietojiet 4G. (Telemetrija un komandas ir
    niecīgas un pārdzīvo vāju savienojumu ilgi pēc tam, kad video apstājas.)
 3. **Piespiedu izvēle.** Vadīkla **Kameras savienojums** (Auto / WiFi / 4G) ļauj izvēlēties. Ja jūsu
-   pļāvējs vienmēr darbojas tikai mobilajā tīklā, iestatiet **4G**.
+   pļāvējs vienmēr darbojas tikai mobilajā tīklā, iestatiet **4G**. Izvēle attiecas uz katru pļāvēju atsevišķi un
+   ir kopīga cilnei Tālvadība, Pārskata kamerai un režģim, katrā ierīcē, no kuras piesakāties.
+3b. **Noraidīts attēls pasaka, kāpēc.** Kad Toolkit WiFi attēlu nerāda, statuss nosauc iemeslu — piemēram, ka
+   pļāvējs vēl nav ziņojis savu adresi un mākoņa ieraksts par to ir cita pļāvēja adrese — un tas mēģina vēlreiz
+   pats, tiklīdz pļāvējs atbild. Vispārīgais padoms „tas pats tīkls / multicast“ parādās tikai tad, ja nekas
+   vispār neatbildēja.
 4. **Tas pats vienreiz mēģina vēlreiz** uz 4G, pēc tam skaidri pasaka, ka nevarēja startēt, nevis
    griežas mūžīgi. Straume, kas pārtrūkst vidū, saka **„savienojums zudis”**.
 5. **Uz macOS vai Linux pirms v1.44.0 Wi-Fi kamera nedarbojās nemaz.** Tai vajadzīgs

@@ -174,7 +174,12 @@ the mower" with everything the zone will actually use.
    an access point / extender near the lawn, or use 4G for the camera. (Telemetry and commands are
    tiny and survive a weak link long after video stops.)
 3. **Forcing it.** The **Camera link** control (Auto / Wi-Fi / 4G) lets you pick. If your
-   mower only ever runs on cellular, set **4G**.
+   mower only ever runs on cellular, set **4G**. The choice is per mower and shared by the
+   Remote tab, the Overview camera and the grid, on every device you sign in from.
+3b. **A refused picture says why.** When the Toolkit will not show a WiFi picture, the status
+   names the reason — for example that the mower has not reported its own address yet and the
+   cloud's record for it is another mower's — and it retries by itself once the mower answers.
+   The generic "same network / multicast" advice only appears when nothing answered at all.
 4. **It retries once by itself** on 4G, then says plainly that it couldn't start rather than
    spinning forever. A feed that drops mid-stream says **"connection lost"**.
 5. **On macOS or Linux, before v1.44.0, the Wi-Fi camera never worked at all.** A component it

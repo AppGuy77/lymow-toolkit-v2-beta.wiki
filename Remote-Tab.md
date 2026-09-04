@@ -35,8 +35,10 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
 - The status **always tells you which one you're on**, so you know when you're spending
   cellular data.
 - A **Camera link** control (**Auto / Wi-Fi / 4G**) lets you force it. Leave it on **Auto**,
-  or pick **4G** if your mower only ever runs on cellular. It's on both camera views and in
-  fullscreen.
+  or pick **4G** if your mower only ever runs on cellular. It's on both camera views, in
+  fullscreen and on every grid camera — one setting per mower, saved on the server, so it is
+  the same on every device you sign in from and always comes back to your last choice. A
+  mower you never set uses Auto.
 
 > ### 📍 Where you install the toolkit matters — for the camera only
 > Everything else runs through the cloud, so the toolkit can live on **any always-on computer

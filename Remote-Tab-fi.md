@@ -33,9 +33,11 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
 - Se **käyttää ensin WiFiä** (ei mobiilidataa) ja siirtyy itse 4G:hen, palaten WiFiin heti kun
   leikkuri on taas sen kautta tavoitettavissa.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa.
-- **Kamerayhteys**-säätimellä (**Automaattinen / WiFi / 4G**) voit pakottaa sen. Jätä se **Automaattinen**-asentoon,
-  tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä ja
-  koko näytön tilassa.
+- **Kamerayhteys**-valinnalla (**Auto / Wi-Fi / 4G**) voit pakottaa sen. Jätä se **Auto**-tilaan,
+  tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä, koko
+  näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten
+  se on sama jokaisella laitteella jolla kirjaudut sisään ja palaa aina viimeisimpään valintaasi. Leikkuri jota
+  et ole koskaan asettanut käyttää Auto-tilaa.
 
 > ### 📍 Sillä, mihin asennat Toolkitin, on merkitystä — vain kameran kannalta
 > Kaikki muu kulkee pilven kautta, joten Toolkit voi sijaita **millä tahansa aina päällä olevalla,

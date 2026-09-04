@@ -44,7 +44,7 @@ Kalender loetleb iga niiduki tsoonid. Vali tsoone mis tahes niidukilt — iga ni
 ## Kaamerad
 
 - **Kaameravalija:** kaardi kaameral on niiduki rippmenüü — suuna see mis tahes niidukile.
-- **Kaameraruudustik:** 📷 kaardil pargirežiimis avab iga niiduki kaamera korraga. Puuduta pilti, et näha ainult seda kaamerat täisekraanil (teised vood peatuvad); ⊞ Ruudustik toob ruudustiku tagasi ja käivitab need uuesti. Igal paanil on oma **Auto / WiFi / 4G** ühendus (niiduki kaupa meeles), punane **✕** voo eemaldamiseks, **Hoia sees** lüliti (see kaamera jääb otse-eetrisse, kui leht on taustal; teised peatuvad ja käivituvad naastes uuesti), valgusnupp, telemeetriapill ja niiduki enda ülesandenupud.
+- **Kaameraruudustik:** 📷 kaardil pargirežiimis avab iga niiduki kaamera korraga. Puuduta pilti, et näha ainult seda kaamerat täisekraanil (teised vood peatuvad); ⊞ Ruudustik toob ruudustiku tagasi ja käivitab need uuesti. Igal paanil on oma **Auto / WiFi / 4G** ühendus (üks seadistus niiduki kohta, ühine Kaugjuhtimise vahekaardi ja Ülevaate kaameraga, salvestatud serverisse), punane **✕** voo eemaldamiseks, **Hoia sees** lüliti (see kaamera jääb otse-eetrisse, kui leht on taustal; teised peatuvad ja käivituvad naastes uuesti), valgusnupp, telemeetriapill ja niiduki enda ülesandenupud.
 - **Telefonid:** ruudustik on püstiasendis üks veerg ja rõhtasendis kaks; ülejäänu jaoks keri. Täisekraan on **ainult rõhtasendis**: puuduta ⛶ püstiasendis ja pilt kuvatakse külili, kuni pöörad telefoni; pööra tagasi püsti ja täisekraan lõpeb.
 - 4G-vood kasutavad niiduki enda andmepaketti. Tööriistakomplekti poolel piirangut pole — iga paan otsustab ise.
 

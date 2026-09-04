@@ -34,9 +34,10 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav.
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
   andmesidet.
-- Juhtnupp **Kaamera ühendus** (**Automaatne / Wi-Fi / 4G**) laseb selle jõuga määrata. Jäta see
-  peale **Automaatne**, või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsides. See on
-  mõlemas kaameravaates ja täisekraanil.
+- Juhtelement **Kaamera ühendus** (**Auto / Wi-Fi / 4G**) laseb sul selle peale sundida. Jäta see **Auto** peale
+  või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
+  ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,
+  millega sisse logid, ja alati sinu viimane valik. Niiduk, mida sa pole kunagi seadistanud, kasutab Auto-režiimi.
 
 > ### 📍 See, kuhu Toolkiti paigaldad, on oluline — ainult kaamera jaoks
 > Kõik muu käib läbi pilve, nii et Toolkit võib elada **mis tahes pidevalt töötavas arvutis

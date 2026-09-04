@@ -71,7 +71,7 @@ Ativar, Executar agora, Saltar e Eliminar atuam sobre a cópia de cada robô. As
 - **Seletor de câmara:** a câmara do mapa tem uma lista de robôs — aponte-a para qualquer robô.
 - **Grelha de câmaras:** 📷 no mapa em Fleet Mode abre a câmara de todos os robôs de uma vez. Toque numa imagem para ver apenas
   essa câmara em ecrã inteiro (os outros feeds param); ⊞ Grelha traz a grelha de volta e reinicia-os. Cada mosaico tem a sua
-  própria ligação **Auto / WiFi / 4G** (guardada por robô), um **✕** vermelho para largar um feed, um interruptor **Manter ligada** (essa
+  própria ligação **Auto / WiFi / 4G** (uma definição por corta-relva, partilhada com o separador Comando e a câmara da Visão geral, guardada no servidor), um **✕** vermelho para largar um feed, um interruptor **Manter ligada** (essa
   câmara continua em direto quando a página está em segundo plano; as outras param e reiniciam quando regressa), o botão
   da luz, a pílula de telemetria e os botões de tarefa do próprio robô.
 - **Telemóveis:** a grelha tem uma coluna na vertical e duas colunas na horizontal; deslize para ver o resto. O ecrã inteiro é

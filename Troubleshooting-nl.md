@@ -174,7 +174,12 @@ de maaier" met alles wat de zone daadwerkelijk gaat gebruiken.
    een accesspoint/versterker bij het gazon, of gebruik 4G voor de camera. (Telemetrie en opdrachten zijn
    piepklein en overleven een zwakke verbinding nog lang nadat de video stopt.)
 3. **Forceren.** Met de instelling **Cameraverbinding** (Auto / Wi-Fi / 4G) kies je zelf. Als je
-   maaier alleen maar op mobiel internet werkt, kies dan **4G**.
+   maaier alleen maar op mobiel internet werkt, kies dan **4G**. De keuze geldt per maaier en is dezelfde op het
+   tabblad Afstandsbediening, de Overzichtscamera en het raster, op elk apparaat waarmee je je aanmeldt.
+3b. **Een geweigerd beeld zegt waarom.** Als de Toolkit geen WiFi-beeld toont, noemt de status de reden —
+   bijvoorbeeld dat de maaier zijn eigen adres nog niet heeft gemeld en het cloudrecord voor hem het adres van
+   een andere maaier is — en probeert hij het vanzelf opnieuw zodra de maaier antwoordt. Het algemene advies
+   "zelfde netwerk / multicast" verschijnt alleen als er helemaal niets antwoordde.
 4. **Hij probeert het op 4G zelf één keer opnieuw** en zegt daarna gewoon dat het niet is gelukt in plaats van
    eindeloos te blijven draaien. Een beeld dat halverwege wegvalt, meldt **"verbinding verbroken"**.
 5. **Op macOS of Linux werkte de Wi-Fi-camera vóór v1.44.0 helemaal nooit.** Een onderdeel dat hij

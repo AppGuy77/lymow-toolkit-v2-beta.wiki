@@ -71,7 +71,7 @@ Abilita, Esegui ora, Salta ed Elimina agiscono sulla copia di ogni robot. Anche 
 - **Selettore telecamera:** la telecamera della mappa ha un menu a tendina dei robot — puntatela su qualsiasi robot.
 - **Griglia telecamere:** 📷 sulla mappa in Fleet Mode apre la telecamera di ogni robot contemporaneamente. Toccate un'immagine per vedere solo
   quella telecamera a schermo intero (gli altri flussi si fermano); ⊞ Griglia riporta la griglia e li riavvia. Ogni riquadro ha il proprio
-  collegamento **Auto / WiFi / 4G** (memorizzato per robot), una **✕** rossa per chiudere un flusso, un interruttore **Mantieni attiva** (quella
+  collegamento **Auto / WiFi / 4G** (un'impostazione per robot, condivisa con la scheda Controllo remoto e la telecamera della Panoramica, salvata sul server), una **✕** rossa per chiudere un flusso, un interruttore **Mantieni attiva** (quella
   telecamera resta attiva quando la pagina è in background; le altre si fermano e ripartono al vostro ritorno), il pulsante
   della luce, la pillola della telemetria e i pulsanti attività del robot stesso.
 - **Telefoni:** la griglia è a una colonna in verticale e a due colonne in orizzontale; scorrete per il resto. Lo schermo intero è

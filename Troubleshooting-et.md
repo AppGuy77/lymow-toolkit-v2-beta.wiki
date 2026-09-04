@@ -174,7 +174,11 @@ the mower” koos kõigega, mida tsoon tegelikult kasutab.
    muru lähedale pääsupunkt / leviala laiendaja või kasuta kaamera jaoks 4G-d. (Telemeetria ja käsud on
    tillukesed ja elavad nõrga ühenduse üle veel kaua pärast seda, kui video seiskub.)
 3. **Sundimine.** Juhtelement **Kaamera ühendus** (Auto / Wi-Fi / 4G) laseb sul ise valida. Kui sinu
-   niiduk töötab alati ainult mobiilsidel, vali **4G**.
+   niiduk töötab alati ainult mobiilsidel, vali **4G**. Valik kehtib niiduki kohta ja on ühine Kaugjuhtimise
+   vahekaardil, Ülevaate kaameras ja ruudustikus, igal seadmel, millega sisse logid.
+3b. **Keeldutud pilt ütleb, miks.** Kui Toolkit WiFi-pilti ei näita, nimetab olek põhjuse — näiteks et niiduk
+   pole veel oma aadressi teatanud ja pilve kirje tema kohta on teise niiduki aadress — ning proovib ise uuesti
+   niipea, kui niiduk vastab. Üldine soovitus „sama võrk / multicast“ ilmub ainult siis, kui üldse midagi ei vastanud.
 4. **4G-l proovib ta ise ühe korra uuesti** ja ütleb seejärel selgelt, et käivitamine ei õnnestunud, selle asemel et
    lõputult keerelda. Poole pealt katkev voog ütleb **„connection lost”**.
 5. **macOS-is ja Linuxis ei töötanud Wi-Fi kaamera enne versiooni v1.44.0 üldse.** Vajalik komponent

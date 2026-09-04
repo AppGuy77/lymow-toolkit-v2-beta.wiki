@@ -34,8 +34,10 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná.
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data.
 - Ovládací prvek **Spojení kamery** (**Auto / Wi-Fi / 4G**) vám umožní si to vynutit. Nechte ho na
-  **Auto**, nebo zvolte **4G**, pokud vaše sekačka běží vždy jen na mobilní síti. Je na obou
-  pohledech kamery i v celoobrazovkovém režimu.
+  **Auto**, nebo zvolte **4G**, pokud vaše sekačka běží vždy jen na mobilní síti. Je na obou pohledech kamery,
+  v celoobrazovkovém režimu i u každé kamery v mřížce — jedno nastavení pro každou sekačku, uložené na serveru,
+  takže je stejné na každém zařízení, ze kterého se přihlásíte, a vždy se vrátí k vaší poslední volbě. Sekačka,
+  kterou jste nikdy nenastavili, používá Auto.
 
 > ### 📍 Kde Toolkit nainstalujete, záleží — ale jen kvůli kameře
 > Všechno ostatní běží přes cloud, takže Toolkit může být na **libovolném počítači, který je stále

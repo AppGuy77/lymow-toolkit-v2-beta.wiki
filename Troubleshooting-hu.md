@@ -172,8 +172,13 @@ mindennel, amit a zóna ténylegesen használni fog.
    ahhoz, hogy onnan, ahol áll, videófolyamot vigyen. Vigye közelebb a fűnyírót, tegyen egy hozzáférési pontot /
    jelerősítőt a gyep közelébe, vagy használjon 4G-t a kamerához. (A telemetria és a parancsok aprók, és jóval a
    videó leállása után is átvészelik a gyenge kapcsolatot.)
-3. **Kényszerítés.** A **Kamerakapcsolat** vezérlővel (Automatikus / WiFi / 4G) választható. Ha a fűnyíró
-   kizárólag mobilhálózaton fut, állítsa **4G**-re.
+3. **Kikényszerítés.** A **Kamerakapcsolat** vezérlővel (Auto / Wi-Fi / 4G) választhat. Ha a fűnyírója
+   mindig csak mobilhálózaton fut, állítsa **4G**-re. A választás fűnyírónként érvényes, és közös a Távirányító
+   lapon, az Áttekintés kameráján és a rácsban, minden eszközön, amelyről bejelentkezik.
+3b. **Az elutasított kép megmondja, miért.** Ha a Toolkit nem mutat WiFi-képet, az állapot megnevezi az okot —
+   például hogy a fűnyíró még nem jelentette a saját címét, és a felhőbeli bejegyzés hozzá egy másik fűnyíró
+   címe — és magától újrapróbálja, amint a fűnyíró válaszol. Az általános „ugyanaz a hálózat / multicast”
+   tanács csak akkor jelenik meg, ha egyáltalán semmi nem válaszolt.
 4. **Egyszer magától újrapróbálja** 4G-n, majd nyíltan kiírja, hogy nem tudott elindulni, ahelyett hogy a
    végtelenségig pörögne. A közben megszakadó adás **„a kapcsolat megszakadt”** üzenetet ír.
 5. **macOS-en vagy Linuxon a v1.44.0 előtt a WiFi-kamera egyáltalán nem működött.** Egy szükséges összetevő

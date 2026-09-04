@@ -35,8 +35,10 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
   mobilos datus.
 - Vadīkla **Kameras savienojums** (**Auto / Wi-Fi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
-  vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos un
-  pilnekrānā.
+  vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos,
+  pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir
+  vienāds katrā ierīcē, no kuras piesakāties, un vienmēr atgriežas pie jūsu pēdējās izvēles. Pļāvējs, ko nekad
+  neesat iestatījis, izmanto Auto.
 
 > ### 📍 Tam, kur instalējat Toolkit, ir nozīme — tikai kamerai
 > Viss pārējais notiek caur mākoni, tāpēc Toolkit var atrasties **jebkurā pastāvīgi ieslēgtā datorā

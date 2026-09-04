@@ -71,7 +71,7 @@ zonas“ kiekvienam vietos robotui. Tvarkaraštis saugomas kiekvienam robotui (p
 - **Kameros selektorius:** žemėlapio kamera turi robotų išskleidžiamąjį sąrašą – nukreipkite ją į bet kurį robotą.
 - **Kamerų tinklelis:** 📷 žemėlapyje Fleet Mode režimu atidaro visų robotų kameras vienu metu. Bakstelėkite vaizdą, kad matytumėte tik
   tą kamerą per visą ekraną (kiti srautai sustoja); ⊞ Tinklelis grąžina tinklelį ir paleidžia juos iš naujo. Kiekviena plytelė turi savo
-  **Auto / WiFi / 4G** ryšį (įsimenamas kiekvienam robotui), raudoną **✕** srautui atmesti, **Laikyti įjungtą** jungiklį (ta
+  **Auto / WiFi / 4G** ryšį (vienas nustatymas kiekvienai vejapjovei, bendras su Nuotolinio valdymo skirtuku ir Apžvalgos kamera, išsaugotas serveryje), raudoną **✕** srautui atmesti, **Laikyti įjungtą** jungiklį (ta
   kamera lieka aktyvi, kai puslapis fone; kitos sustoja ir paleidžiamos iš naujo, kai grįžtate), šviesos
   mygtuką, telemetrijos ženkliuką ir paties roboto užduočių mygtukus.
 - **Telefonai:** tinklelis yra vienas stulpelis vertikaliai ir du stulpeliai horizontaliai; braukite, kad matytumėte likusius. Visas ekranas yra

@@ -174,7 +174,12 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    un point d'accès / répéteur près de la pelouse, ou utilisez la 4G pour la caméra. (La télémétrie et les commandes sont
    minuscules et survivent à une liaison faible bien après l'arrêt de la vidéo.)
 3. **Forcer le choix.** Le contrôle **Liaison caméra** (Auto / Wi-Fi / 4G) vous laisse choisir. Si votre
-   tondeuse ne fonctionne jamais qu'en cellulaire, réglez sur **4G**.
+   tondeuse ne fonctionne jamais qu'en cellulaire, réglez sur **4G**. Le choix est par tondeuse et partagé par
+   l'onglet Télécommande, la caméra de l'Aperçu et la grille, sur chaque appareil depuis lequel vous vous connectez.
+3b. **Une image refusée dit pourquoi.** Quand le Toolkit refuse d'afficher une image WiFi, l'état en donne la
+   raison — par exemple que la tondeuse n'a pas encore signalé sa propre adresse et que l'enregistrement cloud pour
+   elle est l'adresse d'une autre tondeuse — et il réessaie tout seul dès que la tondeuse répond. Le conseil
+   générique « même réseau / multicast » n'apparaît que lorsque rien n'a répondu du tout.
 4. **Il réessaie une fois de lui-même** en 4G, puis dit clairement qu'il n'a pas pu démarrer plutôt que de
    tourner indéfiniment. Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »**.
 5. **Sur macOS ou Linux, avant la v1.44.0, la caméra Wi-Fi n'a jamais fonctionné du tout.** Un composant dont elle

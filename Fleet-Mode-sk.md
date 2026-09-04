@@ -44,7 +44,7 @@ Kalendár uvádza zóny každej kosačky. Vyberte zóny ktorejkoľvek kosačky �
 ## Kamery
 
 - **Výber kamery:** kamera na mape má rozbaľovací zoznam kosačiek — namierte ju na ktorúkoľvek kosačku.
-- **Mriežka kamier:** 📷 na mape v režime flotily otvorí kamery všetkých kosačiek naraz. Ťuknutím na obraz uvidíte len túto kameru na celej obrazovke (ostatné prenosy sa zastavia); ⊞ Mriežka vráti mriežku a znova ich spustí. Každá dlaždica má vlastné spojenie **Auto / WiFi / 4G** (pamätané pre každú kosačku), červené **✕** na odobratie prenosu, prepínač **Ponechať zapnuté** (táto kamera zostane naživo, keď je stránka na pozadí; ostatné sa zastavia a po návrate znova spustia), tlačidlo svetla, telemetrickú pilulku a vlastné tlačidlá úloh kosačky.
+- **Mriežka kamier:** 📷 na mape v režime flotily otvorí kamery všetkých kosačiek naraz. Ťuknutím na obraz uvidíte len túto kameru na celej obrazovke (ostatné prenosy sa zastavia); ⊞ Mriežka vráti mriežku a znova ich spustí. Každá dlaždica má vlastné spojenie **Auto / WiFi / 4G** (jedno nastavenie pre každú kosačku, spoločné s kartou Ovládanie a kamerou Prehľadu, uložené na serveri), červené **✕** na odobratie prenosu, prepínač **Ponechať zapnuté** (táto kamera zostane naživo, keď je stránka na pozadí; ostatné sa zastavia a po návrate znova spustia), tlačidlo svetla, telemetrickú pilulku a vlastné tlačidlá úloh kosačky.
 - **Telefóny:** mriežka je na výšku v jednom stĺpci a na šírku v dvoch; zvyšok posúvajte. Celá obrazovka je **len na šírku**: ťuknite na ⛶ na výšku a obraz sa zobrazí bokom, kým telefón neotočíte; otočte späť na výšku a celá obrazovka skončí.
 - Prenosy cez 4G využívajú vlastný dátový paušál kosačky. Na strane Toolkitu žiadny limit nie je — každá dlaždica rozhoduje sama.
 

@@ -34,9 +34,11 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   Wi-Fi assim que o robô volta a estar acessível por essa via.
 - O estado **diz-lhe sempre em qual das duas está**, para que saiba quando está a gastar
   dados móveis.
-- Um controlo **Ligação da câmara** (**Automático / Wi-Fi / 4G**) permite forçá-la. Deixe-o em **Automático**,
-  ou escolha **4G** se o seu robô funciona sempre apenas em rede móvel. Está em ambas as vistas da câmara e em
-  ecrã inteiro.
+- Um controlo **Ligação da câmara** (**Auto / Wi-Fi / 4G**) permite forçá-la. Deixe-o em **Auto**,
+  ou escolha **4G** se o seu corta-relva só funciona por dados móveis. Está em ambas as vistas da câmara, em
+  ecrã inteiro e em cada câmara da grelha — uma definição por corta-relva, guardada no servidor, por isso igual
+  em todos os dispositivos em que iniciar sessão, e volta sempre à sua última escolha. Um corta-relva nunca
+  definido usa Auto.
 
 > ### 📍 O local onde instala o Toolkit é importante — apenas para a câmara
 > Tudo o resto passa pela nuvem, por isso o Toolkit pode viver em **qualquer computador sempre ligado

@@ -173,8 +173,13 @@ robô» com tudo o que a zona vai realmente usar.
    Wi-Fi do robô é demasiado fraco para transportar um fluxo de vídeo do sítio onde está. Aproxime o robô, acrescente
    um ponto de acesso / repetidor perto do relvado, ou use 4G para a câmara. (A telemetria e os comandos são
    minúsculos e sobrevivem a uma ligação fraca muito depois de o vídeo parar.)
-3. **Forçar.** O controlo **Ligação da câmara** (Automático / Wi-Fi / 4G) permite-lhe escolher. Se o seu
-   robô só funciona por rede móvel, defina **4G**.
+3. **Forçar.** O controlo **Ligação da câmara** (Auto / Wi-Fi / 4G) deixa-o escolher. Se o seu
+   corta-relva só funciona por dados móveis, defina **4G**. A escolha é por corta-relva e partilhada pelo separador
+   Comando, pela câmara da Visão geral e pela grelha, em todos os dispositivos em que iniciar sessão.
+3b. **Uma imagem recusada diz porquê.** Quando o Toolkit não mostra uma imagem WiFi, o estado indica o
+   motivo — por exemplo, que o corta-relva ainda não comunicou o seu próprio endereço e o registo na nuvem para
+   ele é o endereço de outro corta-relva — e tenta novamente sozinho assim que o corta-relva responde. O conselho
+   genérico «mesma rede / multicast» só aparece quando nada respondeu de todo.
 4. **Tenta de novo uma vez por si** em 4G, e depois diz claramente que não conseguiu arrancar em vez de
    ficar a girar para sempre. Uma emissão que cai a meio diz **«ligação perdida»**.
 5. **Em macOS ou Linux, antes da v1.44.0, a câmara por Wi-Fi nunca funcionou de todo.** Um componente de que

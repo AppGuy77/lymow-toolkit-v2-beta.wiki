@@ -174,7 +174,13 @@ the mower“ su viskuo, ką zona iš tikrųjų naudos.
    prieigos tašką / stiprintuvą prie vejos arba naudokite 4G kamerai. (Telemetrija ir komandos yra
    mažytės ir per silpną ryšį veikia dar ilgai po to, kai vaizdas nutrūksta.)
 3. **Priverstinis pasirinkimas.** Valdiklis **Kameros ryšys** (Auto / Wi-Fi / 4G) leidžia pasirinkti. Jei jūsų
-   vejapjovė visada veikia tik per mobilųjį ryšį, nustatykite **4G**.
+   vejapjovė visada veikia tik per mobilųjį ryšį, nustatykite **4G**. Pasirinkimas galioja kiekvienai vejapjovei
+   atskirai ir yra bendras Nuotolinio valdymo skirtukui, Apžvalgos kamerai ir tinkleliui, kiekviename įrenginyje,
+   iš kurio prisijungiate.
+3b. **Atmestas vaizdas pasako, kodėl.** Kai Toolkit nerodo WiFi vaizdo, būsena įvardija priežastį — pavyzdžiui,
+   kad vejapjovė dar nepranešė savo adreso, o debesies įrašas apie ją yra kitos vejapjovės adresas — ir bando iš
+   naujo savaime, kai tik vejapjovė atsako. Bendras patarimas „tas pats tinklas / multicast“ rodomas tik tada,
+   kai niekas apskritai neatsakė.
 4. **Per 4G ji vieną kartą pati bando iš naujo**, o tada aiškiai pasako, kad nepavyko paleisti, užuot
    sukusis be galo. Srautas, nutrūkęs transliacijos metu, praneša **„connection lost“**.
 5. **macOS ir Linux sistemose iki v1.44.0 Wi-Fi kamera apskritai neveikė.** Reikalingas komponentas

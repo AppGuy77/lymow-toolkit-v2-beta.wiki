@@ -173,8 +173,12 @@ the mower“ so všetkým, čo zóna naozaj použije.
    je z miesta, kde stojí, príliš slabá na prenos videa. Presuňte kosačku bližšie, pridajte
    prístupový bod / extender pri trávniku, alebo použite pre kameru 4G. (Telemetria a príkazy sú
    malé a prežijú slabé spojenie dlho po tom, čo video zlyhá.)
-3. **Vynútenie.** Ovládací prvok **Spojenie kamery** (Automaticky / Wi-Fi / 4G) vám umožní vybrať. Ak vaša
-   kosačka beží výhradne na mobilnej sieti, nastavte **4G**.
+3. **Vynútenie.** Ovládací prvok **Spojenie kamery** (Auto / Wi-Fi / 4G) vám umožní vybrať. Ak vaša
+   kosačka beží výhradne na mobilnej sieti, nastavte **4G**. Voľba platí pre každú kosačku zvlášť a je spoločná
+   pre kartu Ovládanie, kameru Prehľadu aj mriežku, na každom zariadení, z ktorého sa prihlásite.
+3b. **Odmietnutý obraz povie prečo.** Keď Toolkit WiFi obraz nezobrazí, stav uvedie dôvod — napríklad že kosačka
+   ešte nenahlásila svoju vlastnú adresu a záznam v cloude pre ňu je adresou inej kosačky — a skúsi to znova sám,
+   len čo kosačka odpovie. Všeobecná rada „rovnaká sieť / multicast“ sa objaví len vtedy, keď neodpovedalo vôbec nič.
 4. **Na 4G to raz skúsi znova samo** a potom jasne oznámi, že sa kameru nepodarilo spustiť, namiesto
    nekonečného načítavania. Prenos, ktorý vypadne uprostred, hlási **„connection lost“**.
 5. **Na macOS alebo Linuxe pred verziou v1.44.0 kamera cez Wi-Fi vôbec nefungovala.** Komponent, ktorý

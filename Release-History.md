@@ -1,10 +1,23 @@
 # Release History (v2 Beta)
 
+## v2.1.4-beta — 2026-09-04
+
+**Every camera works on the first open.** On a fresh start, opening the camera grid brought up one mower and showed
+"same network / multicast" for the rest until the grid was closed and reopened. The Toolkit was reading the cloud's
+stale address for any mower that had not yet reported its own. It now asks each mower for its address and waits for
+the answer before it considers the cloud record at all, and a refused picture says exactly why, by mower name.
+
+**One camera link setting per mower, on every screen.** The Auto / WiFi / 4G choice is one setting per mower, shared
+by the Remote tab, the Overview camera and the grid, saved on the server so it is the same on every device you sign in
+from. It always shows which one is selected and always comes back to your last choice; a mower you never set uses
+Auto. Before, the Remote and the grid kept separate settings that could overwrite each other, leaving the Remote with
+no selection at all.
+
 ## v2.1.3-beta — 2026-09-04
 
 **A camera shows its own mower, or nothing.** With two mowers, one mower's picture could appear under the other's name:
-the WiFi relay kept a mower's old LAN address when it changed (with DHCP that address can belong to the other mower), and
-the address came from the cloud's record, which goes stale. The Toolkit now uses the address the mower itself reports,
+the address came from the cloud's record of the mower, which goes stale (with DHCP that address can belong to the
+other mower). The Toolkit now uses the address the mower itself reports,
 registers exactly one source per mower and reads it back, refuses two mowers on one address or one 4G channel by name,
 and every camera surface refuses a stream the server binds to a different mower. The picture's binding is shown beside it
 and written to the event log.

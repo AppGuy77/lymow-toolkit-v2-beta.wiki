@@ -35,8 +35,10 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando
   dati cellulare.
 - Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
-  oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste della telecamera e a
-  schermo intero.
+  oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste
+  della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul
+  server, quindi uguale su ogni dispositivo da cui accedi, e torna sempre alla tua ultima scelta. Un robot mai
+  impostato usa Auto.
 
 > ### 📍 Dove installi il Toolkit conta — solo per la telecamera
 > Tutto il resto passa dal cloud, quindi il Toolkit può stare su **qualsiasi computer sempre acceso

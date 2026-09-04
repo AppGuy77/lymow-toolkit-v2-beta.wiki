@@ -177,8 +177,13 @@ tatsächlich verwenden wird.
    selbst ist an seinem Standort zu schwach für einen Videostream. Stell den Mäher näher heran, setze einen
    Access Point / Repeater in der Nähe des Rasens oder nutze 4G für die Kamera. (Telemetrie und Befehle sind
    winzig und überleben eine schwache Verbindung noch lange, nachdem das Video aufgehört hat.)
-3. **Erzwingen.** Mit dem Bedienelement **Kameraverbindung** (Auto / WLAN / 4G) kannst du wählen. Läuft dein
-   Mäher ohnehin nur über Mobilfunk, stelle **4G** ein.
+3. **Erzwingen.** Mit der Einstellung **Kameraverbindung** (Auto / Wi-Fi / 4G) wählst du selbst. Läuft dein
+   Mäher ohnehin nur über Mobilfunk, stelle **4G** ein. Die Wahl gilt pro Mäher und ist in der Fernsteuerung, der
+   Übersichtskamera und im Raster dieselbe, auf jedem Gerät, mit dem du dich anmeldest.
+3b. **Ein abgelehntes Bild sagt, warum.** Wenn das Toolkit kein WiFi-Bild zeigt, nennt die Statuszeile den
+   Grund — zum Beispiel, dass der Mäher seine eigene Adresse noch nicht gemeldet hat und der Cloud-Eintrag für ihn
+   die Adresse eines anderen Mähers ist — und es versucht es von selbst erneut, sobald der Mäher antwortet. Der
+   allgemeine Hinweis „gleiches Netzwerk / Multicast“ erscheint nur, wenn gar nichts geantwortet hat.
 4. **Es versucht es auf 4G einmal von selbst erneut** und sagt dann klar, dass es nicht starten konnte, statt
    ewig zu drehen. Ein Stream, der mittendrin abbricht, meldet **„Verbindung verloren“**.
 5. **Unter macOS oder Linux funktionierte die WLAN-Kamera vor v1.44.0 überhaupt nicht.** Eine benötigte

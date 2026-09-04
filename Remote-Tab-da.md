@@ -35,8 +35,10 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger
   mobildata.
 - Kontrollen **Kameraforbindelse** (**Auto / Wi-Fi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
-  eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge kameravisninger og i
-  fuld skærm.
+  eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge
+  kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. klipper, gemt på serveren, så
+  den er den samme på alle enheder du logger ind fra, og altid vender tilbage til dit seneste valg. En klipper
+  du aldrig har indstillet bruger Auto.
 
 > ### 📍 Hvor du installerer Toolkittet, har betydning — kun for kameraet
 > Alt andet går gennem skyen, så Toolkittet kan ligge på **enhver computer, der altid er tændt

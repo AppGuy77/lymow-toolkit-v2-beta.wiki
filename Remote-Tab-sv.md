@@ -35,8 +35,9 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
 - Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar
   mobildata.
 - Ett reglage **Kameralänk** (**Auto / Wi-Fi / 4G**) låter dig tvinga valet. Låt det stå på **Auto**,
-  eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna och i
-  helskärm.
+  eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna, i helskärm
+  och på varje kamera i rutnätet — en inställning per klippare, sparad på servern, så den är densamma på varje
+  enhet du loggar in från och alltid återgår till ditt senaste val. En klippare du aldrig ställt in använder Auto.
 
 > ### 📍 Var du installerar Toolkit spelar roll — bara för kameran
 > Allt annat går via molnet, så Toolkit kan bo på **vilken dator som helst som alltid är på

@@ -174,7 +174,12 @@ el robot» con todo lo que la zona usará realmente.
    un punto de acceso / repetidor cerca del césped, o usa el 4G para la cámara. (La telemetría y los comandos son
    minúsculos y sobreviven a un enlace débil mucho después de que el vídeo se detenga).
 3. **Forzarlo.** El control **Enlace de la cámara** (Auto / WiFi / 4G) te deja elegir. Si tu
-   robot solo funciona con datos móviles, pon **4G**.
+   robot solo funciona con datos móviles, pon **4G**. La elección es por cortacésped y la comparten la pestaña
+   Control remoto, la cámara de Resumen y la cuadrícula, en cada dispositivo desde el que inicies sesión.
+3b. **Una imagen rechazada dice por qué.** Cuando el Toolkit no muestra una imagen WiFi, el estado indica el
+   motivo — por ejemplo, que el cortacésped aún no ha informado de su propia dirección y el registro de la nube
+   para él es la dirección de otro cortacésped — y lo reintenta solo en cuanto el cortacésped responde. El
+   consejo genérico de «misma red / multicast» solo aparece cuando nada respondió en absoluto.
 4. **Reintenta una vez por sí solo** en 4G, y luego dice claramente que no pudo arrancar en lugar de
    quedarse girando para siempre. Un vídeo que se corta a mitad de emisión dice **«conexión perdida»**.
 5. **En macOS o Linux, antes de la v1.44.0, la cámara por WiFi nunca funcionó.** Un componente que

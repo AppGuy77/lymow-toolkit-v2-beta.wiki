@@ -35,8 +35,10 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
 - De status **zegt altijd welke van de twee je gebruikt**, zodat je weet wanneer je mobiele
   data verbruikt.
 - Met de instelling **Cameraverbinding** (**Auto / WiFi / 4G**) kun je het afdwingen. Laat hem op **Auto** staan,
-  of kies **4G** als je maaier altijd alleen op mobiel draait. Je vindt hem op beide cameraweergaven en in
-  het volledige scherm.
+  of kies **4G** als je maaier altijd alleen op mobiel draait. Je vindt hem op beide cameraweergaven, op
+  volledig scherm en bij elke camera in het raster — één instelling per maaier, opgeslagen op de server, dus
+  dezelfde op elk apparaat waarmee je je aanmeldt, en altijd weer je laatste keuze. Een maaier die je nooit
+  hebt ingesteld gebruikt Auto.
 
 > ### 📍 Waar je de Toolkit installeert maakt uit — alleen voor de camera
 > Al het andere loopt via de cloud, dus de Toolkit kan op **elke altijd-aan computer

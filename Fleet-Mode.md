@@ -71,7 +71,7 @@ Enable, Run now, Skip and Delete act on every mower's copy. Multi-map picks are 
 - **Camera selector:** the map camera has a mower dropdown — aim it at any mower.
 - **Camera grid:** 📷 on the map in Fleet Mode opens every mower's camera at once. Tap a picture to see only
   that camera fullscreen (the other feeds stop); ⊞ Grid brings the grid back and restarts them. Each tile has its
-  own **Auto / WiFi / 4G** link (remembered per mower), a red **✕** to drop a feed, a **Keep on** switch (that
+  own **Auto / WiFi / 4G** link (one setting per mower, shared with the Remote tab and the Overview camera, saved on the server), a red **✕** to drop a feed, a **Keep on** switch (that
   camera stays live when the page is in the background; the others stop and restart when you return), the light
   button, the telemetry pill and the mower's own task buttons.
 - **Phones:** the grid is one column upright and two columns sideways; swipe for the rest. Fullscreen is
