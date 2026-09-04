@@ -6,7 +6,7 @@
 
 ## À qui s'adresse la bêta
 
-La v2, c'est le **mode flotte** : faire fonctionner deux tondeuses ou plus comme une seule. Elle marche aussi avec une seule tondeuse, mais elle est pour l'instant recommandée aux personnes ayant **deux tondeuses ou plus** — ce sont elles qui profitent des nouveautés, et elles qui peuvent nous dire si ça tient. Avec une seule tondeuse, on ne perd rien à rester en v1.54.2 jusqu'à ce que la v2 devienne la Toolkit stable.
+La v2, c'est le **mode flotte** : faire fonctionner deux tondeuses ou plus comme une seule. Elle marche aussi avec une seule tondeuse, mais elle est pour l'instant recommandée aux personnes ayant **deux tondeuses ou plus** — ce sont elles qui profitent des nouveautés, et elles qui peuvent nous dire si ça tient. Avec une seule tondeuse, on ne perd rien à rester sur la Toolkit stable jusqu'à ce que la v2 devienne la Toolkit stable.
 
 ## Ce que « bêta » veut dire
 

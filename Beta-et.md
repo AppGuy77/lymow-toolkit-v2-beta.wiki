@@ -6,7 +6,7 @@
 
 ## Kellele beeta on mõeldud
 
-v2 on **pargirežiim**: kahe või enama niiduki kasutamine ühena. See töötab ka ühe niidukiga, kuid praegu soovitatakse seda neile, kellel on **kaks või enam niidukit** — nemad saavad uued funktsioonid ja nemad saavad öelda, kas see peab vastu. Ühe niiduki omanik ei kaota midagi, jäädes v1.54.2 juurde, kuni v2 saab stabiilseks tööriistakomplektiks.
+v2 on **pargirežiim**: kahe või enama niiduki kasutamine ühena. See töötab ka ühe niidukiga, kuid praegu soovitatakse seda neile, kellel on **kaks või enam niidukit** — nemad saavad uued funktsioonid ja nemad saavad öelda, kas see peab vastu. Ühe niiduki omanik ei kaota midagi, jäädes stabiilse Toolkiti juurde, kuni v2 saab stabiilseks tööriistakomplektiks.
 
 ## Mida "beeta" tähendab
 

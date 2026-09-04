@@ -9,7 +9,7 @@ puslapius: https://github.com/AppGuy77/lymow-toolkit-downloads/wiki
 
 v2 – tai **Fleet Mode** (parko režimas): dviejų ar daugiau robotų valdymas kaip vieno. Jis veikia ir su vienu robotu, bet kol kas
 rekomenduojamas žmonėms, turintiems **du ar daugiau robotų** – jie gauna naujas funkcijas ir būtent jie gali pasakyti,
-ar viskas veikia. Vieno roboto naudotojai nieko nepraranda likdami su v1.54.2, kol v2 taps stabiliu Toolkit.
+ar viskas veikia. Vieno roboto naudotojai nieko nepraranda likdami su stabiliu Toolkit, kol v2 taps stabiliu Toolkit.
 
 ## Ką reiškia „beta“
 

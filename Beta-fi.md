@@ -6,7 +6,7 @@
 
 ## Kenelle beta on
 
-v2 on **laivastotila**: kahden tai useamman leikkurin ajaminen yhtenä. Se toimii myös yhdellä leikkurilla, mutta toistaiseksi sitä suositellaan niille, joilla on **kaksi tai useampi leikkuri** — he saavat uudet ominaisuudet, ja he voivat kertoa meille, kestääkö se. Yhden leikkurin käyttäjä ei menetä mitään pysymällä versiossa v1.54.2, kunnes v2:sta tulee vakaa Toolkit.
+v2 on **laivastotila**: kahden tai useamman leikkurin ajaminen yhtenä. Se toimii myös yhdellä leikkurilla, mutta toistaiseksi sitä suositellaan niille, joilla on **kaksi tai useampi leikkuri** — he saavat uudet ominaisuudet, ja he voivat kertoa meille, kestääkö se. Yhden leikkurin käyttäjä ei menetä mitään pysymällä vakaassa Toolkitissa, kunnes v2:sta tulee vakaa Toolkit.
 
 ## Mitä "beta" tarkoittaa
 

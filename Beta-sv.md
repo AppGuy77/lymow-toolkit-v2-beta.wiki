@@ -6,7 +6,7 @@
 
 ## Vem betan är till för
 
-v2 är **flottläge**: att köra två eller fler klippare som en. Det fungerar också med en enda klippare, men rekommenderas tills vidare till dem som har **två eller fler klippare** — de får de nya funktionerna och det är de som kan berätta om det håller. Med en klippare förlorar du inget på att stanna på v1.54.2 tills v2 blir den stabila verktygslådan.
+v2 är **flottläge**: att köra två eller fler klippare som en. Det fungerar också med en enda klippare, men rekommenderas tills vidare till dem som har **två eller fler klippare** — de får de nya funktionerna och det är de som kan berätta om det håller. Med en klippare förlorar du inget på att stanna på den stabila verktygslådan tills v2 blir den stabila verktygslådan.
 
 ## Vad "beta" betyder
 

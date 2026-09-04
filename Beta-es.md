@@ -6,7 +6,7 @@
 
 ## Para quién es la beta
 
-La v2 es el **modo flota**: manejar dos o más cortacéspedes como uno solo. También funciona con un solo cortacésped, pero por ahora se recomienda a quienes tienen **dos o más** — ellos reciben las novedades y son quienes pueden decirnos si aguanta. Quien tiene uno no pierde nada quedándose en v1.54.2 hasta que la v2 sea el Toolkit estable.
+La v2 es el **modo flota**: manejar dos o más cortacéspedes como uno solo. También funciona con un solo cortacésped, pero por ahora se recomienda a quienes tienen **dos o más** — ellos reciben las novedades y son quienes pueden decirnos si aguanta. Quien tiene uno no pierde nada quedándose en el Toolkit estable hasta que la v2 sea el Toolkit estable.
 
 ## Qué significa "beta"
 

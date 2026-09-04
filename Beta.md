@@ -9,7 +9,7 @@ own pages: https://github.com/AppGuy77/lymow-toolkit-downloads/wiki
 
 v2 is **Fleet Mode**: running two or more mowers as one. It also works with a single mower, but for now it is
 recommended to people with **two or more mowers** — they get the new features, and they are the ones who can tell
-us whether it holds up. One-mower users lose nothing by staying on v1.54.2 until v2 becomes the stable Toolkit.
+us whether it holds up. One-mower users lose nothing by staying on the stable Toolkit until v2 becomes the stable Toolkit.
 
 ## What "beta" means
 

@@ -6,7 +6,7 @@
 
 ## Pre koho je beta určená
 
-v2 je **režim flotily**: prevádzka dvoch a viacerých kosačiek ako jednej. Funguje aj s jednou kosačkou, ale zatiaľ sa odporúča ľuďom s **dvoma a viacerými kosačkami** — tí získajú nové funkcie a práve oni nám môžu povedať, či obstojí. Kto má jednu kosačku, o nič nepríde, ak zostane na v1.54.2, kým sa v2 nestane stabilným Toolkitom.
+v2 je **režim flotily**: prevádzka dvoch a viacerých kosačiek ako jednej. Funguje aj s jednou kosačkou, ale zatiaľ sa odporúča ľuďom s **dvoma a viacerými kosačkami** — tí získajú nové funkcie a práve oni nám môžu povedať, či obstojí. Kto má jednu kosačku, o nič nepríde, ak zostane na stabilnom Toolkite, kým sa v2 nestane stabilným Toolkitom.
 
 ## Čo znamená "beta"
 

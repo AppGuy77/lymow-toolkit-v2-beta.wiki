@@ -6,7 +6,7 @@
 
 ## Kam beta ir domāta
 
-v2 ir **flotes režīms**: divu vai vairāku pļaujmašīnu darbināšana kā viena. Tas darbojas arī ar vienu pļaujmašīnu, taču pagaidām ieteicams tiem, kam ir **divas vai vairākas pļaujmašīnas** — viņi saņem jaunās funkcijas un tieši viņi var mums pateikt, vai tas iztur. Ar vienu pļaujmašīnu nekas nezūd, paliekot uz v1.54.2, līdz v2 kļūst par stabilo rīkkopu.
+v2 ir **flotes režīms**: divu vai vairāku pļaujmašīnu darbināšana kā viena. Tas darbojas arī ar vienu pļaujmašīnu, taču pagaidām ieteicams tiem, kam ir **divas vai vairākas pļaujmašīnas** — viņi saņem jaunās funkcijas un tieši viņi var mums pateikt, vai tas iztur. Ar vienu pļaujmašīnu nekas nezūd, paliekot uz stabilās rīkkopas, līdz v2 kļūst par stabilo rīkkopu.
 
 ## Ko nozīmē "beta"
 

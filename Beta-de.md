@@ -6,7 +6,7 @@
 
 ## Für wen die Beta ist
 
-v2 ist der **Flottenmodus**: zwei oder mehr Mäher als eine Einheit. Er funktioniert auch mit einem Mäher, wird aber vorerst Leuten mit **zwei oder mehr Mähern** empfohlen — sie bekommen die neuen Funktionen, und sie können uns sagen, ob er sich bewährt. Wer einen Mäher hat, verpasst nichts, wenn er bei v1.54.2 bleibt, bis v2 das stabile Toolkit wird.
+v2 ist der **Flottenmodus**: zwei oder mehr Mäher als eine Einheit. Er funktioniert auch mit einem Mäher, wird aber vorerst Leuten mit **zwei oder mehr Mähern** empfohlen — sie bekommen die neuen Funktionen, und sie können uns sagen, ob er sich bewährt. Wer einen Mäher hat, verpasst nichts, wenn er beim stabilen Toolkit bleibt, bis v2 das stabile Toolkit wird.
 
 ## Was "Beta" bedeutet
 

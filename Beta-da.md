@@ -6,7 +6,7 @@
 
 ## Hvem betaen er til
 
-v2 er **flådetilstand**: to eller flere klippere kørt som én. Den virker også med én klipper, men anbefales indtil videre til folk med **to eller flere klippere** — de får de nye funktioner, og det er dem, der kan fortælle os, om den holder. Med én klipper mister du intet ved at blive på v1.54.2, indtil v2 bliver det stabile Toolkit.
+v2 er **flådetilstand**: to eller flere klippere kørt som én. Den virker også med én klipper, men anbefales indtil videre til folk med **to eller flere klippere** — de får de nye funktioner, og det er dem, der kan fortælle os, om den holder. Med én klipper mister du intet ved at blive på det stabile Toolkit, indtil v2 bliver det stabile Toolkit.
 
 ## Hvad "beta" betyder
 

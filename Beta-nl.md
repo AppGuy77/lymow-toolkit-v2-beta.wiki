@@ -6,7 +6,7 @@
 
 ## Voor wie de beta is
 
-v2 is **vlootmodus**: twee of meer maaiers als één geheel besturen. Het werkt ook met één maaier, maar voorlopig is het aanbevolen voor mensen met **twee of meer maaiers** — zij krijgen de nieuwe functies en zij kunnen ons vertellen of het standhoudt. Wie één maaier heeft mist niets door op v1.54.2 te blijven tot v2 de stabiele Toolkit wordt.
+v2 is **vlootmodus**: twee of meer maaiers als één geheel besturen. Het werkt ook met één maaier, maar voorlopig is het aanbevolen voor mensen met **twee of meer maaiers** — zij krijgen de nieuwe functies en zij kunnen ons vertellen of het standhoudt. Wie één maaier heeft mist niets door op de stabiele Toolkit te blijven tot v2 de stabiele Toolkit wordt.
 
 ## Wat "beta" betekent
 

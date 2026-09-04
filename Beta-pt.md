@@ -9,7 +9,7 @@ próprias páginas: https://github.com/AppGuy77/lymow-toolkit-downloads/wiki
 
 A v2 é o **Fleet Mode** (modo frota): operar dois ou mais robôs como um só. Também funciona com um único robô, mas por agora é
 recomendada a quem tem **dois ou mais robôs** — são eles que recebem as novas funções e são eles que nos podem dizer
-se aguenta. Quem tem um só robô não perde nada ao ficar na v1.54.2 até a v2 se tornar o Toolkit estável.
+se aguenta. Quem tem um só robô não perde nada ao ficar no Toolkit estável até a v2 se tornar o Toolkit estável.
 
 ## O que significa "beta"
 

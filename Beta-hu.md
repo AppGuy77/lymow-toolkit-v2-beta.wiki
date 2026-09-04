@@ -6,7 +6,7 @@
 
 ## Kinek szól a béta
 
-A v2 a **flottamód**: két vagy több fűnyíró működtetése egyként. Egy fűnyíróval is működik, de egyelőre azoknak ajánlott, akiknek **két vagy több fűnyírója** van — ők kapják az új funkciókat, és ők tudják megmondani, hogy helytáll-e. Egy fűnyíróval semmit sem veszít, ha a v1.54.2-n marad, amíg a v2 a stabil eszköztár nem lesz.
+A v2 a **flottamód**: két vagy több fűnyíró működtetése egyként. Egy fűnyíróval is működik, de egyelőre azoknak ajánlott, akiknek **két vagy több fűnyírója** van — ők kapják az új funkciókat, és ők tudják megmondani, hogy helytáll-e. Egy fűnyíróval semmit sem veszít, ha a stabil eszköztárnál marad, amíg a v2 a stabil eszköztár nem lesz.
 
 ## Mit jelent a "béta"
 

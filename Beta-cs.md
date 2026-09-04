@@ -6,7 +6,7 @@
 
 ## Pro koho je beta určena
 
-v2 je **režim flotily**: provoz dvou a více sekaček jako jedné. Funguje i s jednou sekačkou, ale zatím je doporučena lidem se **dvěma a více sekačkami** — ti získají nové funkce a právě oni nám mohou říct, zda obstojí. Kdo má jednu sekačku, o nic nepřijde, když zůstane na v1.54.2, dokud se v2 nestane stabilním Toolkitem.
+v2 je **režim flotily**: provoz dvou a více sekaček jako jedné. Funguje i s jednou sekačkou, ale zatím je doporučena lidem se **dvěma a více sekačkami** — ti získají nové funkce a právě oni nám mohou říct, zda obstojí. Kdo má jednu sekačku, o nic nepřijde, když zůstane na stabilním Toolkitu, dokud se v2 nestane stabilním Toolkitem.
 
 ## Co znamená "beta"
 

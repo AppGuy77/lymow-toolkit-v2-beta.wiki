@@ -9,7 +9,7 @@ pagine: https://github.com/AppGuy77/lymow-toolkit-downloads/wiki
 
 v2 è la **Fleet Mode** (modalità flotta): gestire due o più robot come uno solo. Funziona anche con un solo robot, ma per ora è
 consigliata a chi ha **due o più robot** — sono loro a ricevere le nuove funzioni e a poterci dire
-se regge. Chi ha un solo robot non perde nulla restando su v1.54.2 finché v2 non diventa il Toolkit stabile.
+se regge. Chi ha un solo robot non perde nulla restando sul Toolkit stabile finché v2 non diventa il Toolkit stabile.
 
 ## Cosa significa "beta"
 
