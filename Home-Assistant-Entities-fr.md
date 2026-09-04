@@ -110,6 +110,14 @@ continue de fonctionner. Réactivez l'Accès à distance et la carte revient d'e
 
 ---
 
+## Notifications sur téléphone
+
+Avec **Publier vers Home Assistant** activé, le Toolkit envoie chaque mouvement de la tondeuse en notification push à l’application Home Assistant de votre téléphone : tonte démarrée, zone atteinte et tonte commencée, zone terminée, jalons de progression, tonte terminée avec les totaux, retour vers la station, de retour à la station, charge complète, en pause, erreurs avec le nom du défaut, coincée, soulevée, hors ligne — plus ce que le Toolkit lui-même a fait (un démarrage planifié, une reprise automatique, une pause RTK ou de garde de liaison, un retour à la station batterie faible, un arrêt de sécurité). Chaque message nomme la tondeuse, une flotte se lit donc « Johnny 5 : de retour à la station, en charge (62%) ».
+
+Elles passent par Home Assistant lui-même, vers chaque téléphone qui a l’application Home Assistant Companion (dans le module complémentaire, aucun jeton d’accès n’est nécessaire). **Réglages → Home Assistant → Notifications sur téléphone** permet de choisir les téléphones, d’activer ou désactiver les quatre groupes d’événements, de régler les jalons de progression et le niveau de charge complète, et d’**Envoyer une notification de test** pour voir exactement ce que Home Assistant a répondu. Les boutons **Pause, Reprendre, Station, Annuler la tâche et Effacer l’erreur** sont sur la notification et empruntent le même chemin de commande que les boutons du tableau de bord ; ils nécessitent donc **Autoriser Home Assistant à contrôler la tondeuse**. Chaque événement déclenche aussi une **entité événement** Home Assistant par tondeuse, pour vos propres automatisations et annonces sur enceinte.
+
+---
+
 ## Repartir de zéro — Effacer les données
 
 À côté de Configurer se trouve **Effacer les données**. Il supprime tout ce que le Toolkit a mis dans Home Assistant — l'intégration MQTT,

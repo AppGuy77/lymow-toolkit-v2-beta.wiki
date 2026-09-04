@@ -110,6 +110,14 @@ continua a funzionare. Riattiva Accesso da fuori e la scheda torna da sola.
 
 ---
 
+## Notifiche al telefono
+
+Con **Pubblica su Home Assistant** attivo, il Toolkit invia ogni movimento del robot come notifica push all’app Home Assistant sul tuo telefono: taglio avviato, zona raggiunta e taglio iniziato, zona completata, traguardi di avanzamento, taglio completato con i totali, ritorno alla base, di nuovo sulla base, carica completa, in pausa, errori con il nome del guasto, bloccato, sollevato, offline — più ciò che il Toolkit stesso ha fatto (un avvio programmato, una ripresa automatica, una pausa RTK o della guardia del collegamento, un ritorno alla base per batteria scarica, un arresto di sicurezza). Ogni messaggio nomina il robot, quindi con una flotta leggi «Johnny 5: di nuovo sulla base, in carica (62%)».
+
+Passano da Home Assistant stesso verso ogni telefono con l’app Home Assistant Companion (nel componente aggiuntivo non serve alcun token di accesso). In **Impostazioni → Home Assistant → Notifiche al telefono** scegli i telefoni, attivi o disattivi i quattro gruppi di eventi, imposti i traguardi di avanzamento e il livello di carica completa, e premi **Invia una notifica di prova** per vedere esattamente cosa ha risposto Home Assistant. I pulsanti **Pausa, Riprendi, Base, Annulla lavoro e Cancella errore** sono sulla notifica e usano la stessa via di comando dei pulsanti del pannello, quindi richiedono **Consenti a Home Assistant di controllare il robot**. Ogni evento attiva anche un’**entità evento** di Home Assistant per robot, per le tue automazioni e gli annunci sugli altoparlanti.
+
+---
+
 ## Ricominciare da capo — Cancella dati
 
 Accanto a Configura c'è **Cancella dati**. Rimuove tutto ciò che il Toolkit ha messo in Home Assistant — l'integrazione

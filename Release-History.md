@@ -1,5 +1,24 @@
 # Release History (v2 Beta)
 
+## v2.1.1-beta — 2026-09-04
+
+Fixes and one long-missing piece. **Cross-cut color stays with its zone:** with two or more zones and a cross-cut pass, the
+second zone painted both colors at once on its first pass; the crossing color now ends exactly where a zone ends, for any
+number of zones, in single-mower and Fleet Mode. **The camera reconnects by itself in every link mode:** WiFi only waits
+until the mower's WiFi signal is strong enough again (at least -70 dBm), 4G only retries every 5 seconds — on the Remote
+camera, the Overview camera and every grid camera. **Home Assistant push notifications:** with Publish to Home Assistant on,
+every move the mower makes and every action the Toolkit takes is pushed to the Home Assistant app on your phone, with
+Pause / Resume / Dock / Cancel / Clear error buttons on the notification, and each event also fires a Home Assistant event
+entity. See **[Your Mower in Home Assistant](Home-Assistant-Entities)**.
+
+## v2.1.0-beta — 2026-09-03
+
+Resizable Overview map (drag the grip in the lower-left corner; the size is saved on the server), map position, zoom and
+overlay toggles saved on the server so they follow you across devices, and the WiFi card showing the quality word alone in
+the large value. Includes the 2.0.x beta fixes: the camera follows the selected location (2.0.1), every grid camera's WiFi
+picture comes up (2.0.2), grid WiFi on Windows connects directly like the single camera (2.0.3), first-time actions work
+the first time and docks merge only within 2 ft (2.0.4).
+
 ## v2.0.0-beta — 2026-09-02
 
 First beta of v2: **Fleet Mode** (all mowers on one map with fleet-wide Start mow / Pause / Resume / Dock / Cancel / Clear

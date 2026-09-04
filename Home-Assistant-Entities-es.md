@@ -110,6 +110,14 @@ sigue funcionando. Vuelve a activar el Acceso remoto y la tarjeta reaparece sola
 
 ---
 
+## Notificaciones al móvil
+
+Con **Publicar en Home Assistant** activado, el Toolkit envía cada movimiento del robot como notificación push a la app de Home Assistant de tu móvil: empezó a cortar, llegó a una zona y empezó a cortarla, zona terminada, hitos de progreso, corte terminado con los totales, vuelve a la estación, de vuelta en la estación, carga completa, en pausa, errores con el nombre del fallo, atascado, levantado, sin conexión — más lo que hizo el propio Toolkit (un inicio programado, una reanudación automática, una pausa por RTK o por guarda del enlace, una vuelta a la estación por batería baja, una parada de seguridad). Cada mensaje nombra al robot, así que una flota se lee «Johnny 5: de vuelta en la estación, cargando (62%)».
+
+Pasan por el propio Home Assistant hacia cada móvil que tenga la app Home Assistant Companion (en el complemento no hace falta ningún token de acceso). En **Ajustes → Home Assistant → Notificaciones al móvil** eliges los móviles, activas o desactivas los cuatro grupos de eventos, fijas los hitos de progreso y el nivel de carga completa, y pulsas **Enviar una notificación de prueba** para ver exactamente lo que respondió Home Assistant. Los botones **Pausar, Reanudar, Estación, Cancelar tarea y Borrar error** van en la notificación y usan el mismo camino de órdenes que los botones del panel, así que necesitan **Permitir que Home Assistant controle el robot**. Cada evento dispara además una **entidad de evento** de Home Assistant por robot, para tus propias automatizaciones y avisos por altavoz.
+
+---
+
 ## Empezar de cero — Borrar datos
 
 Junto a Configurar está **Borrar datos**. Elimina todo lo que el Toolkit puso en Home Assistant — la integración

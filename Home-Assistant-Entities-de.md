@@ -111,6 +111,14 @@ funktioniert weiter. Schalte den Fernzugriff wieder ein, und die Karte kommt von
 
 ---
 
+## Handy-Benachrichtigungen
+
+Ist **An Home Assistant veröffentlichen** an, schickt das Toolkit jede Bewegung des Mähers als Push an die Home Assistant App auf deinem Handy: Mähen gestartet, Zone erreicht und mit dem Mähen begonnen, Zone fertig, Fortschrittsmarken, Mähen beendet mit den Gesamtwerten, fährt zur Ladestation zurück, zurück an der Ladestation, vollständig geladen, pausiert, Fehler mit dem Namen der Störung, festgefahren, angehoben, offline — plus das, was das Toolkit selbst getan hat (geplanter Start, automatisches Fortsetzen, eine RTK- oder Funkverbindungs-Pause, Andocken bei niedrigem Akku, ein Sicherheitsstopp). Jede Nachricht nennt den Mäher, eine Flotte liest sich also als „Johnny 5: zurück an der Ladestation, lädt (62%)“.
+
+Sie laufen über Home Assistant selbst an jedes Handy mit der Home Assistant Companion-App (im Add-on ist kein Zugangstoken nötig). Unter **Einstellungen → Home Assistant → Handy-Benachrichtigungen** wählst du die Handys, schaltest die vier Ereignisgruppen ein oder aus, setzt die Fortschrittsmarken und den Wert für „vollständig geladen“ und drückst **Test-Benachrichtigung senden**, um genau zu sehen, was Home Assistant geantwortet hat. Die Tasten **Pausieren, Fortsetzen, Ladestation, Aufgabe abbrechen und Fehler löschen** sitzen auf der Benachrichtigung und nutzen denselben Befehlsweg wie die Tasten des Dashboards, brauchen also **Home Assistant darf den Mäher steuern**. Jedes Ereignis löst außerdem pro Mäher eine Home-Assistant-**Ereignis-Entität** aus, für deine eigenen Automatisierungen und Lautsprecher-Ansagen.
+
+---
+
 ## Von vorn anfangen — Daten löschen
 
 Neben „Einrichten“ steht **Daten löschen**. Es entfernt alles, was das Toolkit in Home Assistant eingerichtet hat —

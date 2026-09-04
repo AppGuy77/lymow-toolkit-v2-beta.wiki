@@ -108,6 +108,14 @@ Zapněte Vzdálený přístup zpět a karta se sama vrátí.
 
 ---
 
+## Oznámení do telefonu
+
+Když je zapnuto **Publikovat do Home Assistantu**, Toolkit posílá každý pohyb sekačky jako push oznámení do aplikace Home Assistant ve vašem telefonu: začala sekat, dojela do zóny a začala ji sekat, zóna hotová, milníky průběhu, sečení dokončeno se souhrny, vrací se do stanice, zpět ve stanici, plně nabito, pozastaveno, chyby s názvem poruchy, zaseknutá, zvednutá, offline — plus to, co udělal sám Toolkit (plánovaný start, automatické pokračování, pauza kvůli RTK nebo hlídání spojení, návrat do stanice při slabé baterii, bezpečnostní zastavení). Každá zpráva uvádí sekačku, takže u flotily čtete „Johnny 5: zpět ve stanici, nabíjí se (62%)“.
+
+Jdou přes samotný Home Assistant do každého telefonu s aplikací Home Assistant Companion (v doplňku není potřeba žádný přístupový token). V **Nastavení → Home Assistant → Oznámení do telefonu** vyberete telefony, zapnete nebo vypnete čtyři skupiny událostí, nastavíte milníky průběhu a hodnotu plného nabití a stisknete **Odeslat zkušební oznámení**, abyste přesně viděli, co Home Assistant odpověděl. Tlačítka **Pozastavit, Pokračovat, Do stanice, Zrušit úlohu a Vymazat chybu** jsou přímo v oznámení a používají stejnou cestu příkazů jako tlačítka na panelu, takže vyžadují **Povolit Home Assistantu ovládat sekačku**. Každá událost také spustí pro každou sekačku **entitu události** Home Assistantu pro vaše vlastní automatizace a hlášení z reproduktorů.
+
+---
+
 ## Začít znovu — Vymazat data
 
 Vedle Nastavit je **Vymazat data**. Odstraní vše, co Toolkit do Home Assistant vložil — integraci

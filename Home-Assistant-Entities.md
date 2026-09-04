@@ -110,6 +110,24 @@ carries on working. Turn Away access back on and the card returns by itself.
 
 ---
 
+## Phone notifications
+
+With **Publish to Home Assistant** on, the Toolkit pushes every move the mower makes to the Home Assistant app on your
+phone: started mowing, reached a zone and started mowing it, zone finished, progress milestones, mow finished with the
+totals, heading back to the dock, back on the dock, fully charged, paused, errors with the fault name, stuck, lifted,
+offline — plus what the Toolkit itself did (a scheduled start, auto-resume, an RTK or link-guard pause, a low-battery
+dock, a safety stop). Every message names the mower, so a fleet reads "Johnny 5: back on the dock, charging (62%)".
+
+They go through Home Assistant itself, to every phone that has the Home Assistant Companion app (on the add-on, no
+access token is needed). **Settings → Home Assistant → Phone notifications** lets you pick the phones, switch the four
+event groups on or off, set the progress milestones and the fully-charged level, and **Send a test notification** to see
+exactly what Home Assistant answered. **Pause, Resume, Dock, Cancel task and Clear error** buttons ride on the
+notification and use the same command path as the dashboard's buttons, so they need **Allow Home Assistant to control
+the mower**. Each event also fires a Home Assistant **event entity** per mower, for your own automations and speaker
+announcements.
+
+---
+
 ## Starting over — Clear Data
 
 Beside Setup is **Clear Data**. It removes everything the Toolkit put into Home Assistant — the MQTT

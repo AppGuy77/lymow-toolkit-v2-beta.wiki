@@ -109,6 +109,14 @@ Lülita kaugjuurdepääs uuesti sisse ja kaart tuleb iseenesest tagasi.
 
 ---
 
+## Telefoniteavitused
+
+Kui **Avalda Home Assistantis** on sees, saadab Toolkit niiduki iga liigutuse tõuketeavitusena sinu telefoni Home Assistanti rakendusse: niitmine alustatud, jõudis alasse ja alustas selle niitmist, ala valmis, edenemise vahe-eesmärgid, niitmine valmis koos kokkuvõtetega, naaseb laadimisjaama, tagasi laadimisjaamas, täis laetud, peatatud, vead koos rikke nimega, kinni, üles tõstetud, võrguühenduseta — pluss see, mida Toolkit ise tegi (ajastatud käivitus, automaatne jätkamine, RTK- või ühendusevalve paus, laadimisjaama tühja aku tõttu, turvaseiskamine). Iga sõnum nimetab niidukit, nii et pargi puhul loed „Johnny 5: tagasi laadimisjaamas, laeb (62%)“.
+
+Need lähevad Home Assistanti enda kaudu igasse telefoni, kus on Home Assistant Companion rakendus (lisandmoodulis pääsutunnust vaja pole). **Seaded → Home Assistant → Telefoniteavitused** all valid telefonid, lülitad neli sündmuste rühma sisse või välja, sead edenemise vahe-eesmärgid ja täis laetud taseme ning vajutad **Saada testteavitus**, et näha täpselt, mida Home Assistant vastas. Nupud **Paus, Jätka, Laadimisjaama, Tühista töö ja Kustuta viga** on teavitusel ja kasutavad sama käsuteed nagu armatuurlaua nupud, seega vajavad valikut **Luba Home Assistantil niidukit juhtida**. Iga sündmus käivitab lisaks niiduki kohta Home Assistanti **sündmuse olemi** sinu enda automatiseerimiste ja kõlariteadaannete jaoks.
+
+---
+
 ## Otsast alustamine — Kustuta andmed
 
 Seadistamise kõrval on **Kustuta andmed**. See eemaldab kõik, mille Toolkit Home Assistanti pani —

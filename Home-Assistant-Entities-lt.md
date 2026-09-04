@@ -80,6 +80,14 @@ Jei **Prieiga iš išorės** išjungta, nėra jokio `https` adreso, kurį būtų
 
 ---
 
+## Telefono pranešimai
+
+Kai įjungta **Skelbti į Home Assistant**, Toolkit kiekvieną vejapjovės judesį siunčia kaip tiesioginį pranešimą į jūsų telefono Home Assistant programėlę: pradėjo pjauti, pasiekė zoną ir pradėjo ją pjauti, zona baigta, eigos gairės, pjovimas baigtas su suvestinėmis, grįžta į stotelę, vėl stotelėje, visiškai įkrauta, pristabdyta, klaidos su gedimo pavadinimu, įstrigo, pakelta, neprisijungusi — ir tai, ką padarė pats Toolkit (suplanuotas paleidimas, automatinis tęsimas, RTK arba ryšio sargo pauzė, į stotelę dėl senkančio akumuliatoriaus, saugos sustabdymas). Kiekviena žinutė įvardija vejapjovę, todėl parkui skaitoma „Johnny 5: vėl stotelėje, kraunasi (62%)“.
+
+Jie eina per patį Home Assistant į kiekvieną telefoną su Home Assistant Companion programėle (priede prieigos rakto nereikia). **Nustatymai → Home Assistant → Telefono pranešimai** leidžia pasirinkti telefonus, įjungti ar išjungti keturias įvykių grupes, nustatyti eigos gaires ir visiško įkrovimo lygį bei paspausti **Siųsti bandomąjį pranešimą**, kad tiksliai matytumėte, ką Home Assistant atsakė. Mygtukai **Pristabdyti, Tęsti, Į stotelę, Atšaukti užduotį ir Pašalinti klaidą** yra pranešime ir naudoja tą patį komandų kelią kaip skydelio mygtukai, todėl jiems reikia **Leisti Home Assistant valdyti vejapjovę**. Kiekvienas įvykis taip pat sukelia Home Assistant **įvykio esybę** kiekvienai vejapjovei jūsų automatizacijoms ir garsiakalbių pranešimams.
+
+---
+
 ## Pradėti iš naujo — Išvalyti duomenis
 
 Šalia sąrankos yra **Išvalyti duomenis**. Jis pašalina viską, ką Toolkit įdėjo į Home Assistant — MQTT integraciją, šios vejapjovės valdymo skydelį (ir jos seną kameros elementą, jei jį dar turite), sritį Veja, jo sukurtą prisijungimą ir Mosquitto priedą — tada išvalo jūsų kompiuteryje išsaugotus brokerio nustatymus, adresą ir prieigos raktą. Jis pirmiausia paklausia ir tiksliai išvardija, ką pašalins.

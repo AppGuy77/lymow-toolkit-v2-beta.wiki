@@ -107,6 +107,14 @@ darboties. Ieslēdziet ārpusmājas piekļuvi atpakaļ, un kartīte atgriežas p
 
 ---
 
+## Tālruņa paziņojumi
+
+Kad ir ieslēgts **Publicēt uz Home Assistant**, Toolkit sūta katru pļāvēja kustību kā push paziņojumu jūsu tālruņa Home Assistant lietotnē: sākta pļaušana, sasniegta zona un sākta tās pļaušana, zona pabeigta, gaitas atskaites punkti, pļaušana pabeigta ar kopsummām, atgriežas uz staciju, atpakaļ stacijā, pilnībā uzlādēts, pauzē, kļūdas ar kļūmes nosaukumu, iestrēdzis, pacelts, bezsaistē — un to, ko izdarīja pats Toolkit (plānota palaišana, automātiska atsākšana, RTK vai savienojuma sarga pauze, uz staciju pie zema akumulatora, drošības apturēšana). Katra ziņa nosauc pļāvēju, tāpēc flotei lasāms «Johnny 5: atpakaļ stacijā, lādējas (62%)».
+
+Tie iet caur pašu Home Assistant uz katru tālruni ar Home Assistant Companion lietotni (papildinājumā piekļuves pilnvara nav vajadzīga). Sadaļā **Iestatījumi → Home Assistant → Tālruņa paziņojumi** izvēlaties tālruņus, ieslēdzat vai izslēdzat četras notikumu grupas, iestatāt gaitas atskaites punktus un pilnas uzlādes līmeni un nospiežat **Nosūtīt testa paziņojumu**, lai precīzi redzētu, ko Home Assistant atbildēja. Pogas **Pauze, Turpināt, Uz staciju, Atcelt uzdevumu un Notīrīt kļūdu** ir uz paziņojuma un izmanto to pašu komandu ceļu kā paneļa pogas, tāpēc tām nepieciešams **Atļaut Home Assistant vadīt pļāvēju**. Katrs notikums arī izraisa Home Assistant **notikuma entītiju** katram pļāvējam jūsu automatizācijām un skaļruņu paziņojumiem.
+
+---
+
 ## Sākt no jauna — Dzēst datus
 
 Blakus iestatīšanai ir **Dzēst datus**. Tas noņem visu, ko Toolkit ielika Home Assistant vidē — MQTT

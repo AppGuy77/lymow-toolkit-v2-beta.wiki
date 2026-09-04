@@ -80,6 +80,14 @@ Ha a **Távoli elérés** ki van kapcsolva, nincs használható `https`-cím, ez
 
 ---
 
+## Telefonos értesítések
+
+Ha a **Közzététel a Home Assistantban** be van kapcsolva, a Toolkit a fűnyíró minden mozdulatát push-értesítésként küldi a telefon Home Assistant alkalmazásába: fűnyírás elkezdve, zónát ért el és elkezdte nyírni, zóna kész, haladási mérföldkövek, fűnyírás kész az összesítésekkel, visszatér a dokkolóhoz, visszaért a dokkolóra, teljesen feltöltve, szüneteltetve, hibák a hiba nevével, elakadt, felemelve, offline — plusz azt, amit a Toolkit maga tett (ütemezett indítás, automatikus folytatás, RTK- vagy kapcsolatőri szünet, dokkolás alacsony akkunál, biztonsági leállítás). Minden üzenet megnevezi a fűnyírót, így egy flottánál ez olvasható: „Johnny 5: visszaért a dokkolóra, tölt (62%)”.
+
+A Home Assistanton keresztül mennek ki minden olyan telefonra, amelyen van Home Assistant Companion alkalmazás (a kiegészítőben nem kell hozzáférési token). A **Beállítások → Home Assistant → Telefonos értesítések** alatt kiválaszthatja a telefonokat, be- vagy kikapcsolhatja a négy eseménycsoportot, beállíthatja a haladási mérföldköveket és a teljes feltöltés szintjét, és a **Tesztértesítés küldése** gombbal pontosan láthatja, mit válaszolt a Home Assistant. A **Szünet, Folytatás, Dokkolás, Feladat megszakítása és Hiba törlése** gombok az értesítésen ülnek és ugyanazon a parancsúton mennek, mint a műszerfal gombjai, így szükségük van erre: **A Home Assistant vezérelheti a fűnyírót**. Minden esemény fűnyírónként egy Home Assistant **eseményentitást** is kivált a saját automatizálásaihoz és hangszórós bejelentéseihez.
+
+---
+
 ## Újrakezdés – Adatok törlése
 
 A beállítás mellett van az **Adatok törlése**. Eltávolít mindent, amit a Toolkit a Home Assistantba tett – az MQTT-integrációt, ennek a fűnyírónak az irányítópultját (és a régi kamera-entitását, ha még megvan), a Lawn területet, az általa létrehozott bejelentkezést és a Mosquitto add-ont –, majd törli a gépén mentett bróker-beállításokat, címet és tokent. Előbb rákérdez, és pontosan felsorolja, mit fog eltávolítani.

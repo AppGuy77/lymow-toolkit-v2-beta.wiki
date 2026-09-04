@@ -109,6 +109,14 @@ toimii edelleen. Kytke kodin ulkopuolinen käyttö takaisin päälle, niin kortt
 
 ---
 
+## Puhelinilmoitukset
+
+Kun **Julkaise Home Assistantiin** on päällä, Toolkit lähettää leikkurin jokaisen liikkeen push-ilmoituksena puhelimesi Home Assistant -sovellukseen: leikkuu aloitettu, saapui alueelle ja aloitti sen leikkuun, alue valmis, etenemisen välietapit, leikkuu valmis kokonaismäärineen, palaa latausasemalle, takaisin latausasemalla, täyteen ladattu, keskeytetty, virheet vian nimellä, jumissa, nostettu, ei yhteyttä — sekä sen, mitä Toolkit itse teki (ajastettu käynnistys, automaattinen jatkaminen, RTK- tai yhteysvartijan tauko, latausasemalle akun ollessa vähissä, turvapysäytys). Jokainen viesti nimeää leikkurin, joten laivaston viesti kuuluu ”Johnny 5: takaisin latausasemalla, lataa (62%)”.
+
+Ne kulkevat Home Assistantin itsensä kautta jokaiseen puhelimeen, jossa on Home Assistant Companion -sovellus (lisäosassa käyttötunnusta ei tarvita). Kohdassa **Asetukset → Home Assistant → Puhelinilmoitukset** valitset puhelimet, kytket neljä tapahtumaryhmää päälle tai pois, asetat etenemisen välietapit ja täyteen ladatun tason ja painat **Lähetä testi-ilmoitus** nähdäksesi tarkalleen, mitä Home Assistant vastasi. Painikkeet **Keskeytä, Jatka, Latausasemalle, Peruuta tehtävä ja Kuittaa virhe** ovat ilmoituksessa ja käyttävät samaa komentoreittiä kuin kojelaudan painikkeet, joten ne vaativat asetuksen **Salli Home Assistantin ohjata leikkuria**. Jokainen tapahtuma laukaisee myös Home Assistantin **tapahtumaentiteetin** leikkuria kohti omille automaatioillesi ja kaiutinkuulutuksillesi.
+
+---
+
 ## Alusta uudelleen — Tyhjennä tiedot
 
 Määrityksen vieressä on **Tyhjennä tiedot**. Se poistaa kaiken, minkä Toolkit lisäsi Home Assistantiin — MQTT-

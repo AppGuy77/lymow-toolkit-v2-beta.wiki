@@ -110,6 +110,14 @@ continua a funcionar. Volte a ligar o Acesso remoto e o cartão regressa por si.
 
 ---
 
+## Notificações no telemóvel
+
+Com **Publicar no Home Assistant** ligado, o Toolkit envia cada movimento do robô como notificação push para a aplicação Home Assistant no telemóvel: começou a cortar, chegou a uma zona e começou a cortá-la, zona concluída, marcos de progresso, corte concluído com os totais, a regressar à estação, de volta à estação, carga completa, em pausa, erros com o nome da falha, preso, levantado, sem ligação — mais o que o próprio Toolkit fez (um arranque agendado, uma retoma automática, uma pausa por RTK ou por guarda da ligação, um regresso à estação por bateria fraca, uma paragem de segurança). Cada mensagem nomeia o robô, por isso numa frota lê-se «Johnny 5: de volta à estação, a carregar (62%)».
+
+Passam pelo próprio Home Assistant para cada telemóvel com a aplicação Home Assistant Companion (no add-on não é preciso token de acesso). Em **Definições → Home Assistant → Notificações no telemóvel** escolhe os telemóveis, liga ou desliga os quatro grupos de eventos, define os marcos de progresso e o nível de carga completa, e prime **Enviar uma notificação de teste** para ver exatamente o que o Home Assistant respondeu. Os botões **Pausa, Retomar, Estação, Cancelar tarefa e Limpar erro** vão na notificação e usam o mesmo caminho de comandos dos botões do painel, por isso precisam de **Permitir que o Home Assistant controle o robô**. Cada evento dispara também uma **entidade de evento** do Home Assistant por robô, para as suas automatizações e avisos por altifalante.
+
+---
+
 ## Recomeçar do zero — Limpar dados
 
 Ao lado de Configurar está **Limpar dados**. Remove tudo o que o Toolkit colocou no Home Assistant — a integração

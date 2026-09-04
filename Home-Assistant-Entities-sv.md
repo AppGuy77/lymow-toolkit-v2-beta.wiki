@@ -110,6 +110,14 @@ fortsätter att fungera. Slå på Bortaåtkomst igen så kommer kortet tillbaka 
 
 ---
 
+## Telefonaviseringar
+
+Med **Publicera till Home Assistant** på skickar Toolkit varje rörelse klipparen gör som push-avisering till Home Assistant-appen på din telefon: började klippa, nådde en zon och började klippa den, zon klar, framstegsmilstolpar, klippning klar med totalerna, på väg tillbaka till dockan, tillbaka i dockan, fulladdad, pausad, fel med felets namn, fastnat, lyft, offline — plus det Toolkit själv gjorde (en schemalagd start, automatisk återupptagning, en paus för RTK eller länkvakt, dockning vid lågt batteri, ett säkerhetsstopp). Varje meddelande namnger klipparen, så en flotta läses ”Johnny 5: tillbaka i dockan, laddar (62%)”.
+
+De går genom Home Assistant själv till varje telefon med Home Assistant Companion-appen (i tillägget behövs ingen åtkomsttoken). Under **Inställningar → Home Assistant → Telefonaviseringar** väljer du telefonerna, slår på eller av de fyra händelsegrupperna, ställer in framstegsmilstolparna och nivån för fulladdad, och trycker **Skicka en testavisering** för att se exakt vad Home Assistant svarade. Knapparna **Pausa, Återuppta, Docka, Avbryt uppdrag och Kvittera fel** sitter på aviseringen och använder samma kommandoväg som panelens knappar, så de kräver **Låt Home Assistant styra klipparen**. Varje händelse utlöser också en Home Assistant-**händelseentitet** per klippare, för dina egna automationer och högtalarmeddelanden.
+
+---
+
 ## Börja om — Rensa data
 
 Bredvid Konfigurera finns **Rensa data**. Den tar bort allt som Toolkit lade in i Home Assistant — MQTT-

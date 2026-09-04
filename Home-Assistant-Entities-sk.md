@@ -110,6 +110,14 @@ funguje ďalej. Zapnite Prístup mimo domova späť a karta sa sama vráti.
 
 ---
 
+## Upozornenia do telefónu
+
+Keď je zapnuté **Publikovať do Home Assistant**, Toolkit posiela každý pohyb kosačky ako push upozornenie do aplikácie Home Assistant vo vašom telefóne: začala kosiť, prišla do zóny a začala ju kosiť, zóna hotová, míľniky priebehu, kosenie dokončené so súhrnmi, vracia sa do stanice, späť v stanici, plne nabitá, pozastavené, chyby s názvom poruchy, zaseknutá, zdvihnutá, offline — plus to, čo urobil sám Toolkit (plánovaný štart, automatické pokračovanie, pauza kvôli RTK alebo strážcovi spojenia, návrat do stanice pri slabej batérii, bezpečnostné zastavenie). Každá správa uvádza kosačku, takže pri flotile čítate „Johnny 5: späť v stanici, nabíja sa (62%)“.
+
+Idú cez samotný Home Assistant do každého telefónu s aplikáciou Home Assistant Companion (v doplnku nie je potrebný žiadny prístupový token). V **Nastavenia → Home Assistant → Upozornenia do telefónu** vyberiete telefóny, zapnete alebo vypnete štyri skupiny udalostí, nastavíte míľniky priebehu a hodnotu plného nabitia a stlačíte **Odoslať skúšobné upozornenie**, aby ste presne videli, čo Home Assistant odpovedal. Tlačidlá **Pozastaviť, Pokračovať, Do stanice, Zrušiť úlohu a Vymazať chybu** sú priamo v upozornení a používajú rovnakú cestu príkazov ako tlačidlá na paneli, takže vyžadujú **Povoliť Home Assistantu ovládať kosačku**. Každá udalosť tiež spustí pre každú kosačku **entitu udalosti** Home Assistantu pre vaše vlastné automatizácie a hlásenia z reproduktorov.
+
+---
+
 ## Začať odznova — Vymazať údaje
 
 Vedľa Nastaviť je **Vymazať údaje**. Odstráni všetko, čo Toolkit vložil do Home Assistant — integráciu
