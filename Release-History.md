@@ -1,5 +1,14 @@
 # Release History (v2 Beta)
 
+## v2.1.3-beta — 2026-09-04
+
+**A camera shows its own mower, or nothing.** With two mowers, one mower's picture could appear under the other's name:
+the WiFi relay kept a mower's old LAN address when it changed (with DHCP that address can belong to the other mower), and
+the address came from the cloud's record, which goes stale. The Toolkit now uses the address the mower itself reports,
+registers exactly one source per mower and reads it back, refuses two mowers on one address or one 4G channel by name,
+and every camera surface refuses a stream the server binds to a different mower. The picture's binding is shown beside it
+and written to the event log.
+
 ## v2.1.2-beta — 2026-09-04
 
 Safety fixes. **Pause on Float and Pause on No fix now work:** the Toolkit had the mower's fix-quality numbers wrong since
