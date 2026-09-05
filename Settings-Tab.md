@@ -71,6 +71,30 @@ them to your browser's Downloads folder as a `.zip` (desktop browsers only).
 
 👉 **[Maps, Zones and Backups](Maps-Zones-and-Backups)**
 
+## 📷 Camera — signal levels 🧰
+
+When the live camera loses its picture it reconnects by itself, and Auto switches between Wi-Fi and 4G
+on its own. The levels that drive both are yours to set here, **per mower**, and they are saved on the
+Toolkit itself, so every browser and device you sign in from uses the same levels and an update keeps
+them. The defaults are exactly what the Toolkit did before these controls existed.
+
+- **Wi-Fi only — reconnect when the Wi-Fi signal is at least** (default -70 dBm). Lower it toward
+  -95 dBm if your mower works at a weak signal in part of the yard and the camera never came back on
+  its own there.
+- **Wait for a minimum 4G signal before each 4G retry** (off by default: a lost 4G picture is retried
+  every 5 seconds). Switch it on to make each retry wait for the 4G level on the slider that appears.
+- **Auto — leave Wi-Fi for 4G on**: **Dropped frames** (default, 5 per second against the picture's own
+  normal rate) or **Wi-Fi signal (dBm)**. Each choice shows its own slider. A picture under 3 frames a
+  second is always a reason to switch.
+- **Auto — return to Wi-Fi when the Wi-Fi signal is at least** (default -70 dBm). It always stays at
+  least 5 dBm above the leave level, so Auto cannot flip back and forth; the Toolkit says so when it
+  moves one to keep the gap.
+
+A live line above the sliders shows the mower's current Wi-Fi and 4G signal and, while an Auto Wi-Fi
+picture runs, its frame rate and dropped frames, so you choose a level with the real number in front of
+you. **Restore defaults** puts one mower back to the pre-2.1.5 behavior. dBm is signal strength: closer
+to 0 is stronger, -65 dBm strong, -95 dBm very weak.
+
 ## 🌍 Account ✅
 
 Sign in from **any region** — US, Europe, Sydney, Hong Kong — and there's a **Log out** button
@@ -234,4 +258,5 @@ Some things live where you use them rather than in Settings:
 | Per-zone blade speed, per-zone RTK limits | Map overlay settings — **[RTK Heat Maps](RTK-and-Link-Heat-Maps)** |
 | Mowed-paint color and clear | The overlay row on the map — **[Overview](Overview-Tab)** |
 | Camera Wi-Fi/4G choice | **[Remote tab](Remote-Tab)** |
+| Camera signal levels — reconnect level, minimum 4G, when Auto leaves and returns | **Camera** section above |
 | Schedules | **[Calendar](Calendar-and-Scheduling)** |

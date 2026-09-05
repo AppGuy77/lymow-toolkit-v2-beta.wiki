@@ -39,6 +39,7 @@ La cámara transmite tanto si el robot está en la **Wi-Fi** de casa como fuera,
   completa y en cada cámara de la cuadrícula — un ajuste por cortacésped, guardado en el servidor, así que es
   el mismo en cada dispositivo desde el que inicies sesión y siempre vuelve a tu última elección. Un
   cortacésped que nunca ajustaste usa Auto.
+- **Los niveles de señal son suyos** (v2.1.5). Por defecto la imagen reconecta cuando el WiFi del cortacésped marca -70 dBm o mejor, y Auto deja el WiFi cuando la imagen pierde aproximadamente la mitad de sus fotogramas. Si su cortacésped trabaja con una señal más débil en parte del jardín, abra **Ajustes → Cámara** y mueva los controles: el nivel de reconexión WiFi (-95 a -65 dBm), una señal 4G mínima opcional antes de cada reintento 4G, la regla con la que Auto deja el WiFi (fotogramas perdidos por segundo, o un nivel de señal WiFi) y el nivel al que Auto vuelve. Se ajustan por cortacésped y se guardan en el Toolkit, así que cada dispositivo desde el que inicie sesión usa los mismos niveles y una actualización los conserva. Una línea en vivo muestra la señal actual del cortacésped mientras elige.
 
 > ### 📍 Dónde instalas el toolkit importa — solo para la cámara
 > Todo lo demás pasa por la nube, así que el toolkit puede vivir en **cualquier ordenador siempre encendido

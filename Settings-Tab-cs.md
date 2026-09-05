@@ -72,6 +72,17 @@ počítače** je uloží do složky Stažené soubory vašeho prohlížeče jako
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**
 
+## 📷 Kamera — úrovně signálu 🧰
+
+Když živá kamera ztratí obraz, znovu se připojí sama a Auto samo přepíná mezi WiFi a 4G. Úrovně, které obojí řídí, nastavíte zde, **pro každou sekačku**, a ukládají se přímo v Toolkitu, takže každý prohlížeč i zařízení, ze kterého se přihlásíte, používá stejné úrovně a aktualizace je zachová. Výchozí hodnoty jsou přesně to, co Toolkit dělal před těmito ovladači.
+
+- **Pouze WiFi — znovu připojit, když je signál WiFi alespoň** (výchozí -70 dBm). Snižte ji směrem k -95 dBm, pokud vaše sekačka v části zahrady pracuje se slabým signálem a kamera se tam nikdy sama nevrátila.
+- **Před každým pokusem 4G čekat na minimální signál 4G** (výchozí vypnuto: ztracený obraz 4G se zkouší znovu každých 5 sekund). Zapněte, aby každý pokus počkal na úroveň 4G na posuvníku, který se objeví.
+- **Auto — opustit WiFi pro 4G podle**: **Ztracené snímky** (výchozí, 5 za sekundu oproti normální rychlosti obrazu) nebo **Signál WiFi (dBm)**. Každá volba ukáže svůj posuvník. Obraz pod 3 snímky za sekundu je vždy důvodem k přepnutí.
+- **Auto — vrátit se na WiFi, když je signál WiFi alespoň** (výchozí -70 dBm). Vždy zůstává aspoň 5 dBm nad úrovní odchodu, aby Auto nemohlo přeskakovat sem a tam; Toolkit to řekne, když jednu z nich posune, aby odstup zachoval.
+
+Živý řádek nad posuvníky ukazuje aktuální signál WiFi a 4G sekačky a, dokud běží obraz Auto přes WiFi, jeho snímkovou frekvenci a ztracené snímky, takže úroveň volíte se skutečným číslem před očima. **Obnovit výchozí** vrátí jednu sekačku k chování před 2.1.5. dBm je síla signálu: blíže k 0 je silnější, -65 dBm silný, -95 dBm velmi slabý.
+
 ## 🌍 Účet ✅
 
 Přihlaste se z **kterékoli oblasti** — USA, Evropa, Sydney, Hongkong — a v záhlaví je tlačítko
@@ -233,4 +244,5 @@ Některé věci sídlí tam, kde je používáte, spíš než v Nastavení:
 | Rychlost nožů podle zóny, limity RTK podle zóny | Nastavení překryvných vrstev mapy — **[Teplotní mapy RTK](RTK-and-Link-Heat-Maps-cs)** |
 | Barva nasekaného nátěru a jeho vymazání | Řádek překryvných vrstev na mapě — **[Přehled](Overview-Tab-cs)** |
 | Volba kamery Wi-Fi/4G | **[Karta Ovládání](Remote-Tab-cs)** |
+| Úrovně signálu kamery — úroveň znovupřipojení, minimum 4G, kdy Auto odchází a vrací se | Sekce **Kamera** výše |
 | Plány | **[Kalendář](Calendar-and-Scheduling-cs)** |

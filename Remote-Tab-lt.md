@@ -39,6 +39,7 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   rodiniuose, per visą ekraną ir prie kiekvienos tinklelio kameros — vienas nustatymas kiekvienai vejapjovei,
   išsaugotas serveryje, todėl vienodas kiekviename įrenginyje, iš kurio prisijungiate, ir visada grįžta prie
   paskutinio jūsų pasirinkimo. Niekada nenustatyta vejapjovė naudoja Auto.
+- **Signalo lygiai yra jūsų** (v2.1.5). Pagal numatytuosius nustatymus vaizdas prisijungia iš naujo, kai vejapjovės WiFi rodo -70 dBm ar geriau, o Auto palieka WiFi, kai vaizdas praranda apie pusę kadrų. Jei jūsų vejapjovė dalyje kiemo dirba su silpnesniu signalu, atidarykite **Nustatymai → Kamera** ir perkelkite slankiklius: WiFi pakartotinio prisijungimo lygį (nuo -95 iki -65 dBm), pasirinktinį minimalų 4G signalą prieš kiekvieną 4G bandymą, taisyklę, pagal kurią Auto palieka WiFi (prarasti kadrai per sekundę arba WiFi signalo lygis), ir lygį, prie kurio Auto grįžta. Nustatomi kiekvienai vejapjovei ir saugomi Toolkit, tad kiekvienas įrenginys, iš kurio prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Tiesioginė eilutė renkantis rodo dabartinį vejapjovės signalą.
 
 > ### 📍 Kur įdiegsite Toolkit, svarbu — bet tik kamerai
 > Visa kita veikia per debesį, todėl Toolkit gali būti bet kuriame nuolat įjungtame kompiuteryje

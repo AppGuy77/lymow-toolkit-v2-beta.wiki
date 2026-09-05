@@ -72,6 +72,17 @@ térképet két fűnyíró között**, amelyek ugyanazt az RTK-bázist használj
 
 👉 **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**
 
+## 📷 Kamera — jelszintek 🧰
+
+Ha az élő kamera elveszíti a képét, magától újracsatlakozik, az Auto pedig magától vált WiFi és 4G között. A mindkettőt vezérlő szinteket itt állítja be, **fűnyírónként**, és a Toolkitben magában tárolódnak, így minden böngésző és eszköz, ahonnan bejelentkezik, ugyanazokat a szinteket használja, és a frissítés megtartja őket. Az alapértelmezett értékek pontosan azok, amit a Toolkit e beállítások előtt tett.
+
+- **Csak WiFi — újracsatlakozás, ha a WiFi-jel legalább** (alapértelmezett -70 dBm). Csökkentse -95 dBm felé, ha a fűnyírója a kert egy részén gyenge jellel dolgozik, és a kamera ott soha nem tért vissza magától.
+- **Minimális 4G-jel megvárása minden 4G-próbálkozás előtt** (alapból ki: az elveszett 4G-képet 5 másodpercenként újrapróbálja). Kapcsolja be, hogy minden próbálkozás megvárja a megjelenő csúszka 4G-szintjét.
+- **Auto — a WiFi elhagyása 4G-re ennek alapján**: **Elveszett képkockák** (alapértelmezett, 5 másodpercenként a kép normál sebességéhez képest) vagy **WiFi-jel (dBm)**. Mindkét választás saját csúszkát mutat. A 3 képkocka/másodperc alatti kép mindig ok a váltásra.
+- **Auto — vissza a WiFire, ha a WiFi-jel legalább** (alapértelmezett -70 dBm). Mindig legalább 5 dBm-mel az elhagyási szint felett marad, hogy az Auto ne ugrálhasson ide-oda; a Toolkit jelzi, ha az egyiket a távolság megtartása miatt elmozdítja.
+
+A csúszkák feletti élő sor a fűnyíró aktuális WiFi- és 4G-jelét mutatja, és amíg Auto WiFi-kép fut, annak képkockasebességét és elveszett képkockáit, így a szintet a valós számmal a szeme előtt választja. A **Visszaállítás alapértelmezettre** egy fűnyírót a 2.1.5 előtti viselkedésre állít vissza. A dBm a jelerősség: a 0-hoz közelebb erősebb, -65 dBm erős, -95 dBm nagyon gyenge.
+
 ## 🌍 Fiók ✅
 
 Jelentkezzen be **bármely régióból** – USA, Európa, Sydney, Hongkong –, és a fejlécben van egy **Kijelentkezés**
@@ -234,4 +245,5 @@ Néhány dolog ott van, ahol használja, nem pedig a Beállításokban:
 | Zónánkénti késsebesség, zónánkénti RTK-korlátok | Térképréteg-beállítások – **[RTK-hőtérképek](RTK-and-Link-Heat-Maps-hu)** |
 | Nyírt festék színe és törlése | A rétegsor a térképen – **[Áttekintés](Overview-Tab-hu)** |
 | Kamera Wi-Fi-/4G-választása | **[Távirányító lap](Remote-Tab-hu)** |
+| Kamera jelszintek — újracsatlakozási szint, minimális 4G, mikor lép ki és tér vissza az Auto | A fenti **Kamera** szakasz |
 | Ütemezések | **[Naptár](Calendar-and-Scheduling-hu)** |

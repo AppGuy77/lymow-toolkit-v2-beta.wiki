@@ -72,6 +72,17 @@ tallentaa ne selaimesi Lataukset-kansioon `.zip`-tiedostona (vain työpöytäsel
 
 👉 **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**
 
+## 📷 Kamera — signaalitasot 🧰
+
+Kun live-kamera menettää kuvansa, se yhdistää itsestään uudelleen, ja Auto vaihtaa itse WiFin ja 4G:n välillä. Molempia ohjaavat tasot asetat tässä, **leikkurikohtaisesti**, ja ne tallennetaan Toolkitiin itseensä, joten jokainen selain ja laite, jolla kirjaudut, käyttää samoja tasoja ja päivitys säilyttää ne. Oletusarvot ovat täsmälleen se, mitä Toolkit teki ennen näitä säätimiä.
+
+- **Vain WiFi — yhdistä uudelleen, kun WiFi-signaali on vähintään** (oletus -70 dBm). Laske sitä kohti -95 dBm, jos leikkurisi toimii heikolla signaalilla osassa pihaa eikä kamera koskaan palannut siellä itsestään.
+- **Odota 4G-vähimmäissignaalia ennen jokaista 4G-yritystä** (oletuksena pois: kadonnutta 4G-kuvaa yritetään uudelleen 5 sekunnin välein). Kytke päälle, jotta jokainen yritys odottaa esiin tulevan liukusäätimen 4G-tasoa.
+- **Auto — poistu WiFistä 4G:hen perusteella**: **Pudonneet kuvat** (oletus, 5 sekunnissa kuvan normaaliin nopeuteen verrattuna) tai **WiFi-signaali (dBm)**. Kumpikin valinta näyttää oman liukusäätimensä. Alle 3 kuvaa sekunnissa on aina syy vaihtaa.
+- **Auto — palaa WiFiin, kun WiFi-signaali on vähintään** (oletus -70 dBm). Se pysyy aina vähintään 5 dBm poistumistason yläpuolella, jotta Auto ei voi pomppia edestakaisin; Toolkit kertoo, kun se siirtää toista pitääkseen välin.
+
+Liukusäätimien yläpuolella oleva live-rivi näyttää leikkurin nykyisen WiFi- ja 4G-signaalin sekä Auto-WiFi-kuvan ollessa käynnissä sen kuvanopeuden ja pudonneet kuvat, joten valitset tason oikean luvun kanssa. **Palauta oletukset** palauttaa yhden leikkurin versiota 2.1.5 edeltävään toimintaan. dBm on signaalin voimakkuus: lähempänä nollaa on vahvempi, -65 dBm vahva, -95 dBm hyvin heikko.
+
 ## 🌍 Tili ✅
 
 Kirjaudu sisään **miltä tahansa alueelta** — USA, Eurooppa, Sydney, Hongkong — ja otsikossa on
@@ -234,4 +245,5 @@ Jotkin asiat sijaitsevat siellä, missä niitä käytät, eivätkä Asetuksissa:
 | Aluekohtainen terien nopeus, aluekohtaiset RTK-rajat | Karttapäällysten asetukset — **[RTK-kartat](RTK-and-Link-Heat-Maps-fi)** |
 | Leikatun maalauksen väri ja tyhjennys | Kartan päällysrivi — **[Yleiskuva](Overview-Tab-fi)** |
 | Kameran Wi-Fi/4G-valinta | **[Kauko-ohjaus-välilehti](Remote-Tab-fi)** |
+| Kameran signaalitasot — uudelleenyhdistystaso, 4G-minimi, milloin Auto lähtee ja palaa | Kohta **Kamera** yllä |
 | Aikataulut | **[Kalenteri](Calendar-and-Scheduling-fi)** |

@@ -38,6 +38,7 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
   v celoobrazovkovém režimu i u každé kamery v mřížce — jedno nastavení pro každou sekačku, uložené na serveru,
   takže je stejné na každém zařízení, ze kterého se přihlásíte, a vždy se vrátí k vaší poslední volbě. Sekačka,
   kterou jste nikdy nenastavili, používá Auto.
+- **Úrovně signálu jsou vaše** (v2.1.5). Ve výchozím stavu se obraz znovu připojí, jakmile WiFi sekačky hlásí -70 dBm nebo lepší, a Auto opustí WiFi, když obraz ztratí asi polovinu snímků. Pokud vaše sekačka v části zahrady pracuje se slabším signálem, otevřete **Nastavení → Kamera** a posuňte posuvníky: úroveň znovupřipojení WiFi (-95 až -65 dBm), volitelný minimální signál 4G před každým pokusem 4G, pravidlo, podle kterého Auto opouští WiFi (ztracené snímky za sekundu, nebo úroveň signálu WiFi), a úroveň, při které se Auto vrací. Nastavuje se pro každou sekačku a ukládá v Toolkitu, takže každé zařízení, ze kterého se přihlásíte, používá stejné úrovně a aktualizace je zachová. Živý řádek při výběru ukazuje aktuální signál sekačky.
 
 > ### 📍 Kde Toolkit nainstalujete, záleží — ale jen kvůli kameře
 > Všechno ostatní běží přes cloud, takže Toolkit může být na **libovolném počítači, který je stále

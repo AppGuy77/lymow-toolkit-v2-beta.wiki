@@ -71,6 +71,17 @@ dem i din browsers Downloads-mappe som en `.zip` (kun desktop-browsere).
 
 👉 **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**
 
+## 📷 Kamera — signalniveauer 🧰
+
+Når livekameraet taber billedet, forbinder det igen af sig selv, og Auto skifter selv mellem WiFi og 4G. Niveauerne, der styrer begge dele, sætter du her, **pr. robot**, og de gemmes på selve Toolkit, så alle browsere og enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. Standardværdierne er præcis det, Toolkit gjorde, før disse indstillinger fandtes.
+
+- **Kun WiFi — forbind igen, når WiFi-signalet er mindst** (standard -70 dBm). Sænk det mod -95 dBm, hvis din robot arbejder med svagt signal i en del af haven, og kameraet aldrig kom tilbage af sig selv der.
+- **Vent på et minimum af 4G-signal før hvert 4G-forsøg** (fra som standard: et tabt 4G-billede prøves igen hvert 5. sekund). Slå det til, så hvert forsøg venter på 4G-niveauet på den skyder, der kommer frem.
+- **Auto — forlad WiFi for 4G ud fra**: **Tabte billeder** (standard, 5 i sekundet i forhold til billedets normale hastighed) eller **WiFi-signal (dBm)**. Hvert valg viser sin egen skyder. Et billede under 3 billeder i sekundet er altid en grund til at skifte.
+- **Auto — tilbage til WiFi, når WiFi-signalet er mindst** (standard -70 dBm). Det bliver altid mindst 5 dBm over forlad-niveauet, så Auto ikke kan hoppe frem og tilbage; Toolkit siger det, når det flytter et af dem for at holde afstanden.
+
+En live-linje over skyderne viser robottens aktuelle WiFi- og 4G-signal og, mens et Auto-WiFi-billede kører, dets billedhastighed og tabte billeder, så du vælger et niveau med det rigtige tal foran dig. **Gendan standard** sætter én robot tilbage til opførslen før 2.1.5. dBm er signalstyrke: tættere på 0 er stærkere, -65 dBm stærkt, -95 dBm meget svagt.
+
 ## 🌍 Konto ✅
 
 Log ind fra **enhver region** — US, Europa, Sydney, Hongkong — og der er en **Log ud**-knap
@@ -234,4 +245,5 @@ Nogle ting bor der, hvor du bruger dem, i stedet for i Indstillinger:
 | Knivhastighed per zone, RTK-grænser per zone | Kortets overlejringsindstillinger — **[RTK-varmekort](RTK-and-Link-Heat-Maps-da)** |
 | Farve på klippet-farvelægning og rydning | Overlejringsrækken på kortet — **[Oversigt](Overview-Tab-da)** |
 | Kameraets valg af Wi-Fi/4G | **[Fanen Fjernstyring](Remote-Tab-da)** |
+| Kameraets signalniveauer — genforbindelsesniveau, minimum 4G, hvornår Auto går og kommer tilbage | Afsnittet **Kamera** ovenfor |
 | Tidsplaner | **[Kalender](Calendar-and-Scheduling-da)** |

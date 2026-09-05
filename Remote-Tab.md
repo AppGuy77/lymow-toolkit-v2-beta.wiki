@@ -39,6 +39,14 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   fullscreen and on every grid camera — one setting per mower, saved on the server, so it is
   the same on every device you sign in from and always comes back to your last choice. A
   mower you never set uses Auto.
+- **The signal levels are yours** (v2.1.5). By default the picture reconnects once the mower's
+  Wi-Fi reads -70 dBm or better, and Auto leaves Wi-Fi when the picture loses about half its frames.
+  If your mower works at a weaker signal in part of the yard, open **Settings → Camera** and move
+  the sliders: the Wi-Fi reconnect level (-95 to -65 dBm), an optional minimum 4G signal before each
+  4G retry, the rule Auto uses to leave Wi-Fi (dropped frames per second, or a Wi-Fi signal level)
+  and the level at which Auto returns. Set per mower and saved on the Toolkit, so every device you
+  sign in from uses the same levels and an update keeps them. A live line shows the mower's current
+  signal while you choose.
 
 > ### 📍 Where you install the toolkit matters — for the camera only
 > Everything else runs through the cloud, so the toolkit can live on **any always-on computer

@@ -39,6 +39,7 @@ La caméra diffuse que la tondeuse soit sur votre **Wi-Fi** domestique ou dehors
   caméra, en plein écran et sur chaque caméra de la grille — un réglage par tondeuse, enregistré sur le serveur,
   donc identique sur chaque appareil depuis lequel vous vous connectez, et toujours votre dernier choix. Une
   tondeuse jamais réglée utilise Auto.
+- **Les niveaux de signal sont les vôtres** (v2.1.5). Par défaut, l'image se reconnecte dès que le Wi-Fi de la tondeuse indique -70 dBm ou mieux, et Auto quitte le Wi-Fi quand l'image perd environ la moitié de ses images. Si votre tondeuse fonctionne avec un signal plus faible dans une partie du jardin, ouvrez **Réglages → Caméra** et déplacez les curseurs : le niveau de reconnexion Wi-Fi (-95 à -65 dBm), un signal 4G minimal facultatif avant chaque tentative 4G, la règle qu'Auto utilise pour quitter le Wi-Fi (images perdues par seconde, ou un niveau de signal Wi-Fi) et le niveau auquel Auto revient. Réglés par tondeuse et enregistrés sur le Toolkit, donc chaque appareil avec lequel vous vous connectez utilise les mêmes niveaux et une mise à jour les conserve. Une ligne en direct montre le signal actuel de la tondeuse pendant que vous choisissez.
 
 > ### 📍 L'endroit où vous installez le Toolkit compte — pour la caméra uniquement
 > Tout le reste passe par le cloud, le Toolkit peut donc vivre sur **n'importe quel ordinateur toujours allumé

@@ -38,6 +38,7 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
   näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten
   se on sama jokaisella laitteella jolla kirjaudut sisään ja palaa aina viimeisimpään valintaasi. Leikkuri jota
   et ole koskaan asettanut käyttää Auto-tilaa.
+- **Signaalitasot ovat sinun** (v2.1.5). Oletuksena kuva yhdistää uudelleen, kun leikkurin WiFi näyttää -70 dBm tai parempaa, ja Auto poistuu WiFistä, kun kuva menettää noin puolet kuvistaan. Jos leikkurisi toimii heikommalla signaalilla osassa pihaa, avaa **Asetukset → Kamera** ja siirrä liukusäätimiä: WiFi-uudelleenyhdistystaso (-95…-65 dBm), valinnainen 4G-vähimmäissignaali ennen jokaista 4G-yritystä, sääntö jolla Auto poistuu WiFistä (pudonneet kuvat sekunnissa tai WiFi-signaalitaso) sekä taso, jolla Auto palaa. Asetetaan leikkurikohtaisesti ja tallennetaan Toolkitiin, joten jokainen laite, jolla kirjaudut, käyttää samoja tasoja ja päivitys säilyttää ne. Live-rivi näyttää leikkurin nykyisen signaalin valinnan aikana.
 
 > ### 📍 Sillä, mihin asennat Toolkitin, on merkitystä — vain kameran kannalta
 > Kaikki muu kulkee pilven kautta, joten Toolkit voi sijaita **millä tahansa aina päällä olevalla,

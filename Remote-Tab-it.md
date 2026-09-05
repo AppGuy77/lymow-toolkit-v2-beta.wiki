@@ -39,6 +39,7 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul
   server, quindi uguale su ogni dispositivo da cui accedi, e torna sempre alla tua ultima scelta. Un robot mai
   impostato usa Auto.
+- **I livelli di segnale sono vostri** (v2.1.5). Per impostazione predefinita l'immagine si riconnette quando il Wi-Fi del tosaerba segna -70 dBm o meglio, e Auto lascia il Wi-Fi quando l'immagine perde circa metà dei suoi fotogrammi. Se il vostro tosaerba lavora con un segnale più debole in una parte del giardino, aprite **Impostazioni → Fotocamera** e spostate i cursori: il livello di riconnessione Wi-Fi (da -95 a -65 dBm), un segnale 4G minimo opzionale prima di ogni tentativo 4G, la regola con cui Auto lascia il Wi-Fi (fotogrammi persi al secondo, o un livello di segnale Wi-Fi) e il livello a cui Auto torna. Impostati per tosaerba e salvati sul Toolkit, così ogni dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. Una riga in tempo reale mostra il segnale attuale del tosaerba mentre scegliete.
 
 > ### 📍 Dove installi il Toolkit conta — solo per la telecamera
 > Tutto il resto passa dal cloud, quindi il Toolkit può stare su **qualsiasi computer sempre acceso

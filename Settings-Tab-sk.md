@@ -71,6 +71,17 @@ do priečinka Stiahnuté súbory vášho prehliadača ako `.zip` (len desktopov�
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**
 
+## 📷 Kamera — úrovne signálu 🧰
+
+Keď živá kamera stratí obraz, znova sa pripojí sama a Auto samo prepína medzi WiFi a 4G. Úrovne, ktoré oboje riadia, nastavíte tu, **pre každú kosačku**, a ukladajú sa priamo v Toolkite, takže každý prehliadač aj zariadenie, z ktorého sa prihlásite, používa rovnaké úrovne a aktualizácia ich zachová. Predvolené hodnoty sú presne to, čo Toolkit robil pred týmito ovládačmi.
+
+- **Iba WiFi — znova pripojiť, keď je signál WiFi aspoň** (predvolené -70 dBm). Znížte ju smerom k -95 dBm, ak vaša kosačka v časti záhrady pracuje so slabým signálom a kamera sa tam nikdy sama nevrátila.
+- **Pred každým pokusom 4G čakať na minimálny signál 4G** (predvolene vypnuté: stratený obraz 4G sa skúša znova každých 5 sekúnd). Zapnite, aby každý pokus počkal na úroveň 4G na posúvači, ktorý sa objaví.
+- **Auto — opustiť WiFi pre 4G podľa**: **Stratené snímky** (predvolené, 5 za sekundu oproti normálnej rýchlosti obrazu) alebo **Signál WiFi (dBm)**. Každá voľba ukáže svoj posúvač. Obraz pod 3 snímky za sekundu je vždy dôvodom na prepnutie.
+- **Auto — vrátiť sa na WiFi, keď je signál WiFi aspoň** (predvolené -70 dBm). Vždy zostáva aspoň 5 dBm nad úrovňou odchodu, aby Auto nemohlo preskakovať sem a tam; Toolkit to povie, keď jednu z nich posunie, aby odstup zachoval.
+
+Živý riadok nad posúvačmi ukazuje aktuálny signál WiFi a 4G kosačky a, kým beží obraz Auto cez WiFi, jeho snímkovú frekvenciu a stratené snímky, takže úroveň volíte so skutočným číslom pred očami. **Obnoviť predvolené** vráti jednu kosačku k správaniu pred 2.1.5. dBm je sila signálu: bližšie k 0 je silnejší, -65 dBm silný, -95 dBm veľmi slabý.
+
 ## 🌍 Účet ✅
 
 Prihláste sa z **ktoréhokoľvek regiónu** — USA, Európa, Sydney, Hongkong — a v hlavičke je tlačidlo **Odhlásiť sa**
@@ -234,4 +245,5 @@ Niektoré veci sídlia tam, kde ich používate, a nie v Nastaveniach:
 | Rýchlosť nožov pre jednotlivé zóny, limity RTK pre jednotlivé zóny | Nastavenia prekryvov mapy — **[Teplotné mapy RTK](RTK-and-Link-Heat-Maps-sk)** |
 | Farba pokosenej plochy a jej vymazanie | Rad prekryvov na mape — **[Prehľad](Overview-Tab-sk)** |
 | Voľba Wi-Fi/4G kamery | **[karta Ovládanie](Remote-Tab-sk)** |
+| Úrovne signálu kamery — úroveň znovupripojenia, minimum 4G, kedy Auto odchádza a vracia sa | Sekcia **Kamera** vyššie |
 | Plány | **[Kalendár](Calendar-and-Scheduling-sk)** |

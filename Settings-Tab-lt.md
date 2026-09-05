@@ -71,6 +71,17 @@ juos į jūsų naršyklės atsisiuntimų aplanką kaip `.zip` (tik staliniuose k
 
 👉 **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**
 
+## 📷 Kamera — signalo lygiai 🧰
+
+Kai tiesioginė kamera praranda vaizdą, ji pati prisijungia iš naujo, o Auto pats persijungia tarp WiFi ir 4G. Abu valdančius lygius nustatote čia, **kiekvienai vejapjovei**, ir jie saugomi pačiame Toolkit, tad kiekviena naršyklė ir įrenginys, iš kurio prisijungiate, naudoja tuos pačius lygius, o atnaujinimas juos išlaiko. Numatytosios vertės yra būtent tai, ką Toolkit darė iki šių valdiklių.
+
+- **Tik WiFi — prisijungti iš naujo, kai WiFi signalas yra bent** (numatytasis -70 dBm). Sumažinkite jį link -95 dBm, jei jūsų vejapjovė dalyje kiemo dirba su silpnu signalu ir kamera ten niekada negrįžo pati.
+- **Prieš kiekvieną 4G bandymą laukti minimalaus 4G signalo** (pagal numatytuosius išjungta: prarastas 4G vaizdas bandomas iš naujo kas 5 sekundes). Įjunkite, kad kiekvienas bandymas lauktų pasirodančio slankiklio 4G lygio.
+- **Auto — palikti WiFi dėl 4G pagal**: **Prarasti kadrai** (numatytasis, 5 per sekundę, palyginti su įprastu vaizdo greičiu) arba **WiFi signalas (dBm)**. Kiekvienas pasirinkimas rodo savo slankiklį. Vaizdas žemiau 3 kadrų per sekundę visada yra priežastis persijungti.
+- **Auto — grįžti į WiFi, kai WiFi signalas yra bent** (numatytasis -70 dBm). Jis visada lieka bent 5 dBm virš palikimo lygio, kad Auto negalėtų šokinėti pirmyn atgal; Toolkit apie tai praneša, kai vieną iš jų perkelia, kad išlaikytų atstumą.
+
+Tiesioginė eilutė virš slankiklių rodo dabartinį vejapjovės WiFi ir 4G signalą, o veikiant Auto WiFi vaizdui — jo kadrų dažnį ir prarastus kadrus, tad lygį renkatės matydami tikrą skaičių. **Atkurti numatytuosius** grąžina vieną vejapjovę į elgseną iki 2.1.5. dBm yra signalo stipris: arčiau 0 yra stipresnis, -65 dBm stiprus, -95 dBm labai silpnas.
+
 ## 🌍 Paskyra ✅
 
 Prisijunkite iš **bet kurio regiono** — JAV, Europos, Sidnėjaus, Honkongo — o antraštėje yra **Atsijungti** mygtukas
@@ -234,4 +245,5 @@ Kai kurie dalykai yra ten, kur juos naudojate, o ne Nustatymuose:
 | Zonos peilių greitis, zonos RTK ribos | Žemėlapio sluoksnių nustatymai — **[RTK žemėlapiai](RTK-and-Link-Heat-Maps-lt)** |
 | Nupjautų vietų dažų spalva ir išvalymas | Sluoksnių eilutė žemėlapyje — **[Apžvalga](Overview-Tab-lt)** |
 | Kameros Wi-Fi/4G pasirinkimas | **[Nuotolinio valdymo skirtukas](Remote-Tab-lt)** |
+| Kameros signalo lygiai — pakartotinio prisijungimo lygis, minimalus 4G, kada Auto išeina ir grįžta | Skyrius **Kamera** aukščiau |
 | Tvarkaraščiai | **[Kalendorius](Calendar-and-Scheduling-lt)** |

@@ -31,6 +31,7 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
   képernyőn és a rács minden kameráján ott van — fűnyírónként egy beállítás, a szerveren mentve, így minden
   eszközön ugyanaz, amelyről bejelentkezik, és mindig a legutóbbi választásához tér vissza. A soha be nem
   állított fűnyíró Auto módot használ.
+- **A jelszintek az Önéi** (v2.1.5). Alapértelmezés szerint a kép akkor csatlakozik újra, amikor a fűnyíró WiFi-je -70 dBm-et vagy jobbat mutat, és az Auto akkor hagyja el a WiFit, amikor a kép a képkockái körülbelül felét elveszíti. Ha a fűnyírója a kert egy részén gyengébb jellel dolgozik, nyissa meg a **Beállítások → Kamera** részt, és mozgassa a csúszkákat: a WiFi-újracsatlakozási szintet (-95 és -65 dBm között), az opcionális minimális 4G-jelet minden 4G-próbálkozás előtt, azt a szabályt, amellyel az Auto elhagyja a WiFit (elveszett képkocka/másodperc vagy WiFi-jelszint), és a szintet, amelynél az Auto visszatér. Fűnyírónként állítható és a Toolkitben tárolódik, így minden eszköz, ahonnan bejelentkezik, ugyanazokat a szinteket használja, és a frissítés megtartja őket. Egy élő sor választás közben a fűnyíró aktuális jelét mutatja.
 
 > ### 📍 Számít, hová telepíti a Toolkitet – de csak a kamera miatt
 > Minden más a felhőn keresztül működik, így a Toolkit **bármely mindig bekapcsolt, internetkapcsolattal rendelkező

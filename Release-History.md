@@ -1,5 +1,28 @@
 # Release History (v2 Beta)
 
+## v2.1.5-beta — 2026-09-05
+
+**Settings → Maps acts on the mower you picked.** In Fleet Mode the Maps panel showed the mower chosen in its
+selector, but Restore, Back up connected mower and Download all still went to the mower shown on the Overview, and the
+Restore button kept that mower's name. The selector, "Show backups from", the restore-point list, the current-map
+thumbnail and every button now move together; the restore lands on the selected mower and the "cancel the current
+mow?" check reads that mower's own status.
+
+**Every per-mower view draws its own mower's map.** The Remote tab's mini-map, the Overview camera's mini-map and the
+mow-details thumbnail showed the Overview mower's zones under another mower's position. Each now fetches the map,
+satellite alignment and coverage of the mower it is showing.
+
+**Copy to other mowers copies from the selected mower.** The section has the same Mower selector as the other Settings
+sections; the mower chosen there is the source and is never offered as its own target.
+
+**Camera signal levels are yours to set.** The camera reconnected only once the mower's WiFi read -70 dBm or better,
+so a mower that works at -85 to -90 dBm never came back on its own. Settings → Camera holds the levels per mower, saved
+on the Toolkit so every browser and device uses the same ones: the WiFi reconnect level (-95 to -65 dBm), an optional
+minimum 4G signal before each 4G retry, the rule Auto uses to leave WiFi for 4G (dropped frames per second, or a WiFi
+signal level, each with its own slider) and the WiFi level at which Auto returns. A live line shows the mower's current
+signal and frame rate while you choose. The defaults are what the Toolkit did before, so nothing changes until you move
+a slider. See the Settings Tab and Remote Tab pages.
+
 ## v2.1.4-beta — 2026-09-04
 
 **Every camera works on the first open.** On a fresh start, opening the camera grid brought up one mower and showed

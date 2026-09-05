@@ -71,6 +71,17 @@ nella cartella Download del browser come `.zip` (solo browser desktop).
 
 👉 **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**
 
+## 📷 Fotocamera — livelli di segnale 🧰
+
+Quando la fotocamera in diretta perde l'immagine si riconnette da sola, e Auto passa da sé tra Wi-Fi e 4G. I livelli che guidano entrambi si impostano qui, **per tosaerba**, e sono salvati sul Toolkit stesso, così ogni browser e dispositivo da cui accedete usa gli stessi livelli e un aggiornamento li conserva. I valori predefiniti sono esattamente ciò che il Toolkit faceva prima di questi controlli.
+
+- **Solo Wi-Fi — riconnetti quando il segnale Wi-Fi è almeno** (predefinito -70 dBm). Abbassatelo verso -95 dBm se il vostro tosaerba lavora con segnale debole in una parte del giardino e lì la fotocamera non tornava mai da sola.
+- **Attendi un segnale 4G minimo prima di ogni tentativo 4G** (spento per impostazione predefinita: un'immagine 4G persa viene ritentata ogni 5 secondi). Accendetelo per far attendere a ogni tentativo il livello 4G del cursore che appare.
+- **Auto — lascia il Wi-Fi per il 4G in base a**: **Fotogrammi persi** (predefinito, 5 al secondo rispetto alla frequenza normale dell'immagine) o **Segnale Wi-Fi (dBm)**. Ogni scelta mostra il proprio cursore. Un'immagine sotto i 3 fotogrammi al secondo è sempre un motivo per passare.
+- **Auto — torna al Wi-Fi quando il segnale Wi-Fi è almeno** (predefinito -70 dBm). Resta sempre almeno 5 dBm sopra il livello di uscita, così Auto non può oscillare; il Toolkit lo dice quando ne sposta uno per mantenere la distanza.
+
+Una riga in tempo reale sopra i cursori mostra il segnale Wi-Fi e 4G attuale del tosaerba e, mentre gira un'immagine Wi-Fi Auto, la sua frequenza e i fotogrammi persi, così scegliete un livello con il numero reale davanti. **Ripristina predefiniti** riporta un tosaerba al comportamento precedente alla 2.1.5. dBm è l'intensità del segnale: più vicino a 0 è più forte, -65 dBm forte, -95 dBm molto debole.
+
 ## 🌍 Account ✅
 
 Accedi da **qualsiasi regione** — Stati Uniti, Europa, Sydney, Hong Kong — e nell'intestazione c'è un pulsante **Esci**
@@ -234,4 +245,5 @@ Alcune cose si trovano dove le usi, non nelle Impostazioni:
 | Velocità delle lame per zona, limiti RTK per zona | Impostazioni delle sovrapposizioni della mappa — **[Mappe di calore RTK](RTK-and-Link-Heat-Maps-it)** |
 | Colore della colorazione delle aree tagliate e cancellazione | La riga delle sovrapposizioni sulla mappa — **[Panoramica](Overview-Tab-it)** |
 | Scelta Wi-Fi/4G della telecamera | **[Scheda Controllo remoto](Remote-Tab-it)** |
+| Livelli di segnale della fotocamera — livello di riconnessione, 4G minimo, quando Auto esce e torna | Sezione **Fotocamera** qui sopra |
 | Programmazioni | **[Calendario](Calendar-and-Scheduling-it)** |

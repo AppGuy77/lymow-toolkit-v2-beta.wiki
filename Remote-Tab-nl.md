@@ -39,6 +39,7 @@ De camera streamt of de maaier nu op je **WiFi** thuis zit of buiten op **4G/mob
   volledig scherm en bij elke camera in het raster — één instelling per maaier, opgeslagen op de server, dus
   dezelfde op elk apparaat waarmee je je aanmeldt, en altijd weer je laatste keuze. Een maaier die je nooit
   hebt ingesteld gebruikt Auto.
+- **De signaalniveaus zijn van u** (v2.1.5). Standaard verbindt het beeld opnieuw zodra de wifi van de maaier -70 dBm of beter meldt, en verlaat Auto wifi wanneer het beeld ongeveer de helft van zijn beelden verliest. Werkt uw maaier in een deel van de tuin met een zwakker signaal, open dan **Instellingen → Camera** en verschuif de regelaars: het wifi-herverbindingsniveau (-95 tot -65 dBm), een optioneel minimum 4G-signaal vóór elke 4G-poging, de regel waarmee Auto wifi verlaat (verloren beelden per seconde of een wifi-signaalniveau) en het niveau waarop Auto terugkeert. Per maaier ingesteld en op de Toolkit opgeslagen, zodat elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. Een live regel toont het huidige signaal van de maaier terwijl u kiest.
 
 > ### 📍 Waar je de Toolkit installeert maakt uit — alleen voor de camera
 > Al het andere loopt via de cloud, dus de Toolkit kan op **elke altijd-aan computer

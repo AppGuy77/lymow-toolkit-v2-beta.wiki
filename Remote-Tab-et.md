@@ -38,6 +38,7 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
   ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,
   millega sisse logid, ja alati sinu viimane valik. Niiduk, mida sa pole kunagi seadistanud, kasutab Auto-režiimi.
+- **Signaalitasemed on teie omad** (v2.1.5). Vaikimisi ühendab pilt uuesti, kui niiduki WiFi näitab -70 dBm või paremat, ja Auto lahkub WiFist, kui pilt kaotab umbes pooled kaadrid. Kui teie niiduk töötab osas aiast nõrgema signaaliga, avage **Seaded → Kaamera** ja liigutage liugureid: WiFi taasühenduse tase (-95 kuni -65 dBm), valikuline 4G miinimumsignaal enne iga 4G-katset, reegel, millega Auto WiFist lahkub (kaotatud kaadrid sekundis või WiFi-signaalitase), ja tase, mille juures Auto tagasi tuleb. Seatud niiduki kaupa ja salvestatud Toolkitis, nii et iga seade, millest sisse logite, kasutab samu tasemeid ja uuendus säilitab need. Reaalajas rida näitab valimise ajal niiduki praegust signaali.
 
 > ### 📍 See, kuhu Toolkiti paigaldad, on oluline — ainult kaamera jaoks
 > Kõik muu käib läbi pilve, nii et Toolkit võib elada **mis tahes pidevalt töötavas arvutis

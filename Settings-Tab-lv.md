@@ -71,6 +71,17 @@ tās jūsu pārlūkprogrammas lejupielāžu mapē kā `.zip` (tikai galddatoru p
 
 👉 **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**
 
+## 📷 Kamera — signāla līmeņi 🧰
+
+Kad tiešraides kamera zaudē attēlu, tā pati atkal pieslēdzas, un Auto pats pārslēdzas starp WiFi un 4G. Līmeņus, kas vada abus, iestatāt šeit, **katram pļāvējam**, un tie tiek saglabāti pašā Toolkit, tāpēc katrs pārlūks un ierīce, no kuras pierakstāties, izmanto tos pašus līmeņus un atjauninājums tos saglabā. Noklusējuma vērtības ir tieši tas, ko Toolkit darīja pirms šiem regulatoriem.
+
+- **Tikai WiFi — pieslēgties atkal, kad WiFi signāls ir vismaz** (noklusējums -70 dBm). Pazeminiet to uz -95 dBm, ja jūsu pļāvējs daļā dārza strādā ar vāju signālu un kamera tur nekad neatgriezās pati.
+- **Pirms katra 4G mēģinājuma gaidīt minimālo 4G signālu** (pēc noklusējuma izslēgts: zaudēto 4G attēlu mēģina vēlreiz katras 5 sekundes). Ieslēdziet, lai katrs mēģinājums gaidītu parādītā slīdņa 4G līmeni.
+- **Auto — pamest WiFi uz 4G pēc**: **Zaudētie kadri** (noklusējums, 5 sekundē attiecībā pret attēla normālo ātrumu) vai **WiFi signāls (dBm)**. Katra izvēle rāda savu slīdni. Attēls zem 3 kadriem sekundē vienmēr ir iemesls pārslēgties.
+- **Auto — atpakaļ uz WiFi, kad WiFi signāls ir vismaz** (noklusējums -70 dBm). Tas vienmēr paliek vismaz 5 dBm virs aiziešanas līmeņa, lai Auto nevarētu lēkāt šurpu turpu; Toolkit to pasaka, kad pārvieto vienu no tiem, lai saglabātu atstarpi.
+
+Tiešraides rinda virs slīdņiem rāda pļāvēja pašreizējo WiFi un 4G signālu un, kamēr darbojas Auto WiFi attēls, tā kadru ātrumu un zaudētos kadrus, tāpēc līmeni izvēlaties ar īsto skaitli acu priekšā. **Atjaunot noklusējumu** atgriež vienu pļāvēju uz uzvedību pirms 2.1.5. dBm ir signāla stiprums: tuvāk 0 ir stiprāks, -65 dBm stiprs, -95 dBm ļoti vājš.
+
 ## 🌍 Konts ✅
 
 Pierakstieties no **jebkura reģiona** — ASV, Eiropas, Sidnejas, Honkongas — un galvenē ir poga **Izrakstīties**,
@@ -234,4 +245,5 @@ Dažas lietas atrodas tur, kur tās lietojat, nevis sadaļā Iestatījumi:
 | Katras zonas asmeņu ātrums, katras zonas RTK ierobežojumi | Kartes pārklājumu iestatījumi — **[RTK karstuma kartes](RTK-and-Link-Heat-Maps-lv)** |
 | Nopļautā krāsojuma krāsa un notīrīšana | Pārklājumu rinda kartē — **[Pārskats](Overview-Tab-lv)** |
 | Kameras Wi-Fi/4G izvēle | **[Cilne “Tālvadība”](Remote-Tab-lv)** |
+| Kameras signāla līmeņi — atkalpieslēgšanās līmenis, 4G minimums, kad Auto aiziet un atgriežas | Sadaļa **Kamera** iepriekš |
 | Grafiki | **[Kalendārs](Calendar-and-Scheduling-lv)** |

@@ -38,6 +38,7 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna, i helskärm
   och på varje kamera i rutnätet — en inställning per klippare, sparad på servern, så den är densamma på varje
   enhet du loggar in från och alltid återgår till ditt senaste val. En klippare du aldrig ställt in använder Auto.
+- **Signalnivåerna är dina** (v2.1.5). Som standard återansluter bilden när robotens WiFi visar -70 dBm eller bättre, och Auto lämnar WiFi när bilden tappar ungefär hälften av sina bilder. Om din robot arbetar med svagare signal i en del av trädgården, öppna **Inställningar → Kamera** och flytta reglagen: WiFi-återanslutningsnivån (-95 till -65 dBm), en valfri lägsta 4G-signal före varje 4G-försök, regeln Auto använder för att lämna WiFi (tappade bilder per sekund eller en WiFi-signalnivå) och nivån där Auto återgår. Satta per robot och sparade på Toolkit, så alla enheter du loggar in från använder samma nivåer och en uppdatering behåller dem. En liverad visar robotens aktuella signal medan du väljer.
 
 > ### 📍 Var du installerar Toolkit spelar roll — bara för kameran
 > Allt annat går via molnet, så Toolkit kan bo på **vilken dator som helst som alltid är på

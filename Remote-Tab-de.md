@@ -39,6 +39,7 @@ Die Kamera streamt, egal ob der Mäher in deinem **WiFi** zu Hause ist oder drau
   Vollbild und an jeder Kamera im Raster — eine Einstellung pro Mäher, auf dem Server gespeichert, also auf jedem
   Gerät gleich, mit dem du dich anmeldest, und immer wieder deine letzte Wahl. Ein nie eingestellter Mäher
   verwendet Auto.
+- **Die Signalpegel gehören Ihnen** (v2.1.5). Standardmäßig verbindet sich das Bild neu, sobald das WLAN des Mähers -70 dBm oder besser meldet, und Auto verlässt WLAN, wenn das Bild etwa die Hälfte seiner Bilder verliert. Arbeitet Ihr Mäher in einem Teil des Gartens mit schwächerem Signal, öffnen Sie **Einstellungen → Kamera** und verschieben die Regler: den WLAN-Neuverbindungspegel (-95 bis -65 dBm), ein optionales 4G-Mindestsignal vor jedem 4G-Versuch, die Regel, nach der Auto WLAN verlässt (verlorene Bilder pro Sekunde oder ein WLAN-Signalpegel), und den Pegel, bei dem Auto zurückkehrt. Je Mäher gesetzt und auf dem Toolkit gespeichert, sodass jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Eine Live-Zeile zeigt beim Wählen das aktuelle Signal des Mähers.
 
 > ### 📍 Wo du das Toolkit installierst, ist wichtig — aber nur für die Kamera
 > Alles andere läuft über die Cloud, das Toolkit kann also auf **jedem dauerhaft laufenden Computer

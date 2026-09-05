@@ -71,6 +71,17 @@ dans le dossier Téléchargements de votre navigateur sous forme de `.zip` (navi
 
 👉 **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**
 
+## 📷 Caméra — niveaux de signal 🧰
+
+Quand la caméra en direct perd son image, elle se reconnecte toute seule, et Auto bascule de lui-même entre Wi-Fi et 4G. Les niveaux qui pilotent les deux se règlent ici, **par tondeuse**, et sont enregistrés sur le Toolkit lui-même : chaque navigateur et appareil avec lequel vous vous connectez utilise les mêmes niveaux, et une mise à jour les conserve. Les valeurs par défaut sont exactement ce que le Toolkit faisait avant ces réglages.
+
+- **Wi-Fi seul — se reconnecter quand le signal Wi-Fi est au moins** (par défaut -70 dBm). Baissez-le vers -95 dBm si votre tondeuse fonctionne avec un signal faible dans une partie du jardin et que la caméra n'y revenait jamais seule.
+- **Attendre un signal 4G minimal avant chaque tentative 4G** (désactivé par défaut : une image 4G perdue est retentée toutes les 5 secondes). Activez-le pour que chaque tentative attende le niveau 4G du curseur qui apparaît.
+- **Auto — quitter le Wi-Fi pour la 4G sur** : **Images perdues** (par défaut, 5 par seconde par rapport à la cadence normale de l'image) ou **Signal Wi-Fi (dBm)**. Chaque choix affiche son propre curseur. Une image sous 3 images par seconde est toujours une raison de basculer.
+- **Auto — revenir au Wi-Fi quand le signal Wi-Fi est au moins** (par défaut -70 dBm). Il reste toujours au moins 5 dBm au-dessus du niveau de départ, pour qu'Auto ne puisse pas osciller ; le Toolkit le dit quand il en déplace un pour garder l'écart.
+
+Une ligne en direct au-dessus des curseurs montre le signal Wi-Fi et 4G actuel de la tondeuse et, pendant qu'une image Wi-Fi Auto tourne, sa cadence et ses images perdues, pour choisir un niveau avec le vrai chiffre sous les yeux. **Restaurer les valeurs par défaut** remet une tondeuse au comportement d'avant 2.1.5. Le dBm est la puissance du signal : plus proche de 0 est plus fort, -65 dBm fort, -95 dBm très faible.
+
 ## 🌍 Compte ✅
 
 Connectez-vous depuis **n'importe quelle région** — États-Unis, Europe, Sydney, Hong Kong — et un bouton **Se déconnecter**
@@ -234,4 +245,5 @@ Certaines choses se trouvent là où vous les utilisez plutôt que dans les Rég
 | Vitesse des lames par zone, limites RTK par zone | Réglages des calques de la carte — **[Cartes de chaleur RTK](RTK-and-Link-Heat-Maps-fr)** |
 | Couleur de la peinture des zones tondues et effacement | La rangée des calques sur la carte — **[Aperçu](Overview-Tab-fr)** |
 | Choix Wi-Fi/4G de la caméra | **[Onglet Télécommande](Remote-Tab-fr)** |
+| Niveaux de signal caméra — niveau de reconnexion, 4G minimal, quand Auto part et revient | Section **Caméra** ci-dessus |
 | Programmations | **[Calendrier](Calendar-and-Scheduling-fr)** |

@@ -72,6 +72,17 @@ als `.zip` im Download-Ordner deines Browsers (nur Desktop-Browser).
 
 👉 **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**
 
+## 📷 Kamera — Signalpegel 🧰
+
+Verliert die Live-Kamera ihr Bild, verbindet sie sich von selbst neu, und Auto wechselt selbstständig zwischen WLAN und 4G. Die Pegel, die beides steuern, legen Sie hier fest, **je Mäher**, und sie werden auf dem Toolkit selbst gespeichert, sodass jeder Browser und jedes Gerät, an dem Sie sich anmelden, dieselben Pegel nutzt und ein Update sie behält. Die Standardwerte sind genau das, was das Toolkit vor diesen Reglern tat.
+
+- **Nur WLAN — neu verbinden, wenn das WLAN-Signal mindestens** (Standard -70 dBm). Senken Sie ihn Richtung -95 dBm, wenn Ihr Mäher in einem Teil des Gartens mit schwachem Signal arbeitet und die Kamera dort nie von selbst zurückkam.
+- **Vor jedem 4G-Versuch auf ein 4G-Mindestsignal warten** (standardmäßig aus: ein verlorenes 4G-Bild wird alle 5 Sekunden erneut versucht). Schalten Sie es ein, damit jeder Versuch auf den 4G-Pegel des dann erscheinenden Reglers wartet.
+- **Auto — WLAN für 4G verlassen bei**: **Verlorene Bilder** (Standard, 5 pro Sekunde gegenüber der normalen Rate des Bildes) oder **WLAN-Signal (dBm)**. Jede Wahl zeigt ihren eigenen Regler. Ein Bild unter 3 Bildern pro Sekunde ist immer ein Grund zu wechseln.
+- **Auto — zurück zu WLAN, wenn das WLAN-Signal mindestens** (Standard -70 dBm). Er bleibt immer mindestens 5 dBm über dem Verlassen-Pegel, damit Auto nicht hin und her springen kann; das Toolkit sagt es, wenn es einen der beiden verschiebt, um den Abstand zu halten.
+
+Eine Live-Zeile über den Reglern zeigt das aktuelle WLAN- und 4G-Signal des Mähers und, während ein Auto-WLAN-Bild läuft, dessen Bildrate und verlorene Bilder, sodass Sie einen Pegel mit der echten Zahl vor Augen wählen. **Standardwerte wiederherstellen** setzt einen Mäher auf das Verhalten vor 2.1.5 zurück. dBm ist die Signalstärke: näher an 0 ist stärker, -65 dBm stark, -95 dBm sehr schwach.
+
 ## 🌍 Konto ✅
 
 Melde dich aus **jeder Region** an — USA, Europa, Sydney, Hongkong — und in der Kopfzeile gibt es eine Schaltfläche
@@ -233,4 +244,5 @@ Manches ist dort, wo du es benutzt, und nicht in den Einstellungen:
 | Messerdrehzahl pro Zone, RTK-Grenzen pro Zone | Overlay-Einstellungen der Karte — **[RTK-Heatmaps](RTK-and-Link-Heat-Maps-de)** |
 | Farbe der Mähspur und Löschen | Die Overlay-Zeile auf der Karte — **[Übersicht](Overview-Tab-de)** |
 | Kamera-Wahl WiFi/4G | **[Tab „Fernsteuerung“](Remote-Tab-de)** |
+| Kamera-Signalpegel — Neuverbindungspegel, 4G-Minimum, wann Auto geht und zurückkommt | Abschnitt **Kamera** oben |
 | Zeitpläne | **[Kalender](Calendar-and-Scheduling-de)** |

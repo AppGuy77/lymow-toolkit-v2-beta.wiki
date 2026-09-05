@@ -39,6 +39,7 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir
   vienāds katrā ierīcē, no kuras piesakāties, un vienmēr atgriežas pie jūsu pēdējās izvēles. Pļāvējs, ko nekad
   neesat iestatījis, izmanto Auto.
+- **Signāla līmeņi ir jūsu** (v2.1.5). Pēc noklusējuma attēls atkal pieslēdzas, kad pļāvēja WiFi rāda -70 dBm vai labāku, un Auto pamet WiFi, kad attēls zaudē apmēram pusi kadru. Ja jūsu pļāvējs daļā dārza strādā ar vājāku signālu, atveriet **Iestatījumi → Kamera** un pārvietojiet slīdņus: WiFi atkalpieslēgšanās līmeni (-95 līdz -65 dBm), izvēles minimālo 4G signālu pirms katra 4G mēģinājuma, noteikumu, pēc kura Auto pamet WiFi (zaudētie kadri sekundē vai WiFi signāla līmenis), un līmeni, pie kura Auto atgriežas. Iestatīti katram pļāvējam un saglabāti Toolkit, tāpēc katra ierīce, no kuras pierakstāties, izmanto tos pašus līmeņus un atjauninājums tos saglabā. Tiešraides rinda izvēles laikā rāda pļāvēja pašreizējo signālu.
 
 > ### 📍 Tam, kur instalējat Toolkit, ir nozīme — tikai kamerai
 > Viss pārējais notiek caur mākoni, tāpēc Toolkit var atrasties **jebkurā pastāvīgi ieslēgtā datorā

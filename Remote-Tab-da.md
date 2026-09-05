@@ -39,6 +39,7 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. klipper, gemt på serveren, så
   den er den samme på alle enheder du logger ind fra, og altid vender tilbage til dit seneste valg. En klipper
   du aldrig har indstillet bruger Auto.
+- **Signalniveauerne er dine** (v2.1.5). Som standard forbinder billedet igen, når robottens WiFi melder -70 dBm eller bedre, og Auto forlader WiFi, når billedet taber omkring halvdelen af sine billeder. Arbejder din robot med svagere signal i en del af haven, så åbn **Indstillinger → Kamera** og flyt skyderne: WiFi-genforbindelsesniveauet (-95 til -65 dBm), et valgfrit minimum for 4G-signal før hvert 4G-forsøg, reglen Auto bruger til at forlade WiFi (tabte billeder i sekundet eller et WiFi-signalniveau) og niveauet, hvor Auto vender tilbage. Sat pr. robot og gemt på Toolkit, så alle enheder, du logger ind fra, bruger de samme niveauer, og en opdatering beholder dem. En live-linje viser robottens aktuelle signal, mens du vælger.
 
 > ### 📍 Hvor du installerer Toolkittet, har betydning — kun for kameraet
 > Alt andet går gennem skyen, så Toolkittet kan ligge på **enhver computer, der altid er tændt

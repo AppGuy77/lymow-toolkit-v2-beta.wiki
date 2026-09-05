@@ -31,6 +31,7 @@ Kamera prenáša obraz, či už je kosačka na vašej domácej **Wi-Fi**, alebo 
   kamery, na celej obrazovke aj pri každej kamere v mriežke — jedno nastavenie pre každú kosačku, uložené na
   serveri, takže je rovnaké na každom zariadení, z ktorého sa prihlásite, a vždy sa vráti k vašej poslednej
   voľbe. Kosačka, ktorú ste nikdy nenastavili, používa Auto.
+- **Úrovne signálu sú vaše** (v2.1.5). Predvolene sa obraz znova pripojí, keď WiFi kosačky hlási -70 dBm alebo lepšie, a Auto opustí WiFi, keď obraz stratí asi polovicu snímok. Ak vaša kosačka v časti záhrady pracuje so slabším signálom, otvorte **Nastavenia → Kamera** a posuňte posúvače: úroveň znovupripojenia WiFi (-95 až -65 dBm), voliteľný minimálny signál 4G pred každým pokusom 4G, pravidlo, podľa ktorého Auto opúšťa WiFi (stratené snímky za sekundu, alebo úroveň signálu WiFi), a úroveň, pri ktorej sa Auto vracia. Nastavuje sa pre každú kosačku a ukladá v Toolkite, takže každé zariadenie, z ktorého sa prihlásite, používa rovnaké úrovne a aktualizácia ich zachová. Živý riadok pri výbere ukazuje aktuálny signál kosačky.
 
 > ### 📍 Na tom, kde Toolkit nainštalujete, záleží — len pri kamere
 > Všetko ostatné beží cez cloud, takže Toolkit môže bežať na **ľubovoľnom stále zapnutom počítači

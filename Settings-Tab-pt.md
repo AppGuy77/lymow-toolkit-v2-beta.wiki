@@ -71,6 +71,17 @@ na pasta de Transferências do seu navegador como um `.zip` (apenas navegadores 
 
 👉 **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**
 
+## 📷 Câmara — níveis de sinal 🧰
+
+Quando a câmara ao vivo perde a imagem reconecta sozinha, e o Auto muda entre WiFi e 4G por si. Os níveis que comandam ambos definem-se aqui, **por cortador**, e são guardados no próprio Toolkit, por isso todos os navegadores e dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. As predefinições são exatamente o que o Toolkit fazia antes destes controlos.
+
+- **Só WiFi — reconectar quando o sinal WiFi for pelo menos** (predefinição -70 dBm). Baixe-o para -95 dBm se o seu cortador trabalha com sinal fraco numa parte do jardim e a câmara nunca voltava sozinha aí.
+- **Esperar por um sinal 4G mínimo antes de cada tentativa 4G** (desligado por predefinição: uma imagem 4G perdida é tentada de novo a cada 5 segundos). Ligue-o para que cada tentativa espere pelo nível 4G do cursor que aparece.
+- **Auto — sair do WiFi para 4G com base em**: **Fotogramas perdidos** (predefinição, 5 por segundo face ao ritmo normal da imagem) ou **Sinal WiFi (dBm)**. Cada escolha mostra o seu próprio cursor. Uma imagem abaixo de 3 fotogramas por segundo é sempre motivo para mudar.
+- **Auto — voltar ao WiFi quando o sinal WiFi for pelo menos** (predefinição -70 dBm). Fica sempre pelo menos 5 dBm acima do nível de saída, para o Auto não andar para trás e para a frente; o Toolkit avisa quando move um deles para manter a distância.
+
+Uma linha ao vivo acima dos cursores mostra o sinal WiFi e 4G atual do cortador e, enquanto corre uma imagem WiFi do Auto, o seu ritmo de fotogramas e os perdidos, para escolher um nível com o número real à frente. **Repor predefinições** devolve um cortador ao comportamento anterior à 2.1.5. dBm é a intensidade do sinal: mais perto de 0 é mais forte, -65 dBm forte, -95 dBm muito fraco.
+
 ## 🌍 Conta ✅
 
 Inicie sessão a partir de **qualquer região** — EUA, Europa, Sydney, Hong Kong — e há um botão **Terminar sessão**
@@ -234,4 +245,5 @@ Algumas coisas ficam onde as usa e não nas Definições:
 | Velocidade das lâminas por zona, limites RTK por zona | Definições das sobreposições do mapa — **[Mapas de calor RTK](RTK-and-Link-Heat-Maps-pt)** |
 | Cor da pintura de área cortada e limpar | A fila de sobreposições no mapa — **[Visão geral](Overview-Tab-pt)** |
 | Escolha Wi-Fi/4G da câmara | **[Separador Comando](Remote-Tab-pt)** |
+| Níveis de sinal da câmara — nível de reconexão, 4G mínimo, quando o Auto sai e volta | Secção **Câmara** acima |
 | Agendamentos | **[Calendário](Calendar-and-Scheduling-pt)** |

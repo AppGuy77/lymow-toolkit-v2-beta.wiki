@@ -71,6 +71,17 @@ en la carpeta de Descargas de tu navegador como un `.zip` (solo en navegadores d
 
 👉 **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**
 
+## 📷 Cámara — niveles de señal 🧰
+
+Cuando la cámara en vivo pierde la imagen reconecta por sí sola, y Auto cambia entre WiFi y 4G por su cuenta. Los niveles que gobiernan ambas cosas se ajustan aquí, **por cortacésped**, y se guardan en el propio Toolkit, de modo que cada navegador y dispositivo desde el que inicie sesión usa los mismos niveles y una actualización los conserva. Los valores predeterminados son exactamente lo que el Toolkit hacía antes de estos controles.
+
+- **Solo WiFi — reconectar cuando la señal WiFi sea al menos** (predeterminado -70 dBm). Bájelo hacia -95 dBm si su cortacésped trabaja con señal débil en parte del jardín y allí la cámara nunca volvía sola.
+- **Esperar una señal 4G mínima antes de cada reintento 4G** (apagado por defecto: una imagen 4G perdida se reintenta cada 5 segundos). Enciéndalo para que cada reintento espere al nivel 4G del control deslizante que aparece.
+- **Auto — dejar el WiFi por 4G según**: **Fotogramas perdidos** (predeterminado, 5 por segundo respecto al ritmo normal de la imagen) o **Señal WiFi (dBm)**. Cada opción muestra su propio control deslizante. Una imagen por debajo de 3 fotogramas por segundo siempre es motivo para cambiar.
+- **Auto — volver al WiFi cuando la señal WiFi sea al menos** (predeterminado -70 dBm). Siempre se mantiene al menos 5 dBm por encima del nivel de salida, para que Auto no pueda ir y volver; el Toolkit lo dice cuando mueve uno para mantener la separación.
+
+Una línea en vivo sobre los controles muestra la señal WiFi y 4G actual del cortacésped y, mientras funciona una imagen WiFi de Auto, su ritmo de fotogramas y los perdidos, para que elija un nivel con el número real delante. **Restaurar valores predeterminados** devuelve un cortacésped al comportamiento anterior a 2.1.5. dBm es la intensidad de señal: más cerca de 0 es más fuerte, -65 dBm fuerte, -95 dBm muy débil.
+
 ## 🌍 Cuenta ✅
 
 Inicia sesión desde **cualquier región** — EE. UU., Europa, Sídney, Hong Kong— y hay un botón **Cerrar sesión**
@@ -234,4 +245,5 @@ Algunas cosas están donde se usan, en lugar de en Ajustes:
 | Velocidad de cuchillas por zona, límites RTK por zona | Ajustes de las capas del mapa — **[Mapas de calor de RTK](RTK-and-Link-Heat-Maps-es)** |
 | Color de la pintura de lo cortado y borrado | La fila de capas del mapa — **[Resumen](Overview-Tab-es)** |
 | Elección de Wi-Fi/4G de la cámara | **[Pestaña Control remoto](Remote-Tab-es)** |
+| Niveles de señal de la cámara — nivel de reconexión, 4G mínimo, cuándo Auto sale y vuelve | Sección **Cámara** más arriba |
 | Programaciones | **[Calendario](Calendar-and-Scheduling-es)** |

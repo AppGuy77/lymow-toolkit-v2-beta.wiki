@@ -71,6 +71,17 @@ dem i webbläsarens nedladdningsmapp som en `.zip` (endast webbläsare på dator
 
 👉 **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**
 
+## 📷 Kamera — signalnivåer 🧰
+
+När livekameran tappar bilden återansluter den av sig själv, och Auto byter själv mellan WiFi och 4G. Nivåerna som styr båda ställer du in här, **per robot**, och de sparas på själva Toolkit, så alla webbläsare och enheter du loggar in från använder samma nivåer och en uppdatering behåller dem. Standardvärdena är exakt det Toolkit gjorde innan dessa inställningar fanns.
+
+- **Endast WiFi — återanslut när WiFi-signalen är minst** (standard -70 dBm). Sänk den mot -95 dBm om din robot arbetar med svag signal i en del av trädgården och kameran aldrig kom tillbaka av sig själv där.
+- **Vänta på en lägsta 4G-signal före varje 4G-försök** (av som standard: en tappad 4G-bild prövas igen var 5:e sekund). Slå på det så att varje försök väntar på 4G-nivån på reglaget som visas.
+- **Auto — lämna WiFi för 4G utifrån**: **Tappade bilder** (standard, 5 per sekund jämfört med bildens normala hastighet) eller **WiFi-signal (dBm)**. Varje val visar sitt eget reglage. En bild under 3 bilder per sekund är alltid ett skäl att byta.
+- **Auto — tillbaka till WiFi när WiFi-signalen är minst** (standard -70 dBm). Den ligger alltid minst 5 dBm över lämna-nivån, så att Auto inte kan hoppa fram och tillbaka; Toolkit säger till när det flyttar en av dem för att hålla avståndet.
+
+En liverad ovanför reglagen visar robotens aktuella WiFi- och 4G-signal och, medan en Auto-WiFi-bild går, dess bildhastighet och tappade bilder, så att du väljer en nivå med det riktiga talet framför dig. **Återställ standard** sätter en robot tillbaka till beteendet före 2.1.5. dBm är signalstyrka: närmare 0 är starkare, -65 dBm starkt, -95 dBm mycket svagt.
+
 ## 🌍 Konto ✅
 
 Logga in från **vilken region som helst** — USA, Europa, Sydney, Hongkong — och det finns en **Logga ut**-knapp
@@ -234,4 +245,5 @@ Vissa saker finns där du använder dem i stället för under Inställningar:
 | Knivhastighet per zon, RTK-gränser per zon | Kartans överlagringsinställningar — **[RTK-värmekartor](RTK-and-Link-Heat-Maps-sv)** |
 | Färg på klippt yta och rensning | Överlagringsraden på kartan — **[Översikt](Overview-Tab-sv)** |
 | Val av Wi-Fi/4G för kameran | **[Fliken Fjärrstyrning](Remote-Tab-sv)** |
+| Kamerans signalnivåer — återanslutningsnivå, lägsta 4G, när Auto lämnar och återgår | Avsnittet **Kamera** ovan |
 | Scheman | **[Kalender](Calendar-and-Scheduling-sv)** |

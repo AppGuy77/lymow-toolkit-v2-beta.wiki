@@ -39,6 +39,7 @@ A câmara transmite quer o robô esteja no **Wi-Fi** de sua casa quer esteja lá
   ecrã inteiro e em cada câmara da grelha — uma definição por corta-relva, guardada no servidor, por isso igual
   em todos os dispositivos em que iniciar sessão, e volta sempre à sua última escolha. Um corta-relva nunca
   definido usa Auto.
+- **Os níveis de sinal são seus** (v2.1.5). Por predefinição a imagem reconecta quando o WiFi do cortador marca -70 dBm ou melhor, e o Auto sai do WiFi quando a imagem perde cerca de metade dos fotogramas. Se o seu cortador trabalha com sinal mais fraco numa parte do jardim, abra **Definições → Câmara** e mova os cursores: o nível de reconexão WiFi (-95 a -65 dBm), um sinal 4G mínimo opcional antes de cada tentativa 4G, a regra com que o Auto sai do WiFi (fotogramas perdidos por segundo ou um nível de sinal WiFi) e o nível a que o Auto volta. Definidos por cortador e guardados no Toolkit, por isso todos os dispositivos em que inicia sessão usam os mesmos níveis e uma atualização mantém-nos. Uma linha ao vivo mostra o sinal atual do cortador enquanto escolhe.
 
 > ### 📍 O local onde instala o Toolkit é importante — apenas para a câmara
 > Tudo o resto passa pela nuvem, por isso o Toolkit pode viver em **qualquer computador sempre ligado

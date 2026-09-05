@@ -51,6 +51,17 @@ Varunda oma praegune kaart, **nimeta** oma varukoopiad, **taasta** salvestatud k
 
 👉 **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**
 
+## 📷 Kaamera — signaalitasemed 🧰
+
+Kui otsekaamera pildi kaotab, ühendab see ise uuesti, ja Auto lülitub ise WiFi ja 4G vahel. Mõlemat juhtivad tasemed seate siin, **niiduki kaupa**, ja need salvestatakse Toolkitis endas, nii et iga brauser ja seade, millest sisse logite, kasutab samu tasemeid ja uuendus säilitab need. Vaikeväärtused on täpselt see, mida Toolkit tegi enne neid liugureid.
+
+- **Ainult WiFi — ühenda uuesti, kui WiFi-signaal on vähemalt** (vaikimisi -70 dBm). Langetage seda -95 dBm poole, kui teie niiduk töötab osas aiast nõrga signaaliga ja kaamera ei tulnud seal kunagi ise tagasi.
+- **Oota enne iga 4G-katset 4G miinimumsignaali** (vaikimisi väljas: kadunud 4G-pilti proovitakse uuesti iga 5 sekundi järel). Lülitage sisse, et iga katse ootaks ilmuva liuguri 4G-taset.
+- **Auto — lahku WiFist 4G-le selle alusel**: **Kaotatud kaadrid** (vaikimisi, 5 sekundis pildi tavakiiruse suhtes) või **WiFi-signaal (dBm)**. Mõlemal valikul on oma liugur. Pilt alla 3 kaadri sekundis on alati põhjus lülituda.
+- **Auto — tagasi WiFisse, kui WiFi-signaal on vähemalt** (vaikimisi -70 dBm). See jääb alati vähemalt 5 dBm lahkumistasemest kõrgemale, et Auto ei saaks edasi-tagasi hüpata; Toolkit ütleb, kui ta ühte neist vahe hoidmiseks liigutab.
+
+Liugurite kohal olev reaalajas rida näitab niiduki praegust WiFi- ja 4G-signaali ning Auto WiFi-pildi töötamise ajal selle kaadrisagedust ja kaotatud kaadreid, nii et valite taseme tegeliku numbriga silme ees. **Taasta vaikeväärtused** viib ühe niiduki tagasi 2.1.5-eelsele käitumisele. dBm on signaali tugevus: lähemal nullile on tugevam, -65 dBm tugev, -95 dBm väga nõrk.
+
 ## 🌍 Konto ✅
 
 Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja päises on **Logi välja** nupp piirkonna või konto vahetamiseks. Kui su niidukit loendis pole, on peaaegu alati põhjuseks piirkond. Vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
@@ -168,4 +179,5 @@ Mõned asjad asuvad seal, kus neid kasutad, mitte Seadetes:
 | Tsoonipõhine terade kiirus, tsoonipõhised RTK piirid | Kaardikihi seaded — **[RTK soojuskaardid](RTK-and-Link-Heat-Maps-et)** |
 | Niidetud värvi toon ja kustutamine | Kihtide rida kaardil — **[Ülevaade](Overview-Tab-et)** |
 | Kaamera Wi-Fi/4G valik | **[Kaugjuhtimise vahekaart](Remote-Tab-et)** |
+| Kaamera signaalitasemed — taasühenduse tase, 4G miinimum, millal Auto lahkub ja tagasi tuleb | Jaotis **Kaamera** ülal |
 | Ajakavad | **[Kalender](Calendar-and-Scheduling-et)** |

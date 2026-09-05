@@ -71,6 +71,17 @@ ze als `.zip` op in de downloadmap van je browser (alleen desktopbrowsers).
 
 👉 **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**
 
+## 📷 Camera — signaalniveaus 🧰
+
+Als de livecamera haar beeld verliest, verbindt ze vanzelf opnieuw, en Auto schakelt zelf tussen wifi en 4G. De niveaus die beide sturen stelt u hier in, **per maaier**, en ze worden op de Toolkit zelf opgeslagen, zodat elke browser en elk apparaat waarop u zich aanmeldt dezelfde niveaus gebruikt en een update ze bewaart. De standaardwaarden zijn precies wat de Toolkit deed voordat deze regelaars bestonden.
+
+- **Alleen wifi — opnieuw verbinden als het wifi-signaal minstens** (standaard -70 dBm). Verlaag het richting -95 dBm als uw maaier in een deel van de tuin met een zwak signaal werkt en de camera daar nooit vanzelf terugkwam.
+- **Wacht op een minimum 4G-signaal vóór elke 4G-poging** (standaard uit: een verloren 4G-beeld wordt elke 5 seconden opnieuw geprobeerd). Zet het aan om elke poging te laten wachten op het 4G-niveau van de schuifregelaar die verschijnt.
+- **Auto — wifi verlaten voor 4G op**: **Verloren beelden** (standaard, 5 per seconde ten opzichte van de normale snelheid van het beeld) of **Wifi-signaal (dBm)**. Elke keuze toont zijn eigen schuifregelaar. Een beeld onder 3 beelden per seconde is altijd een reden om te schakelen.
+- **Auto — terug naar wifi als het wifi-signaal minstens** (standaard -70 dBm). Het blijft altijd minstens 5 dBm boven het verlaatniveau, zodat Auto niet heen en weer kan springen; de Toolkit zegt het wanneer hij er een verplaatst om de afstand te bewaren.
+
+Een live regel boven de regelaars toont het huidige wifi- en 4G-signaal van de maaier en, zolang een Auto-wifi-beeld loopt, zijn beeldsnelheid en verloren beelden, zodat u een niveau kiest met het echte getal voor u. **Standaardwaarden herstellen** zet één maaier terug naar het gedrag van vóór 2.1.5. dBm is signaalsterkte: dichter bij 0 is sterker, -65 dBm sterk, -95 dBm heel zwak.
+
 ## 🌍 Account ✅
 
 Log in vanuit **elke regio** — VS, Europa, Sydney, Hongkong — en er zit een knop **Uitloggen**
@@ -234,4 +245,5 @@ Sommige dingen zitten op de plek waar je ze gebruikt in plaats van in Instelling
 | Messnelheid per zone, RTK-limieten per zone | Overlay-instellingen op de kaart — **[RTK-kaarten](RTK-and-Link-Heat-Maps-nl)** |
 | Kleur van de gemaaide verf en wissen | De overlay-rij op de kaart — **[Overzicht](Overview-Tab-nl)** |
 | Keuze camera via WiFi/4G | **[Tabblad Afstandsbediening](Remote-Tab-nl)** |
+| Camera-signaalniveaus — herverbindingsniveau, minimum 4G, wanneer Auto vertrekt en terugkeert | Sectie **Camera** hierboven |
 | Schema's | **[Kalender](Calendar-and-Scheduling-nl)** |
