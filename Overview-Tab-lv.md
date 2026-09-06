@@ -33,9 +33,11 @@ Jūsu īstās RTK zonas, uzzīmētas virs satelīta vai ielu attēliem.
 - **Satelīts** un **Ielu karte** ieslēdzas neatkarīgi. Izslēdziet **abus**, lai pilnībā paslēptu
   fonu un rādītu tikai savas zonas — pilnīgi bezsaistē un daudz tīrāk lēna
   savienojuma gadījumā. Tā pati izvēle attiecas uz minikarti kameras skatos.
-- **🔓 Bloķēt / izlīdzināt attēlu** — satelīta fotoattēli parasti ir pa dažiem soļiem nobīdīti. Atbloķējiet,
-  **velciet fotoattēlu**, līdz tas sakrīt ar jūsu īstajām zonām, tad atkal bloķējiet. **Jūsu zonas
-  nekad nekustas — kustas tikai fona attēls**, un izlīdzinājums tiek atcerēts.
+- **🔓 Bloķēt / izlīdzināt attēlu** — satelīta fotoattēli parasti ir nobīdīti par pāris metriem. Atbloķējiet,
+  **velciet fotoattēlu**, līdz tas sakrīt ar jūsu īstajām zonām, un bloķējiet vēlreiz. **Jūsu zonas
+  nekad nepārvietojas — tikai fona attēls**. Salāgojums ir **viens iestatījums katrai vietai**:
+  visi tā pagalma pļāvēji, katra pārlūkprogramma, kameru minikartes un tālruņa saite izmanto vienu un to pašu (pļāvējs
+  bez piešķirtas vietas izmanto vienu kopīgu salāgojumu visam kontam).
 - Pļāvējs, uzlādes stacija un RTK bāze tiek zīmēti **īstajā reālajā izmērā** (pļāvējs ir 22 collas
   plats) un paliek pareizā izmērā, kad tuvināt. Pļāvējs vienmērīgi slīd starp GPS atjauninājumiem,
   nevis lēkā.

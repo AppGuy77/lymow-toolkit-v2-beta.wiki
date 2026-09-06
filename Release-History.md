@@ -1,5 +1,27 @@
 # Release History (v2 Beta)
 
+## v2.1.6-beta — 2026-09-06
+
+**The same Toolkit from every browser.** The satellite-imagery alignment looked reset from any other browser or phone:
+it was saved per mower and answered for whichever mower the Toolkit happened to have active. The alignment is now one
+setting per location (or for the whole account when a mower is not assigned to one), shared by every mower in that
+yard, every browser, the camera mini-maps and the phone link. Your existing alignment is carried over on the first start.
+
+**A new browser opens on your mower and goes live.** The away link (mower-xxxx.lymowtk.cc), a phone or a second PC
+opened with the mower list but stayed "offline" and never connected, because only the browser that had picked a mower
+before remembered which one. Every browser now opens on the mower the Toolkit shows and connects at once, Fleet Mode
+included.
+
+**Every setting is on the Toolkit, not in the browser.** Satellite, Street map, imagery provider and custom tiles, the
+mowed / precision / fix / link heat overlays, zone freshness, the calendar view, the camera "keep controls visible" and
+keep-alive switches, the remote drive speed, joystick size and remembered cut height, the Settings section you were on,
+the saved mow order and the multi-pass set-up are saved on the Toolkit itself. A browser that still held one of them
+hands it over on its next load.
+
+**"Reconnecting…" says why.** When the live link is refused, the header shows the reason and code (for example: not
+signed in on this address) instead of reconnecting for ever, and the Toolkit logs it. The phone link's mini-map can now
+read the imagery alignment.
+
 ## v2.1.5-beta — 2026-09-05
 
 **Settings → Maps acts on the mower you picked.** In Fleet Mode the Maps panel showed the mower chosen in its

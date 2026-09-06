@@ -121,9 +121,10 @@ módosításokat, hogy a térkép-előnézet húzás közben frissüljön, ezér
 A Frissesség csak azokat a zónákat írja jóvá, amelyekről egy **befejezett** nyírás ténylegesen jelentette, hogy
 lenyírta. Sosem találgat. Egy megszakított nyírás nem számít.
 
-**Miért van elcsúszva a műholdkép a zónáimhoz képest?**
-A műholdképek általában egy-két méterrel elcsúsznak. A **🔓 Rögzítés / műholdkép igazítása** funkcióval húzza a
-*képet* a helyére – **a zónák sosem mozdulnak**, és az igazítás megjegyzésre kerül.
+**Miért van a műholdkép eltolódva a zónáimhoz képest?**
+A műholdképek általában kb. egy méterrel el vannak csúszva. A **🔓 Rögzítés / műholdkép igazítása** gombbal húzza a
+*képet* a helyére — **a zónák sosem mozdulnak**. Az igazítás helyszínenként egyetlen beállítás, amelyet az ottani
+összes fűnyíró, minden böngésző és a kamera minitérképei közösen használnak.
 
 **Nyírhatok két különböző térkép zónáit egy menetben?**
 Igen – **Több térkép használata**. A két térképnek ugyanazt a töltőállomást és RTK-bázist kell használnia. A

@@ -33,9 +33,11 @@ Vaše skutečné RTK zóny, vykreslené nad satelitními nebo uličními snímky
 - **Satelitní** a **Uliční mapa** se přepínají nezávisle. Vypněte **obě** a podklad se úplně
   skryje — uvidíte jen své zóny, zcela offline a mnohem přehledněji na pomalém připojení.
   Stejná volba platí i pro minimapu v pohledech kamery.
-- **🔓 Zamknout / zarovnat snímky** — satelitní fotky bývají o kus mimo. Odemkněte,
-  **přetáhněte fotku**, dokud se nezarovná s vašimi skutečnými zónami, a pak ji zase zamkněte. **Vaše zóny
-  se nikdy nehnou — pohne se jen podkladová fotka** a zarovnání se zapamatuje.
+- **🔓 Zamknout / zarovnat snímky** — satelitní snímky bývají o něco málo posunuté. Odemkněte,
+  **přetáhněte snímek**, dokud nesedí na vaše skutečné zóny, a pak ho znovu zamkněte. **Vaše zóny se nikdy
+  nepohnou — jen obrázek na pozadí**. Zarovnání je **jedno nastavení na lokalitu**: všechny sekačky
+  na tom pozemku, každý prohlížeč, minimapy kamer i odkaz pro telefon používají totéž (sekačka nepřiřazená
+  k žádné lokalitě sdílí jedno zarovnání pro celý účet).
 - Sekačka, nabíjecí stanice a základna RTK jsou vykresleny ve **skutečné reálné velikosti** (sekačka je
   56 cm široká) a při přiblížení zůstávají správně velké. Sekačka mezi aktualizacemi GPS plynule klouže
   místo poskakování.

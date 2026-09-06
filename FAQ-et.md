@@ -120,9 +120,10 @@ reaalajas, et kaardi eelvaade lohistamise ajal uueneks — seepärast Tühista o
 Värskus arvestab ainult tsoone, mille kohta **lõpetatud** niitmine tegelikult teatas, et neid niideti. See
 ei arva kunagi. Katkestatud niitmine ei lähe arvesse.
 
-**Miks on satelliidifoto minu tsoonide suhtes nihkes?**
-Satelliidipildid on üldiselt mõne jala jagu paigast ära. Kasuta valikut **🔓 Lukusta / joonda pilt**, et
-lohistada *foto* paika — **sinu tsoonid ei liigu kunagi** ja joondus jäetakse meelde.
+**Miks on satelliidipilt minu tsoonide suhtes nihkes?**
+Satelliidipildid on tavaliselt mõne meetri võrra nihkes. Kasuta **🔓 Lukusta / joonda pilt**, et lohistada
+*pilt* õigesse kohta — **sinu tsoonid ei liigu kunagi**. Joondus on üks seadistus asukoha kohta, mida jagavad
+kõik sealsed niidukid, iga brauser ja kaamera minikaardid.
 
 **Kas ma saan ühe niitmisega niita kahe erineva kaardi tsoone?**
 Jah — **Kasuta mitut kaarti**. Mõlemal kaardil peab olema sama laadimisjaam ja RTK tugijaam. Ametlik

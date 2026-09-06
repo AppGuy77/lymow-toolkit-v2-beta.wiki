@@ -88,8 +88,10 @@ Använd **Avbryt** i stället för Klart — varje inställningsfönster har en,
 **Varför förblir en zon röd i Fräschhet trots att jag klippt den?**
 Fräschhet krediterar bara zoner som en **slutförd** klippning faktiskt rapporterade som klippta. Den gissar aldrig. En avbruten klippning räknas inte.
 
-**Varför är satellitbilden förskjuten i förhållande till mina zoner?**
-Satellitbilder ligger i allmänhet någon meter fel. Använd **🔓 Lås / justera bild** för att dra *bilden* på plats — **dina zoner flyttas aldrig**, och justeringen kommer ihåg.
+**Varför ligger satellitfotot förskjutet mot mina zoner?**
+Satellitbilder ligger oftast någon meter fel. Använd **🔓 Lås / justera bild** för att dra
+*fotot* på plats — **dina zoner flyttas aldrig**. Justeringen är en enda inställning per plats, gemensam för
+alla klippare där, varje webbläsare och kamerornas minikartor.
 
 **Kan jag klippa zoner från två olika kartor i en och samma körning?**
 Ja — **Använd flera kartor**. Båda kartorna måste dela samma laddstation och RTK-bas. Den officiella appen kan inte göra det alls.

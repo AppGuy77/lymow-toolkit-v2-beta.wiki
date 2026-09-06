@@ -127,9 +127,10 @@ aby sa náhľad mapy aktualizoval počas ťahania, a práve preto tlačidlo Zru�
 Čerstvosť započíta iba zóny, ktoré **dokončené** kosenie skutočne nahlásilo ako pokosené. Nikdy
 nič neháda. Prerušené kosenie sa nepočíta.
 
-**Prečo je satelitná fotografia posunutá oproti mojim zónam?**
-Satelitné snímky bývajú spravidla posunuté o niekoľko desiatok centimetrov až metrov. Použite **🔓 Zamknúť / zarovnať snímky** a *fotografiu* potiahnite
-na správne miesto — **vaše zóny sa nikdy nepohnú** a zarovnanie sa zapamätá.
+**Prečo je satelitná snímka posunutá oproti mojim zónam?**
+Satelitné snímky bývajú posunuté o pár metrov. Použite **🔓 Zamknúť / zarovnať snímky** a potiahnite
+*snímku* na správne miesto — **vaše zóny sa nikdy nehýbu**. Zarovnanie je jedno nastavenie na lokalitu, spoločné
+pre všetky kosačky v nej, každý prehliadač aj minimapy kamier.
 
 **Môžem v jednom behu pokosiť zóny z dvoch rôznych máp?**
 Áno — **Použiť viac máp**. Obe mapy musia zdieľať tú istú stanicu a základňu RTK. Oficiálna aplikácia

@@ -128,8 +128,9 @@ Frescura solo acredita las zonas que un corte **completado** ha informado realme
 adivina. Un corte interrumpido no cuenta.
 
 **¿Por qué la foto de satélite está desplazada respecto a mis zonas?**
-Las imágenes de satélite suelen estar desplazadas algo menos de un metro. Usa **🔓 Bloquear / alinear imágenes** para arrastrar la
-*foto* a su sitio — **tus zonas nunca se mueven**, y la alineación se recuerda.
+Las imágenes de satélite suelen estar desplazadas un metro o dos. Usa **🔓 Bloquear / alinear imágenes** para arrastrar la
+*foto* a su sitio — **tus zonas nunca se mueven**. La alineación es un solo ajuste por ubicación, compartido
+por todos los robots que hay allí, todos los navegadores y los minimapas de la cámara.
 
 **¿Puedo cortar zonas de dos mapas distintos en una sola ejecución?**
 Sí — **Usar varios mapas**. Ambos mapas deben compartir la misma estación de carga y la misma base RTK. La aplicación oficial

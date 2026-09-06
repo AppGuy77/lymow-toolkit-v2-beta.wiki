@@ -130,7 +130,8 @@ hat. Sie rät nie. Ein unterbrochener Mähvorgang zählt nicht.
 
 **Warum ist das Satellitenbild gegenüber meinen Zonen verschoben?**
 Satellitenbilder liegen in der Regel um ein paar Meter daneben. Nutze **🔓 Sperren / Luftbild ausrichten**, um das
-*Foto* an die richtige Stelle zu ziehen — **deine Zonen bewegen sich nie**, und die Ausrichtung wird gemerkt.
+*Foto* an die richtige Stelle zu ziehen — **deine Zonen bewegen sich nie**. Die Ausrichtung ist eine Einstellung pro
+Standort, die alle Mäher dort, jeder Browser und die Kamera-Minikarten gemeinsam nutzen.
 
 **Kann ich Zonen aus zwei verschiedenen Karten in einem Durchgang mähen?**
 Ja — **Mehrere Karten verwenden**. Beide Karten müssen dieselbe Ladestation und dieselbe RTK-Basisstation

@@ -33,10 +33,11 @@ Vaše skutočné zóny RTK vykreslené nad satelitnými alebo uličnými snímka
 - **Satelitná** a **Uličná mapa** sa prepínajú nezávisle. **Vypnite obe** a pozadie sa úplne
   skryje — zobrazia sa len vaše zóny — plne offline a oveľa prehľadnejšie pri pomalom
   pripojení. Rovnaká voľba platí aj pre mini-mapu v zobrazeniach kamery.
-- **🔓 Zamknúť / zarovnať snímky** — satelitné fotografie sú zvyčajne o pár desiatok centimetrov
-  posunuté. Odomknite, **potiahnite fotografiu**, kým nesadne na vaše skutočné zóny, a potom ju
-  znova zamknite. **Vaše zóny sa nikdy nehýbu — pohybuje sa len obrázok pozadia**, a zarovnanie
-  sa zapamätá.
+- **🔓 Zamknúť / zarovnať snímky** — satelitné snímky bývajú posunuté o pár metrov. Odomknite,
+  **potiahnite snímku**, kým nesedí na vaše skutočné zóny, a potom ju znova zamknite. **Vaše zóny
+  sa nikdy nehýbu — len obrázok na pozadí**. Zarovnanie je **jedno nastavenie na lokalitu**:
+  všetky kosačky na tom pozemku, každý prehliadač, minimapy kamier aj odkaz pre telefón používajú to isté (kosačka
+  nepriradená k žiadnej lokalite zdieľa jedno zarovnanie pre celý účet).
 - Kosačka, stanica a základňa RTK sa vykresľujú v **skutočnej reálnej veľkosti** (kosačka je
   56 cm široká) a pri približovaní zostávajú správne veľké. Kosačka medzi aktualizáciami GPS
   plynule kĺže, namiesto toho, aby poskakovala.

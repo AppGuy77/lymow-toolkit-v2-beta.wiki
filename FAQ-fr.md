@@ -128,9 +128,10 @@ que l'aperçu de la carte se mette à jour pendant que vous faites glisser, c'es
 La fraîcheur ne crédite que les zones qu'une tonte **terminée** a effectivement déclaré avoir coupées. Elle ne
 devine jamais. Une tonte interrompue ne compte pas.
 
-**Pourquoi la photo satellite est-elle décalée par rapport à mes zones ?**
+**Pourquoi la photo satellite est-elle décalée par rapport à mes zones ?**
 L'imagerie satellite est généralement décalée d'un ou deux mètres. Utilisez **🔓 Verrouiller / aligner l'imagerie** pour faire glisser la
-*photo* à sa place — **vos zones ne bougent jamais**, et l'alignement est mémorisé.
+*photo* à sa place — **vos zones ne bougent jamais**. L'alignement est un réglage unique par lieu, partagé
+par toutes les tondeuses qui s'y trouvent, tous les navigateurs et les mini-cartes des caméras.
 
 **Puis-je tondre des zones de deux cartes différentes en une seule fois ?**
 Oui — **Utiliser plusieurs cartes**. Les deux cartes doivent partager la même station et la même base RTK. L'application officielle

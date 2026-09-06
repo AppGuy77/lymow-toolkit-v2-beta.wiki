@@ -33,9 +33,11 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
 - **Satelliet** en **Stratenkaart** schakel je onafhankelijk van elkaar in en uit. Zet ze **allebei uit** om de
   achtergrond helemaal te verbergen en alleen je zones te tonen — volledig offline, en een stuk rustiger op een trage
   verbinding. Dezelfde keuze geldt voor de minikaart in de cameraweergaven.
-- **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten meestal een paar meter verschoven. Ontgrendel,
-  **sleep de foto** tot hij precies over je echte zones valt en zet hem dan weer vast. **Je zones
-  bewegen nooit — alleen de achtergrondfoto**, en de uitlijning wordt onthouden.
+- **🔓 Beeld vastzetten / uitlijnen** — satellietfoto's zitten er meestal een meter of wat naast. Ontgrendel,
+  **sleep de foto** tot hij op je echte zones past, en zet hem weer vast. **Je zones
+  bewegen nooit — alleen de achtergrondfoto**. De uitlijning is **één instelling per locatie**:
+  alle maaiers in die tuin, elke browser, de minikaarten van de camera en de telefoonlink gebruiken dezelfde (een maaier
+  zonder locatie deelt één uitlijning voor het hele account).
 - De maaier, het laadstation en het RTK-basisstation worden op **ware grootte** getekend (de maaier is 56 cm
   breed) en blijven op de juiste schaal terwijl je in- en uitzoomt. De maaier glijdt soepel tussen GPS-updates door
   in plaats van te springen.

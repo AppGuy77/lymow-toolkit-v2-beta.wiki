@@ -29,7 +29,11 @@ Kui ühendus Lymow pilvega on kehv, ütleb päis seda ausalt — „ühendan uue
 Sinu päris RTK tsoonid, joonistatuna satelliidi- või tänavapildi peale.
 
 - **Satelliit** ja **Tänavakaart** lülituvad teineteisest sõltumatult. Lülita **mõlemad välja**, et taust täielikult peita ja näidata ainult sinu tsoone — täiesti võrguühenduseta ja aeglase ühenduse korral palju puhtam. Sama valik kehtib ka kaameravaadete minikaardile.
-- **🔓 Lukusta / joonda pilt** — satelliidifotod on tavaliselt paar sammu paigast ära. Ava lukk, **lohista fotot**, kuni see langeb kokku sinu päris tsoonidega, ja lukusta seejärel uuesti. **Sinu tsoonid ei liigu kunagi — liigub ainult taustapilt**, ja joondus jäetakse meelde.
+- **🔓 Lukusta / joonda pilt** — satelliidifotod on tavaliselt mõne meetri võrra nihkes. Ava lukk,
+  **lohista fotot**, kuni see langeb kokku sinu tegelike tsoonidega, ja lukusta uuesti. **Sinu tsoonid
+  ei liigu kunagi — ainult taustapilt**. Joondus on **üks seadistus asukoha kohta**: kõik selle aia
+  niidukid, iga brauser, kaamera minikaardid ja telefonilink kasutavad sama (asukohata niiduk jagab
+  ühte joondust kogu konto peale).
 - Niiduk, laadimisjaam ja RTK tugijaam joonistatakse **päris tegelikus mõõdus** (niiduk on 22 tolli lai) ja püsivad suurendades õiges suuruses. Niiduk libiseb GPS-uuenduste vahel sujuvalt, mitte ei hüppa.
 - **📷 Kaamera ikoon** (üleval paremal) avab otsevaate kaarti sulgemata. Kaamera ei ole enam ainult vaatamiseks: **Jätka / Paus**, **Laadimisjaama** (mis tõrke korral muutub nupuks **⚠ Kustuta rike**) ja **Tühista töö** asuvad otse pildil, nii et saad tegutseda selle järgi, mida näed — kustutada rike, saata laadimisjaama, tühistada — kaamerat sulgemata. Bänner annab teada, kui niiduk on tõrke tõttu peatunud. Lüliti **Hoia kaamera sees** (hüpikaknas ja selle täisekraanil) hoiab otsevaate töös, kui klõpsad teise aknasse või minimeerid, selle asemel et andmete säästmiseks peatuda — see mõjutab ainult seda kaamerat, mitte kunagi kaugjuhtimist, ja 4G puhul jätkab see mobiilse andmeside kasutamist, kui aken on peidetud.
 - **🎯 Tsentreeri niidukile** (kohe kaameraikooni all) viib kaardi niiduki juurde ja suurendab sellele — juhuks, kui oled kogu krunti vaadates kõrvale kerinud, või oled tsooni sisse suurendanud ega leia masinat üles. See ainult liigutab kaarti: niidukit ei puudutata ning sinu kihid ja pildi joondus jäävad nii, nagu olid. See ainult suurendab **sisse**, seega juba lähedal olles vajutamine tsentreerib uuesti, tirimata sind tagasi välja, ega jää pärast järgnema.

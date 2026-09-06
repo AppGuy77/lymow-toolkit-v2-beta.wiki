@@ -127,9 +127,10 @@ a pré-visualização do mapa se atualize enquanto arrasta, e é por isso que o 
 A Frescura só credita zonas que um corte **concluído** reportou de facto ter cortado. Nunca
 adivinha. Um corte interrompido não conta.
 
-**Porque é que a foto de satélite está desalinhada das minhas zonas?**
-As imagens de satélite estão geralmente desviadas por cerca de um metro. Use **🔓 Bloquear / alinhar imagens** para arrastar a
-*foto* para o sítio — **as suas zonas nunca se movem**, e o alinhamento fica memorizado.
+**Porque é que a fotografia de satélite está desviada das minhas zonas?**
+As imagens de satélite costumam estar desviadas cerca de um metro. Use **🔓 Bloquear / alinhar imagens** para arrastar a
+*fotografia* para o sítio — **as suas zonas nunca se movem**. O alinhamento é uma única definição por local, partilhada
+por todos os robôs que lá estão, todos os navegadores e os minimapas da câmara.
 
 **Posso cortar zonas de dois mapas diferentes numa só execução?**
 Sim — **Usar vários mapas**. Ambos os mapas têm de partilhar a mesma estação e a mesma base RTK. A aplicação oficial

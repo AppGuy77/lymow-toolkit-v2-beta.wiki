@@ -126,9 +126,10 @@ de kaartvoorvertoning meebeweegt terwijl je sleept — daarom bestaat Annuleren.
 Versheid rekent alleen zones mee waarvan een **voltooide** maaibeurt daadwerkelijk heeft gemeld dat ze gemaaid zijn. Er wordt nooit
 gegokt. Een onderbroken maaibeurt telt niet.
 
-**Waarom ligt de satellietfoto verschoven ten opzichte van mijn zones?**
-Satellietbeelden zitten er meestal een paar meter naast. Gebruik **🔓 Beeld vastzetten / uitlijnen** om de
-*foto* op zijn plek te slepen — **je zones bewegen nooit**, en de uitlijning wordt onthouden.
+**Waarom zit de satellietfoto verschoven ten opzichte van mijn zones?**
+Satellietbeelden zitten er meestal een meter of wat naast. Gebruik **🔓 Beeld vastzetten / uitlijnen** om de
+*foto* op zijn plaats te slepen — **je zones bewegen nooit**. De uitlijning is één instelling per locatie, gedeeld
+door alle maaiers daar, elke browser en de minikaarten van de camera.
 
 **Kan ik zones van twee verschillende kaarten in één beurt maaien?**
 Ja — **Meerdere kaarten gebruiken**. Beide kaarten moeten hetzelfde laadstation en hetzelfde RTK-basisstation delen. De officiële app

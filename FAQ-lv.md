@@ -127,9 +127,10 @@ kartes priekšskatījums atjaunotos, kamēr velkat, tāpēc Atcelt vispār past�
 Svaigums ieskaita tikai zonas, kuru nopļaušanu patiešām ziņojusi **pabeigta** pļaušana. Tas nekad
 neminas. Pārtraukta pļaušana neskaitās.
 
-**Kāpēc satelīta foto ir nobīdīts pret manām zonām?**
-Satelīta attēli parasti ir par pāris metriem nost. Lietojiet **🔓 Atbloķēt attēlu / 🔒 Fiksēt attēlu**, lai ievilktu
-*foto* vietā — **jūsu zonas nekad nekustas**, un izlīdzinājums tiek atcerēts.
+**Kāpēc satelīta fotoattēls ir nobīdīts attiecībā pret manām zonām?**
+Satelītattēli parasti ir nobīdīti par pāris metriem. Izmantojiet **🔓 Bloķēt / izlīdzināt attēlu**, lai pārvilktu
+*fotoattēlu* vietā — **jūsu zonas nekad nepārvietojas**. Salāgojums ir viens iestatījums katrai vietai, kopīgs
+visiem tur esošajiem pļāvējiem, katrai pārlūkprogrammai un kameru minikartēm.
 
 **Vai varu vienā reizē pļaut zonas no divām dažādām kartēm?**
 Jā — **Izmantot vairākas kartes**. Abām kartēm jābūt vienai un tai pašai stacijai un RTK bāzes stacijai. Oficiālā lietotne

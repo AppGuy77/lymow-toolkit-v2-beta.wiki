@@ -89,7 +89,9 @@ Usa **Annulla** invece di Fatto — ogni finestra delle impostazioni ce l'ha, e 
 La freschezza accredita solo le zone che un taglio **completato** ha effettivamente riportato come tagliate. Non tira mai a indovinare. Un taglio interrotto non conta.
 
 **Perché la foto satellitare è spostata rispetto alle mie zone?**
-Le immagini satellitari sono in genere fuori di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la *foto* al posto giusto — **le tue zone non si muovono mai**, e l'allineamento viene ricordato.
+Le immagini satellitari sono di solito spostate di qualche metro. Usa **🔓 Blocca / allinea immagini** per trascinare la
+*foto* al posto giusto — **le tue zone non si spostano mai**. L'allineamento è un'unica impostazione per posizione, condivisa
+da tutti i robot che vi si trovano, da ogni browser e dalle mini-mappe delle telecamere.
 
 **Posso tagliare zone di due mappe diverse in un'unica sessione?**
 Sì — **Usa più mappe**. Entrambe le mappe devono condividere la stessa base e la stessa stazione base RTK. L'app ufficiale non può farlo affatto.

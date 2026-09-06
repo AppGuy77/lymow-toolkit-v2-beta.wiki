@@ -127,9 +127,10 @@ kartan esikatselu päivittyy vetäessäsi, ja juuri siksi Peruuta on olemassa.)
 Tuoreus hyvittää vain alueet, jotka **valmiiksi saatu** leikkuu on oikeasti ilmoittanut leikanneensa. Se ei koskaan
 arvaa. Keskeytynyt leikkuu ei laske.
 
-**Miksi satelliittikuva on sivussa alueistani?**
-Satelliittikuvat ovat yleensä metrin pari pielessä. Käytä **🔓 Lukitse / kohdista kuva** -toimintoa ja vedä
-*kuva* paikalleen — **alueesi eivät koskaan liiku**, ja kohdistus muistetaan.
+**Miksi satelliittikuva on siirtynyt alueisiini nähden?**
+Satelliittikuvat ovat yleensä noin metrin verran väärässä paikassa. Käytä **🔓 Lukitse / kohdista kuva** ja vedä
+*kuva* paikoilleen — **alueesi eivät koskaan liiku**. Kohdistus on yksi asetus sijaintia kohden, ja sitä käyttävät
+kaikki sen leikkurit, jokainen selain ja kameran pienoiskartat.
 
 **Voinko leikata kahden eri kartan alueita yhdellä ajolla?**
 Kyllä — **Käytä useita karttoja**. Molemmilla kartoilla on oltava sama latausasema ja RTK-tukiasema. Virallinen sovellus
