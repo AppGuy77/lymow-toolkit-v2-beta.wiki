@@ -43,9 +43,9 @@ aj vtedy, keď Home Assistant veci presunie, čo sa presne stalo vo verzii
 V zozname obchodu nájdite **Lymow Toolkit** — ak sa nezobrazí hneď, obnovte stránku —
 a kliknite na **Inštalovať**.
 
-Aplikácia sa **zostavuje na vašom zariadení**, takže prvá inštalácia trvá niekoľko minút (na
-Raspberry Pi dlhšie). Ďalšie aktualizácie sú oveľa rýchlejšie. Podporované architektúry: `amd64`, `aarch64`,
-`armv7`.
+Aplikácia sa **sťahuje hotová pre váš počítač** (od v2.1.7 sa už nezostavuje na zariadení), takže prvá
+inštalácia trvá pri dobrom pripojení minútu či dve. Home Assistant pri každej aktualizácii odstráni obraz
+predchádzajúcej verzie. Podporované architektúry: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Spustite a otvorte
 
@@ -123,9 +123,13 @@ repozitár: **⋮ → Repozitáre** → odstráňte URL.
 
 - **Toolkit sa v obchode nezobrazuje** → obnovte stránku, potom znova načítajte prehliadač. Overte,
   že URL repozitára bola pridaná presne tak, ako je uvedené vyššie.
-- **Inštalácia zlyhá počas zostavovania** → sťahuje sa a zostavuje na vašom zariadení; obvyklou príčinou je pomalé alebo
-  prerušené pripojenie. Skúste to znova a skutočnú chybu si pozrite v denníku
-  aplikácie.
+- **Inštalácia alebo aktualizácia zlyhá pri sťahovaní** → obvyklou príčinou je pomalé alebo prerušené
+  pripojenie. Skúste to znova a skutočnú chybu nájdete v logu aplikácie.
+- **Kontrola aktualizácií nič neukáže a vlastné stránky Home Assistantu Úložisko alebo Logy sa neotvoria**
+  → disk Home Assistantu je pravdepodobne plný: pod 2 GB voľného miesta Home Assistant odmieta aktualizácie
+  doplnkov. Otvorte Toolkit a pozrite **Rozšírené údaje → Počítač s Toolkitom**, kde vidno voľné miesto na tomto
+  disku. Verzie pred v2.1.7 nechávali po každej aktualizácii jeden obraz; jednorazovo ich uvoľnite z konzoly Home
+  Assistantu (`login`, potom `docker image prune -a -f`) a Home Assistant reštartujte.
 - **Webové rozhranie sa neotvorí** → uistite sa, že aplikácia je **Spustená**, potom skontrolujte jej kartu **Denník**.
 
 Viac v **[Riešenie problémov](Troubleshooting-sk)**.

@@ -18,6 +18,9 @@ Jūsų užbaigti pjovimai ir bendros sumos: nupjautas plotas, sugaištas laikas,
   perkaitimas, užsikimšimas / pasipriešinimas, viršsrovis, įstrigimas, pakėlimas / pasvirimas. Čia
   taip pat rodoma variklio temperatūra ir suvartojama srovė; didelė srovė reiškia, kad variklis su
   kažkuo kovoja.
+- **Toolkit kompiuteris** — laisva vieta diske, kuriame yra Toolkit duomenys, tiesiogiai. Kai lieka mažiau nei
+  2 GB, tampa raudona: Home Assistant sistemoje tai riba, žemiau kurios priedų atnaujinimai nebesiūlomi, o duomenų
+  bazė gali sugesti. Šis skydelis atsidaro net tada, kai paties Home Assistant puslapis Saugykla neatsidaro.
 - **RTK / GPS** — pozicijos kokybė (nėra pozicijos / Float / RTK fiksuota), horizontalus tikslumas
   metrais, sekami palydovai pagal dažnių juostą, signalo ir triukšmo santykis bei pataisos duomenų
   iš bazinės stoties amžius (kuo mažesnis, tuo šviežesnis ir geresnis).

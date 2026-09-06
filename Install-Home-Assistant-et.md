@@ -43,9 +43,9 @@ versioonis 2026.2. Seejärel jätka ülaltoodud 2. sammust.
 Leia poe nimekirjast **Lymow Toolkit** — kui seda kohe ei kuvata, värskenda lehte —
 ja klõpsa **Paigalda**.
 
-Rakendus **ehitatakse sinu masinas**, seega võtab esimene paigaldus mõne minuti (Raspberry Pi peal
-kauem). Hilisemad uuendused on palju kiiremad. Toetatud arhitektuurid: `amd64`, `aarch64`,
-`armv7`.
+Rakendus **laaditakse sinu masina jaoks valmis kujul alla** (alates v2.1.7 seda seadmes enam ei ehitata), nii et
+esimene paigaldus võtab hea ühendusega minuti-paar. Home Assistant eemaldab igal uuendusel eelmise versiooni
+tõmmise. Toetatud arhitektuurid: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Käivita ja ava
 
@@ -123,9 +123,13 @@ lõpetada: **⋮ → Hoidlad** → eemalda URL.
 
 - **Toolkit ei ilmu poodi** → värskenda lehte, seejärel laadi brauser uuesti. Kontrolli,
   et hoidla URL lisati täpselt nii, nagu ülal.
-- **Paigaldus ebaõnnestub ehitamise ajal** → see laadib alla ja ehitab sinu seadmes; tavaline põhjus on aeglane või
-  katkev ühendus. Proovi uuesti ja vaata tegelikku viga rakenduse
-  logist.
+- **Paigaldus või uuendus ebaõnnestub allalaadimisel** → tavaline põhjus on aeglane või katkenud ühendus.
+  Proovi uuesti ja vaata tegelikku viga rakenduse logist.
+- **Uuenduste otsimine ei näita midagi ja Home Assistanti enda lehed Salvestusruum või Logid ei avane**
+  → Home Assistanti ketas on tõenäoliselt täis: alla 2 GB vaba ruumi keeldub Home Assistant lisandmoodulite
+  uuendustest. Ava Toolkit ja vaata **Täpsemad andmed → Toolkiti arvuti**, kus on selle ketta vaba ruum.
+  Versioonid enne v2.1.7 jätsid iga uuenduse järel ühe tõmmise alles; vabasta need ühekordselt Home Assistanti
+  konsoolist (`login`, seejärel `docker image prune -a -f`) ja taaskäivita Home Assistant.
 - **Veebiliides ei avane** → veendu, et rakendus on **käivitatud**, seejärel vaata selle vahekaarti **Logi**.
 
 Rohkem leiad lehelt **[Tõrkeotsing](Troubleshooting-et)**.

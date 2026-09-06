@@ -36,7 +36,9 @@ Hele Toolkit-dashboardet, kørende som en Home Assistant-app. Det er et rigtig g
 
 Find **Lymow Toolkit** på listen i butikken — genindlæs siden, hvis den ikke dukker op med det samme — og klik på **Installer**.
 
-Appen **bygges på din maskine**, så den første installation tager nogle minutter (længere på en Raspberry Pi). Senere opdateringer går meget hurtigere. Understøttede arkitekturer: `amd64`, `aarch64`, `armv7`.
+Appen **hentes færdigbygget til din maskine** (fra v2.1.7 bygger den ikke længere på boksen), så den
+første installation tager et minut eller to på en god forbindelse. Home Assistant fjerner den forrige
+versions image ved hver opdatering. Understøttede arkitekturer: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Start og åbn den
 
@@ -92,7 +94,13 @@ Appens side → **Afinstaller**. Det fjerner appen og dens data. Vil du også ho
 ## Problemer?
 
 - **Toolkittet dukker ikke op i butikken** → genindlæs siden, og genindlæs derefter browseren. Bekræft, at repository-URL'en blev tilføjet præcis som ovenfor.
-- **Installationen fejler under bygningen** → den henter og bygger på din enhed; en langsom eller afbrudt forbindelse er den sædvanlige årsag. Prøv igen, og tjek appens log for den faktiske fejl.
+- **Installation eller opdatering fejler under download** → en langsom eller afbrudt forbindelse er den
+  sædvanlige årsag. Prøv igen, og se appens log for den egentlige fejl.
+- **Søg efter opdateringer viser intet, og Home Assistants egne sider Lager eller Logfiler vil ikke åbne**
+  → Home Assistants disk er sandsynligvis fuld: Home Assistant afviser add-on-opdateringer under 2 GB ledig plads.
+  Åbn Toolkit og se **Avancerede data → Toolkit-computeren**, som viser den ledige plads på den disk.
+  Versioner før v2.1.7 efterlod ét image pr. opdatering; frigør dem én gang fra Home Assistant-konsollen
+  (`login`, derefter `docker image prune -a -f`), og genstart så Home Assistant.
 - **Web-UI vil ikke åbne** → sørg for, at appen er **Startet**, og tjek derefter dens fane **Log**.
 
 Mere i **[Fejlfinding](Troubleshooting-da)**.

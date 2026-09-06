@@ -15,6 +15,9 @@ Valmiit leikkuusi ja juoksevat kokonaismäärät: leikattu pinta-ala, käytetty 
 - **Moottori ja terä** — ajo- ja teräongelmat, joita leikkuri ilmoittaa, selkokielellä:
   ylikuumeneminen, jumi/vastus, ylivirta, jumissa, nosto/kallistus. Myös moottorin lämpötila ja virrankulutus
   ovat täällä; suuri virta tarkoittaa, että moottori kamppailee jotakin vastaan.
+- **Toolkit-tietokone** — vapaa tila asemalla, jolla Toolkitin data on, reaaliajassa. Muuttuu punaiseksi alle
+  2 GB:n: Home Assistantissa se on raja, jonka alapuolella lisäosien päivityksiä ei enää tarjota ja tietokanta voi
+  pettää. Tämä paneeli aukeaa silloinkin, kun Home Assistantin oma Tallennustila-sivu ei aukea.
 - **RTK / GPS** — paikannuksen laatu (Ei paikannusta / Kelluva / RTK kiinnitetty), vaakatarkkuus metreinä,
   seuratut satelliitit kaistoittain, signaali-kohinasuhde ja tukiaseman korjaustietojen ikä (pienempi on
   tuoreempi ja parempi).

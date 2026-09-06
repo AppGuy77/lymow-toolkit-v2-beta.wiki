@@ -16,6 +16,9 @@ A befejezett nyírások és a folyamatos összesítők: nyírt terület, eltölt
 - **Motor és kés** – a fűnyíró által jelentett hajtási és késproblémák közérthetően:
   túlmelegedés, elakadás/ellenállás, túláram, elakadt, megemelés/megbillenés. A motorhőmérséklet és az áramfelvétel
   szintén itt található; a magas áram azt jelenti, hogy a motor küzd valamivel.
+- **A Toolkit számítógépe** — szabad hely azon a meghajtón, ahol a Toolkit adatai vannak, élőben. 2 GB alatt
+  pirosra vált: Home Assistant alatt ez az a pont, ahol már nem kínál bővítményfrissítést, és az adatbázis
+  meghibásodhat. Ez a panel akkor is megnyílik, ha a Home Assistant saját Tárhely oldala nem.
 - **RTK / GPS** – a fix minősége (nincs fix / float / RTK fix), vízszintes pontosság méterben,
   sávonként követett műholdak, jel-zaj viszony, valamint a bázistól érkező korrekciós adat kora
   (az alacsonyabb frissebb és jobb).

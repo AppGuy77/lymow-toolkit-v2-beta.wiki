@@ -17,6 +17,9 @@ Dina slutförda klippningar och de löpande totalsummorna: klippt yta, nedlagd t
 - **Motor och kniv** — drivnings- och knivproblem som klipparen rapporterar, på vanlig svenska:
   överhettning, stopp/motstånd, överström, fastkörd, lyft/lutning. Motortemperatur och strömförbrukning
   finns också här; hög ström betyder att motorn kämpar mot något.
+- **Toolkit-datorn** — ledigt utrymme på enheten där Toolkits data ligger, live. Blir röd under 2 GB: på Home
+  Assistant är det gränsen där tilläggsuppdateringar inte längre erbjuds och databasen kan gå sönder. Panelen
+  öppnas även när Home Assistants egen Lagring-sida inte gör det.
 - **RTK / GPS** — fixkvalitet (Ingen fix / Flytande / RTK fast), horisontell precision i meter,
   antal spårade satelliter per band, signal-brus-förhållande och åldern på korrektionsdata från
   basstationen (lägre är färskare och bättre).

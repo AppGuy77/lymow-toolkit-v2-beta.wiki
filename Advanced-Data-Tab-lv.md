@@ -17,6 +17,9 @@ Jūsu pabeigtās pļaušanas un kopējie rādītāji: nopļautā platība, patē
 - **Motors un asmeņi** — piedziņas un asmeņu problēmas, ko pļāvējs ziņo, vienkāršā valodā:
   pārkaršana, iesprūšana/pretestība, pārstrāva, iestrēgšana, pacelšana/sasvēršanās. Šeit ir arī motora temperatūra un strāvas patēriņš;
   augsta strāva nozīmē, ka motors ar kaut ko cīnās.
+- **Toolkit dators** — brīvā vieta diskā, kur atrodas Toolkit dati, reāllaikā. Kļūst sarkans zem 2 GB: Home
+  Assistant vidē tā ir robeža, zem kuras papildinājumu atjauninājumi vairs netiek piedāvāti un datubāze var
+  sabojāties. Šis panelis atveras arī tad, kad paša Home Assistant lapa Krātuve neatveras.
 - **RTK / GPS** — pozīcijas kvalitāte (Nav pozīcijas / Float / RTK fiksēts), horizontālā precizitāte metros,
   izsekoto satelītu skaits katrā joslā, signāla un trokšņa attiecība un korekciju datu vecums no
   bāzes (mazāks ir svaigāks un labāks).

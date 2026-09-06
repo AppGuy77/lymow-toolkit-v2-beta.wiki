@@ -43,9 +43,9 @@ sigue funcionando cuando Home Assistant cambia las cosas de sitio, que es exacta
 Busca **Lymow Toolkit** en la lista de la tienda — recarga la página si no aparece enseguida —
 y haz clic en **Instalar**.
 
-La aplicación **se construye en tu máquina**, así que la primera instalación tarda unos minutos (más en una
-Raspberry Pi). Las actualizaciones posteriores son mucho más rápidas. Arquitecturas compatibles: `amd64`, `aarch64`,
-`armv7`.
+La aplicación se **descarga ya preparada para tu equipo** (desde la v2.1.7 ya no se compila en el
+dispositivo), así que la primera instalación tarda uno o dos minutos con buena conexión. Home Assistant
+elimina la imagen de la versión anterior en cada actualización. Arquitecturas compatibles: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Iniciarla y abrirla
 
@@ -123,9 +123,13 @@ repositorio: **⋮ → Repositorios** → elimina la URL.
 
 - **El toolkit no aparece en la tienda** → recarga la página y luego recarga el navegador. Confirma
   que la URL del repositorio se añadió exactamente como se indica arriba.
-- **La instalación falla durante la construcción** → está descargando y construyendo en tu dispositivo; una conexión lenta o
-  interrumpida es la causa habitual. Reintenta y revisa el registro de la aplicación para ver el error
-  real.
+- **La instalación o la actualización falla durante la descarga** → la causa habitual es una conexión lenta
+  o interrumpida. Reintenta y mira el registro de la aplicación para ver el error real.
+- **Buscar actualizaciones no muestra nada y las páginas Almacenamiento o Registros de Home Assistant no se
+  abren** → el disco de Home Assistant probablemente está lleno: por debajo de 2 GB libres Home Assistant rechaza
+  las actualizaciones de complementos. Abre el Toolkit y mira **Datos avanzados → Equipo del Toolkit**, que muestra
+  el espacio libre de ese disco. Las versiones anteriores a la v2.1.7 dejaban una imagen por actualización;
+  recupéralo una vez desde la consola de Home Assistant (`login`, luego `docker image prune -a -f`) y reinicia Home Assistant.
 - **La interfaz web no se abre** → asegúrate de que la aplicación está **Iniciada** y luego revisa su pestaña **Registro**.
 
 Más en **[Solución de problemas](Troubleshooting-es)**.

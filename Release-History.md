@@ -1,5 +1,18 @@
 # Release History (v2 Beta)
 
+## v2.1.7-beta — 2026-09-06
+
+**The Home Assistant add-on no longer fills your disk.** Every update built the add-on on your Home Assistant machine
+from an image it pulled and then never removed, so each version left about half a gigabyte behind. With the beta
+updating daily the disk ran out: Home Assistant stopped offering add-on updates (Check for updates did nothing) and
+its own database failed with "disk I/O error". The add-on now pulls the ready-made image for your machine and Home
+Assistant deletes the previous version on every update; updates are a download, not a build. Reclaim the old images
+once from the Home Assistant console (`login`, then `docker image prune -a -f`).
+
+**Advanced Data shows the Toolkit computer's data drive.** Free space on the drive the Toolkit's data lives on, live,
+with a red warning under 2 GB and what that stops. On Home Assistant it is the disk the add-on images, the database
+and the backups share, and this page still opens when Home Assistant's own Storage and Logs pages will not.
+
 ## v2.1.6-beta — 2026-09-06
 
 **The same Toolkit from every browser.** The satellite-imagery alignment looked reset from any other browser or phone:

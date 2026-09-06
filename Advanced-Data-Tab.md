@@ -23,6 +23,9 @@ stay disabled until the file is ready, so one tap is enough.
 - **Motor and blade** — drive and blade problems the mower reports, in plain English:
   overheat, jam/resistance, over-current, stuck, lift/tilt. Motor temperature and current draw
   are here too; high current means the motor is fighting something.
+- **Toolkit computer** — free space on the drive the Toolkit's data lives on, live. Turns red
+  under 2 GB: on Home Assistant that is the point at which add-on updates stop being offered and
+  the database can fail. This panel still opens when Home Assistant's own Storage page will not.
 - **RTK / GPS** — fix quality (No fix / Float / RTK fixed), horizontal precision in meters,
   satellites tracked per band, signal-to-noise, and the age of the correction data from the
   base (lower is fresher and better).

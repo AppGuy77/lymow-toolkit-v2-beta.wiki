@@ -43,9 +43,9 @@ versiossa 2026.2. Jatka sitten yllä olevasta vaiheesta 2.
 Etsi **Lymow Toolkit** kaupan luettelosta — päivitä sivu, jos se ei näy heti —
 ja napsauta **Asenna**.
 
-Sovellus **rakennetaan koneellasi**, joten ensimmäinen asennus kestää muutaman minuutin (Raspberry
-Pi:llä pidempään). Myöhemmät päivitykset ovat paljon nopeampia. Tuetut arkkitehtuurit: `amd64`, `aarch64`,
-`armv7`.
+Sovellus **ladataan valmiina koneellesi** (versiosta 2.1.7 alkaen sitä ei enää rakenneta laitteella), joten
+ensimmäinen asennus kestää hyvällä yhteydellä minuutin tai pari. Home Assistant poistaa edellisen version
+levykuvan jokaisen päivityksen yhteydessä. Tuetut arkkitehtuurit: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Käynnistä ja avaa se
 
@@ -123,9 +123,13 @@ seuraamisen: **⋮ → Tietovarastot** → poista URL.
 
 - **Toolkit ei näy kaupassa** → päivitä sivu ja lataa sitten selain uudelleen. Varmista,
   että tietovaraston URL lisättiin täsmälleen yllä olevassa muodossa.
-- **Asennus epäonnistuu rakennusvaiheessa** → se lataa ja rakentaa laitteellasi; hidas tai
-  katkeileva yhteys on tavallisin syy. Yritä uudelleen ja katso sovelluksen lokista todellinen
-  virhe.
+- **Asennus tai päivitys epäonnistuu latauksen aikana** → tavallinen syy on hidas tai katkennut yhteys.
+  Yritä uudelleen ja katso varsinainen virhe sovelluksen lokista.
+- **Tarkista päivitykset ei näytä mitään, eivätkä Home Assistantin omat Tallennustila- tai Lokit-sivut aukea**
+  → Home Assistantin levy on luultavasti täynnä: alle 2 GB:n vapaalla tilalla Home Assistant kieltäytyy lisäosien
+  päivityksistä. Avaa Toolkit ja katso **Lisätiedot → Toolkit-tietokone**, joka näyttää sen levyn vapaan tilan.
+  Versiota 2.1.7 vanhemmat jättivät jokaisesta päivityksestä yhden levykuvan; vapauta ne kerran Home Assistantin
+  konsolista (`login`, sitten `docker image prune -a -f`) ja käynnistä Home Assistant uudelleen.
 - **Web-käyttöliittymä ei avaudu** → varmista, että sovellus on **Käynnistetty**, ja tarkista sitten sen **Loki**-välilehti.
 
 Lisää kohdassa **[Vianmääritys](Troubleshooting-fi)**.

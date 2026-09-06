@@ -43,9 +43,9 @@ Ga daarna verder bij stap 2 hierboven.
 Zoek **Lymow Toolkit** in de lijst van de winkel — ververs de pagina als hij niet meteen verschijnt —
 en klik op **Installeren**.
 
-De app **wordt op je eigen machine gebouwd**, dus de eerste installatie duurt een paar minuten (langer op een
-Raspberry Pi). Latere updates gaan veel sneller. Ondersteunde architecturen: `amd64`, `aarch64`,
-`armv7`.
+De app wordt **kant-en-klaar voor je machine gedownload** (sinds v2.1.7 bouwt hij niet meer op het apparaat),
+dus de eerste installatie duurt met een goede verbinding een minuut of twee. Home Assistant verwijdert bij elke
+update de image van de vorige versie. Ondersteunde architecturen: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Starten en openen
 
@@ -123,9 +123,13 @@ repository niet meer volgen: **⋮ → Repositories** → verwijder de URL.
 
 - **De Toolkit verschijnt niet in de winkel** → ververs de pagina en herlaad daarna de browser. Controleer
   of de repository-URL precies zo is toegevoegd als hierboven.
-- **Installatie mislukt tijdens het bouwen** → hij downloadt en bouwt op je apparaat; een trage of
-  onderbroken verbinding is de gebruikelijke oorzaak. Probeer opnieuw en kijk in het log van de app naar de echte
-  fout.
+- **Installatie of update mislukt tijdens het downloaden** → een trage of onderbroken verbinding is de
+  gebruikelijke oorzaak. Probeer opnieuw en kijk in het logboek van de app voor de echte fout.
+- **Zoeken naar updates toont niets, en Home Assistants eigen pagina's Opslag of Logboeken openen niet**
+  → de schijf van Home Assistant is waarschijnlijk vol: onder 2 GB vrij weigert Home Assistant add-on-updates.
+  Open de Toolkit en kijk bij **Geavanceerde gegevens → Toolkit-computer**, dat de vrije ruimte op die schijf toont.
+  Versies vóór v2.1.7 lieten per update één image achter; ruim ze eenmalig op vanuit de Home Assistant-console
+  (`login`, daarna `docker image prune -a -f`) en herstart Home Assistant.
 - **Web-UI opent niet** → zorg dat de app **Gestart** is en kijk daarna op het tabblad **Log**.
 
 Meer in **[Problemen oplossen](Troubleshooting-nl)**.

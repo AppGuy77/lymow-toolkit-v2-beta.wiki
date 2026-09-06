@@ -36,7 +36,9 @@ La dashboard completa del Toolkit, in esecuzione come app di Home Assistant. È 
 
 Trova **Lymow Toolkit** nell'elenco dello store — aggiorna la pagina se non compare subito — e fai clic su **Installa**.
 
-L'app **si compila sulla tua macchina**, quindi la prima installazione richiede alcuni minuti (di più su un Raspberry Pi). Gli aggiornamenti successivi sono molto più rapidi. Architetture supportate: `amd64`, `aarch64`, `armv7`.
+L'app viene **scaricata già pronta per la tua macchina** (dalla v2.1.7 non viene più compilata sul dispositivo),
+quindi la prima installazione richiede uno o due minuti con una buona connessione. Home Assistant rimuove
+l'immagine della versione precedente a ogni aggiornamento. Architetture supportate: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Avviala e aprila
 
@@ -92,7 +94,13 @@ Pagina dell'app → **Disinstalla**. Rimuove l'app e i suoi dati. Per smettere a
 ## Problemi?
 
 - **Il Toolkit non compare nello store** → aggiorna la pagina, poi ricarica il browser. Verifica che l'URL del repository sia stato aggiunto esattamente come sopra.
-- **L'installazione fallisce durante la compilazione** → sta scaricando e compilando sul tuo dispositivo; una connessione lenta o interrotta è la causa più comune. Riprova e controlla il log dell'app per l'errore effettivo.
+- **L'installazione o l'aggiornamento fallisce durante il download** → la causa abituale è una connessione lenta
+  o interrotta. Riprova e controlla il log dell'app per l'errore reale.
+- **Cerca aggiornamenti non mostra nulla e le pagine Archiviazione o Registri di Home Assistant non si aprono**
+  → il disco di Home Assistant è probabilmente pieno: sotto i 2 GB liberi Home Assistant rifiuta gli aggiornamenti
+  dei componenti aggiuntivi. Apri il Toolkit e guarda **Dati avanzati → Computer del Toolkit**, che mostra lo spazio
+  libero su quel disco. Le versioni precedenti alla v2.1.7 lasciavano un'immagine per ogni aggiornamento; recuperale
+  una volta dalla console di Home Assistant (`login`, poi `docker image prune -a -f`) e riavvia Home Assistant.
 - **L'interfaccia web non si apre** → assicurati che l'app sia **Avviata**, poi controlla la sua scheda **Log**.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.

@@ -17,6 +17,9 @@ Je voltooide maaibeurten en de lopende totalen: gemaaide oppervlakte, bestede ti
 - **Motor en mes** — aandrijf- en mesproblemen die de maaier meldt, in gewone taal:
   oververhitting, blokkering/weerstand, overstroom, vastgelopen, optillen/kanteling. Motortemperatuur en stroomverbruik
   staan hier ook; een hoge stroom betekent dat de motor tegen iets vecht.
+- **Toolkit-computer** — vrije ruimte op de schijf waarop de gegevens van de Toolkit staan, live. Wordt rood onder
+  2 GB: op Home Assistant is dat het punt waarop add-on-updates niet meer worden aangeboden en de database kan
+  uitvallen. Dit paneel opent ook als Home Assistants eigen Opslag-pagina dat niet doet.
 - **RTK / GPS** — kwaliteit van de fix (Geen fix / Float / RTK fixed), horizontale nauwkeurigheid in meters,
   gevolgde satellieten per band, signaal-ruisverhouding en de ouderdom van de correctiegegevens van het
   basisstation (lager is verser en beter).

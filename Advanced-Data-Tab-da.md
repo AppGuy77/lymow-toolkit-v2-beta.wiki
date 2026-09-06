@@ -17,6 +17,9 @@ Dine gennemførte klipninger og de løbende totaler: klippet areal, brugt tid, g
 - **Motor og knive** — kørsels- og knivproblemer, som plæneklipperen melder, i almindeligt sprog:
   overophedning, blokering/modstand, overstrøm, fastkørt, løft/hældning. Motortemperatur og strømforbrug
   er her også; høj strøm betyder, at motoren kæmper med noget.
+- **Toolkit-computeren** — ledig plads på det drev, hvor Toolkits data ligger, live. Bliver rød under 2 GB:
+  på Home Assistant er det grænsen, hvor add-on-opdateringer ikke længere tilbydes, og databasen kan fejle.
+  Dette panel åbner stadig, når Home Assistants egen Lager-side ikke vil.
 - **RTK / GPS** — fix-kvalitet (Intet fix / Float / RTK fast), vandret præcision i meter,
   antal sporede satellitter per bånd, signal-støj-forhold og alderen på korrektionsdataene fra
   basen (lavere er friskere og bedre).

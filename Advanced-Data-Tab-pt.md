@@ -17,6 +17,9 @@ Os seus cortes concluídos e os totais acumulados: área cortada, tempo gasto, c
 - **Motor e lâminas** — problemas de tração e de lâminas comunicados pelo robô, em linguagem simples:
   sobreaquecimento, encravamento/resistência, sobrecorrente, preso, elevação/inclinação. A temperatura do motor e o consumo
   de corrente também estão aqui; corrente elevada significa que o motor está a lutar contra algo.
+- **Computador do Toolkit** — espaço livre no disco onde estão os dados do Toolkit, em direto. Fica vermelho
+  abaixo de 2 GB: no Home Assistant é o ponto em que as atualizações de add-ons deixam de ser oferecidas e a base
+  de dados pode falhar. Este painel abre mesmo quando a página Armazenamento do Home Assistant não abre.
 - **RTK / GPS** — qualidade da posição (Sem posição / Flutuante / RTK fixo), precisão horizontal em metros,
   satélites seguidos por banda, relação sinal-ruído e a idade dos dados de correção vindos da
   estação base (quanto mais baixa, mais recentes e melhores).

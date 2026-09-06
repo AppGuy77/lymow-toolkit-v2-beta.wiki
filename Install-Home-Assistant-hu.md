@@ -42,8 +42,9 @@ Assistant átrendezi a dolgokat, ahogyan az a 2026.2-ben történt. Ezután foly
 Keresse meg a **Lymow Toolkit** elemet a bolt listájában – frissítse az oldalt, ha nem jelenik meg azonnal –,
 és kattintson az **Install** gombra.
 
-Az alkalmazás **a saját gépen épül**, ezért az első telepítés néhány percet vesz igénybe (Raspberry Pi-n
-tovább). A későbbi frissítések sokkal gyorsabbak. Támogatott architektúrák: `amd64`, `aarch64`, `armv7`.
+Az alkalmazás **készre csomagolva töltődik le a gépedre** (a v2.1.7-től már nem az eszközön épül), így az első
+telepítés jó kapcsolattal egy-két percet vesz igénybe. A Home Assistant minden frissítéskor eltávolítja az előző
+verzió képfájlját. Támogatott architektúrák: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Indítás és megnyitás
 
@@ -122,8 +123,13 @@ szeretné szüntetni: **⋮ → Repositories** → távolítsa el az URL-t.
 
 - **A Toolkit nem jelenik meg a boltban** → frissítse az oldalt, majd töltse újra a böngészőt. Ellenőrizze, hogy
   a tároló URL-je pontosan a fentiek szerint lett-e hozzáadva.
-- **A telepítés az építés közben hibázik** → a saját eszközön tölt le és épít; általában lassú vagy megszakadt
-  kapcsolat az oka. Próbálja újra, és nézze meg az alkalmazás naplójában a tényleges hibát.
+- **A telepítés vagy a frissítés letöltés közben megszakad** → általában lassú vagy megszakadt kapcsolat az oka.
+  Próbáld újra, és a tényleges hibát az alkalmazás naplójában találod.
+- **A Frissítések keresése nem mutat semmit, és a Home Assistant saját Tárhely vagy Naplók oldala nem nyílik meg**
+  → valószínűleg megtelt a Home Assistant lemeze: 2 GB szabad hely alatt a Home Assistant elutasítja a bővítmények
+  frissítését. Nyisd meg a Toolkitet, és nézd meg a **Speciális adatok → A Toolkit számítógépe** részt, amely az adott
+  lemez szabad helyét mutatja. A v2.1.7 előtti verziók frissítésenként egy képfájlt hagytak hátra; szabadítsd fel őket
+  egyszer a Home Assistant konzoljából (`login`, majd `docker image prune -a -f`), aztán indítsd újra a Home Assistantot.
 - **A webes felület nem nyílik meg** → győződjön meg róla, hogy az alkalmazás **Started** állapotú, majd nézze meg
   a **Log** lapját.
 

@@ -17,6 +17,9 @@ Vaše dokončené kosenia a priebežné súčty: pokosená plocha, strávený č
 - **Motor a nože** — problémy s pohonom a nožmi, ktoré kosačka hlási, jednoducho a zrozumiteľne:
   prehriatie, zaseknutie/odpor, nadprúd, uviaznutie, zdvihnutie/naklonenie. Nájdete tu aj teplotu motora a
   odoberaný prúd; vysoký prúd znamená, že motor s niečím zápasí.
+- **Počítač s Toolkitom** — voľné miesto na disku, kde sú dáta Toolkitu, naživo. Pod 2 GB sčervenie: v Home
+  Assistante je to hranica, pod ktorou sa už neponúkajú aktualizácie doplnkov a databáza môže zlyhať. Tento panel
+  sa otvorí, aj keď sa vlastná stránka Úložisko v Home Assistante neotvorí.
 - **RTK / GPS** — kvalita fixu (bez fixu / Float / RTK fixed), horizontálna presnosť v metroch,
   počet sledovaných satelitov v každom pásme, pomer signálu k šumu a vek korekčných dát zo
   základňovej stanice (nižší je čerstvejší a lepší).

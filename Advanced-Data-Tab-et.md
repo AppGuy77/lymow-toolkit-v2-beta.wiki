@@ -16,6 +16,9 @@ Sinu lõpetatud niitmised ja jooksvad kogusummad: niidetud pindala, kulunud aeg,
 - **Mootor ja terad** — veo- ja teraprobleemid, millest niiduk teatab, lihtsas keeles:
   ülekuumenemine, kinnijäämine/takistus, ülevool, kinni jäänud, tõstmine/kalle. Siin on ka mootori
   temperatuur ja voolutarve; kõrge vool tähendab, et mootor võitleb millegagi.
+- **Toolkiti arvuti** — vaba ruum kettal, kus on Toolkiti andmed, reaalajas. Alla 2 GB muutub punaseks: Home
+  Assistantis on see piir, millest allpool lisandmoodulite uuendusi enam ei pakuta ja andmebaas võib üles öelda.
+  See paneel avaneb ka siis, kui Home Assistanti enda Salvestusruumi leht ei avane.
 - **RTK / GPS** — fikseeringu kvaliteet (fikseering puudub / ujuv / RTK fikseeritud), horisontaalne
   täpsus meetrites, jälgitavad satelliidid riba kohta, signaali-müra suhe ja tugijaamalt tuleva
   korrektsiooniandmete vanus (madalam on värskem ja parem).

@@ -17,6 +17,9 @@ Deine abgeschlossenen Mähvorgänge und die laufenden Summen: gemähte Fläche, 
 - **Motor und Messer** — Antriebs- und Messerprobleme, die der Mäher meldet, verständlich erklärt:
   Überhitzung, Blockade/Widerstand, Überstrom, festgefahren, Anheben/Neigung. Motortemperatur und Stromaufnahme
   findest du hier ebenfalls; hoher Strom bedeutet, dass der Motor gegen etwas ankämpft.
+- **Toolkit-Computer** — freier Platz auf dem Laufwerk mit den Toolkit-Daten, live. Wird unter 2 GB rot: unter
+  Home Assistant ist das die Grenze, ab der keine Add-on-Updates mehr angeboten werden und die Datenbank
+  ausfallen kann. Dieses Feld öffnet sich auch dann, wenn die Speicher-Seite von Home Assistant nicht mehr lädt.
 - **RTK / GPS** — Fix-Qualität (kein Fix / Float / RTK Fixed), horizontale Präzision in Metern,
   verfolgte Satelliten pro Band, Signal-Rausch-Verhältnis und das Alter der Korrekturdaten von der
   Basisstation (niedriger ist frischer und besser).

@@ -37,7 +37,9 @@ Hela Toolkit-instrumentpanelen, som en app i Home Assistant. Det är ett utmärk
 
 Leta upp **Lymow Toolkit** i butikslistan — uppdatera sidan om den inte dyker upp direkt — och klicka på **Installera**.
 
-Appen **byggs på din maskin**, så den första installationen tar några minuter (längre på en Raspberry Pi). Senare uppdateringar går mycket snabbare. Arkitekturer som stöds: `amd64`, `aarch64`, `armv7`.
+Appen **laddas ner färdigbyggd för din maskin** (sedan v2.1.7 byggs den inte längre på enheten), så den första
+installationen tar en minut eller två med en bra anslutning. Home Assistant tar bort den tidigare versionens
+avbildning vid varje uppdatering. Arkitekturer som stöds: `amd64`, `aarch64`, `armv7`.
 
 ## 3. Starta och öppna den
 
@@ -93,7 +95,13 @@ Appens sida → **Avinstallera**. Det tar bort appen och dess data. För att äv
 ## Problem?
 
 - **Toolkit dyker inte upp i butiken** → uppdatera sidan, och ladda sedan om webbläsaren. Kontrollera att arkivets URL lades till exakt som ovan.
-- **Installationen misslyckas under bygget** → den laddar ner och bygger på din enhet; en långsam eller avbruten anslutning är den vanliga orsaken. Försök igen, och kontrollera appens logg för det faktiska felet.
+- **Installation eller uppdatering misslyckas under nedladdningen** → en långsam eller avbruten anslutning är
+  den vanliga orsaken. Försök igen och se appens logg för det verkliga felet.
+- **Sök efter uppdateringar visar inget, och Home Assistants egna sidor Lagring eller Loggar öppnas inte**
+  → Home Assistants disk är troligen full: under 2 GB ledigt vägrar Home Assistant tilläggsuppdateringar. Öppna
+  Toolkit och titta under **Avancerade data → Toolkit-datorn**, som visar det lediga utrymmet på den disken.
+  Versioner före v2.1.7 lämnade en avbildning per uppdatering; rensa dem en gång från Home Assistant-konsolen
+  (`login`, sedan `docker image prune -a -f`) och starta om Home Assistant.
 - **Webbgränssnittet öppnas inte** → se till att appen är **Startad**, och kontrollera sedan dess flik **Logg**.
 
 Mer i **[Felsökning](Troubleshooting-sv)**.
