@@ -115,6 +115,10 @@ Slå PÅ **båda** dessa: **multicast routing** (vanligtvis LAN → IPTV) och **
 
 Du kan se att det här är orsaken när **den officiella Lymow-appens Wi-Fi-kamera också misslyckas** — den behöver samma sak. Detaljer och ett känt fungerande exempel: **[Felsökning](Troubleshooting-sv)**.
 
+Sedan v2.1.8 provar Toolkit först sitt eget relä (”WiFi via Toolkit”: Toolkit hämtar kameran
+över ditt hemnätverk och skickar den vidare till dig), så en router som blockerar multicast får
+oftast ändå en WiFi-bild — 4G är bara sista utvägen.
+
 ## Integritet och säkerhet
 
 **Vart tar mina inloggningsuppgifter vägen?**

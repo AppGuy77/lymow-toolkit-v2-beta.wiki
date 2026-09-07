@@ -76,10 +76,13 @@ macOS/Windows Docker Desktop utilisent `docker-compose.desktop.yml`. Voir
    isolé du reste du réseau local.
 3. **Le pare-feu** — le coupable habituel :
    - **Linux :** `sudo ufw status verbose` ; si le port 8787 n'est pas autorisé :
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows :** acceptez l'invite de Docker/Windows, ou dans un PowerShell avec droits d'administrateur :
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (L'installateur `.msi` ajoute cette règle pour vous — si vous l'avez supprimée, cette commande la remet en place.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (L'installateur `.msi` ajoute ces règles pour vous — si vous les avez supprimées, cette commande les remet en place.
+     Le 8788 transporte l'image de la caméra WiFi vers les navigateurs des autres PC de votre réseau.)
    - **macOS :** Réglages Système → Réseau → Coupe-feu → autoriser les connexions entrantes.
 
 ---
@@ -180,6 +183,15 @@ la tondeuse » avec tout ce que la zone utilisera réellement.
    raison — par exemple que la tondeuse n'a pas encore signalé sa propre adresse et que l'enregistrement cloud pour
    elle est l'adresse d'une autre tondeuse — et il réessaie tout seul dès que la tondeuse répond. Le conseil
    générique « même réseau / multicast » n'apparaît que lorsque rien n'a répondu du tout.
+3c. **« Via Toolkit », c'est le relais** (v2.1.8). Hors de chez vous, à travers Home Assistant ou Nabu Casa, ou quand la
+   liaison directe ne s'est pas établie, le Toolkit récupère la caméra sur votre réseau domestique et vous la retransmet.
+   Si l'état affiche *« WiFi via le Toolkit refusé : … »*, les mots qui suivent sont la raison donnée par le Toolkit — par
+   exemple un disque de données plein (le Toolkit indique son espace libre). Un iPhone qui affiche **« Appuyez pour
+   lancer l'image en direct »** signifie que le téléphone lui-même a bloqué la lecture automatique (mode Économie d'énergie) :
+   touchez l'image. Un PC Windows sur une page `http://` simple lit le relais en WebRTC via le port 8788 de l'ordinateur
+   du Toolkit ; *« n'a pas pu joindre le port vidéo de l'ordinateur du Toolkit »* signifie que ce port est bloqué par le
+   pare-feu de l'ordinateur du Toolkit (l'installateur Windows l'ouvre ; Docker Desktop a besoin des correspondances
+   `8788` du fichier compose).
 4. **Il réessaie une fois de lui-même** en 4G, puis dit clairement qu'il n'a pas pu démarrer plutôt que de
    tourner indéfiniment. Un flux qui se coupe en cours de diffusion affiche **« connexion perdue »**.
 5. **Sur macOS ou Linux, avant la v1.44.0, la caméra Wi-Fi n'a jamais fonctionné du tout.** Un composant dont elle

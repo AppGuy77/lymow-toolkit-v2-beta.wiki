@@ -121,8 +121,9 @@ Consulta **[Desinstalar](Uninstalling-es)**.
 - **Accesible en `localhost` pero rechazado desde otros dispositivos** → cortafuegos. Comprueba
   `sudo ufw status verbose`; si el 8787 no está permitido:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (El 8788, UDP + TCP, lleva la imagen de la cámara por WiFi a los navegadores de otros PC de tu red.)
 - **No se puede acceder en absoluto** → comprueba `sudo systemctl status lymow` y
   `sudo journalctl -u lymow -n 50`.
 

@@ -45,6 +45,8 @@ Kalenteri listaa jokaisen leikkurin alueet. Valitse alueita miltä tahansa leikk
 
 - **Kameravalitsin:** kartan kamerassa on leikkurin pudotusvalikko — suuntaa se mihin tahansa leikkuriin.
 - **Kameraruudukko:** 📷 kartalla laivastotilassa avaa jokaisen leikkurin kameran kerralla. Napauta kuvaa nähdäksesi vain sen kameran koko näytöllä (muut syötteet pysähtyvät); ⊞ Ruudukko palauttaa ruudukon ja käynnistää ne uudelleen. Jokaisella ruudulla on oma **Auto / WiFi / 4G** -yhteys (yksi asetus leikkuria kohden, sama kuin Kauko-ohjaus-välilehdellä ja Yleiskuvan kamerassa, tallennettu palvelimelle), punainen **✕** syötteen poistoon, **Pidä päällä** -kytkin (se kamera pysyy livenä sivun ollessa taustalla; muut pysähtyvät ja käynnistyvät uudelleen palatessasi), valopainike, telemetriapilleri ja leikkurin omat tehtäväpainikkeet.
+- **Kodin ulkopuolella** (etälinkki, Nabu Casa) jokainen ruutu ottaa heti Toolkitin välityksen käyttöön sen sijaan, että
+  yrittäisi suoraa yhteyttä, joka ei pääse tunnelin läpi (v2.1.8) — kuvat saapuvat sekunneissa, eivät puolen minuutin päästä.
 - **Puhelimet:** ruudukko on pystyssä yksi sarake ja vaakasuunnassa kaksi; pyyhkäise loput. Koko näyttö on **vain vaakasuunnassa**: napauta ⛶ pystyasennossa, niin kuva näytetään sivuttain, kunnes käännät puhelimen; käännä takaisin pystyyn, niin koko näyttö päättyy.
 - 4G-syötteet käyttävät leikkurin omaa dataliittymää. Toolkitin puolella ei ole rajaa — jokainen ruutu päättää itse.
 

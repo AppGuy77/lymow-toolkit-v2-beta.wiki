@@ -21,6 +21,8 @@ Jūsų užbaigti pjovimai ir bendros sumos: nupjautas plotas, sugaištas laikas,
 - **Toolkit kompiuteris** — laisva vieta diske, kuriame yra Toolkit duomenys, tiesiogiai. Kai lieka mažiau nei
   2 GB, tampa raudona: Home Assistant sistemoje tai riba, žemiau kurios priedų atnaujinimai nebesiūlomi, o duomenų
   bazė gali sugesti. Šis skydelis atsidaro net tada, kai paties Home Assistant puslapis Saugykla neatsidaro.
+  Jis taip pat nurodo, kai diskas yra **tik skaitymui** (Linux tai padaro po disko klaidos — diskas gali gesti):
+  tada nieko negalima išsaugoti, o vejapjovės komandos vis tiek išsiunčiamos, bet praneša, kad atsarginė kopija nebuvo išsaugota.
 - **RTK / GPS** — pozicijos kokybė (nėra pozicijos / Float / RTK fiksuota), horizontalus tikslumas
   metrais, sekami palydovai pagal dažnių juostą, signalo ir triukšmo santykis bei pataisos duomenų
   iš bazinės stoties amžius (kuo mažesnis, tuo šviežesnis ir geresnis).

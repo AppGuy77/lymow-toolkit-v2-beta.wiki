@@ -34,6 +34,12 @@ The camera streams whether the mower is on your home **Wi-Fi** or out on **4G/ce
   to Wi-Fi the moment the mower is reachable there again.
 - The status **always tells you which one you're on**, so you know when you're spending
   cellular data.
+- **Away from home, or when the direct link does not form, the picture comes "via Toolkit"** (v2.1.8): the
+  Toolkit fetches the mower's camera over your home network and relays it to you over its own signed-in
+  connection — through the away link, Home Assistant and Nabu Casa. Secure pages decode it in software,
+  iPhones play it as Apple HLS, and a Windows PC on a plain `http://` page (Home Assistant on the LAN,
+  `http://<address>:8787`) plays it over WebRTC through the Toolkit computer's port **8788** (UDP + TCP),
+  which the Windows installer opens. When the relay cannot show a picture the status says exactly why.
 - A **Camera link** control (**Auto / Wi-Fi / 4G**) lets you force it. Leave it on **Auto**,
   or pick **4G** if your mower only ever runs on cellular. It's on both camera views, in
   fullscreen and on every grid camera — one setting per mower, saved on the server, so it is

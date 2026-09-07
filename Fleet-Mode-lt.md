@@ -74,6 +74,8 @@ zonas“ kiekvienam vietos robotui. Tvarkaraštis saugomas kiekvienam robotui (p
   **Auto / WiFi / 4G** ryšį (vienas nustatymas kiekvienai vejapjovei, bendras su Nuotolinio valdymo skirtuku ir Apžvalgos kamera, išsaugotas serveryje), raudoną **✕** srautui atmesti, **Laikyti įjungtą** jungiklį (ta
   kamera lieka aktyvi, kai puslapis fone; kitos sustoja ir paleidžiamos iš naujo, kai grįžtate), šviesos
   mygtuką, telemetrijos ženkliuką ir paties roboto užduočių mygtukus.
+- **Būnant ne namuose** (išorinė nuoroda, Nabu Casa) kiekviena plytelė iškart naudoja Toolkit relę, užuot bandžiusi
+  tiesioginį ryšį, kuris negali kirsti tunelio (v2.1.8) — vaizdai atkeliauja per kelias sekundes, o ne po pusės minutės.
 - **Telefonai:** tinklelis yra vienas stulpelis vertikaliai ir du stulpeliai horizontaliai; braukite, kad matytumėte likusius. Visas ekranas yra
   **tik horizontalus**: bakstelėkite ⛶ laikydami vertikaliai ir vaizdas rodomas pasuktas, kol pasuksite telefoną; pasukus atgal
   vertikaliai, viso ekrano režimas baigiasi.

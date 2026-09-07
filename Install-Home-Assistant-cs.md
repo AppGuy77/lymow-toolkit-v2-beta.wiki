@@ -78,7 +78,9 @@ a dokončí se sám. Žádné kopírování a vkládání. Poté viz **[První s
 
 - **Port 8787.** Aplikace běží ve vlastní síti hostitele Home Assistantu, takže cokoli ve vaší
   síti LAN se dostane přímo na `http://<home-assistant-ip>:8787` — právě díky tomu přístup z telefonu
-  funguje hned po instalaci. Port můžete změnit na kartě **Configuration** aplikace.
+  funguje hned po instalaci. Port můžete změnit na kartě **Configuration** aplikace. Obraz WiFi
+  kamery pro počítač s Windows, který si prohlíží běžnou stránku `http://`, jde stejnou sítí přes
+  port **8788** (UDP + TCP); v Home Assistant OS není co otevírat.
 - **Nechte ji spuštěnou.** *Start on boot* je ve výchozím nastavení zapnuto. Plánovaná sekání a automatické
   obnovení po poruše běží z aplikace, takže pokud je zastavená, neprobíhají.
 - **Vaše data zůstávají.** Přihlášení, nastavení a zálohy map jsou uloženy v trvalé datové složce

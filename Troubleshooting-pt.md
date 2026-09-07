@@ -76,10 +76,13 @@ Docker Desktop em macOS/Windows usa `docker-compose.desktop.yml`. Consulte
    isolada do resto da rede local.
 3. **Firewall** — o suspeito do costume:
    - **Linux:** `sudo ufw status verbose`; se a porta 8787 não estiver permitida:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** aceite o pedido do Docker/Windows, ou num PowerShell com privilégios elevados:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (O instalador `.msi` adiciona esta regra por si — se a removeu, isto volta a criá-la.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (O instalador `.msi` adiciona estas regras por si — se as removeu, isto volta a criá-las.
+     A porta 8788 transporta a imagem da câmara por WiFi para navegadores noutros PCs da sua rede.)
    - **macOS:** Definições do Sistema → Rede → Firewall → permitir ligações recebidas.
 
 ---
@@ -180,6 +183,15 @@ robô» com tudo o que a zona vai realmente usar.
    motivo — por exemplo, que o corta-relva ainda não comunicou o seu próprio endereço e o registo na nuvem para
    ele é o endereço de outro corta-relva — e tenta novamente sozinho assim que o corta-relva responde. O conselho
    genérico «mesma rede / multicast» só aparece quando nada respondeu de todo.
+3c. **«Via Toolkit» é a retransmissão** (v2.1.8). Fora de casa, através do Home Assistant ou do Nabu Casa, ou quando
+   a ligação direta não se estabeleceu, o Toolkit vai buscar a câmara pela sua rede doméstica e retransmite-a para si.
+   Se o estado disser *«WiFi via Toolkit recusado: …»*, as palavras a seguir são o motivo dado pelo próprio Toolkit —
+   por exemplo, o disco de dados estar cheio (o Toolkit indica o espaço livre que ainda tem). Um iPhone que mostre
+   **«Toque para iniciar a imagem em direto»** significa que foi o próprio telemóvel a bloquear a reprodução
+   automática (Modo de baixo consumo): toque na imagem. Um PC Windows numa página `http://` simples reproduz a
+   retransmissão por WebRTC através da porta 8788 do computador do Toolkit; *«não conseguiu alcançar a porta de
+   vídeo do computador do Toolkit»* significa que essa porta está bloqueada na firewall do computador do Toolkit
+   (o instalador do Windows abre-a; o Docker Desktop precisa dos mapeamentos `8788` do ficheiro compose).
 4. **Tenta de novo uma vez por si** em 4G, e depois diz claramente que não conseguiu arrancar em vez de
    ficar a girar para sempre. Uma emissão que cai a meio diz **«ligação perdida»**.
 5. **Em macOS ou Linux, antes da v1.44.0, a câmara por Wi-Fi nunca funcionou de todo.** Um componente de que

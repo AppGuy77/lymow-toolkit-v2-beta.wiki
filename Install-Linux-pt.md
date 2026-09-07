@@ -121,8 +121,9 @@ Consulte **[Desinstalar](Uninstalling-pt)**.
 - **Acessível em `localhost` mas recusado a partir de outros dispositivos** → firewall. Verifique
   `sudo ufw status verbose`; se a porta 8787 não estiver permitida:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (A porta 8788, UDP + TCP, transporta a imagem da câmara por WiFi para navegadores noutros PCs da sua rede.)
 - **Totalmente inacessível** → verifique `sudo systemctl status lymow` e
   `sudo journalctl -u lymow -n 50`.
 

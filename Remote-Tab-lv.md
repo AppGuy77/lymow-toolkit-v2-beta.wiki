@@ -34,6 +34,12 @@ Kamera straumē neatkarīgi no tā, vai pļāvējs ir jūsu mājas **Wi-Fi** tī
   Wi-Fi tajā brīdī, kad pļāvējs tur atkal ir sasniedzams.
 - Statuss **vienmēr pasaka, kurā no tiem esat**, tāpēc jūs zināt, kad tērējat
   mobilos datus.
+- **Ārpus mājām vai tad, kad tiešais savienojums neizveidojas, attēls nāk “caur Toolkit”** (v2.1.8): Toolkit
+  paņem pļāvēja kameras attēlu jūsu mājas tīklā un pārraida to jums pa savu pieteikto savienojumu — caur
+  attālo saiti, Home Assistant un Nabu Casa. Drošās lapas to atkodē programmatūriski, iPhone to atskaņo kā
+  Apple HLS, bet Windows dators, kas lapu atver ar vienkāršu `http://` (Home Assistant lokālajā tīklā,
+  `http://<address>:8787`), to atskaņo pa WebRTC caur Toolkit datora portu **8788** (UDP + TCP), ko atver
+  Windows instalētājs. Kad relejs attēlu parādīt nevar, statuss precīzi pasaka, kāpēc.
 - Vadīkla **Kameras savienojums** (**Auto / Wi-Fi / 4G**) ļauj to piespiest. Atstājiet to **Auto**
   vai izvēlieties **4G**, ja jūsu pļāvējs vienmēr darbojas tikai mobilajā tīklā. Tā ir abos kameras skatos,
   pilnekrānā un pie katras režģa kameras — viens iestatījums katram pļāvējam, saglabāts serverī, tāpēc tas ir

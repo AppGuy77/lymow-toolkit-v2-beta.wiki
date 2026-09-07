@@ -162,6 +162,10 @@ Ative **ambas** estas opções: **multicast routing** (normalmente em LAN → IP
 Percebe que esta é a causa quando a **câmara por Wi-Fi da aplicação oficial Lymow também falha** — ela
 precisa do mesmo. Detalhes e um exemplo comprovado: **[Resolução de problemas](Troubleshooting-pt)**.
 
+A partir da v2.1.8, o Toolkit tenta primeiro a sua própria retransmissão («WiFi via Toolkit»: o Toolkit vai buscar a
+câmara pela sua rede doméstica e passa-a para si), por isso um router que bloqueie multicast quase sempre consegue
+mesmo assim uma imagem por WiFi — o 4G é apenas o último recurso.
+
 ## Privacidade e segurança
 
 **Para onde vão as minhas credenciais?**

@@ -45,6 +45,8 @@ Kalendern listar alla klippares zoner. Välj zoner från vilken klippare som hel
 
 - **Kameraväljare:** kartkameran har en klipparlista — rikta den mot vilken klippare som helst.
 - **Kamerarutnät:** 📷 på kartan i flottläge öppnar varje klippares kamera på en gång. Tryck på en bild för att bara se den kameran i helskärm (de andra flödena stoppas); ⊞ Rutnät tar tillbaka rutnätet och startar om dem. Varje ruta har sin egen **Auto / WiFi / 4G**-länk (en inställning per klippare, delad med fliken Fjärrstyrning och Översiktskameran, sparad på servern), ett rött **✕** för att ta bort ett flöde, en **Håll på**-brytare (den kameran förblir live när sidan är i bakgrunden; de andra stoppas och startar om när du kommer tillbaka), lampknappen, telemetripillret och klipparens egna uppgiftsknappar.
+- **Borta hemifrån** (bortalänken, Nabu Casa) tar varje ruta Toolkit-reläet direkt i stället för att försöka med en
+  direkt länk som inte kan ta sig genom tunneln (v2.1.8) — bilderna kommer på några sekunder, inte efter en halv minut.
 - **Telefoner:** rutnätet är en kolumn stående och två kolumner liggande; svep för resten. Helskärm är **bara liggande**: tryck på ⛶ stående och bilden visas på sidan tills du vrider telefonen; vrid tillbaka till stående och helskärmen avslutas.
 - 4G-flöden använder klipparens egen dataplan. Det finns ingen gräns på verktygslådans sida — varje ruta bestämmer själv.
 

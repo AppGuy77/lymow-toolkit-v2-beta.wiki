@@ -121,8 +121,9 @@ Zie **[Verwijderen](Uninstalling-nl)**.
 - **Bereikbaar op `localhost`, maar geweigerd vanaf andere apparaten** → firewall. Controleer
   `sudo ufw status verbose`; als 8787 niet is toegestaan:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, brengt het WiFi-camerabeeld naar browsers op andere pc's in je netwerk.)
 - **Helemaal niet bereikbaar** → controleer `sudo systemctl status lymow` en
   `sudo journalctl -u lymow -n 50`.
 

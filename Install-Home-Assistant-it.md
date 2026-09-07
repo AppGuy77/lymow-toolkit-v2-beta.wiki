@@ -62,7 +62,12 @@ Fai clic su **Avvia**, poi su **Apri interfaccia web**, e accedi con il tuo acco
 
 - **Due vie d'accesso, entrambe attive.** Dalla **v1.50.0** il Toolkit compare nella barra laterale di Home Assistant (ingress): fai clic e si apre dentro HA, con il tuo accesso Home Assistant — niente porta, niente seconda password, e funziona anche attraverso l'accesso remoto Nabu Casa. L'indirizzo diretto qui sotto continua a funzionare esattamente come prima, e ti serve ancora per una cosa: il link QR per il telefono (un telefono che lo scansiona non è dentro Home Assistant). La vecchia entità telecamera separata è stata ritirata dalla v1.50.2 — la telecamera dal vivo vive nel pannello del Toolkit, e l'aggiornamento rimuove per te la vecchia entità.
 
-- **Porta 8787.** L'app gira sulla rete dell'host Home Assistant, quindi qualsiasi dispositivo sulla tua LAN può raggiungere direttamente `http://<ip-di-home-assistant>:8787` — ed è questo che fa funzionare l'accesso dal telefono senza configurare nulla. Puoi cambiare la porta nella scheda **Configurazione** dell'app.
+- **Porta 8787.** L'app gira sulla rete dell'host Home Assistant, quindi qualsiasi dispositivo sulla
+  tua LAN può raggiungere direttamente `http://<ip-di-home-assistant>:8787` — ed è questo che fa
+  funzionare l'accesso dal telefono senza configurare nulla. Puoi cambiare la porta nella scheda
+  **Configurazione** dell'app. L'immagine della telecamera WiFi per un PC Windows che naviga su una
+  pagina `http://` semplice attraversa la stessa rete sulla porta **8788** (UDP + TCP); su Home
+  Assistant OS non c'è nulla da aprire.
 - **Lasciala avviata.** *Avvia all'avvio* è attivo per impostazione predefinita. I tagli programmati e il ripristino automatico degli errori girano dall'app, quindi se è ferma non avvengono.
 - **I tuoi dati restano.** Accesso, impostazioni e backup della mappa vivono nella cartella dati persistente dell'app e sopravvivono a ogni aggiornamento e ricompilazione.
 - **Vuoi anche le entità?** Questa app è la dashboard del Toolkit. Il Toolkit può *anche* pubblicare il tuo robot in Home Assistant come dispositivo con circa 70 entità e pulsanti, e costruirti una dashboard apposita — vedi **[Il tuo robot in Home Assistant](Home-Assistant-Entities-it)**. Funziona sia che il Toolkit giri come questa app sia su qualsiasi altra macchina. **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** è un'altra strada per le entità; tutte coesistono, con un'avvertenza qui sotto.

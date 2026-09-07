@@ -78,7 +78,9 @@ se valmistuu itsestään. Ei kopiointia/liittämistä. Katso sitten **[Ensimmäi
 
 - **Portti 8787.** Sovellus toimii Home Assistant -isäntäkoneen omassa verkossa, joten mikä tahansa
   lähiverkossasi tavoittaa osoitteen `http://<home-assistant-ip>:8787` suoraan — juuri se saa puhelinkäytön
-  toimimaan suoraan paketista. Voit vaihtaa porttia sovelluksen **Määritykset**-välilehdellä.
+  toimimaan suoraan paketista. Voit vaihtaa porttia sovelluksen **Määritykset**-välilehdellä. WiFi-
+  kameran kuva Windows-tietokoneelle, joka selaa tavallisella `http://`-sivulla, kulkee samassa verkossa
+  portissa **8788** (UDP + TCP); Home Assistant OS:ssä ei tarvitse avata mitään.
 - **Jätä se käynnistetyksi.** *Käynnistä käynnistyksen yhteydessä* on oletuksena päällä. Aikataulutetut leikkuut ja vikojen
   automaattinen palautuminen toimivat sovelluksesta, joten jos se on pysäytetty, niitä ei tapahdu.
 - **Tietosi säilyvät.** Kirjautuminen, asetukset ja kartan varmuuskopiot ovat sovelluksen pysyvässä

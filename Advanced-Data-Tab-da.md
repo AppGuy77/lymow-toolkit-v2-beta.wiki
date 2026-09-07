@@ -20,6 +20,8 @@ Dine gennemførte klipninger og de løbende totaler: klippet areal, brugt tid, g
 - **Toolkit-computeren** — ledig plads på det drev, hvor Toolkits data ligger, live. Bliver rød under 2 GB:
   på Home Assistant er det grænsen, hvor add-on-opdateringer ikke længere tilbydes, og databasen kan fejle.
   Dette panel åbner stadig, når Home Assistants egen Lager-side ikke vil.
+  Det fortæller også, når drevet er **skrivebeskyttet** (det gør Linux efter en diskfejl — drevet kan være ved at
+  fejle): så kan intet gemmes, og kommandoer til plæneklipperen sendes stadig, men melder at der ikke blev gemt nogen sikkerhedskopi.
 - **RTK / GPS** — fix-kvalitet (Intet fix / Float / RTK fast), vandret præcision i meter,
   antal sporede satellitter per bånd, signal-støj-forhold og alderen på korrektionsdataene fra
   basen (lavere er friskere og bedre).

@@ -62,7 +62,11 @@ Klik på **Start**, derefter **Åbn web-UI**, og log ind med din Lymow-konto.
 
 - **To veje ind, begge live.** Fra **v1.50.0** vises Toolkittet i Home Assistants sidebjælke (ingress): klik på det, og det åbner inde i HA med dit Home Assistant-login — ingen port, ingen ekstra adgangskode, og det virker gennem Nabu Casa-fjernadgang. Den direkte adresse nedenfor virker stadig præcis som før, og du har stadig brug for den til én ting: QR-linket til telefonen (en telefon, der scanner det, er ikke inde i Home Assistant). Den gamle separate kamera-entitet er udgået fra v1.50.2 — livekameraet bor i Toolkit-panelet, og opdateringen fjerner den gamle entitet for dig.
 
-- **Port 8787.** Appen kører på Home Assistant-værtens eget netværk, så alt på dit LAN kan nå `http://<home-assistant-ip>:8787` direkte — hvilket er det, der får telefonadgang til at virke fra starten. Du kan ændre porten på appens fane **Konfiguration**.
+- **Port 8787.** Appen kører på Home Assistant-værtens eget netværk, så alt på dit
+  LAN kan nå `http://<home-assistant-ip>:8787` direkte — hvilket er det, der får telefonadgang til
+  at virke fra starten. Du kan ændre porten på appens fane **Konfiguration**. WiFi-kamerabilledet
+  til en Windows-pc, der ser siden på en almindelig `http://`-side, går over det samme netværk på
+  port **8788** (UDP + TCP); der er intet at åbne på Home Assistant OS.
 - **Lad den være startet.** *Start ved opstart* er slået til som standard. Planlagte klipninger og automatisk genopretning efter fejl kører fra appen, så hvis den er stoppet, sker de ikke.
 - **Dine data bevares.** Login, indstillinger og sikkerhedskopier af kortet ligger i appens permanente datamappe og overlever alle opdateringer og genopbygninger.
 - **Vil du også have entiteter?** Denne app er Toolkit-dashboardet. Toolkittet kan *også* publicere din plæneklipper i Home Assistant som en enhed med omkring 70 entiteter og knapper og bygge et dashboard til dig — se **[Din plæneklipper i Home Assistant](Home-Assistant-Entities-da)**. Det virker, uanset om Toolkittet kører som denne app eller på en helt anden maskine. **[d3dfantasy99/Lymow-HA](https://github.com/d3dfantasy99/Lymow-HA)** er en anden vej til entiteter; alle disse kan leve side om side, med ét forbehold nedenfor.

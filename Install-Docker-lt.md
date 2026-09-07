@@ -22,7 +22,8 @@ problema.
 konfigūracija Linux/NAS/Pi sistemose, nes ten Docker tiltinis tinklas dažnai neperduoda paskelbto prievado
 likusiam jūsų vietiniam tinklui, ir gaunate klasikinį simptomą „veikia per `localhost`, bet atmeta iš telefono“.
 Docker Desktop (Mac/Windows) aplinkoje host režimas veikia tik per localhost, todėl ten naudojamas
-`docker-compose.desktop.yml`, kuris tinkamai paskelbia 8787 prievadą.
+`docker-compose.desktop.yml`, kuris tinkamai paskelbia 8787 prievadą (ir 8788, UDP + TCP, WiFi kameros
+vaizdui kituose jūsų tinklo kompiuteriuose).
 
 Patarimas, kad nereikėtų kaskart rašyti `-f`:
 ```bash
@@ -98,9 +99,12 @@ Eikite per šiuos žingsnius iš eilės. `0B / 0B` prie NET I/O `docker stats` i
    ```
 3. **Užkarda** —
    - Linux: `sudo ufw status verbose`; jei 8787 neleidžiamas,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: leiskite įeinantį TCP 8787 (patvirtinkite Docker užklausą arba administratoriaus PowerShell lange:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, perduoda WiFi kameros vaizdą naršyklėms kituose jūsų tinklo kompiuteriuose)
+   - Windows: leiskite įeinantį TCP 8787 ir UDP + TCP 8788 (patvirtinkite Docker užklausas arba administratoriaus PowerShell lange:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: patvirtinkite užklausą arba System Settings → Network → Firewall.
 4. **Teisingas IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) arba System Settings →
    Wi-Fi → Details (macOS). Tada naršyklėje atidarykite `http://<that-IP>:8787`.

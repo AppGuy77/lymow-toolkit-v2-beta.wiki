@@ -161,6 +161,10 @@ Zet **allebei** deze opties AAN: **multicast routing** (meestal LAN → IPTV) en
 Je herkent deze oorzaak eraan dat de **Wi-Fi-camera van de officiële Lymow-app ook niet werkt** — die
 heeft hetzelfde nodig. Details en een voorbeeld dat bewezen werkt: **[Problemen oplossen](Troubleshooting-nl)**.
 
+Sinds v2.1.8 probeert de Toolkit eerst zijn eigen relay ("WiFi via Toolkit": de Toolkit haalt het camerabeeld
+op via je thuisnetwerk en geeft het aan je door), dus ook met een router die multicast blokkeert krijg je
+meestal toch een WiFi-beeld — 4G is pas het laatste redmiddel.
+
 ## Privacy en beveiliging
 
 **Waar gaan mijn inloggegevens naartoe?**

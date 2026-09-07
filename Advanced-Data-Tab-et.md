@@ -19,6 +19,8 @@ Sinu lõpetatud niitmised ja jooksvad kogusummad: niidetud pindala, kulunud aeg,
 - **Toolkiti arvuti** — vaba ruum kettal, kus on Toolkiti andmed, reaalajas. Alla 2 GB muutub punaseks: Home
   Assistantis on see piir, millest allpool lisandmoodulite uuendusi enam ei pakuta ja andmebaas võib üles öelda.
   See paneel avaneb ka siis, kui Home Assistanti enda Salvestusruumi leht ei avane.
+  See ütleb ka, kui ketas on **kirjutuskaitstud** (Linux teeb seda pärast kettaviga — ketas võib olla rikkis):
+  siis ei saa midagi salvestada, niiduki käsud lähevad ikka välja, aga teatavad, et varukoopiat ei tehtud.
 - **RTK / GPS** — fikseeringu kvaliteet (fikseering puudub / ujuv / RTK fikseeritud), horisontaalne
   täpsus meetrites, jälgitavad satelliidid riba kohta, signaali-müra suhe ja tugijaamalt tuleva
   korrektsiooniandmete vanus (madalam on värskem ja parem).

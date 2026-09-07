@@ -21,7 +21,8 @@ Es gibt **zwei** Compose-Dateien, und die falsche zu erwischen ist das mit Absta
 Linux/NAS/Pi — Dockers Bridge-Netzwerk leitet dort einen veröffentlichten Port oft nicht an den Rest deines
 LANs weiter, was das klassische Symptom „funktioniert auf `localhost`, vom Handy abgewiesen“ ergibt. Auf
 Docker Desktop (Mac/Windows) ist der Host-Modus nur über localhost erreichbar, deshalb verwenden diese
-`docker-compose.desktop.yml`, die Port 8787 richtig veröffentlicht.
+`docker-compose.desktop.yml`, die Port 8787 richtig veröffentlicht (und 8788, UDP + TCP, für das
+WLAN-Kamerabild auf anderen PCs in deinem Netzwerk).
 
 Tipp, damit du nicht jedes Mal `-f` tippen musst:
 ```bash
@@ -96,9 +97,12 @@ Geh diese Punkte der Reihe nach durch. `0B / 0B` unter NET I/O in `docker stats`
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; falls 8787 nicht erlaubt ist,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: eingehendes TCP 8787 erlauben (die Docker-Abfrage bestätigen oder in einer PowerShell mit Administratorrechten:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, überträgt das WLAN-Kamerabild an Browser auf anderen PCs in deinem Netzwerk)
+   - Windows: eingehendes TCP 8787 und UDP + TCP 8788 erlauben (die Docker-Abfragen bestätigen oder in einer PowerShell mit Administratorrechten:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: die Abfrage bestätigen oder Systemeinstellungen → Netzwerk → Firewall.
 4. **Richtige IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) oder Systemeinstellungen →
    WLAN → Details (macOS). Dann `http://<diese-IP>:8787` im Browser öffnen.

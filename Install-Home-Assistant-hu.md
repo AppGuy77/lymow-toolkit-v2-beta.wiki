@@ -78,7 +78,9 @@ a Google-fiókba, és magától befejeződik. Nincs másolás/beillesztés. Ezut
 
 - **8787-es port.** Az alkalmazás a Home Assistant gazdagépének saját hálózatán fut, így a helyi hálózaton
   bármi közvetlenül elérheti a `http://<home-assistant-ip>:8787` címen – ettől működik a telefonos elérés
-  alapból. A port az alkalmazás **Configuration** lapján módosítható.
+  alapból. A port az alkalmazás **Configuration** lapján módosítható. Egy sima `http://` oldalon böngésző
+  Windows PC-hez a WiFi-kamera képe ugyanezen a hálózaton, a **8788**-as porton (UDP + TCP) érkezik;
+  a Home Assistant OS-en nincs mit megnyitni.
 - **Hagyja elindítva.** A *Start on boot* alapból be van kapcsolva. Az ütemezett nyírások és a hibák
   automatikus helyreállítása az alkalmazásból fut, így ha le van állítva, ezek nem történnek meg.
 - **Az adatok megmaradnak.** A bejelentkezés, a beállítások és a térképmentések az alkalmazás állandó

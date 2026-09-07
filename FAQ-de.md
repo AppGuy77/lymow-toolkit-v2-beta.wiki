@@ -163,6 +163,10 @@ Wireless → Professionell). IGMP Snooping auszuschalten macht die WLAN-Kamera k
 Dass das die Ursache ist, erkennst du daran, dass **auch die WLAN-Kamera der offiziellen Lymow-App
 versagt** — sie braucht dasselbe. Details und ein funktionierendes Beispiel: **[Fehlerbehebung](Troubleshooting-de)**.
 
+Seit v2.1.8 versucht das Toolkit zuerst sein eigenes Relais („WiFi über das Toolkit“: Das Toolkit holt die
+Kamera über dein Heimnetz und reicht sie an dich weiter), sodass es auch mit einem Router, der Multicast
+blockiert, meist ein WLAN-Bild gibt — 4G ist nur die letzte Möglichkeit.
+
 ## Datenschutz und Sicherheit
 
 **Wohin gehen meine Zugangsdaten?**

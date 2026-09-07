@@ -155,6 +155,10 @@ Lülita **mõlemad** SISSE: **multicast routing** (tavaliselt LAN → IPTV) ja *
 Selle põhjuse tunned ära sellest, et **ka ametliku Lymow rakenduse Wi-Fi-kaamera ei tööta** — see vajab
 sedasama. Üksikasjad ja teadaolevalt toimiv näide: **[Tõrkeotsing](Troubleshooting-et)**.
 
+Alates v2.1.8 proovib Toolkit esmalt oma releed („WiFi Toolkiti kaudu“: Toolkit toob kaamerapildi
+sinu koduvõrgu kaudu ja annab selle sulle edasi), nii et ka multicasti blokeeriva ruuteriga saab
+tavaliselt ikkagi WiFi-pildi — 4G on ainult viimane abinõu.
+
 ## Privaatsus ja turvalisus
 
 **Kuhu mu sisselogimisandmed lähevad?**

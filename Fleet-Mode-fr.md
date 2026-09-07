@@ -45,6 +45,8 @@ Le calendrier liste les zones de chaque tondeuse. Choisissez des zones de n'impo
 
 - **Sélecteur de caméra :** la caméra de la carte a une liste de tondeuses — pointez-la sur n'importe laquelle.
 - **Grille des caméras :** 📷 sur la carte en mode flotte ouvre la caméra de chaque tondeuse en même temps. Touchez une image pour ne voir que cette caméra en plein écran (les autres flux s'arrêtent) ; ⊞ Grille ramène la grille et les redémarre. Chaque tuile a sa propre liaison **Auto / WiFi / 4G** (un réglage par tondeuse, partagé avec l'onglet Télécommande et la caméra de l'Aperçu, enregistré sur le serveur), un **✕** rouge pour retirer un flux, un interrupteur **Maintenir** (cette caméra reste en direct quand la page est en arrière-plan ; les autres s'arrêtent et redémarrent à votre retour), le bouton de la lampe, la pastille de télémétrie et les boutons de tâche de la tondeuse.
+- **Hors de chez vous** (le lien distant, Nabu Casa), chaque tuile passe tout de suite par le relais du Toolkit au lieu d'essayer
+  une liaison directe qui ne peut pas traverser le tunnel (v2.1.8) — les images arrivent en quelques secondes, pas au bout d'une demi-minute.
 - **Téléphones :** la grille est en une colonne à la verticale et deux à l'horizontale ; faites défiler pour le reste. Le plein écran est **horizontal uniquement** : touchez ⛶ à la verticale et l'image est présentée de côté jusqu'à ce que vous tourniez le téléphone ; revenez à la verticale et le plein écran se termine.
 - Les flux 4G utilisent le forfait de données de la tondeuse. Aucune limite côté Toolkit — chaque tuile décide pour elle-même.
 

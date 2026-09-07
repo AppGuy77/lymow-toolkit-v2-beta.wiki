@@ -36,7 +36,7 @@ Voici ce qu'il fait concrètement :
 | Vos données (identifiants, cartes, sauvegardes, réglages) | `C:\ProgramData\Lymow` |
 | Journal du service | `C:\ProgramData\Lymow\logs\service.log` |
 | Service Windows | **`LymowToolkit`** — démarre automatiquement au démarrage de l'ordinateur |
-| Pare-feu | Une règle entrante pour **TCP 8787**, pour que les téléphones et autres PC de votre Wi-Fi puissent y accéder |
+| Pare-feu | Des règles entrantes pour **TCP 8787** (le tableau de bord) et **UDP + TCP 8788** (l'image de la caméra WiFi pour les navigateurs des autres PC de votre réseau), pour que les téléphones et autres PC de votre Wi-Fi puissent y accéder |
 | Raccourcis | Bureau + menu Démarrer : **Lymow Toolkit** (ouvre le tableau de bord), **Lymow Tray** |
 
 Il embarque son propre Python, `go2rtc` (la caméra en direct) et `cloudflared` — vous n'avez rien d'autre à installer.

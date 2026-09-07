@@ -36,7 +36,7 @@ Eis o que realmente faz:
 | Os seus dados (início de sessão, mapas, cópias de segurança, definições) | `C:\ProgramData\Lymow` |
 | Registo do serviço | `C:\ProgramData\Lymow\logs\service.log` |
 | Serviço do Windows | **`LymowToolkit`** — arranca automaticamente no arranque do sistema |
-| Firewall | Uma regra de entrada para **TCP 8787**, para que telemóveis e outros PCs no seu Wi-Fi o consigam alcançar |
+| Firewall | Regras de entrada para **TCP 8787** (o painel) e **UDP + TCP 8788** (a imagem da câmara por WiFi para navegadores noutros PCs da sua rede), para que telemóveis e outros PCs no seu Wi-Fi o consigam alcançar |
 | Atalhos | Ambiente de trabalho + Menu Iniciar: **Lymow Toolkit** (abre o painel), **Lymow Tray** |
 
 Inclui o seu próprio Python, o `go2rtc` (a câmara em direto) e o `cloudflared` — não instala mais nada.

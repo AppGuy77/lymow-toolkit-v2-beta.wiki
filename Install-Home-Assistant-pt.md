@@ -78,7 +78,9 @@ termina por si só. Sem copiar/colar. Depois consulte **[Primeira execução e i
 
 - **Porta 8787.** A aplicação corre na própria rede do anfitrião Home Assistant, pelo que qualquer dispositivo na sua
   rede local pode aceder diretamente a `http://<home-assistant-ip>:8787` — é isso que faz o acesso pelo telemóvel
-  funcionar logo à partida. Pode alterar a porta no separador **Configuration** da aplicação.
+  funcionar logo à partida. Pode alterar a porta no separador **Configuration** da aplicação. A imagem da câmara
+  por WiFi para um PC Windows que navegue numa página `http://` simples atravessa a mesma rede na porta
+  **8788** (UDP + TCP); no Home Assistant OS não há nada para abrir.
 - **Deixe-a iniciada.** *Start on boot* está ativado por predefinição. Os cortes agendados e a recuperação
   automática de erros correm a partir da aplicação, por isso, se estiver parada, não acontecem.
 - **Os seus dados persistem.** O início de sessão, as definições e as cópias de segurança do mapa ficam na pasta de dados

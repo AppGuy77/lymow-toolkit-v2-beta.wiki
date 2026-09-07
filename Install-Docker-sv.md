@@ -15,7 +15,12 @@ Det finns **två** compose-filer, och att välja fel är det överlägset vanlig
 | **Linux, NAS, Raspberry Pi, Home Assistant** | `docker compose up -d` |
 | **macOS / Windows** (Docker Desktop) | `docker compose -f docker-compose.desktop.yml up -d` |
 
-**Varför:** standardfilen `docker-compose.yml` använder `network_mode: host`, vilket är den pålitliga uppsättningen på Linux/NAS/Pi — Dockers bryggnätverk där vidarebefordrar ofta inte en publicerad port till resten av ditt lokala nätverk, vilket ger det klassiska symptomet ”fungerar på `localhost`, avvisas från min telefon”. På Docker Desktop (Mac/Windows) är host-läget enbart localhost, så där används `docker-compose.desktop.yml`, som publicerar port 8787 korrekt.
+**Varför:** standardfilen `docker-compose.yml` använder `network_mode: host`, vilket är den pålitliga
+uppsättningen på Linux/NAS/Pi — Dockers bryggnätverk där vidarebefordrar ofta inte en publicerad port till
+resten av ditt lokala nätverk, vilket ger det klassiska symptomet ”fungerar på `localhost`, avvisas från min
+telefon”. På Docker Desktop (Mac/Windows) är host-läget enbart localhost, så där används
+`docker-compose.desktop.yml`, som publicerar port 8787 korrekt (och 8788, UDP + TCP, för WiFi-kamerabilden
+på andra datorer i ditt nätverk).
 
 Tips för att slippa skriva `-f` varje gång:
 ```bash
@@ -84,9 +89,12 @@ Gå igenom de här i ordning. `0B / 0B` under NET I/O i `docker stats` är norma
    ```
 3. **Brandvägg** —
    - Linux: `sudo ufw status verbose`; om 8787 inte är tillåten,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: tillåt inkommande TCP 8787 (acceptera Dockers fråga, eller i en PowerShell med förhöjda rättigheter:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, bär WiFi-kamerabilden till webbläsare på andra datorer i ditt nätverk)
+   - Windows: tillåt inkommande TCP 8787 och UDP + TCP 8788 (acceptera Dockers frågor, eller i en PowerShell med förhöjda rättigheter:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: godkänn frågan, eller Systeminställningar → Nätverk → Brandvägg.
 4. **Rätt IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), eller Systeminställningar → Wi-Fi → Detaljer (macOS). Gå sedan till `http://<den-IP:n>:8787`.
 5. **Porten redan upptagen?** På Docker Desktop redigerar du `docker-compose.desktop.yml` och ändrar det vänstra numret, t.ex. `- "8888:8787"`, och använder sedan `http://localhost:8888`.

@@ -121,8 +121,9 @@ See **[Uninstalling](Uninstalling)**.
 - **Reachable on `localhost` but refused from other devices** → firewall. Check
   `sudo ufw status verbose`; if 8787 isn't allowed:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, carries the WiFi camera picture to browsers on other PCs of your network.)
 - **Not reachable at all** → check `sudo systemctl status lymow` and
   `sudo journalctl -u lymow -n 50`.
 

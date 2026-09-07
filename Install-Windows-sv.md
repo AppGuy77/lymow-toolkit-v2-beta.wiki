@@ -28,7 +28,7 @@ Så här gör den i praktiken:
 | Dina data (inloggning, kartor, säkerhetskopior, inställningar) | `C:\ProgramData\Lymow` |
 | Tjänstlogg | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows-tjänst | **`LymowToolkit`** — startar automatiskt vid uppstart |
-| Brandvägg | En inkommande regel för **TCP 8787**, så att telefoner och andra datorer på ditt Wi-Fi kan nå den |
+| Brandvägg | Inkommande regler för **TCP 8787** (instrumentpanelen) och **UDP + TCP 8788** (WiFi-kamerabilden till webbläsare på andra datorer i ditt nätverk), så att telefoner och andra datorer på ditt Wi-Fi kan nå den |
 | Genvägar | Skrivbord + Start-menyn: **Lymow Toolkit** (öppnar instrumentpanelen), **Lymow Tray** |
 
 Det har med sig sin egen Python, `go2rtc` (livekameran) och `cloudflared` — du installerar inget annat.

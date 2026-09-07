@@ -45,6 +45,8 @@ Kalendārs uzskaita katras pļaujmašīnas zonas. Izvēlieties zonas no jebkuras
 
 - **Kameras atlasītājs:** kartes kamerai ir pļaujmašīnu nolaižamais saraksts — vērsiet to uz jebkuru pļaujmašīnu.
 - **Kameru režģis:** 📷 kartē flotes režīmā atver visu pļaujmašīnu kameras vienlaikus. Pieskarieties attēlam, lai redzētu tikai šo kameru pilnekrānā (pārējās plūsmas apstājas); ⊞ Režģis atgriež režģi un tās atkal palaiž. Katrai flīzei ir savs **Auto / WiFi / 4G** savienojums (viens iestatījums katram pļāvējam, kopīgs ar cilni Tālvadība un Pārskata kameru, saglabāts serverī), sarkans **✕** plūsmas noņemšanai, slēdzis **Paturēt ieslēgtu** (šī kamera paliek tiešraidē, kad lapa ir fonā; pārējās apstājas un atsāk, kad atgriežaties), gaismas poga, telemetrijas josla un pļaujmašīnas uzdevumu pogas.
+- **Ārpus mājām** (attālā saite, Nabu Casa) katra flīze uzreiz izmanto Toolkit releju, nevis mēģina izveidot
+  tiešu savienojumu, kas cauri tunelim nevar tikt (v2.1.8) — attēli parādās dažās sekundēs, nevis pēc pusminūtes.
 - **Tālruņi:** režģis vertikāli ir viena kolonna, horizontāli — divas; pārējo velciet. Pilnekrāns ir **tikai horizontāli**: pieskarieties ⛶ vertikāli, un attēls tiek rādīts sāniski, līdz pagriežat tālruni; pagrieziet atpakaļ vertikāli, un pilnekrāns beidzas.
 - 4G plūsmas izmanto pļaujmašīnas datu plānu. Rīkkopas pusē ierobežojuma nav — katra flīze izlemj pati.
 

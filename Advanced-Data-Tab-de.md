@@ -20,6 +20,8 @@ Deine abgeschlossenen Mähvorgänge und die laufenden Summen: gemähte Fläche, 
 - **Toolkit-Computer** — freier Platz auf dem Laufwerk mit den Toolkit-Daten, live. Wird unter 2 GB rot: unter
   Home Assistant ist das die Grenze, ab der keine Add-on-Updates mehr angeboten werden und die Datenbank
   ausfallen kann. Dieses Feld öffnet sich auch dann, wenn die Speicher-Seite von Home Assistant nicht mehr lädt.
+  Es meldet auch, wenn das Laufwerk **nur lesbar** ist (Linux schaltet nach einem Festplattenfehler darauf um — das
+  Laufwerk könnte ausfallen): dann kann nichts gespeichert werden, Mäherbefehle gehen weiter raus, melden aber, dass keine Sicherung angelegt wurde.
 - **RTK / GPS** — Fix-Qualität (kein Fix / Float / RTK Fixed), horizontale Präzision in Metern,
   verfolgte Satelliten pro Band, Signal-Rausch-Verhältnis und das Alter der Korrekturdaten von der
   Basisstation (niedriger ist frischer und besser).

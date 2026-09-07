@@ -36,7 +36,7 @@ Das passiert dabei tatsächlich:
 | Deine Daten (Anmeldung, Karten, Sicherungen, Einstellungen) | `C:\ProgramData\Lymow` |
 | Dienstprotokoll | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows-Dienst | **`LymowToolkit`** — startet automatisch beim Hochfahren |
-| Firewall | Eine eingehende Regel für **TCP 8787**, damit Handys und andere PCs in deinem WLAN es erreichen |
+| Firewall | Eingehende Regeln für **TCP 8787** (das Dashboard) und **UDP + TCP 8788** (das WLAN-Kamerabild für Browser auf anderen PCs in deinem Netzwerk), damit Handys und andere PCs in deinem WLAN es erreichen |
 | Verknüpfungen | Desktop + Startmenü: **Lymow Toolkit** (öffnet das Dashboard), **Lymow Tray** |
 
 Es bringt sein eigenes Python, `go2rtc` (die Live-Kamera) und `cloudflared` mit — du musst nichts weiter installieren.

@@ -78,7 +78,9 @@ it finishes on its own. No copy/paste. Then see **[First Run and Sign-In](First-
 
 - **Port 8787.** The app runs on the Home Assistant host's own network, so anything on your
   LAN can reach `http://<home-assistant-ip>:8787` directly — which is what makes phone access
-  work out of the box. You can change the port on the app's **Configuration** tab.
+  work out of the box. You can change the port on the app's **Configuration** tab. The WiFi
+  camera picture for a Windows PC browsing on a plain `http://` page crosses the same network on
+  port **8788** (UDP + TCP); nothing to open on Home Assistant OS.
 - **Leave it started.** *Start on boot* is on by default. Scheduled mows and fault
   auto-recovery run from the app, so if it's stopped, they don't happen.
 - **Your data persists.** Login, settings, and map backups live in the app's persistent

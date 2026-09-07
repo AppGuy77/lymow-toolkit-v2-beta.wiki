@@ -34,6 +34,13 @@ La telecamera trasmette sia quando il robot è sul **Wi-Fi** di casa sia quando 
   al Wi-Fi nel momento in cui il robot è di nuovo raggiungibile lì.
 - Lo stato **ti dice sempre su quale dei due sei**, così sai quando stai consumando
   dati cellulare.
+- **Da fuori casa, o quando il collegamento diretto non si forma, l'immagine arriva «tramite Toolkit»** (v2.1.8): il
+  Toolkit preleva la telecamera del robot sulla tua rete di casa e te la ritrasmette sulla propria connessione
+  già autenticata — attraverso il collegamento da fuori casa, Home Assistant e Nabu Casa. Le pagine sicure la
+  decodificano via software, gli iPhone la riproducono come Apple HLS, e un PC Windows su una pagina `http://`
+  semplice (Home Assistant sulla LAN, `http://<address>:8787`) la riproduce via WebRTC attraverso la porta
+  **8788** (UDP + TCP) del computer del Toolkit, che l'installer per Windows apre. Quando il relay non riesce a
+  mostrare un'immagine, lo stato dice esattamente perché.
 - Un controllo **Collegamento telecamera** (**Auto / Wi-Fi / 4G**) ti permette di forzarlo. Lascialo su **Auto**,
   oppure scegli **4G** se il tuo robot funziona sempre e solo in rete cellulare. È presente su entrambe le viste
   della telecamera, a schermo intero e su ogni telecamera della griglia — un'impostazione per robot, salvata sul

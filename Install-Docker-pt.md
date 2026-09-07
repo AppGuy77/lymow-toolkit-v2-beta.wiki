@@ -21,7 +21,8 @@ Existem **dois** ficheiros compose, e escolher o errado é, de longe, o problema
 fiável em Linux/NAS/Pi — aí, a rede bridge do Docker muitas vezes não reencaminha uma porta publicada para
 o resto da sua rede local, dando o sintoma clássico de «funciona em `localhost`, recusado a partir do meu telemóvel».
 No Docker Desktop (Mac/Windows), o modo host é apenas localhost, por isso esses usam
-`docker-compose.desktop.yml`, que publica a porta 8787 corretamente.
+`docker-compose.desktop.yml`, que publica a porta 8787 corretamente (e a 8788, UDP + TCP, para a imagem da
+câmara por WiFi noutros PCs da sua rede).
 
 Dica para evitar escrever `-f` de cada vez:
 ```bash
@@ -97,9 +98,12 @@ Siga estes passos por ordem. `0B / 0B` em NET I/O no `docker stats` é normal e
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; se a porta 8787 não estiver permitida,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: permita TCP 8787 de entrada (aceite o pedido do Docker, ou numa PowerShell elevada:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (a porta 8788, UDP + TCP, transporta a imagem da câmara por WiFi para navegadores noutros PCs da sua rede)
+   - Windows: permita TCP 8787 e UDP + TCP 8788 de entrada (aceite os pedidos do Docker, ou numa PowerShell elevada:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: aprove o pedido, ou Definições do Sistema → Rede → Firewall.
 4. **IP certo?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), ou Definições do Sistema →
    Wi-Fi → Detalhes (macOS). Depois abra `http://<that-IP>:8787`.

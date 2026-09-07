@@ -74,6 +74,8 @@ Enable, Run now, Skip and Delete act on every mower's copy. Multi-map picks are 
   own **Auto / WiFi / 4G** link (one setting per mower, shared with the Remote tab and the Overview camera, saved on the server), a red **✕** to drop a feed, a **Keep on** switch (that
   camera stays live when the page is in the background; the others stop and restart when you return), the light
   button, the telemetry pill and the mower's own task buttons.
+- **Away from home** (the away link, Nabu Casa) every tile takes the Toolkit relay at once instead of trying a
+  direct link that cannot cross the tunnel (v2.1.8) — the pictures arrive in seconds, not after half a minute.
 - **Phones:** the grid is one column upright and two columns sideways; swipe for the rest. Fullscreen is
   **landscape-only**: tap ⛶ upright and the picture is presented sideways until you turn the phone; turn back
   upright and fullscreen ends.

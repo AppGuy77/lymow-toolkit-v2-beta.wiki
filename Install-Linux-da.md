@@ -93,8 +93,9 @@ Se **[Afinstallation](Uninstalling-da)**.
 
 - **Kan nås på `localhost`, men afvises fra andre enheder** → firewall. Tjek `sudo ufw status verbose`; hvis 8787 ikke er tilladt:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, bærer WiFi-kamerabilledet ud til browsere på andre pc'er i dit netværk.)
 - **Kan slet ikke nås** → tjek `sudo systemctl status lymow` og `sudo journalctl -u lymow -n 50`.
 
 Mere i **[Fejlfinding](Troubleshooting-da)**.

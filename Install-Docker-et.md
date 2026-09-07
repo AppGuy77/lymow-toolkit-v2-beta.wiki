@@ -22,7 +22,8 @@ probleem.
 töökindel seadistus — Dockeri sildvõrk ei edasta seal avaldatud porti sageli ülejäänud
 kohtvõrku, mis annab klassikalise sümptomi "töötab aadressil `localhost`, telefonist keeldutakse".
 Docker Desktopis (Mac/Windows) on host-režiim ainult localhosti jaoks, seega kasutavad need
-faili `docker-compose.desktop.yml`, mis avaldab pordi 8787 korrektselt.
+faili `docker-compose.desktop.yml`, mis avaldab pordi 8787 korrektselt (ja 8788, UDP + TCP, WiFi-kaamera
+pildi jaoks sinu võrgu teistes arvutites).
 
 Nipp, et ei peaks iga kord `-f` tippima:
 ```bash
@@ -98,9 +99,12 @@ tähenda, et see **ei** tööta.
    ```
 3. **Tulemüür** —
    - Linux: `sudo ufw status verbose`; kui 8787 pole lubatud,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: luba sissetulev TCP 8787 (nõustu Dockeri küsimusega või administraatoriõigustes PowerShellis:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, kannab WiFi-kaamera pilti sinu võrgu teistes arvutites olevatele brauseritele)
+   - Windows: luba sissetulev TCP 8787 ja UDP + TCP 8788 (nõustu Dockeri küsimustega või administraatoriõigustes PowerShellis:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: nõustu küsimusega või System Settings → Network → Firewall.
 4. **Õige IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) või System Settings →
    Wi-Fi → Details (macOS). Seejärel ava brauseris `http://<that-IP>:8787`.

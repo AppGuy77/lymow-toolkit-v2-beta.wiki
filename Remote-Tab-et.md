@@ -34,6 +34,12 @@ Kaamera edastab pilti olenemata sellest, kas niiduk on sinu kodusel **Wi-Fi**-l 
   minnes tagasi Wi-Fi-le kohe, kui niiduk on seal taas kättesaadav.
 - Olek **näitab alati, kumba sa parasjagu kasutad**, nii et tead, millal kulutad mobiilset
   andmesidet.
+- **Kodust eemal või siis, kui otseühendust ei teki, tuleb pilt „Toolkiti kaudu“** (v2.1.8): Toolkit
+  toob niiduki kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle oma sisselogitud ühenduse
+  kaudu — läbi eemallingi, Home Assistanti ja Nabu Casa. Turvalised lehed dekodeerivad selle tarkvaraliselt,
+  iPhone'id esitavad seda Apple'i HLS-ina ja Windowsi arvuti tavalisel `http://` lehel (Home Assistant
+  kohtvõrgus, `http://<address>:8787`) esitab seda WebRTC kaudu Toolkiti arvuti pordi **8788** (UDP + TCP)
+  kaudu, mille Windowsi paigaldaja avab. Kui relee pilti näidata ei suuda, ütleb olek täpselt, miks.
 - Juhtelement **Kaamera ühendus** (**Auto / Wi-Fi / 4G**) laseb sul selle peale sundida. Jäta see **Auto** peale
   või vali **4G**, kui sinu niiduk töötab alati ainult mobiilsidel. See on mõlemas kaameravaates, täisekraanil ja
   ruudustiku igal kaameral — üks seadistus niiduki kohta, salvestatud serverisse, seega sama igal seadmel,

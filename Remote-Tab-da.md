@@ -34,6 +34,13 @@ Kameraet streamer, uanset om plæneklipperen er på dit hjemme-**Wi-Fi** eller u
   til Wi-Fi, i det øjeblik plæneklipperen igen kan nås dér.
 - Statussen **fortæller altid, hvilken du er på**, så du ved, hvornår du bruger
   mobildata.
+- **Uden for hjemmet, eller når den direkte forbindelse ikke bliver oprettet, kommer billedet „via Toolkit“**
+  (v2.1.8): Toolkittet henter plæneklipperens kamera over dit hjemmenetværk og sender det videre til dig over
+  sin egen forbindelse, som du er logget ind på — gennem fjernlinket, Home Assistant og Nabu Casa. Sikre sider
+  afkoder det i software, iPhones afspiller det som Apple HLS, og en Windows-pc på en almindelig `http://`-side
+  (Home Assistant på LAN'et, `http://<address>:8787`) afspiller det over WebRTC gennem Toolkit-computerens port
+  **8788** (UDP + TCP), som Windows-installationsprogrammet åbner. Kan relæet ikke vise et billede, siger
+  status præcis hvorfor.
 - Kontrollen **Kameraforbindelse** (**Auto / Wi-Fi / 4G**) lader dig tvinge det. Lad den stå på **Auto**,
   eller vælg **4G**, hvis din plæneklipper kun nogensinde kører på mobilnettet. Den findes på begge
   kameravisninger, i fuld skærm og på hvert kamera i gitteret — én indstilling pr. klipper, gemt på serveren, så

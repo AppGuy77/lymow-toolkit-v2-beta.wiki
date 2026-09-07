@@ -21,7 +21,8 @@ Home Assistant OS-t használ? Használja inkább a **[Home Assistant-bővítmén
 NAS-on és Pi-n a megbízható felállás – ott a Docker bridge-hálózata gyakran nem továbbítja a közzétett portot a
 helyi hálózat többi része felé, ami a klasszikus „a `localhost` címen működik, telefonról elutasítja” tünetet
 adja. Docker Desktopon (Mac/Windows) a host mód csak localhostra korlátozódik, ezért azok a
-`docker-compose.desktop.yml` fájlt használják, amely rendesen közzéteszi a 8787-es portot.
+`docker-compose.desktop.yml` fájlt használják, amely rendesen közzéteszi a 8787-es portot (és a 8788-ast, UDP +
+TCP, a WiFi-kamera képéhez a hálózat többi PC-jén).
 
 Tipp, hogy ne kelljen minden alkalommal beírni a `-f` kapcsolót:
 ```bash
@@ -97,9 +98,12 @@ jelenti, hogy nem fut.
    ```
 3. **Tűzfal** –
    - Linux: `sudo ufw status verbose`; ha a 8787 nincs engedélyezve,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: engedélyezze a bejövő TCP 8787-et (fogadja el a Docker kérdését, vagy rendszergazdai PowerShellben:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (a 8788-as port, UDP + TCP, a WiFi-kamera képét viszi a hálózat többi PC-jén futó böngészőkhöz)
+   - Windows: engedélyezze a bejövő TCP 8787-et és az UDP + TCP 8788-at (fogadja el a Docker kérdéseit, vagy rendszergazdai PowerShellben:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: hagyja jóvá a kérdést, vagy Rendszerbeállítások → Hálózat → Tűzfal.
 4. **Jó az IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), vagy Rendszerbeállítások →
    Wi-Fi → Részletek (macOS). Ezután nyissa meg a `http://<that-IP>:8787` címet.

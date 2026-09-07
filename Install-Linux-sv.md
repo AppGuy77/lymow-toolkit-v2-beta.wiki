@@ -93,8 +93,9 @@ Se **[Avinstallera](Uninstalling-sv)**.
 
 - **Nåbar på `localhost` men avvisas från andra enheter** → brandvägg. Kontrollera `sudo ufw status verbose`; om 8787 inte är tillåten:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, bär WiFi-kamerabilden till webbläsare på andra datorer i ditt nätverk.)
 - **Inte nåbar alls** → kontrollera `sudo systemctl status lymow` och `sudo journalctl -u lymow -n 50`.
 
 Mer i **[Felsökning](Troubleshooting-sv)**.

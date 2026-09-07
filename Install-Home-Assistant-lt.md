@@ -78,7 +78,9 @@ viskas užbaigiama savaime. Nieko kopijuoti nereikia. Tada žr. **[Pirmasis pale
 
 - **Prievadas 8787.** Programa veikia paties Home Assistant kompiuterio tinkle, todėl bet kas jūsų
   vietiniame tinkle gali tiesiogiai pasiekti `http://<home-assistant-ip>:8787` — būtent dėl to prieiga iš telefono
-  veikia iš karto. Prievadą galite pakeisti programos kortelėje **Configuration**.
+  veikia iš karto. Prievadą galite pakeisti programos kortelėje **Configuration**. WiFi kameros vaizdas
+  Windows kompiuteriui, naršančiam paprastame `http://` puslapyje, tuo pačiu tinklu keliauja **8788**
+  prievadu (UDP + TCP); Home Assistant OS nieko atidaryti nereikia.
 - **Palikite paleistą.** *Start on boot* įjungta pagal numatymą. Suplanuoti pjovimai ir automatinis atkūrimas
   po gedimų vykdomi iš programos, todėl jai sustojus jie nevyksta.
 - **Jūsų duomenys išsaugomi.** Prisijungimas, nustatymai ir žemėlapio atsarginės kopijos laikomos programos nuolatiniame

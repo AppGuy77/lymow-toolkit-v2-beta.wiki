@@ -20,6 +20,8 @@ Dina slutförda klippningar och de löpande totalsummorna: klippt yta, nedlagd t
 - **Toolkit-datorn** — ledigt utrymme på enheten där Toolkits data ligger, live. Blir röd under 2 GB: på Home
   Assistant är det gränsen där tilläggsuppdateringar inte längre erbjuds och databasen kan gå sönder. Panelen
   öppnas även när Home Assistants egen Lagring-sida inte gör det.
+  Den säger också när disken är **skrivskyddad** (det gör Linux efter ett diskfel — disken kan vara på väg att gå
+  sönder): då kan inget sparas, och kommandon till klipparen skickas ändå men rapporterar att ingen säkerhetskopia sparades.
 - **RTK / GPS** — fixkvalitet (Ingen fix / Flytande / RTK fast), horisontell precision i meter,
   antal spårade satelliter per band, signal-brus-förhållande och åldern på korrektionsdata från
   basstationen (lägre är färskare och bättre).

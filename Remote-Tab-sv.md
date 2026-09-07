@@ -34,6 +34,12 @@ Kameran strömmar oavsett om klipparen är på ditt **Wi-Fi** hemma eller ute p�
   till Wi-Fi så fort klipparen går att nå där igen.
 - Statusen **talar alltid om vilken du är på**, så att du vet när du förbrukar
   mobildata.
+- **Borta hemifrån, eller när den direkta länken inte kommer till stånd, kommer bilden ”via Toolkit”** (v2.1.8):
+  Toolkit hämtar klipparens kamera över ditt hemnätverk och reläar den till dig över sin egen inloggade
+  anslutning — genom bortalänken, Home Assistant och Nabu Casa. Säkra sidor avkodar den i programvara,
+  iPhone spelar upp den som Apple HLS, och en Windows-dator på en vanlig `http://`-sida (Home Assistant i
+  det lokala nätverket, `http://<address>:8787`) spelar upp den över WebRTC via Toolkit-datorns port **8788**
+  (UDP + TCP), som Windows-installationsprogrammet öppnar. När reläet inte kan visa någon bild säger statusen exakt varför.
 - Ett reglage **Kameralänk** (**Auto / Wi-Fi / 4G**) låter dig tvinga valet. Låt det stå på **Auto**,
   eller välj **4G** om din klippare bara någonsin kör på mobildata. Det finns i båda kameravyerna, i helskärm
   och på varje kamera i rutnätet — en inställning per klippare, sparad på servern, så den är densamma på varje

@@ -20,6 +20,8 @@ Os seus cortes concluídos e os totais acumulados: área cortada, tempo gasto, c
 - **Computador do Toolkit** — espaço livre no disco onde estão os dados do Toolkit, em direto. Fica vermelho
   abaixo de 2 GB: no Home Assistant é o ponto em que as atualizações de add-ons deixam de ser oferecidas e a base
   de dados pode falhar. Este painel abre mesmo quando a página Armazenamento do Home Assistant não abre.
+  Também indica quando a unidade está **só de leitura** (o Linux faz isso após um erro de disco — a unidade pode
+  estar a falhar): nada pode então ser guardado, e os comandos para o corta-relva continuam a sair, mas avisam que não foi guardada nenhuma cópia de segurança.
 - **RTK / GPS** — qualidade da posição (Sem posição / Flutuante / RTK fixo), precisão horizontal em metros,
   satélites seguidos por banda, relação sinal-ruído e a idade dos dados de correção vindos da
   estação base (quanto mais baixa, mais recentes e melhores).

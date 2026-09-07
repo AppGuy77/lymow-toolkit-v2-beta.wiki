@@ -22,7 +22,8 @@ ongelma.
 kokoonpano Linuxissa/NAS:ssa/Pi:ssä — Dockerin siltaverkko ei siellä usein välitä julkaistua porttia
 muulle lähiverkolle, mistä seuraa klassinen ”toimii `localhost`-osoitteessa, puhelimesta yhteys evätään”
 -oire. Docker Desktopissa (Mac/Windows) host-tila toimii vain localhostissa, joten niissä käytetään
-tiedostoa `docker-compose.desktop.yml`, joka julkaisee portin 8787 kunnolla.
+tiedostoa `docker-compose.desktop.yml`, joka julkaisee portin 8787 kunnolla (ja portin 8788, UDP + TCP, WiFi-
+kameran kuvaa varten verkkosi muissa tietokoneissa).
 
 Vinkki, jolla vältät `-f`-valitsimen kirjoittamisen joka kerta:
 ```bash
@@ -98,9 +99,12 @@ Käy nämä läpi järjestyksessä. `0B / 0B` NET I/O -sarakkeessa `docker stats
    ```
 3. **Palomuuri** —
    - Linux: `sudo ufw status verbose`; jos porttia 8787 ei ole sallittu,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: salli saapuva TCP 8787 (hyväksy Dockerin kehote, tai järjestelmänvalvojana avatussa PowerShellissä:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille)
+   - Windows: salli saapuva TCP 8787 ja UDP + TCP 8788 (hyväksy Dockerin kehotteet, tai järjestelmänvalvojana avatussa PowerShellissä:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: hyväksy kehote, tai Järjestelmäasetukset → Verkko → Palomuuri.
 4. **Oikea IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) tai Järjestelmäasetukset →
    Wi-Fi → Lisätiedot (macOS). Avaa sitten selaimessa `http://<se-IP>:8787`.

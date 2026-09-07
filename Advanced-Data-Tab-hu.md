@@ -19,6 +19,8 @@ A befejezett nyírások és a folyamatos összesítők: nyírt terület, eltölt
 - **A Toolkit számítógépe** — szabad hely azon a meghajtón, ahol a Toolkit adatai vannak, élőben. 2 GB alatt
   pirosra vált: Home Assistant alatt ez az a pont, ahol már nem kínál bővítményfrissítést, és az adatbázis
   meghibásodhat. Ez a panel akkor is megnyílik, ha a Home Assistant saját Tárhely oldala nem.
+  Azt is jelzi, ha a meghajtó **csak olvasható** (a Linux lemezhiba után teszi ezt – a meghajtó meghibásodhat):
+  ekkor semmi nem menthető, a fűnyírónak szóló parancsok továbbra is kimennek, de jelzik, hogy nem készült biztonsági másolat.
 - **RTK / GPS** – a fix minősége (nincs fix / float / RTK fix), vízszintes pontosság méterben,
   sávonként követett műholdak, jel-zaj viszony, valamint a bázistól érkező korrekciós adat kora
   (az alacsonyabb frissebb és jobb).

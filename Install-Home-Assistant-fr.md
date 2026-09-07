@@ -79,7 +79,9 @@ cela se termine tout seul. Rien à copier ni coller. Voyez ensuite **[Premier d�
 
 - **Port 8787.** L'application tourne sur le réseau de l'hôte Home Assistant lui-même, donc tout appareil de votre
   réseau local peut atteindre `http://<home-assistant-ip>:8787` directement — c'est ce qui fait fonctionner l'accès depuis
-  le téléphone sans rien configurer. Vous pouvez changer le port dans l'onglet **Configuration** de l'application.
+  le téléphone sans rien configurer. Vous pouvez changer le port dans l'onglet **Configuration** de l'application. L'image
+  de la caméra WiFi destinée à un PC Windows qui navigue sur une page `http://` simple traverse le même réseau sur le
+  port **8788** (UDP + TCP) ; il n'y a rien à ouvrir sur Home Assistant OS.
 - **Laissez-la démarrée.** *Démarrer au démarrage* est activé par défaut. Les tontes programmées et la récupération
   automatique après erreur s'exécutent depuis l'application : si elle est arrêtée, elles n'ont pas lieu.
 - **Vos données sont conservées.** Identifiants, réglages et sauvegardes de carte vivent dans le dossier de données

@@ -1,5 +1,35 @@
 # Release History (v2 Beta)
 
+## v2.1.8-beta — 2026-09-07
+
+**The WiFi camera "via Toolkit" works again on Home Assistant, on the phone and away from home.** The Toolkit's
+camera relay wrote its configuration to the system's temporary folder, and on a Home Assistant machine whose disk
+had run out there was none — every relayed picture (the away link, Nabu Casa, the iPhone) failed with "No usable
+temporary directory found". The relay now keeps its configuration in the Toolkit's own data folder and, when even
+that cannot be written, starts with no file at all. A relay that cannot start says why on every screen, including
+the data drive's free space when the disk is the cause.
+
+**iPhone: "Tap to start the live picture" no longer hides a failure.** The phone showed that prompt on every retry
+whenever the relay had not started, and the tap did nothing. The phone now asks the Toolkit first and shows its
+reason; the tap prompt appears only when the phone itself refuses to autoplay (Low Power Mode).
+
+**The camera grid connects faster away from home.** Through the away link or Nabu Casa each tile waited about 30
+seconds on a direct WiFi link that cannot exist there before trying the relay. Away from home the tiles now go
+straight to the relay, as the single camera already did.
+
+**A mower command no longer fails because the Toolkit computer's disk cannot be written.** Turning the blades on in
+remote control (and other parameter changes) died with "OSError: Read-only file system" on a Home Assistant machine
+whose disk had gone read-only after a disk error, because the Toolkit saved a backup of the mower's configuration first.
+The command now goes out and the result says that no backup could be kept; the Advanced Data "Toolkit computer" panel
+says when the data drive is read-only, what that stops, and what to do.
+
+**Windows on a plain http page gets the WiFi picture.** Through Home Assistant on the local network, or at
+`http://<address>:8787`, the second and later cameras showed "Windows can't show the WiFi picture over plain
+http" whenever the direct link to that mower did not form. The relay should now play there over WebRTC, the
+decoding path the 4G camera uses, through the Toolkit computer's port 8788 (UDP + TCP). The Windows installer
+opens that port; Docker Desktop users add the two `8788` mappings from the updated compose file; Linux users with
+a firewall allow 8788.
+
 ## v2.1.7-beta — 2026-09-06
 
 **The Home Assistant add-on no longer fills your disk.** Every update built the add-on on your Home Assistant machine

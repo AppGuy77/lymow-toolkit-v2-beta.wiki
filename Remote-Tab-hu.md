@@ -26,6 +26,13 @@ A kamera akkor is közvetít, ha a fűnyíró az otthoni **Wi-Fi**-n van, és ak
 
 - **Először a Wi-Fi-t használja** (nincs mobiladat), és magától vált át 4G-re, majd abban a pillanatban visszavált Wi-Fi-re, amint a fűnyíró ott újra elérhető.
 - Az állapot **mindig megmutatja, éppen melyiken van**, így tudja, mikor költ mobiladatot.
+- **Otthonról távol, vagy ha a közvetlen kapcsolat nem jön létre, a kép „a Toolkiten keresztül” érkezik**
+  (v2.1.8): a Toolkit lekéri a fűnyíró kameráját az otthoni hálózaton, és a saját bejelentkezett kapcsolatán
+  továbbítja Önnek — az otthonon kívüli hivatkozáson, a Home Assistanton és a Nabu Casán keresztül. A biztonságos
+  oldalak szoftveresen dekódolják, az iPhone-ok Apple HLS-ként játsszák le, egy sima `http://` oldalon böngésző
+  Windows PC (Home Assistant a helyi hálózaton, `http://<address>:8787`) pedig WebRTC-n keresztül, a Toolkit
+  számítógépének **8788**-as portján (UDP + TCP), amelyet a Windows telepítő megnyit. Ha a relé nem tud képet
+  mutatni, az állapot pontosan megmondja, miért.
 - A **Kamerakapcsolat** vezérlővel (**Auto / Wi-Fi / 4G**) kikényszerítheti. Hagyja **Auto** állásban,
   vagy válassza a **4G**-t, ha a fűnyírója mindig csak mobilhálózaton fut. Mindkét kameranézetben, teljes
   képernyőn és a rács minden kameráján ott van — fűnyírónként egy beállítás, a szerveren mentve, így minden

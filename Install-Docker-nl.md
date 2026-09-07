@@ -22,7 +22,8 @@ Docker-probleem.
 betrouwbare opzet is — het bridge-netwerk van Docker stuurt daar een gepubliceerde poort vaak niet door naar
 de rest van je LAN, met het klassieke "werkt op `localhost`, geweigerd vanaf mijn telefoon" als
 gevolg. Op Docker Desktop (Mac/Windows) is host-modus alleen localhost, dus daar gebruik je
-`docker-compose.desktop.yml`, dat poort 8787 netjes publiceert.
+`docker-compose.desktop.yml`, dat poort 8787 netjes publiceert (en 8788, UDP + TCP, voor het
+WiFi-camerabeeld op andere pc's in je netwerk).
 
 Tip om niet elke keer `-f` te hoeven typen:
 ```bash
@@ -98,9 +99,12 @@ Loop deze op volgorde af. `0B / 0B` onder NET I/O in `docker stats` is normaal e
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; als 8787 niet is toegestaan,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: sta inkomend TCP 8787 toe (accepteer de Docker-melding, of in een PowerShell als beheerder:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, brengt het WiFi-camerabeeld naar browsers op andere pc's in je netwerk)
+   - Windows: sta inkomend TCP 8787 en UDP + TCP 8788 toe (accepteer de Docker-meldingen, of in een PowerShell als beheerder:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: keur de melding goed, of Systeeminstellingen → Netwerk → Firewall.
 4. **Het juiste IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), of Systeeminstellingen →
    Wi-Fi → Details (macOS). Ga daarna naar `http://<that-IP>:8787`.

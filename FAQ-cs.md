@@ -162,6 +162,10 @@ Zapněte **obojí**: **multicast routing** (obvykle LAN → IPTV) a **IGMP Snoop
 Že je příčina právě tady, poznáte podle toho, že **selhává i kamera přes Wi-Fi v oficiální
 aplikaci Lymow** — potřebuje totéž. Podrobnosti a ověřený funkční příklad: **[Řešení potíží](Troubleshooting-cs)**.
 
+Od verze v2.1.8 zkouší Toolkit nejdřív vlastní relé („WiFi přes Toolkit“: Toolkit si vyzvedne obraz z kamery
+přes vaši domácí síť a předá vám ho), takže i router, který blokuje multicast, obvykle WiFi obraz dostane —
+4G je až poslední možnost.
+
 ## Soukromí a zabezpečení
 
 **Kam putují moje přihlašovací údaje?**

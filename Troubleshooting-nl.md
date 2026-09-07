@@ -76,10 +76,13 @@ Docker Desktop op macOS/Windows gebruikt `docker-compose.desktop.yml`. Zie
    is afgeschermd van de rest van het LAN.
 3. **Firewall** — de gebruikelijke boosdoener:
    - **Linux:** `sudo ufw status verbose`; als 8787 niet is toegestaan:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** accepteer de melding van Docker/Windows, of in een PowerShell als beheerder:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (Het `.msi`-installatieprogramma voegt deze regel voor je toe — als je hem hebt verwijderd, zet dit hem terug.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (Het `.msi`-installatieprogramma voegt deze regels voor je toe — als je ze hebt verwijderd, zet dit ze terug.
+     8788 brengt het WiFi-camerabeeld naar browsers op andere pc's in je netwerk.)
    - **macOS:** Systeeminstellingen → Netwerk → Firewall → inkomende verbindingen toestaan.
 
 ---
@@ -180,6 +183,15 @@ de maaier" met alles wat de zone daadwerkelijk gaat gebruiken.
    bijvoorbeeld dat de maaier zijn eigen adres nog niet heeft gemeld en het cloudrecord voor hem het adres van
    een andere maaier is — en probeert hij het vanzelf opnieuw zodra de maaier antwoordt. Het algemene advies
    "zelfde netwerk / multicast" verschijnt alleen als er helemaal niets antwoordde.
+3c. **"Via Toolkit" is de relay** (v2.1.8). Buitenshuis, via Home Assistant of Nabu Casa, of als de
+   directe verbinding niet tot stand kwam, haalt de Toolkit het camerabeeld op via je thuisnetwerk en geeft het aan je door.
+   Staat er in de status *"WiFi via Toolkit geweigerd: …"*, dan zijn de woorden daarachter de eigen reden van de
+   Toolkit — bijvoorbeeld dat de gegevensschijf vol is (de Toolkit noemt de vrije ruimte). Toont een iPhone **"Tik om
+   het livebeeld te starten"**, dan heeft de telefoon zelf het automatisch afspelen geblokkeerd (Low Power Mode): tik erop.
+   Een Windows-pc op een gewone `http://`-pagina speelt de relay af via WebRTC over poort 8788 van de
+   Toolkit-computer; *"kon de videopoort van de Toolkit-computer niet bereiken"* betekent dat die poort wordt
+   geblokkeerd door de firewall van de Toolkit-computer (het Windows-installatieprogramma zet hem open;
+   Docker Desktop heeft de `8788`-toewijzingen uit het compose-bestand nodig).
 4. **Hij probeert het op 4G zelf één keer opnieuw** en zegt daarna gewoon dat het niet is gelukt in plaats van
    eindeloos te blijven draaien. Een beeld dat halverwege wegvalt, meldt **"verbinding verbroken"**.
 5. **Op macOS of Linux werkte de Wi-Fi-camera vóór v1.44.0 helemaal nooit.** Een onderdeel dat hij

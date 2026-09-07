@@ -76,10 +76,13 @@ Docker Desktop na macOS/Windows používá `docker-compose.desktop.yml`. Viz
    od zbytku LAN izolovaná.
 3. **Firewall** — obvyklý viník:
    - **Linux:** `sudo ufw status verbose`; pokud port 8787 není povolen:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** potvrďte výzvu Dockeru/Windows, nebo v PowerShellu spuštěném jako správce:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (Instalátor `.msi` toto pravidlo přidává za vás — pokud jste ho odstranili, tímto ho vrátíte.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (Instalátor `.msi` tato pravidla přidává za vás — pokud jste je odstranili, tímto je vrátíte.
+     8788 přenáší obraz WiFi kamery do prohlížečů na dalších počítačích ve vaší síti.)
    - **macOS:** System Settings → Network → Firewall → povolte příchozí spojení.
 
 ---
@@ -179,6 +182,14 @@ the mower“ se vším, co zóna skutečně použije.
 3b. **Odmítnutý obraz řekne proč.** Když Toolkit WiFi obraz nezobrazí, stav uvede důvod — například že sekačka
    ještě nenahlásila svou vlastní adresu a záznam v cloudu pro ni je adresou jiné sekačky — a zkusí to znovu sám,
    jakmile sekačka odpoví. Obecná rada „stejná síť / multicast“ se objeví jen tehdy, když neodpovědělo vůbec nic.
+3c. **„Přes Toolkit“ je relé** (v2.1.8). Mimo domov, přes Home Assistant nebo Nabu Casa a také tehdy, když se
+   přímé spojení nepodařilo navázat, si Toolkit vyzvedne obraz z kamery přes vaši domácí síť a přepošle vám ho.
+   Pokud stav hlásí *„WiFi přes Toolkit odmítnuto: …“*, slova za dvojtečkou jsou vlastní důvod Toolkitu —
+   například zaplněný datový disk (Toolkit uvede, kolik na něm zbývá místa). Když iPhone ukazuje **„Klepnutím
+   spustíte živý obraz“**, automatické přehrávání zablokoval sám telefon (režim nízké spotřeby): klepněte na něj.
+   Počítač s Windows na běžné stránce `http://` přehrává relé přes WebRTC skrz port 8788 počítače s Toolkitem;
+   *„nedostal se k video portu počítače s Toolkitem“* znamená, že je tento port blokovaný firewallem počítače
+   s Toolkitem (instalátor pro Windows ho otevírá; Docker Desktop potřebuje mapování `8788` ze souboru compose).
 4. **Na 4G to jednou samo zopakuje** a poté jasně řekne, že se nepodařilo spustit, místo aby se
    točilo donekonečna. Přenos, který vypadne uprostřed streamu, hlásí **„spojení ztraceno“**.
 5. **Na macOS nebo Linuxu před verzí v1.44.0 Wi-Fi kamera nikdy vůbec nefungovala.** Nebyla nainstalována

@@ -34,6 +34,12 @@ Kamera transliuoja vaizdą tiek tada, kai vejapjovė yra prijungta prie namų **
   pasiekiama per Wi-Fi, iškart grįžta prie jo.
 - Būsena **visada nurodo, kurį ryšį naudojate**, todėl žinote, kada naudojami mobilieji
   duomenys.
+- **Būnant ne namuose arba kai tiesioginis ryšys neužsimezga, vaizdas ateina „per Toolkit“** (v2.1.8):
+  Toolkit paima vejapjovės kameros vaizdą per jūsų namų tinklą ir perduoda jį jums savo paties prisijungusiu
+  ryšiu — per išorinę nuorodą, Home Assistant ir Nabu Casa. Saugūs puslapiai jį dekoduoja programine įranga,
+  iPhone telefonai groja jį kaip Apple HLS, o Windows kompiuteris paprastame `http://` puslapyje (Home Assistant
+  vietiniame tinkle, `http://<address>:8787`) groja jį per WebRTC pro Toolkit kompiuterio **8788** prievadą (UDP + TCP),
+  kurį atidaro Windows diegimo programa. Kai relė vaizdo parodyti negali, būsena tiksliai pasako kodėl.
 - Valdiklis **Kameros ryšys** (**Auto / Wi-Fi / 4G**) leidžia jį priverstinai pasirinkti. Palikite **Auto**
   arba pasirinkite **4G**, jei jūsų vejapjovė visada veikia tik per mobilųjį ryšį. Jis yra abiejuose kameros
   rodiniuose, per visą ekraną ir prie kiekvienos tinklelio kameros — vienas nustatymas kiekvienai vejapjovei,

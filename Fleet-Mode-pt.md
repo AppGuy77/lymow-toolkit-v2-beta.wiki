@@ -74,6 +74,8 @@ Ativar, Executar agora, Saltar e Eliminar atuam sobre a cópia de cada robô. As
   própria ligação **Auto / WiFi / 4G** (uma definição por corta-relva, partilhada com o separador Comando e a câmara da Visão geral, guardada no servidor), um **✕** vermelho para largar um feed, um interruptor **Manter ligada** (essa
   câmara continua em direto quando a página está em segundo plano; as outras param e reiniciam quando regressa), o botão
   da luz, a pílula de telemetria e os botões de tarefa do próprio robô.
+- **Fora de casa** (a ligação de acesso remoto, o Nabu Casa) cada mosaico usa logo a retransmissão do Toolkit em vez de tentar uma
+  ligação direta que não consegue atravessar o túnel (v2.1.8) — as imagens chegam em segundos, e não ao fim de meio minuto.
 - **Telemóveis:** a grelha tem uma coluna na vertical e duas colunas na horizontal; deslize para ver o resto. O ecrã inteiro é
   **apenas horizontal**: toque em ⛶ na vertical e a imagem é apresentada de lado até rodar o telemóvel; ao voltar
   à vertical o ecrã inteiro termina.

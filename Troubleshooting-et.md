@@ -76,10 +76,13 @@ macOS/Windows Docker Desktop kasutab faili `docker-compose.desktop.yml`. Vaata
    ülejäänud kohtvõrgust eraldatud.
 3. **Tulemüür** — tavaline süüdlane:
    - **Linux:** `sudo ufw status verbose`; kui 8787 pole lubatud:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** kinnita Dockeri/Windowsi küsimus või käivita administraatori PowerShellis:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (`.msi` paigaldaja lisab selle reegli sinu eest — kui sa selle eemaldasid, paneb see selle tagasi.)
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (`.msi` paigaldaja lisab need reeglid sinu eest — kui sa need eemaldasid, paneb see need tagasi.
+     8788 kannab WiFi-kaamera pilti sinu võrgu teistes arvutites olevatele brauseritele.)
    - **macOS:** System Settings → Network → Firewall → luba sissetulevad ühendused.
 
 ---
@@ -179,6 +182,14 @@ the mower” koos kõigega, mida tsoon tegelikult kasutab.
 3b. **Keeldutud pilt ütleb, miks.** Kui Toolkit WiFi-pilti ei näita, nimetab olek põhjuse — näiteks et niiduk
    pole veel oma aadressi teatanud ja pilve kirje tema kohta on teise niiduki aadress — ning proovib ise uuesti
    niipea, kui niiduk vastab. Üldine soovitus „sama võrk / multicast“ ilmub ainult siis, kui üldse midagi ei vastanud.
+3c. **„Toolkiti kaudu“ on relee** (v2.1.8). Kodust eemal, Home Assistanti või Nabu Casa kaudu või siis, kui
+   otseühendust ei tekkinud, toob Toolkit kaamerapildi sinu koduvõrgu kaudu ja edastab selle sulle.
+   Kui olek ütleb *„WiFi Toolkiti kaudu keelduti: …“*, on sellele järgnevad sõnad Toolkiti enda põhjus —
+   näiteks et andmeketas on täis (Toolkit nimetab oma vaba ruumi). Kui iPhone näitab **„Puuduta
+   otsepildi käivitamiseks“**, blokeeris automaatse esituse telefon ise (Low Power Mode ehk energiasäästurežiim):
+   puuduta seda. Windowsi arvuti tavalisel `http://` lehel esitab relee WebRTC kaudu Toolkiti arvuti pordi
+   8788 kaudu; *„ei saanud ühendust Toolkiti arvuti videopordiga“* tähendab, et see port on Toolkiti arvuti
+   tulemüüris blokeeritud (Windowsi paigaldaja avab selle; Docker Desktop vajab compose-failist `8788` pordisuunamisi).
 4. **4G-l proovib ta ise ühe korra uuesti** ja ütleb seejärel selgelt, et käivitamine ei õnnestunud, selle asemel et
    lõputult keerelda. Poole pealt katkev voog ütleb **„connection lost”**.
 5. **macOS-is ja Linuxis ei töötanud Wi-Fi kaamera enne versiooni v1.44.0 üldse.** Vajalik komponent

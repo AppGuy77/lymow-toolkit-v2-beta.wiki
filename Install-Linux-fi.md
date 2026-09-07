@@ -121,8 +121,9 @@ Katso **[Asennuksen poisto](Uninstalling-fi)**.
 - **Tavoitettavissa osoitteessa `localhost`, mutta muut laitteet eivät pääse** → palomuuri. Tarkista
   `sudo ufw status verbose`; jos porttia 8787 ei ole sallittu:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, välittää WiFi-kameran kuvan verkkosi muiden tietokoneiden selaimille.)
 - **Ei tavoitettavissa lainkaan** → tarkista `sudo systemctl status lymow` ja
   `sudo journalctl -u lymow -n 50`.
 

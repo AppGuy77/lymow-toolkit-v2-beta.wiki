@@ -162,6 +162,10 @@ Activa **los dos**: **multicast routing** (normalmente en LAN → IPTV) e **IGMP
 Sabrás que esta es la causa cuando **la cámara por WiFi de la aplicación oficial de Lymow también falla** — necesita
 lo mismo. Detalles y un ejemplo que funciona: **[Solución de problemas](Troubleshooting-es)**.
 
+Desde la v2.1.8 el Toolkit prueba primero su propio relé («WiFi a través del Toolkit»: el Toolkit toma la cámara
+por tu red de casa y te la pasa a ti), así que un router que bloquea el multicast normalmente sigue dando
+imagen por WiFi — el 4G es solo el último recurso.
+
 ## Privacidad y seguridad
 
 **¿A dónde van mis credenciales?**

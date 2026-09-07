@@ -78,7 +78,9 @@ täpselt nagu varem ja sul läheb seda ikka vaja ühe asja jaoks: telefoni QR-li
 
 - **Port 8787.** Rakendus töötab Home Assistanti hosti enda võrgus, nii et kõik sinu
   kohtvõrgus pääseb otse aadressile `http://<home-assistant-ip>:8787` — just see paneb telefonist ligipääsu
-  kohe tööle. Porti saad muuta rakenduse vahekaardil **Seadistus**.
+  kohe tööle. Porti saad muuta rakenduse vahekaardil **Seadistus**. WiFi-kaamera pilt
+  Windowsi arvutile, mis sirvib tavalisel `http://` lehel, liigub samas võrgus üle
+  pordi **8788** (UDP + TCP); Home Assistant OS-is pole midagi avada vaja.
 - **Jäta see käima.** *Käivita alglaadimisel* on vaikimisi sees. Ajastatud niitmised ja rikete
   automaatne taastumine töötavad rakendusest, nii et kui see on peatatud, siis neid ei toimu.
 - **Sinu andmed säilivad.** Sisselogimine, seaded ja kaardi varukoopiad elavad rakenduse püsivas

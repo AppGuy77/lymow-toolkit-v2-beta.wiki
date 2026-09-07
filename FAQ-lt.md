@@ -162,6 +162,10 @@ jie niekada nesusitinka ir kamera persijungia į 4G (kuris eina per debesį).
 Kad priežastis būtent ši, galite atpažinti iš to, kad **neveikia ir oficialios Lymow programėlės WiFi kamera** — jai
 reikia to paties. Išsamiau ir patikrintai veikiantis pavyzdys: **[Trikčių šalinimas](Troubleshooting-lt)**.
 
+Nuo v2.1.8 Toolkit pirmiausia bando savo relę („WiFi per Toolkit“: Toolkit paima kameros vaizdą per jūsų namų
+tinklą ir perduoda jį jums), tad net ir maršrutizatorius, blokuojantis multicast, paprastai vis tiek gauna
+WiFi vaizdą — 4G lieka tik kraštutinė priemonė.
+
 ## Privatumas ir saugumas
 
 **Kur keliauja mano prisijungimo duomenys?**

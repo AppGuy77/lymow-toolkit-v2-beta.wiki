@@ -22,7 +22,8 @@ problem.
 setup on Linux/NAS/Pi — Docker's bridge network there often won't forward a published port to
 the rest of your LAN, giving you the classic "works on `localhost`, refused from my phone"
 symptom. On Docker Desktop (Mac/Windows) host mode is localhost-only, so those use
-`docker-compose.desktop.yml`, which publishes port 8787 properly.
+`docker-compose.desktop.yml`, which publishes port 8787 properly (and 8788, UDP + TCP, for the WiFi
+camera picture on other PCs of your network).
 
 Tip to avoid typing `-f` every time:
 ```bash
@@ -98,9 +99,12 @@ Work through these in order. `0B / 0B` under NET I/O in `docker stats` is normal
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; if 8787 isn't allowed,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: allow inbound TCP 8787 (accept the Docker prompt, or in an elevated PowerShell:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, carries the WiFi camera picture to browsers on other PCs of your network)
+   - Windows: allow inbound TCP 8787 and UDP + TCP 8788 (accept the Docker prompts, or in an elevated PowerShell:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: approve the prompt, or System Settings → Network → Firewall.
 4. **Right IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), or System Settings →
    Wi-Fi → Details (macOS). Then browse to `http://<that-IP>:8787`.

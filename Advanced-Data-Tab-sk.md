@@ -20,6 +20,8 @@ Vaše dokončené kosenia a priebežné súčty: pokosená plocha, strávený č
 - **Počítač s Toolkitom** — voľné miesto na disku, kde sú dáta Toolkitu, naživo. Pod 2 GB sčervenie: v Home
   Assistante je to hranica, pod ktorou sa už neponúkajú aktualizácie doplnkov a databáza môže zlyhať. Tento panel
   sa otvorí, aj keď sa vlastná stránka Úložisko v Home Assistante neotvorí.
+  Hlási aj to, keď je disk **iba na čítanie** (Linux to urobí po chybe disku – disk môže zlyhávať): nič sa potom
+  nedá uložiť a príkazy kosačke sa stále odosielajú, ale hlásia, že sa neuložila žiadna záloha.
 - **RTK / GPS** — kvalita fixu (bez fixu / Float / RTK fixed), horizontálna presnosť v metroch,
   počet sledovaných satelitov v každom pásme, pomer signálu k šumu a vek korekčných dát zo
   základňovej stanice (nižší je čerstvejší a lepší).

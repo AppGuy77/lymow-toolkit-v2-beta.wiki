@@ -156,6 +156,10 @@ Kapcsolja BE **mindkettőt**: a **multicast routing** (általában LAN → IPTV)
 Arról ismerhető fel, hogy ez az ok, hogy a **hivatalos Lymow-alkalmazás WiFi-kamerája is hibázik** – ugyanezt
 igényli. Részletek és egy ismert, működő példa: **[Hibaelhárítás](Troubleshooting-hu)**.
 
+A v2.1.8-tól a Toolkit először a saját reléjét próbálja („WiFi a Toolkiten keresztül”: a Toolkit lekéri a kamerát
+az otthoni hálózaton, és továbbadja Önnek), így a multicastot blokkoló router mellett is általában van WiFi-kép –
+a 4G már csak a végső megoldás.
+
 ## Adatvédelem és biztonság
 
 **Hová kerülnek a bejelentkezési adataim?**

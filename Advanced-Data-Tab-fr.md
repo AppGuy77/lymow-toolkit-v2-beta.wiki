@@ -21,6 +21,8 @@ Vos tontes terminées et les totaux cumulés : surface tondue, temps passé, ton
   au rouge sous 2 Go : sous Home Assistant, c'est le seuil en dessous duquel les mises à jour de modules ne sont
   plus proposées et la base de données peut tomber en panne. Ce panneau s'ouvre même quand la page Stockage de
   Home Assistant ne s'ouvre plus.
+  Il indique aussi quand le disque est en **lecture seule** (Linux le fait après une erreur disque — le disque est
+  peut-être défaillant) : plus rien ne peut être enregistré, et les commandes envoyées à la tondeuse partent quand même mais signalent qu'aucune sauvegarde n'a été conservée.
 - **RTK / GPS** — qualité de la position (Aucune position / Flottant / RTK fixe), précision horizontale en mètres,
   satellites suivis par bande, rapport signal/bruit, et âge des données de correction provenant de la
   base (plus il est bas, plus elles sont fraîches et meilleures).

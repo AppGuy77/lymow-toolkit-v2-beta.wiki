@@ -57,8 +57,14 @@ Quasi sicuramente stai usando il file compose sbagliato. Linux/NAS/Pi usano `doc
 1. **Indirizzo giusto?** Usa l'**IP LAN** del computer, non `localhost`: `ipconfig` (Windows) · `hostname -I` (Linux) · Impostazioni di Sistema → Wi-Fi → Dettagli (macOS).
 2. **Stesso Wi-Fi?** I telefoni adorano passare in silenzio alla rete cellulare, o a una rete ospiti isolata dal resto della LAN.
 3. **Firewall** — il colpevole più comune:
-   - **Linux:** `sudo ufw status verbose`; se la 8787 non è consentita: `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - **Windows:** accetta la richiesta di Docker/Windows, oppure in un PowerShell con privilegi elevati: `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787` (L'installer `.msi` aggiunge questa regola per te — se l'hai rimossa, questo la ripristina.)
+   - **Linux:** `sudo ufw status verbose`; se la 8787 non è consentita:
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+   - **Windows:** accetta la richiesta di Docker/Windows, oppure in un PowerShell con privilegi elevati:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (L'installer `.msi` aggiunge queste regole per te — se le hai rimosse, questo le ripristina.
+     La 8788 porta l'immagine della telecamera WiFi ai browser sugli altri PC della tua rete.)
    - **macOS:** Impostazioni di Sistema → Rete → Firewall → consenti le connessioni in entrata.
 
 ---
@@ -125,6 +131,16 @@ Prima della v1.50.3, avviare un taglio poteva cancellare in silenzio parte delle
    motivo — per esempio che il robot non ha ancora comunicato il proprio indirizzo e il record del cloud per lui
    è l'indirizzo di un altro robot — e riprova da solo appena il robot risponde. Il consiglio generico
    «stessa rete / multicast» compare solo quando non ha risposto proprio nulla.
+3c. **«Tramite Toolkit» è il relay** (v2.1.8). Da fuori casa, attraverso Home Assistant o Nabu Casa, oppure
+   quando il collegamento diretto non si è formato, il Toolkit preleva l'immagine della telecamera sulla tua
+   rete di casa e te la ritrasmette. Se lo stato dice *«WiFi tramite Toolkit rifiutato: …»*, le parole che
+   seguono sono il motivo indicato dal Toolkit stesso — per esempio il disco dati pieno (il Toolkit indica
+   il suo spazio libero). Un iPhone che mostra **«Tocca per avviare l'immagine dal vivo»** significa che è il
+   telefono stesso a bloccare la riproduzione automatica (Risparmio energetico): toccalo. Un PC Windows su una
+   pagina `http://` semplice riproduce il relay via WebRTC attraverso la porta 8788 del computer del Toolkit;
+   *«non ha raggiunto la porta video del computer del Toolkit»* significa che quella porta è bloccata nel
+   firewall del computer del Toolkit (l'installer per Windows la apre; a Docker Desktop servono le mappature
+   `8788` del file compose).
 4. **Riprova una volta da solo** sul 4G, poi dice chiaramente che non è riuscito a partire invece di girare all'infinito. Un flusso che si interrompe a metà dice **«connessione persa»**.
 5. **Su macOS o Linux, prima della v1.44.0, la telecamera Wi-Fi non ha mai funzionato.** Un componente necessario (ffmpeg) non veniva installato, quindi ripiegava in silenzio sul **4G — dati cellulare**, a ogni sessione. Aggiornare risolve il problema — e dalla v1.50.2 ffmpeg non viene più usato affatto: la telecamera Wi-Fi funziona con un assistente molto più piccolo (go2rtc) che l'installer configura per te, avvisandoti se non ci riesce.
 6. **Su macOS, installa con `sudo`.** Senza, il Toolkit gira come normale app in background, e macOS impedisce a queste di raggiungere i dispositivi sulla tua rete — la telecamera fallisce con **«No route to host»** anche se il robot è raggiungibile. Vedi **[Installazione su macOS](Install-macOS-it)**.

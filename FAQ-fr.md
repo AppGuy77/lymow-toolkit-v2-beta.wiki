@@ -163,6 +163,10 @@ Activez **les deux** : le **multicast routing** (généralement LAN → IPTV) e
 Vous pouvez reconnaître cette cause au fait que **la caméra Wi-Fi de l'application Lymow officielle échoue aussi** — elle
 a besoin de la même chose. Détails et exemple de configuration qui fonctionne : **[Dépannage](Troubleshooting-fr)**.
 
+Depuis la v2.1.8, le Toolkit essaie d'abord son propre relais (« WiFi via le Toolkit » : le Toolkit récupère la caméra
+sur votre réseau domestique et vous la retransmet), si bien qu'un routeur qui bloque le multicast obtient malgré tout
+une image WiFi dans la plupart des cas — la 4G n'est plus qu'un dernier recours.
+
 ## Confidentialité et sécurité
 
 **Où vont mes identifiants ?**

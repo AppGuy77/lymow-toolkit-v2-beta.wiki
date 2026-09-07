@@ -22,7 +22,8 @@ problēma.
 konfigurācija uz Linux/NAS/Pi — Docker tilta tīkls tur bieži nepārsūta publicēto portu uz
 pārējo lokālo tīklu, radot klasisko simptomu „strādā uz `localhost`, no tālruņa noraidīts”.
 Uz Docker Desktop (Mac/Windows) host režīms ir tikai localhost, tāpēc tur lieto
-`docker-compose.desktop.yml`, kas portu 8787 publicē pareizi.
+`docker-compose.desktop.yml`, kas portu 8787 publicē pareizi (un 8788, UDP + TCP, WiFi
+kameras attēlam citos jūsu tīkla datoros).
 
 Padoms, lai katru reizi nebūtu jāraksta `-f`:
 ```bash
@@ -98,9 +99,12 @@ Izejiet cauri šiem soļiem pēc kārtas. `0B / 0B` zem NET I/O komandā `docker
    ```
 3. **Ugunsmūris** —
    - Linux: `sudo ufw status verbose`; ja 8787 nav atļauts,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: atļaujiet ienākošo TCP 8787 (apstipriniet Docker uzvedni vai paaugstinātā PowerShell:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, pārnes WiFi kameras attēlu uz pārlūkiem citos jūsu tīkla datoros)
+   - Windows: atļaujiet ienākošo TCP 8787 un UDP + TCP 8788 (apstipriniet Docker uzvednes vai paaugstinātā PowerShell:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: apstipriniet uzvedni vai System Settings → Network → Firewall.
 4. **Pareizā IP?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) vai System Settings →
    Wi-Fi → Details (macOS). Pēc tam atveriet `http://<tā-IP>:8787`.

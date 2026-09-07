@@ -77,8 +77,10 @@ termina por sí solo. Sin copiar ni pegar. Luego consulta **[Primer arranque e i
   en directo vive en el panel del Toolkit, y al actualizar se elimina la entidad antigua por ti.
 
 - **Puerto 8787.** La aplicación se ejecuta en la propia red del host de Home Assistant, así que cualquier cosa en tu
-  LAN puede acceder a `http://<ip-de-home-assistant>:8787` directamente — que es lo que hace que el acceso desde el móvil
-  funcione de serie. Puedes cambiar el puerto en la pestaña **Configuración** de la aplicación.
+  LAN puede acceder a `http://<home-assistant-ip>:8787` directamente — que es lo que hace que el acceso desde el
+  móvil funcione de serie. Puedes cambiar el puerto en la pestaña **Configuración** de la aplicación. La imagen de
+  la cámara por WiFi para un PC con Windows que navega en una página `http://` normal cruza esa misma red por el
+  puerto **8788** (UDP + TCP); en Home Assistant OS no hay nada que abrir.
 - **Déjala iniciada.** *Iniciar al arrancar* está activado de forma predeterminada. Los cortes programados y la recuperación
   automática de errores se ejecutan desde la aplicación, así que si está detenida, no ocurren.
 - **Tus datos persisten.** El inicio de sesión, los ajustes y las copias de seguridad del mapa viven en la carpeta de datos

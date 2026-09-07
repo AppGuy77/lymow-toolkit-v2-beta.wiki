@@ -122,8 +122,9 @@ Siehe **[Deinstallieren](Uninstalling-de)**.
 - **Über `localhost` erreichbar, aber von anderen Geräten abgewiesen** → Firewall. Prüfe
   `sudo ufw status verbose`; falls 8787 nicht erlaubt ist:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, überträgt das WLAN-Kamerabild an Browser auf anderen PCs in deinem Netzwerk.)
 - **Gar nicht erreichbar** → prüfe `sudo systemctl status lymow` und
   `sudo journalctl -u lymow -n 50`.
 

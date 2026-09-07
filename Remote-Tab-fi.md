@@ -33,6 +33,12 @@ Kamera lähettää kuvaa riippumatta siitä, onko leikkuri kotisi **WiFi**-verko
 - Se **käyttää ensin WiFiä** (ei mobiilidataa) ja siirtyy itse 4G:hen, palaten WiFiin heti kun
   leikkuri on taas sen kautta tavoitettavissa.
 - Tila **kertoo aina, kumpaa käytät**, joten tiedät, milloin kulutat mobiilidataa.
+- **Kodin ulkopuolella tai kun suora yhteys ei muodostu, kuva tulee ”Toolkitin kautta”** (v2.1.8):
+  Toolkit hakee leikkurin kameran kuvan kotiverkkosi kautta ja välittää sen sinulle omalla sisäänkirjautuneella
+  yhteydellään — etälinkin, Home Assistantin ja Nabu Casan kautta. Suojatut sivut purkavat sen ohjelmallisesti,
+  iPhonet toistavat sen Apple HLS -muodossa, ja Windows-tietokone tavallisella `http://`-sivulla (Home Assistant
+  lähiverkossa, `http://<address>:8787`) toistaa sen WebRTC:llä Toolkit-tietokoneen portin **8788** kautta (UDP + TCP),
+  jonka Windows-asennusohjelma avaa. Kun välitys ei voi näyttää kuvaa, tila kertoo tarkalleen miksi.
 - **Kamerayhteys**-valinnalla (**Auto / Wi-Fi / 4G**) voit pakottaa sen. Jätä se **Auto**-tilaan,
   tai valitse **4G**, jos leikkurisi toimii aina vain mobiiliverkossa. Se on molemmissa kameranäkymissä, koko
   näytön tilassa ja ruudukon jokaisessa kamerassa — yksi asetus leikkuria kohden, tallennettu palvelimelle, joten

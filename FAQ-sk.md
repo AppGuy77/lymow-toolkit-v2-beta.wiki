@@ -162,6 +162,10 @@ Zapnite **obe** tieto možnosti: **multicast routing** (zvyčajne LAN → IPTV) 
 Že je príčina práve v tomto, spoznáte podľa toho, že **zlyháva aj Wi-Fi kamera v oficiálnej aplikácii Lymow** — potrebuje
 to isté. Podrobnosti a overený funkčný príklad: **[Riešenie problémov](Troubleshooting-sk)**.
 
+Od verzie v2.1.8 Toolkit najprv skúša vlastné relé („WiFi cez Toolkit“: Toolkit načíta kameru cez vašu
+domácu sieť a pošle vám ju ďalej), takže aj router, ktorý blokuje multicast, obvykle obraz cez WiFi
+dostane — 4G je až posledná možnosť.
+
 ## Súkromie a bezpečnosť
 
 **Kam idú moje prihlasovacie údaje?**

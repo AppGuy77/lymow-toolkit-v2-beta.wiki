@@ -78,7 +78,9 @@ het rondt zichzelf af. Geen kopiëren/plakken. Zie daarna **[Eerste keer starten
 
 - **Poort 8787.** De app draait op het eigen netwerk van de Home Assistant-host, dus alles op je
   LAN kan `http://<home-assistant-ip>:8787` rechtstreeks bereiken — en dat is wat toegang vanaf je telefoon
-  meteen laat werken. Je kunt de poort wijzigen op het tabblad **Configuratie** van de app.
+  meteen laat werken. Je kunt de poort wijzigen op het tabblad **Configuratie** van de app. Het
+  WiFi-camerabeeld voor een Windows-pc die op een gewone `http://`-pagina kijkt, gaat over hetzelfde netwerk
+  via poort **8788** (UDP + TCP); op Home Assistant OS hoef je daarvoor niets open te zetten.
 - **Laat hem gestart.** *Starten bij opstarten* staat standaard aan. Geplande maaibeurten en automatisch
   herstel na storingen draaien vanuit de app, dus als hij gestopt is, gebeuren ze niet.
 - **Je gegevens blijven bewaard.** Login, instellingen en kaartback-ups staan in de permanente

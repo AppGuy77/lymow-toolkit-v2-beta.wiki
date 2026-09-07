@@ -93,8 +93,9 @@ Vedi **[Disinstallazione](Uninstalling-it)**.
 
 - **Raggiungibile su `localhost` ma rifiutato dagli altri dispositivi** → firewall. Controlla `sudo ufw status verbose`; se la 8787 non è consentita:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (La 8788, UDP + TCP, porta l'immagine della telecamera WiFi ai browser sugli altri PC della tua rete.)
 - **Non raggiungibile per niente** → controlla `sudo systemctl status lymow` e `sudo journalctl -u lymow -n 50`.
 
 Altro in **[Risoluzione dei problemi](Troubleshooting-it)**.

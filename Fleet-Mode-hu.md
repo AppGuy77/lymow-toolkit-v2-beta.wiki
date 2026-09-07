@@ -45,6 +45,9 @@ A naptár minden fűnyíró zónáit felsorolja. Válasszon zónákat bármelyik
 
 - **Kameraválasztó:** a térkép kamerájának van fűnyíró-legördülője — irányítsa bármelyik fűnyíróra.
 - **Kamerarács:** a 📷 a térképen flottamódban egyszerre nyitja meg minden fűnyíró kameráját. Koppintson egy képre, hogy csak azt a kamerát lássa teljes képernyőn (a többi kép leáll); a ⊞ Rács visszahozza a rácsot és újraindítja őket. Minden csempének saját **Auto / WiFi / 4G** kapcsolata van (fűnyírónként egy beállítás, közös a Távirányító lappal és az Áttekintés kamerájával, a szerveren mentve), piros **✕** a kép eltávolításához, **Bekapcsolva tartás** kapcsoló (az a kamera élő marad, amíg az oldal a háttérben van; a többi leáll, és visszatéréskor újraindul), a lámpa gombja, a telemetriajelző és a fűnyíró saját feladatgombjai.
+- **Otthonról távol** (az otthonon kívüli hivatkozáson, Nabu Casán) minden csempe azonnal a Toolkit reléjét
+  használja, ahelyett hogy olyan közvetlen kapcsolattal próbálkozna, amely nem jut át az alagúton (v2.1.8) — a
+  képek másodpercek alatt megérkeznek, nem fél perc múlva.
 - **Telefonok:** a rács állóban egy, fekvőben két oszlop; a többihez lapozzon. A teljes képernyő **csak fekvőben** van: koppintson a ⛶-re állóban, és a kép oldalt jelenik meg, amíg el nem forgatja a telefont; forgassa vissza állóba, és a teljes képernyő véget ér.
 - A 4G-képek a fűnyíró saját adatcsomagját használják. Az eszköztár oldalán nincs korlát — minden csempe maga dönt.
 

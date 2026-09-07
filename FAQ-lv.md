@@ -162,6 +162,10 @@ Ieslēdziet **abus**: **multicast routing** (parasti LAN → IPTV) un **IGMP Sno
 To, ka cēlonis ir šis, var pazīt pēc tā, ka **arī oficiālās Lymow lietotnes Wi-Fi kamera nedarbojas** — tai
 vajadzīgs tas pats. Detaļas un zināms strādājošs piemērs: **[Problēmu novēršana](Troubleshooting-lv)**.
 
+Kopš v2.1.8 Toolkit vispirms mēģina savu releju („WiFi caur Toolkit”: Toolkit paņem kameras attēlu
+jūsu mājas tīklā un nodod to tālāk jums), tāpēc arī rūteris, kas bloķē multiraidi, parasti tik un tā dod
+WiFi attēlu — 4G ir tikai galējais risinājums.
+
 ## Privātums un drošība
 
 **Kur nonāk mani pieteikšanās dati?**

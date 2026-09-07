@@ -45,6 +45,8 @@ Der Kalender listet die Zonen jedes Mähers. Wählen Sie Zonen von jedem beliebi
 
 - **Kameraauswahl:** die Kartenkamera hat ein Mäher-Auswahlfeld — richten Sie sie auf jeden Mäher.
 - **Kameraraster:** 📷 auf der Karte öffnet im Flottenmodus die Kameras aller Mäher auf einmal. Ein Bild antippen, um nur diese Kamera im Vollbild zu sehen (die anderen Feeds stoppen); ⊞ Raster bringt das Raster zurück und startet sie neu. Jede Kachel hat ihre eigene **Auto / WLAN / 4G**-Verbindung (eine Einstellung pro Mäher, dieselbe wie in der Fernsteuerung und der Übersichtskamera, auf dem Server gespeichert), ein rotes **✕** zum Entfernen eines Feeds, einen **Anlassen**-Schalter (diese Kamera bleibt live, wenn die Seite im Hintergrund ist; die anderen stoppen und starten bei Ihrer Rückkehr neu), die Lichttaste, die Telemetrie-Pille und die Aufgabentasten des Mähers.
+- **Von unterwegs** (Link für unterwegs, Nabu Casa) nimmt jede Kachel sofort das Toolkit-Relais, statt es mit einer
+  direkten Verbindung zu versuchen, die den Tunnel nicht überwinden kann (v2.1.8) — die Bilder kommen in Sekunden, nicht nach einer halben Minute.
 - **Telefone:** das Raster ist hochkant eine Spalte und quer zwei; wischen Sie für den Rest. Vollbild gibt es **nur quer**: ⛶ hochkant antippen und das Bild wird seitlich gezeigt, bis Sie das Telefon drehen; zurück nach hochkant drehen und das Vollbild endet.
 - 4G-Feeds nutzen den Datentarif des Mähers. Es gibt keine Grenze auf Toolkit-Seite — jede Kachel entscheidet für sich.
 

@@ -28,7 +28,7 @@ Her er, hvad den faktisk gør:
 | Dine data (login, kort, sikkerhedskopier, indstillinger) | `C:\ProgramData\Lymow` |
 | Tjenestelog | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows-tjeneste | **`LymowToolkit`** — starter automatisk ved opstart |
-| Firewall | En indgående regel for **TCP 8787**, så telefoner og andre pc'er på dit Wi-Fi kan nå den |
+| Firewall | Indgående regler for **TCP 8787** (dashboardet) og **UDP + TCP 8788** (WiFi-kamerabilledet til browsere på andre pc'er i dit netværk), så telefoner og andre pc'er på dit Wi-Fi kan nå den |
 | Genveje | Skrivebord + Startmenu: **Lymow Toolkit** (åbner dashboardet), **Lymow Tray** |
 
 Den medbringer sin egen Python, `go2rtc` (livekameraet) og `cloudflared` — du skal ikke installere andet.

@@ -79,7 +79,9 @@ läuft von allein durch. Kein Kopieren/Einfügen. Dann weiter mit **[Erster Star
 
 - **Port 8787.** Die App läuft im eigenen Netzwerk des Home-Assistant-Hosts, sodass alles in deinem LAN
   `http://<home-assistant-ip>:8787` direkt erreichen kann — genau das lässt den Handy-Zugriff auf Anhieb
-  funktionieren. Den Port kannst du im Tab **Konfiguration** der App ändern.
+  funktionieren. Den Port kannst du im Tab **Konfiguration** der App ändern. Das WLAN-Kamerabild für einen
+  Windows-PC, der auf einer einfachen `http://`-Seite surft, läuft über dasselbe Netzwerk auf Port **8788**
+  (UDP + TCP); auf Home Assistant OS ist dafür nichts zu öffnen.
 - **Lass sie gestartet.** *Beim Booten starten* ist standardmäßig an. Geplante Mähvorgänge und die
   Auto-Wiederaufnahme nach Fehlern laufen aus der App heraus — ist sie gestoppt, passieren sie nicht.
 - **Deine Daten bleiben erhalten.** Anmeldung, Einstellungen und Kartensicherungen liegen im persistenten

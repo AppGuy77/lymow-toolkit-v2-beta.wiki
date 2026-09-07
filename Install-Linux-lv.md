@@ -121,8 +121,9 @@ Skatiet **[Atinstalēšana](Uninstalling-lv)**.
 - **Sasniedzams uz `localhost`, bet no citām ierīcēm noraidīts** → ugunsmūris. Pārbaudiet
   `sudo ufw status verbose`; ja 8787 nav atļauts:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, pārnes WiFi kameras attēlu uz pārlūkiem citos jūsu tīkla datoros.)
 - **Nav sasniedzams vispār** → pārbaudiet `sudo systemctl status lymow` un
   `sudo journalctl -u lymow -n 50`.
 

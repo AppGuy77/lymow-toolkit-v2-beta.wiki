@@ -18,6 +18,8 @@ Valmiit leikkuusi ja juoksevat kokonaismäärät: leikattu pinta-ala, käytetty 
 - **Toolkit-tietokone** — vapaa tila asemalla, jolla Toolkitin data on, reaaliajassa. Muuttuu punaiseksi alle
   2 GB:n: Home Assistantissa se on raja, jonka alapuolella lisäosien päivityksiä ei enää tarjota ja tietokanta voi
   pettää. Tämä paneeli aukeaa silloinkin, kun Home Assistantin oma Tallennustila-sivu ei aukea.
+  Se kertoo myös, kun asema on **vain luku -tilassa** (Linux tekee niin levyvirheen jälkeen — asema saattaa olla
+  vikaantumassa): silloin mitään ei voi tallentaa, ja leikkurin komennot lähtevät silti, mutta ilmoittavat, ettei varmuuskopiota tallennettu.
 - **RTK / GPS** — paikannuksen laatu (Ei paikannusta / Kelluva / RTK kiinnitetty), vaakatarkkuus metreinä,
   seuratut satelliitit kaistoittain, signaali-kohinasuhde ja tukiaseman korjaustietojen ikä (pienempi on
   tuoreempi ja parempi).

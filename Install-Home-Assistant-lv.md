@@ -78,7 +78,9 @@ tas pabeidzas pats. Nekas nav jākopē/jāielīmē. Pēc tam skatiet **[Pirmā p
 
 - **Ports 8787.** Lietotne darbojas paša Home Assistant resursdatora tīklā, tāpēc jebkas jūsu
   lokālajā tīklā var tieši sasniegt `http://<home-assistant-ip>:8787` — tieši tāpēc piekļuve no tālruņa
-  strādā uzreiz. Portu var mainīt lietotnes cilnē **Configuration**.
+  strādā uzreiz. Portu var mainīt lietotnes cilnē **Configuration**. WiFi kameras attēls
+  Windows datoram, kas lapu atver ar vienkāršu `http://`, iet pa to pašu tīklu portā
+  **8788** (UDP + TCP); Home Assistant OS nekas nav jāatver.
 - **Atstājiet to palaistu.** *Start on boot* pēc noklusējuma ir ieslēgts. Plānotās pļaušanas un kļūmju
   automātiskā atkopšana darbojas no lietotnes, tāpēc, ja tā ir apturēta, tās nenotiek.
 - **Jūsu dati saglabājas.** Pieteikšanās dati, iestatījumi un kartes rezerves kopijas atrodas lietotnes pastāvīgajā

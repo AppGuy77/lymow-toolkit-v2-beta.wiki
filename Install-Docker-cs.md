@@ -22,7 +22,8 @@ s Dockerem.
 nastavení na Linuxu/NAS/Pi — síť bridge v Dockeru tam často nepředává publikovaný port do
 zbytku vaší sítě LAN, což vede ke klasickému příznaku „na `localhost` to funguje, z telefonu
 je spojení odmítnuto“. V Docker Desktopu (Mac/Windows) je režim host omezen jen na localhost, proto tam
-se používá `docker-compose.desktop.yml`, který port 8787 publikuje správně.
+se používá `docker-compose.desktop.yml`, který port 8787 publikuje správně (a 8788, UDP + TCP, pro obraz
+WiFi kamery na dalších počítačích ve vaší síti).
 
 Tip, jak nepsat pokaždé `-f`:
 ```bash
@@ -98,9 +99,12 @@ Projděte tyto kroky v uvedeném pořadí. `0B / 0B` ve sloupci NET I/O v `docke
    ```
 3. **Firewall** —
    - Linux: `sudo ufw status verbose`; pokud port 8787 není povolen,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows: povolte příchozí TCP 8787 (potvrďte výzvu Dockeru, nebo v PowerShellu spuštěném jako správce:
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, přenáší obraz WiFi kamery do prohlížečů na dalších počítačích ve vaší síti)
+   - Windows: povolte příchozí TCP 8787 a UDP + TCP 8788 (potvrďte výzvy Dockeru, nebo v PowerShellu spuštěném jako správce:
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS: potvrďte výzvu, nebo System Settings → Network → Firewall.
 4. **Správná IP adresa?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows) nebo System Settings →
    Wi-Fi → Details (macOS). Poté otevřete `http://<that-IP>:8787`.

@@ -162,6 +162,10 @@ Kytke **molemmat** näistä PÄÄLLE: **multicast routing** (yleensä LAN → IP
 Tunnistat tämän syyksi siitä, että **myös virallisen Lymow-sovelluksen WiFi-kamera epäonnistuu** — se
 tarvitsee saman asian. Tarkemmat tiedot ja toimivaksi todettu esimerkki: **[Vianmääritys](Troubleshooting-fi)**.
 
+Versiosta v2.1.8 alkaen Toolkit kokeilee ensin omaa välitystään (”WiFi Toolkitin kautta”: Toolkit hakee kameran
+kuvan kotiverkkosi kautta ja välittää sen sinulle), joten multicastin estävälläkin reitittimellä saa yleensä silti
+WiFi-kuvan — 4G on vasta viimeinen keino.
+
 ## Yksityisyys ja tietoturva
 
 **Minne tunnukseni menevät?**

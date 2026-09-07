@@ -36,7 +36,7 @@ Co ve skutečnosti udělá:
 | Vaše data (přihlášení, mapy, zálohy, nastavení) | `C:\ProgramData\Lymow` |
 | Protokol služby | `C:\ProgramData\Lymow\logs\service.log` |
 | Služba Windows | **`LymowToolkit`** — spouští se automaticky při startu systému |
-| Firewall | Příchozí pravidlo pro **TCP 8787**, aby se k němu dostaly telefony a další počítače ve vaší Wi-Fi |
+| Firewall | Příchozí pravidla pro **TCP 8787** (dashboard) a **UDP + TCP 8788** (obraz WiFi kamery pro prohlížeče na dalších počítačích ve vaší síti), aby se k němu dostaly telefony a další počítače ve vaší Wi-Fi |
 | Zástupci | Plocha + nabídka Start: **Lymow Toolkit** (otevře dashboard), **Lymow Tray** |
 
 Obsahuje vlastní Python, `go2rtc` (živá kamera) a `cloudflared` — nic dalšího neinstalujete.

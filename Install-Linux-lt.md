@@ -121,8 +121,9 @@ sudo bash uninstall.sh              # add --purge to also delete login + map bac
 - **Pasiekiamas per `localhost`, bet atmetamas iš kitų įrenginių** → užkarda. Patikrinkite
   `sudo ufw status verbose`; jei 8787 neleidžiamas:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, perduoda WiFi kameros vaizdą naršyklėms kituose jūsų tinklo kompiuteriuose.)
 - **Visai nepasiekiamas** → patikrinkite `sudo systemctl status lymow` ir
   `sudo journalctl -u lymow -n 50`.
 

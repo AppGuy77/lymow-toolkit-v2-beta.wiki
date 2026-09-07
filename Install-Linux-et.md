@@ -120,8 +120,9 @@ Vaata **[Eemaldamine](Uninstalling-et)**.
 - **Kättesaadav aadressil `localhost`, aga teistest seadmetest keeldutakse** → tulemüür. Kontrolli
   `sudo ufw status verbose`; kui 8787 pole lubatud:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (8788, UDP + TCP, kannab WiFi-kaamera pilti sinu võrgu teistes arvutites olevatele brauseritele.)
 - **Pole üldse kättesaadav** → kontrolli `sudo systemctl status lymow` ja
   `sudo journalctl -u lymow -n 50`.
 

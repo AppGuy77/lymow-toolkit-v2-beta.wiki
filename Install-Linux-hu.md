@@ -120,8 +120,9 @@ Lásd: **[Eltávolítás](Uninstalling-hu)**.
 - **A `localhost` címen elérhető, de más eszközökről elutasítja** → tűzfal. Ellenőrizze a
   `sudo ufw status verbose` paranccsal; ha a 8787 nincs engedélyezve:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (A 8788-as port, UDP + TCP, a WiFi-kamera képét viszi a hálózat többi PC-jén futó böngészőkhöz.)
 - **Egyáltalán nem érhető el** → ellenőrizze a `sudo systemctl status lymow` és a
   `sudo journalctl -u lymow -n 50` parancsokkal.
 

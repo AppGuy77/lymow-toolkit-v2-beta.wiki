@@ -22,7 +22,8 @@ fréquent.
 sur Linux/NAS/Pi — le réseau bridge de Docker n'y transmet souvent pas un port publié au reste de
 votre réseau local, d'où le symptôme classique « ça marche sur `localhost`, refusé depuis mon téléphone ».
 Sur Docker Desktop (Mac/Windows), le mode host se limite à localhost ; ces systèmes utilisent donc
-`docker-compose.desktop.yml`, qui publie correctement le port 8787.
+`docker-compose.desktop.yml`, qui publie correctement le port 8787 (et le 8788, UDP + TCP, pour l'image de la
+caméra WiFi sur les autres PC de votre réseau).
 
 Astuce pour éviter de taper `-f` à chaque fois :
 ```bash
@@ -98,9 +99,12 @@ veut **pas** dire qu'il est arrêté.
    ```
 3. **Pare-feu** —
    - Linux : `sudo ufw status verbose` ; si 8787 n'est pas autorisé,
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
-   - Windows : autorisez le TCP 8787 entrant (acceptez l'invite de Docker, ou dans un PowerShell administrateur :
-     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`)
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
+     (8788, UDP + TCP, transporte l'image de la caméra WiFi vers les navigateurs des autres PC de votre réseau)
+   - Windows : autorisez le TCP 8787 et l'UDP + TCP 8788 entrants (acceptez les invites de Docker, ou dans un PowerShell administrateur :
+     `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`)
    - macOS : acceptez l'invite, ou Réglages Système → Réseau → Coupe-feu.
 4. **La bonne IP ?** `ip addr` / `hostname -I` (Linux), `ipconfig` (Windows), ou Réglages Système →
    Wi-Fi → Détails (macOS). Puis ouvrez `http://<cette-IP>:8787`.

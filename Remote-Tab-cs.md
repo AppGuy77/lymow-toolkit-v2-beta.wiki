@@ -33,6 +33,12 @@ Kamera streamuje, ať už je sekačka na vaší domácí **Wi-Fi**, nebo venku n
 - **Nejprve použije Wi-Fi** (žádná mobilní data) a na 4G přejde sama, přičemž se přepne zpět
   na Wi-Fi ve chvíli, kdy je tam sekačka opět dostupná.
 - Stav **vám vždy řekne, na kterém spojení jste**, takže víte, kdy utrácíte mobilní data.
+- **Mimo domov — a také když se přímé spojení nepodaří navázat — přichází obraz „přes Toolkit“** (v2.1.8):
+  Toolkit si vyzvedne obraz z kamery sekačky přes vaši domácí síť a přepošle vám ho svým vlastním přihlášeným
+  spojením — přes odkaz pro přístup mimo domov, přes Home Assistant i přes Nabu Casa. Zabezpečené stránky ho
+  dekódují softwarově, iPhony ho přehrávají jako Apple HLS a počítač s Windows na běžné stránce `http://`
+  (Home Assistant v síti LAN, `http://<address>:8787`) ho přehrává přes WebRTC skrz port **8788** (UDP + TCP)
+  počítače s Toolkitem, který instalátor pro Windows otevírá. Když relé obraz zobrazit nemůže, stav přesně řekne proč.
 - Ovládací prvek **Spojení kamery** (**Auto / Wi-Fi / 4G**) vám umožní si to vynutit. Nechte ho na
   **Auto**, nebo zvolte **4G**, pokud vaše sekačka běží vždy jen na mobilní síti. Je na obou pohledech kamery,
   v celoobrazovkovém režimu i u každé kamery v mřížce — jedno nastavení pro každou sekačku, uložené na serveru,

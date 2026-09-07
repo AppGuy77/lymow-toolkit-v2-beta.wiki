@@ -120,8 +120,9 @@ Pozrite **[Odinštalovanie](Uninstalling-sk)**.
 - **Dostupný na `localhost`, ale z iných zariadení odmietnutý** → firewall. Skontrolujte
   `sudo ufw status verbose`; ak port 8787 nie je povolený:
   ```bash
-  sudo ufw allow 8787/tcp && sudo ufw reload
+  sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload
   ```
+  (Port 8788, UDP + TCP, prenáša obraz kamery cez WiFi do prehliadačov na iných počítačoch vo vašej sieti.)
 - **Vôbec nedostupný** → skontrolujte `sudo systemctl status lymow` a
   `sudo journalctl -u lymow -n 50`.
 

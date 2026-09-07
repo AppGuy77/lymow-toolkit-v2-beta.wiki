@@ -36,7 +36,7 @@ Dit is wat het precies doet:
 | Je gegevens (login, kaarten, back-ups, instellingen) | `C:\ProgramData\Lymow` |
 | Servicelog | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows-service | **`LymowToolkit`** — start automatisch bij het opstarten |
-| Firewall | Een inkomende regel voor **TCP 8787**, zodat telefoons en andere pc's op je wifi erbij kunnen |
+| Firewall | Inkomende regels voor **TCP 8787** (het dashboard) en **UDP + TCP 8788** (het WiFi-camerabeeld voor browsers op andere pc's in je netwerk), zodat telefoons en andere pc's op je wifi erbij kunnen |
 | Snelkoppelingen | Bureaublad + Startmenu: **Lymow Toolkit** (opent het dashboard), **Lymow Tray** |
 
 Het bevat zijn eigen Python, `go2rtc` (de livecamera) en `cloudflared` — je hoeft verder niets te installeren.

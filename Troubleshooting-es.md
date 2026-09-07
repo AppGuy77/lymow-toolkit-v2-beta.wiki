@@ -76,10 +76,13 @@ Docker Desktop en macOS/Windows usa `docker-compose.desktop.yml`. Consulta
    aislada del resto de la LAN.
 3. **Cortafuegos** — el culpable habitual:
    - **Linux:** `sudo ufw status verbose`; si el 8787 no está permitido:
-     `sudo ufw allow 8787/tcp && sudo ufw reload`
+     `sudo ufw allow 8787/tcp && sudo ufw allow 8788 && sudo ufw reload`
    - **Windows:** acepta el aviso de Docker/Windows, o en un PowerShell con permisos elevados:
      `New-NetFirewallRule -DisplayName "Lymow 8787" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8787`
-     (El instalador `.msi` añade esta regla por ti — si la quitaste, esto la vuelve a poner).
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol UDP -LocalPort 8788`
+     `New-NetFirewallRule -DisplayName "Lymow camera 8788" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8788`
+     (El instalador `.msi` añade estas reglas por ti — si las quitaste, esto las vuelve a poner.
+     El 8788 lleva la imagen de la cámara por WiFi a los navegadores de otros PC de tu red).
    - **macOS:** Ajustes del Sistema → Red → Firewall → permitir conexiones entrantes.
 
 ---
@@ -173,13 +176,22 @@ el robot» con todo lo que la zona usará realmente.
    es demasiado débil para transportar un flujo de vídeo desde donde está. Acerca el robot, añade
    un punto de acceso / repetidor cerca del césped, o usa el 4G para la cámara. (La telemetría y los comandos son
    minúsculos y sobreviven a un enlace débil mucho después de que el vídeo se detenga).
-3. **Forzarlo.** El control **Enlace de la cámara** (Auto / WiFi / 4G) te deja elegir. Si tu
+3. **Forzarlo.** El control **Enlace de cámara** (Auto / Wi-Fi / 4G) te deja elegir. Si tu
    robot solo funciona con datos móviles, pon **4G**. La elección es por cortacésped y la comparten la pestaña
    Control remoto, la cámara de Resumen y la cuadrícula, en cada dispositivo desde el que inicies sesión.
 3b. **Una imagen rechazada dice por qué.** Cuando el Toolkit no muestra una imagen WiFi, el estado indica el
    motivo — por ejemplo, que el cortacésped aún no ha informado de su propia dirección y el registro de la nube
    para él es la dirección de otro cortacésped — y lo reintenta solo en cuanto el cortacésped responde. El
    consejo genérico de «misma red / multicast» solo aparece cuando nada respondió en absoluto.
+3c. **«A través del Toolkit» es el relé** (v2.1.8). Fuera de casa, a través de Home Assistant o Nabu Casa, o cuando
+   el enlace directo no llegó a formarse, el Toolkit toma la cámara por tu red de casa y te la retransmite.
+   Si el estado dice *«WiFi a través del Toolkit rechazado: …»*, las palabras que siguen son el motivo del propio
+   Toolkit — por ejemplo, que la unidad de datos está llena (el Toolkit indica su espacio libre). Un iPhone que
+   muestra **«Toca para iniciar la imagen en directo»** significa que el propio teléfono bloqueó la reproducción
+   automática (modo de bajo consumo): tócalo. Un PC con Windows en una página `http://` normal reproduce el relé
+   por WebRTC a través del puerto 8788 del equipo del Toolkit; *«no pudo alcanzar el puerto de vídeo del equipo
+   del Toolkit»* significa que ese puerto está bloqueado en el cortafuegos del equipo del Toolkit (el instalador
+   de Windows lo abre; Docker Desktop necesita las asignaciones `8788` del archivo compose).
 4. **Reintenta una vez por sí solo** en 4G, y luego dice claramente que no pudo arrancar en lugar de
    quedarse girando para siempre. Un vídeo que se corta a mitad de emisión dice **«conexión perdida»**.
 5. **En macOS o Linux, antes de la v1.44.0, la cámara por WiFi nunca funcionó.** Un componente que

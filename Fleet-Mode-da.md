@@ -45,6 +45,8 @@ Kalenderen viser alle klipperes zoner. Vælg zoner fra enhver klipper — hver k
 
 - **Kameravælger:** kortets kamera har en klipper-rullemenu — ret det mod enhver klipper.
 - **Kameragitter:** 📷 på kortet i flådetilstand åbner alle klipperes kameraer på én gang. Tryk på et billede for kun at se det kamera i fuld skærm (de andre feeds stopper); ⊞ Gitter bringer gitteret tilbage og genstarter dem. Hver flise har sin egen **Auto / WiFi / 4G**-forbindelse (én indstilling pr. klipper, delt med fanen Fjernstyring og Oversigtskameraet, gemt på serveren), et rødt **✕** til at fjerne et feed, en **Hold tændt**-kontakt (det kamera forbliver live, når siden er i baggrunden; de andre stopper og genstarter, når du vender tilbage), lysknappen, telemetripillen og klipperens egne opgaveknapper.
+- **Uden for hjemmet** (fjernlinket, Nabu Casa) tager hver flise Toolkit-relæet med det samme i stedet for at prøve en
+  direkte forbindelse, der ikke kan komme gennem tunnelen (v2.1.8) — billederne kommer på sekunder, ikke efter et halvt minut.
 - **Telefoner:** gitteret er én kolonne lodret og to kolonner vandret; swipe for resten. Fuld skærm er **kun vandret**: tryk på ⛶ lodret, og billedet vises sidelæns, indtil du drejer telefonen; drej tilbage til lodret, og fuld skærm slutter.
 - 4G-feeds bruger klipperens eget dataabonnement. Der er ingen grænse på Toolkit-siden — hver flise bestemmer selv.
 

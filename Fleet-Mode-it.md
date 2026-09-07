@@ -74,6 +74,8 @@ Abilita, Esegui ora, Salta ed Elimina agiscono sulla copia di ogni robot. Anche 
   collegamento **Auto / WiFi / 4G** (un'impostazione per robot, condivisa con la scheda Controllo remoto e la telecamera della Panoramica, salvata sul server), una **✕** rossa per chiudere un flusso, un interruttore **Mantieni attiva** (quella
   telecamera resta attiva quando la pagina è in background; le altre si fermano e ripartono al vostro ritorno), il pulsante
   della luce, la pillola della telemetria e i pulsanti attività del robot stesso.
+- **Da fuori casa** (il collegamento da fuori casa, Nabu Casa) ogni riquadro usa subito il relay del Toolkit invece di tentare un
+  collegamento diretto che non può attraversare il tunnel (v2.1.8) — le immagini arrivano in pochi secondi, non dopo mezzo minuto.
 - **Telefoni:** la griglia è a una colonna in verticale e a due colonne in orizzontale; scorrete per il resto. Lo schermo intero è
   **solo orizzontale**: toccate ⛶ in verticale e l'immagine viene presentata ruotata finché non girate il telefono; tornando
   in verticale lo schermo intero termina.

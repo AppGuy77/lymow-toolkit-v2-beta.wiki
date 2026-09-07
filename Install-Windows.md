@@ -36,7 +36,7 @@ Here's what it actually does:
 | Your data (login, maps, backups, settings) | `C:\ProgramData\Lymow` |
 | Service log | `C:\ProgramData\Lymow\logs\service.log` |
 | Windows service | **`LymowToolkit`** — starts automatically at boot |
-| Firewall | An inbound rule for **TCP 8787**, so phones and other PCs on your Wi-Fi can reach it |
+| Firewall | Inbound rules for **TCP 8787** (the dashboard) and **UDP + TCP 8788** (the WiFi camera picture for browsers on other PCs of your network), so phones and other PCs on your Wi-Fi can reach it |
 | Shortcuts | Desktop + Start Menu: **Lymow Toolkit** (opens the dashboard), **Lymow Tray** |
 
 It bundles its own Python, `go2rtc` (the live camera), and `cloudflared` — you don't install anything else.

@@ -115,6 +115,10 @@ Attiva **entrambi**: **multicast routing** (di solito LAN → IPTV) e **IGMP Sno
 
 Puoi capire che è questa la causa quando **anche la telecamera Wi-Fi dell'app ufficiale Lymow fallisce** — ha bisogno della stessa cosa. Dettagli e un esempio funzionante: **[Risoluzione dei problemi](Troubleshooting-it)**.
 
+Dalla v2.1.8 il Toolkit prova prima il proprio relay («WiFi tramite Toolkit»: il Toolkit preleva l'immagine
+della telecamera sulla tua rete di casa e te la passa), quindi di solito anche un router che blocca il
+multicast ottiene comunque un'immagine WiFi — il 4G è solo l'ultima risorsa.
+
 ## Privacy e sicurezza
 
 **Dove vanno le mie credenziali?**

@@ -36,7 +36,7 @@ Esto es lo que hace realmente:
 | Tus datos (inicio de sesión, mapas, copias de seguridad, ajustes) | `C:\ProgramData\Lymow` |
 | Registro del servicio | `C:\ProgramData\Lymow\logs\service.log` |
 | Servicio de Windows | **`LymowToolkit`** — se inicia automáticamente al arrancar |
-| Cortafuegos | Una regla de entrada para **TCP 8787**, para que los móviles y otros PC de tu WiFi puedan acceder |
+| Cortafuegos | Reglas de entrada para **TCP 8787** (el panel) y **UDP + TCP 8788** (la imagen de la cámara por WiFi para los navegadores de otros PC de tu red), para que los móviles y otros PC de tu Wi-Fi puedan acceder |
 | Accesos directos | Escritorio + menú Inicio: **Lymow Toolkit** (abre el panel), **Lymow Tray** |
 
 Incluye su propio Python, `go2rtc` (la cámara en directo) y `cloudflared` — no tienes que instalar nada más.

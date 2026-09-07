@@ -45,6 +45,8 @@ Kalendář uvádí zóny každé sekačky. Vyberte zóny kterékoli sekačky —
 
 - **Výběr kamery:** kamera na mapě má rozbalovací seznam sekaček — namiřte ji na kteroukoli sekačku.
 - **Mřížka kamer:** 📷 na mapě v režimu flotily otevře kamery všech sekaček najednou. Klepnutím na obraz uvidíte jen tuto kameru na celé obrazovce (ostatní přenosy se zastaví); ⊞ Mřížka vrátí mřížku a znovu je spustí. Každá dlaždice má vlastní spojení **Auto / WiFi / 4G** (jedno nastavení pro každou sekačku, společné se záložkou Ovládání a kamerou Přehledu, uložené na serveru), červené **✕** k odebrání přenosu, přepínač **Ponechat zapnuté** (tato kamera zůstane živě, když je stránka na pozadí; ostatní se zastaví a po návratu znovu spustí), tlačítko světla, telemetrickou pilulku a vlastní tlačítka úloh sekačky.
+- **Mimo domov** (odkaz pro přístup mimo domov, Nabu Casa) použije každá dlaždice rovnou relé Toolkitu místo toho, aby
+  zkoušela přímé spojení, které tunelem projít nedokáže (v2.1.8) — obraz dorazí během několika sekund, ne až po půl minutě.
 - **Telefony:** mřížka je na výšku v jednom sloupci a na šířku ve dvou; zbytek posouvejte. Celá obrazovka je **jen na šířku**: klepněte na ⛶ na výšku a obraz se zobrazí bokem, dokud telefon neotočíte; otočte zpět na výšku a celá obrazovka skončí.
 - Přenosy přes 4G využívají vlastní datový tarif sekačky. Na straně Toolkitu žádný limit není — každá dlaždice rozhoduje sama.
 

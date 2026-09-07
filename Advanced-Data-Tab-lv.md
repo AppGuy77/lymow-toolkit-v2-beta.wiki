@@ -20,6 +20,8 @@ Jūsu pabeigtās pļaušanas un kopējie rādītāji: nopļautā platība, patē
 - **Toolkit dators** — brīvā vieta diskā, kur atrodas Toolkit dati, reāllaikā. Kļūst sarkans zem 2 GB: Home
   Assistant vidē tā ir robeža, zem kuras papildinājumu atjauninājumi vairs netiek piedāvāti un datubāze var
   sabojāties. Šis panelis atveras arī tad, kad paša Home Assistant lapa Krātuve neatveras.
+  Tas arī paziņo, kad disks ir **tikai lasāms** (Linux tā dara pēc diska kļūdas — disks, iespējams, bojājas):
+  tad nekas nevar tikt saglabāts, un pļāvēja komandas joprojām tiek nosūtītas, bet ziņo, ka dublējums netika saglabāts.
 - **RTK / GPS** — pozīcijas kvalitāte (Nav pozīcijas / Float / RTK fiksēts), horizontālā precizitāte metros,
   izsekoto satelītu skaits katrā joslā, signāla un trokšņa attiecība un korekciju datu vecums no
   bāzes (mazāks ir svaigāks un labāks).

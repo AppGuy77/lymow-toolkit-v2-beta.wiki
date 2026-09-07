@@ -19,6 +19,8 @@ Vaše dokončená sekání a průběžné součty: posekaná plocha, strávený 
 - **Počítač s Toolkitem** — volné místo na disku, kde jsou data Toolkitu, živě. Pod 2 GB zčervená: v Home
   Assistantu je to hranice, pod kterou se přestanou nabízet aktualizace doplňků a databáze může selhat.
   Tento panel se otevře, i když se vlastní stránka Úložiště v Home Assistantu neotevře.
+  Hlásí také, když je disk **pouze pro čtení** (Linux to udělá po chybě disku — disk může selhávat): nic se pak
+  nedá uložit a příkazy sekačce se stále odesílají, ale hlásí, že nebyla uložena žádná záloha.
 - **RTK / GPS** — kvalita fixu (Bez fixu / Float / RTK fixed), vodorovná přesnost v metrech,
   sledované satelity podle pásma, poměr signál/šum a stáří korekčních dat ze základny (nižší je
   čerstvější a lepší).

@@ -36,7 +36,7 @@ diegiama „Windows“ paslauga.
 | Jūsų duomenys (prisijungimas, žemėlapiai, atsarginės kopijos, nustatymai) | `C:\ProgramData\Lymow` |
 | Paslaugos žurnalas | `C:\ProgramData\Lymow\logs\service.log` |
 | „Windows“ paslauga | **`LymowToolkit`** — pasileidžia automatiškai įjungus kompiuterį |
-| Užkarda | Įeinančio ryšio taisyklė **TCP 8787** prievadui, kad telefonai ir kiti kompiuteriai jūsų „Wi-Fi“ tinkle galėtų jį pasiekti |
+| Užkarda | Įeinančio ryšio taisyklės **TCP 8787** (valdymo skydeliui) ir **UDP + TCP 8788** (WiFi kameros vaizdui naršyklėms kituose jūsų tinklo kompiuteriuose), kad telefonai ir kiti kompiuteriai jūsų „Wi-Fi“ tinkle galėtų jį pasiekti |
 | Nuorodos | Darbalaukyje ir meniu „Pradėti“: **Lymow Toolkit** (atidaro valdymo skydelį), **Lymow Tray** |
 
 Ji turi savo Python, `go2rtc` (tiesioginę kamerą) ir `cloudflared` — daugiau nieko diegti nereikia.

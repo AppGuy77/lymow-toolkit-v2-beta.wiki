@@ -20,6 +20,8 @@ Je voltooide maaibeurten en de lopende totalen: gemaaide oppervlakte, bestede ti
 - **Toolkit-computer** — vrije ruimte op de schijf waarop de gegevens van de Toolkit staan, live. Wordt rood onder
   2 GB: op Home Assistant is dat het punt waarop add-on-updates niet meer worden aangeboden en de database kan
   uitvallen. Dit paneel opent ook als Home Assistants eigen Opslag-pagina dat niet doet.
+  Het meldt ook wanneer de schijf **alleen-lezen** is (Linux doet dat na een schijffout — de schijf is mogelijk
+  defect): er kan dan niets worden opgeslagen, en maaiercommando's gaan nog steeds uit maar melden dat er geen back-up is bewaard.
 - **RTK / GPS** — kwaliteit van de fix (Geen fix / Float / RTK fixed), horizontale nauwkeurigheid in meters,
   gevolgde satellieten per band, signaal-ruisverhouding en de ouderdom van de correctiegegevens van het
   basisstation (lager is verser en beter).
