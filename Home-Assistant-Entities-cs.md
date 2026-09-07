@@ -112,7 +112,23 @@ Zapněte Vzdálený přístup zpět a karta se sama vrátí.
 
 Když je zapnuto **Publikovat do Home Assistantu**, Toolkit posílá každý pohyb sekačky jako push oznámení do aplikace Home Assistant ve vašem telefonu: začala sekat, dojela do zóny a začala ji sekat, zóna hotová, milníky průběhu, sečení dokončeno se souhrny, vrací se do stanice, zpět ve stanici, plně nabito, pozastaveno, chyby s názvem poruchy, zaseknutá, zvednutá, offline — plus to, co udělal sám Toolkit (plánovaný start, automatické pokračování, pauza kvůli RTK nebo hlídání spojení, návrat do stanice při slabé baterii, bezpečnostní zastavení). Každá zpráva uvádí sekačku, takže u flotily čtete „Johnny 5: zpět ve stanici, nabíjí se (62%)“.
 
-Jdou přes samotný Home Assistant do každého telefonu s aplikací Home Assistant Companion (v doplňku není potřeba žádný přístupový token). V **Nastavení → Home Assistant → Oznámení do telefonu** vyberete telefony, zapnete nebo vypnete čtyři skupiny událostí, nastavíte milníky průběhu a hodnotu plného nabití a stisknete **Odeslat zkušební oznámení**, abyste přesně viděli, co Home Assistant odpověděl. Tlačítka **Pozastavit, Pokračovat, Do stanice, Zrušit úlohu a Vymazat chybu** jsou přímo v oznámení a používají stejnou cestu příkazů jako tlačítka na panelu, takže vyžadují **Povolit Home Assistantu ovládat sekačku**. Každá událost také spustí pro každou sekačku **entitu události** Home Assistantu pro vaše vlastní automatizace a hlášení z reproduktorů.
+Jdou přes samotný Home Assistant do každého telefonu s aplikací Home Assistant Companion (v doplňku
+není potřeba žádný přístupový token). V **Nastavení → Home Assistant → Oznámení do telefonu** vyberete
+telefony, zapnete nebo vypnete čtyři skupiny událostí, nastavíte milníky průběhu a hodnotu plného nabití
+a stisknete **Odeslat zkušební oznámení**, abyste přesně viděli, co Home Assistant odpověděl.
+
+**Každé oznámení má vlastní přepínač** (v2.2.0). **Vybrat oznámení…** otevře úplný seznam 58 zpráv, které
+Toolkit umí odeslat — jeden řádek na každou zprávu, nejen čtyři skupiny — každou s vlastním přepínačem,
+s přesným zněním, které telefon zobrazí, a s tlačítkem **Test**, které tuto jednu zprávu hned odešle do
+vašich telefonů. U každé skupiny Zapnout vše / Vypnout vše, dále Výchozí a vyhledávací pole; počet vedle
+tlačítka ukazuje, kolik jich je zapnutých. Je to jeden seznam pro celý účet, uložený v Toolkitu, takže
+každý prohlížeč vidí totéž. Zpráva se odešle, jen když jsou zapnutá Push oznámení, je zapnutá její skupina
+a je zapnutý její vlastní přepínač; entita události se spouští při každé události dál. Zprávy, jejich akční
+tlačítka i ukázkové texty přicházejí v jazyce, který máte nastavený v Nastavení. Tlačítka **Pozastavit,
+Pokračovat, Do stanice, Zrušit úlohu a Vymazat chybu** jsou přímo v oznámení a používají stejnou cestu
+příkazů jako tlačítka na panelu, takže vyžadují **Povolit Home Assistantu ovládat sekačku**. Každá událost
+také spustí pro každou sekačku **entitu události** Home Assistantu pro vaše vlastní automatizace a hlášení
+z reproduktorů.
 
 ---
 

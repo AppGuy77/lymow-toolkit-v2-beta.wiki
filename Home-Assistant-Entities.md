@@ -121,7 +121,15 @@ dock, a safety stop). Every message names the mower, so a fleet reads "Johnny 5:
 They go through Home Assistant itself, to every phone that has the Home Assistant Companion app (on the add-on, no
 access token is needed). **Settings → Home Assistant → Phone notifications** lets you pick the phones, switch the four
 event groups on or off, set the progress milestones and the fully-charged level, and **Send a test notification** to see
-exactly what Home Assistant answered. **Pause, Resume, Dock, Cancel task and Clear error** buttons ride on the
+exactly what Home Assistant answered.
+
+**Every notification has its own switch** (v2.2.0). **Choose notifications…** opens the full list of the 58 messages the
+Toolkit can push — one row per message, not just the four groups — each with an on/off switch, the exact text the phone
+will show, and a **Test** button that sends that one message to your phones now. All on / All off per group, Defaults, and
+a search box; the count beside the button shows how many are on. It is one list for the whole account, saved on the
+Toolkit, so every browser sees the same. A message is pushed only when Push notifications is on, its group is on and its
+own switch is on; the event entity still fires for every event. The messages, their action buttons and the example texts
+arrive in the language set in Settings. **Pause, Resume, Dock, Cancel task and Clear error** buttons ride on the
 notification and use the same command path as the dashboard's buttons, so they need **Allow Home Assistant to control
 the mower**. Each event also fires a Home Assistant **event entity** per mower, for your own automations and speaker
 announcements.

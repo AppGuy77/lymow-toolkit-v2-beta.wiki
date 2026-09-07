@@ -114,7 +114,22 @@ blijft gewoon werken. Zet Toegang onderweg weer aan en de kaart komt vanzelf ter
 
 Met **Publiceren naar Home Assistant** aan stuurt de Toolkit elke beweging van de maaier als pushmelding naar de Home Assistant-app op je telefoon: begonnen met maaien, zone bereikt en begonnen met maaien, zone klaar, voortgangsmijlpalen, maaien klaar met de totalen, op weg terug naar het laadstation, terug op het laadstation, volledig opgeladen, gepauzeerd, fouten met de naam van de storing, vastgelopen, opgetild, offline — plus wat de Toolkit zelf heeft gedaan (een geplande start, automatisch hervatten, een RTK- of verbindingsbewakingspauze, aankoppelen bij lage batterij, een veiligheidsstop). Elk bericht noemt de maaier, dus bij een vloot lees je ‘Johnny 5: terug op het laadstation, aan het opladen (62%)’.
 
-Ze gaan via Home Assistant zelf naar elke telefoon met de Home Assistant Companion-app (in de add-on is geen toegangstoken nodig). Onder **Instellingen → Home Assistant → Telefoonmeldingen** kies je de telefoons, zet je de vier gebeurtenisgroepen aan of uit, stel je de voortgangsmijlpalen en het niveau voor ‘volledig opgeladen’ in, en druk je op **Testmelding sturen** om precies te zien wat Home Assistant antwoordde. De knoppen **Pauzeren, Hervatten, Laadstation, Taak annuleren en Fout wissen** staan op de melding en gebruiken hetzelfde opdrachtpad als de knoppen van het dashboard, dus ze hebben **Home Assistant de maaier laten bedienen** nodig. Elke gebeurtenis vuurt ook per maaier een Home Assistant-**gebeurtenis-entiteit** af, voor je eigen automatiseringen en aankondigingen op speakers.
+Ze gaan via Home Assistant zelf naar elke telefoon met de Home Assistant Companion-app (in de add-on is geen
+toegangstoken nodig). Onder **Instellingen → Home Assistant → Telefoonmeldingen** kies je de telefoons, zet je de vier
+gebeurtenisgroepen aan of uit, stel je de voortgangsmijlpalen en het niveau voor ‘volledig opgeladen’ in, en druk je op
+**Testmelding sturen** om precies te zien wat Home Assistant antwoordde.
+
+**Elke melding heeft een eigen schakelaar** (v2.2.0). **Meldingen kiezen…** opent de volledige lijst met de 58 berichten
+die de Toolkit kan pushen — één rij per bericht, niet alleen de vier groepen — elk met een aan/uit-schakelaar, de exacte
+tekst die de telefoon toont, en een **Test**-knop die dat ene bericht nu naar je telefoons stuurt. Alles aan / Alles uit
+per groep, Standaard, en een zoekvak; het aantal naast de knop laat zien hoeveel er aan staan. Het is één lijst voor het
+hele account, opgeslagen op de Toolkit, dus elke browser ziet hetzelfde. Een bericht wordt alleen gepusht als
+Pushmeldingen aan staat, de groep aan staat en de eigen schakelaar aan staat; de gebeurtenis-entiteit gaat nog steeds af
+bij elke gebeurtenis. De berichten, hun actieknoppen en de voorbeeldteksten komen binnen in de taal die in Instellingen
+is ingesteld. De knoppen **Pauzeren, Hervatten, Laadstation, Taak annuleren en Fout wissen** staan op de melding en
+gebruiken hetzelfde opdrachtpad als de knoppen van het dashboard, dus ze hebben **Home Assistant de maaier laten
+bedienen** nodig. Elke gebeurtenis vuurt ook per maaier een Home Assistant-**gebeurtenis-entiteit** af, voor je eigen
+automatiseringen en aankondigingen op speakers.
 
 ---
 

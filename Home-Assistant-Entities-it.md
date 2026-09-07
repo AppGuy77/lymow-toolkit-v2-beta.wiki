@@ -114,7 +114,22 @@ continua a funzionare. Riattiva Accesso da fuori e la scheda torna da sola.
 
 Con **Pubblica su Home Assistant** attivo, il Toolkit invia ogni movimento del robot come notifica push all’app Home Assistant sul tuo telefono: taglio avviato, zona raggiunta e taglio iniziato, zona completata, traguardi di avanzamento, taglio completato con i totali, ritorno alla base, di nuovo sulla base, carica completa, in pausa, errori con il nome del guasto, bloccato, sollevato, offline — più ciò che il Toolkit stesso ha fatto (un avvio programmato, una ripresa automatica, una pausa RTK o della guardia del collegamento, un ritorno alla base per batteria scarica, un arresto di sicurezza). Ogni messaggio nomina il robot, quindi con una flotta leggi «Johnny 5: di nuovo sulla base, in carica (62%)».
 
-Passano da Home Assistant stesso verso ogni telefono con l’app Home Assistant Companion (nel componente aggiuntivo non serve alcun token di accesso). In **Impostazioni → Home Assistant → Notifiche al telefono** scegli i telefoni, attivi o disattivi i quattro gruppi di eventi, imposti i traguardi di avanzamento e il livello di carica completa, e premi **Invia una notifica di prova** per vedere esattamente cosa ha risposto Home Assistant. I pulsanti **Pausa, Riprendi, Base, Annulla lavoro e Cancella errore** sono sulla notifica e usano la stessa via di comando dei pulsanti del pannello, quindi richiedono **Consenti a Home Assistant di controllare il robot**. Ogni evento attiva anche un’**entità evento** di Home Assistant per robot, per le tue automazioni e gli annunci sugli altoparlanti.
+Passano da Home Assistant stesso, verso ogni telefono con l’app Home Assistant Companion (nel componente aggiuntivo
+non serve alcun token di accesso). **Impostazioni → Home Assistant → Notifiche al telefono** ti permette di scegliere i
+telefoni, attivare o disattivare i quattro gruppi di eventi, impostare i traguardi di avanzamento e il livello di carica
+completa, e di premere **Invia una notifica di prova** per vedere esattamente cosa ha risposto Home Assistant.
+
+**Ogni notifica ha il proprio interruttore** (v2.2.0). **Scegli le notifiche…** apre l’elenco completo dei 58 messaggi
+che il Toolkit può inviare — una riga per ogni messaggio, non solo i quattro gruppi — ciascuna con un interruttore, il
+testo esatto che il telefono mostrerà e un pulsante **Prova** che invia subito quel singolo messaggio ai tuoi telefoni.
+Attiva tutte / Disattiva tutte per gruppo, i valori predefiniti e una casella di ricerca; il conteggio accanto al
+pulsante mostra quante sono attive. È un solo elenco per tutto l’account, salvato nel Toolkit, quindi ogni browser vede
+la stessa cosa. Un messaggio viene inviato solo quando «Notifiche push» è attivo, il suo gruppo è attivo e il suo
+interruttore è attivo; l’entità evento continua ad attivarsi per ogni evento. I messaggi, i loro pulsanti di azione e i
+testi di esempio arrivano nella lingua scelta in Impostazioni. I pulsanti **Pausa, Riprendi, Base, Annulla lavoro e
+Cancella errore** sono sulla notifica e usano la stessa via di comando dei pulsanti del pannello, quindi richiedono
+**Consenti a Home Assistant di controllare il robot**. Ogni evento attiva anche un’**entità evento** di Home Assistant
+per robot, per le tue automazioni e gli annunci sugli altoparlanti.
 
 ---
 

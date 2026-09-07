@@ -1,5 +1,18 @@
 # Release History (v2 Beta)
 
+## v2.2.0-beta — 2026-09-07
+
+**Every phone notification has its own switch.** Settings → Home Assistant → Phone notifications → **Choose
+notifications…** opens the full list of the 58 notifications the Toolkit can push — one row per message, not just the
+four groups — each with an on/off switch, the exact text the phone will show, and a **Test** button that sends that one
+message to your phones right now. All on / All off per group, Defaults, and a search box; the count beside the button
+shows how many are on. One list for the whole account, saved on the Toolkit, so every browser sees the same. A
+notification is sent only when Push notifications is on, its group is on and its own switch is on; the Home Assistant
+event entity still fires for every event.
+
+**Phone notifications arrive in the Toolkit's language.** The message on the phone, the action buttons on it and the
+example texts in the list use the language set in Settings, in all 15 translated languages.
+
 ## v2.1.8-beta — 2026-09-07
 
 **The WiFi camera "via Toolkit" works again on Home Assistant, on the phone and away from home.** The Toolkit's
