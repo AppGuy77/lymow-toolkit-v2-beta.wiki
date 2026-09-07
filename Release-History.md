@@ -1,5 +1,14 @@
 # Release History (v2 Beta)
 
+## v2.2.1-beta — 2026-09-07
+
+**The mower's own messages have their own rows too.** Rain detected, charging abnormal, geo-fence lock, new firmware, its
+own scheduled start, docked due to an error — each has its own row in Choose notifications, in the group it belongs to,
+so rain can stay on while firmware news is off. They had no rows and were never pushed. The list holds 66 notifications.
+
+**Notifications no longer depend on event logging.** With Settings → Log events switched off, only the safety guards
+reached the phone; every notification is now sent whether or not it is logged.
+
 ## v2.2.0-beta — 2026-09-07
 
 **Every phone notification has its own switch.** Settings → Home Assistant → Phone notifications → **Choose

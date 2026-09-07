@@ -121,7 +121,7 @@ schaltest die vier Ereignisgruppen ein oder aus, setzt die Fortschrittsmarken un
 und drückst **Test-Benachrichtigung senden**, um genau zu sehen, was Home Assistant geantwortet hat.
 
 **Jede Benachrichtigung hat ihren eigenen Schalter** (v2.2.0). **Benachrichtigungen wählen…** öffnet die vollständige
-Liste der 58 Nachrichten, die das Toolkit senden kann — eine Zeile pro Nachricht, nicht nur die vier Gruppen — jeweils
+Liste der 66 Nachrichten, die das Toolkit senden kann — eine Zeile pro Nachricht, nicht nur die vier Gruppen — jeweils
 mit einem Ein/Aus-Schalter, dem genauen Text, den das Handy zeigen wird, und einer Schaltfläche **Test**, die genau
 diese eine Nachricht sofort an deine Handys sendet. „Alle ein“ / „Alle aus“ pro Gruppe, „Standard (alle ein)“ und ein
 Suchfeld; die Zahl neben der Schaltfläche zeigt, wie viele eingeschaltet sind. Es ist eine Liste für das ganze Konto,
@@ -132,6 +132,10 @@ Beispieltexte kommen in der Sprache an, die in den Einstellungen gesetzt ist. Di
 Ladestation, Aufgabe abbrechen und Fehler löschen** sitzen auf der Benachrichtigung und nutzen denselben Befehlsweg
 wie die Tasten des Dashboards, brauchen also **Home Assistant darf den Mäher steuern**. Jedes Ereignis löst außerdem
 pro Mäher eine Home-Assistant-**Ereignis-Entität** aus, für deine eigenen Automatisierungen und Lautsprecher-Ansagen.
+
+Auch die eigenen Meldungen des Mähers werden gesendet — Regen erkannt, Ladeproblem, Geofence-Sperre, neue Firmware, sein eigener geplanter Start, wegen eines Fehlers angedockt — jede mit einer eigenen Zeile in der Liste, in der Gruppe, zu der sie gehört.
+
+Benachrichtigungen hängen nicht vom Ereignisprotokoll ab: Sie werden auch gesendet, wenn „Ereignisse protokollieren“ aus ist.
 
 ---
 

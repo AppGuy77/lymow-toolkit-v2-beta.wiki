@@ -117,7 +117,7 @@ není potřeba žádný přístupový token). V **Nastavení → Home Assistant 
 telefony, zapnete nebo vypnete čtyři skupiny událostí, nastavíte milníky průběhu a hodnotu plného nabití
 a stisknete **Odeslat zkušební oznámení**, abyste přesně viděli, co Home Assistant odpověděl.
 
-**Každé oznámení má vlastní přepínač** (v2.2.0). **Vybrat oznámení…** otevře úplný seznam 58 zpráv, které
+**Každé oznámení má vlastní přepínač** (v2.2.0). **Vybrat oznámení…** otevře úplný seznam 66 zpráv, které
 Toolkit umí odeslat — jeden řádek na každou zprávu, nejen čtyři skupiny — každou s vlastním přepínačem,
 s přesným zněním, které telefon zobrazí, a s tlačítkem **Test**, které tuto jednu zprávu hned odešle do
 vašich telefonů. U každé skupiny Zapnout vše / Vypnout vše, dále Výchozí a vyhledávací pole; počet vedle
@@ -129,6 +129,10 @@ Pokračovat, Do stanice, Zrušit úlohu a Vymazat chybu** jsou přímo v oznáme
 příkazů jako tlačítka na panelu, takže vyžadují **Povolit Home Assistantu ovládat sekačku**. Každá událost
 také spustí pro každou sekačku **entitu události** Home Assistantu pro vaše vlastní automatizace a hlášení
 z reproduktorů.
+
+Posílají se i vlastní zprávy sekačky — detekován déšť, abnormální nabíjení, zámek geofence, nový firmware, její vlastní naplánovaný start, ve stanici kvůli chybě — každá s vlastním řádkem v seznamu, ve skupině, kam patří.
+
+Oznámení nezávisí na protokolu událostí: odesílají se, i když je „Protokolovat události“ vypnuto.
 
 ---
 

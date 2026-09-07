@@ -119,7 +119,7 @@ non serve alcun token di accesso). **Impostazioni → Home Assistant → Notific
 telefoni, attivare o disattivare i quattro gruppi di eventi, impostare i traguardi di avanzamento e il livello di carica
 completa, e di premere **Invia una notifica di prova** per vedere esattamente cosa ha risposto Home Assistant.
 
-**Ogni notifica ha il proprio interruttore** (v2.2.0). **Scegli le notifiche…** apre l’elenco completo dei 58 messaggi
+**Ogni notifica ha il proprio interruttore** (v2.2.0). **Scegli le notifiche…** apre l’elenco completo dei 66 messaggi
 che il Toolkit può inviare — una riga per ogni messaggio, non solo i quattro gruppi — ciascuna con un interruttore, il
 testo esatto che il telefono mostrerà e un pulsante **Prova** che invia subito quel singolo messaggio ai tuoi telefoni.
 Attiva tutte / Disattiva tutte per gruppo, i valori predefiniti e una casella di ricerca; il conteggio accanto al
@@ -130,6 +130,10 @@ testi di esempio arrivano nella lingua scelta in Impostazioni. I pulsanti **Paus
 Cancella errore** sono sulla notifica e usano la stessa via di comando dei pulsanti del pannello, quindi richiedono
 **Consenti a Home Assistant di controllare il robot**. Ogni evento attiva anche un’**entità evento** di Home Assistant
 per robot, per le tue automazioni e gli annunci sugli altoparlanti.
+
+Anche i messaggi del robot stesso vengono inviati — pioggia rilevata, ricarica anomala, blocco geofence, nuovo firmware, il suo avvio programmato, sulla base a causa di un errore — ciascuno con una riga propria nell’elenco, nel gruppo a cui appartiene.
+
+Le notifiche non dipendono dal registro eventi: vengono inviate anche con «Registra eventi» disattivato.
 
 ---
 

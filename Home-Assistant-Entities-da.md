@@ -119,7 +119,7 @@ kræves intet adgangstoken). Under **Indstillinger → Home Assistant → Telefo
 telefonerne, slår de fire hændelsesgrupper til eller fra, sætter fremgangsmilepælene og niveauet for fuldt
 opladet, og trykker **Send en testnotifikation** for at se præcis, hvad Home Assistant svarede.
 
-**Hver notifikation har sin egen kontakt** (v2.2.0). **Vælg notifikationer…** åbner den fulde liste over de 58
+**Hver notifikation har sin egen kontakt** (v2.2.0). **Vælg notifikationer…** åbner den fulde liste over de 66
 beskeder, Toolkittet kan sende — én række pr. besked, ikke kun de fire grupper — hver med en til/fra-kontakt,
 den præcise tekst, telefonen viser, og en **Test**-knap, der sender netop den besked til dine telefoner nu.
 Alle til / Alle fra pr. gruppe, Standard og et søgefelt; tallet ved siden af knappen viser, hvor mange der er
@@ -130,6 +130,10 @@ kommer på det sprog, der er valgt i Indstillinger. Knapperne **Pause, Genoptag,
 og Ryd fejl** sidder på notifikationen og bruger samme kommandovej som dashboardets knapper, så de kræver
 **Tillad Home Assistant at styre plæneklipperen**. Hver hændelse udløser også en Home Assistant-**hændelsesenhed**
 pr. plæneklipper til dine egne automatiseringer og højttalerbeskeder.
+
+Plæneklipperens egne beskeder sendes også — regn registreret, unormal opladning, geofence-lås, ny firmware, dens egen planlagte start, sat i ladestationen på grund af en fejl — hver med sin egen række på listen, i den gruppe den hører til.
+
+Notifikationer afhænger ikke af hændelsesloggen: de sendes, selv når „Log hændelser“ er slået fra.
 
 ---
 

@@ -119,7 +119,7 @@ toegangstoken nodig). Onder **Instellingen → Home Assistant → Telefoonmeldin
 gebeurtenisgroepen aan of uit, stel je de voortgangsmijlpalen en het niveau voor ‘volledig opgeladen’ in, en druk je op
 **Testmelding sturen** om precies te zien wat Home Assistant antwoordde.
 
-**Elke melding heeft een eigen schakelaar** (v2.2.0). **Meldingen kiezen…** opent de volledige lijst met de 58 berichten
+**Elke melding heeft een eigen schakelaar** (v2.2.0). **Meldingen kiezen…** opent de volledige lijst met de 66 berichten
 die de Toolkit kan pushen — één rij per bericht, niet alleen de vier groepen — elk met een aan/uit-schakelaar, de exacte
 tekst die de telefoon toont, en een **Test**-knop die dat ene bericht nu naar je telefoons stuurt. Alles aan / Alles uit
 per groep, Standaard, en een zoekvak; het aantal naast de knop laat zien hoeveel er aan staan. Het is één lijst voor het
@@ -130,6 +130,10 @@ is ingesteld. De knoppen **Pauzeren, Hervatten, Laadstation, Taak annuleren en F
 gebruiken hetzelfde opdrachtpad als de knoppen van het dashboard, dus ze hebben **Home Assistant de maaier laten
 bedienen** nodig. Elke gebeurtenis vuurt ook per maaier een Home Assistant-**gebeurtenis-entiteit** af, voor je eigen
 automatiseringen en aankondigingen op speakers.
+
+Ook de eigen berichten van de maaier worden gepusht — regen gedetecteerd, laadprobleem, geofence-vergrendeling, nieuwe firmware, zijn eigen geplande start, aangekoppeld vanwege een fout — elk met een eigen rij in de lijst, in de groep waar het bij hoort.
+
+Meldingen hangen niet af van het gebeurtenislog: ze worden ook verstuurd als ‘Gebeurtenissen loggen’ uit staat.
 
 ---
 
