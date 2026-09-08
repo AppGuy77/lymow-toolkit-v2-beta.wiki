@@ -144,7 +144,7 @@ Aizsardzība darbojas patstāvīgi: Iestatījumos nekam nav jābūt ieslēgtam. 
 
 - slīdnis **“sliktāk nekā” precizitāte**
 - **pauze pie Float** fiksācijas (pļāvēja Float rādījums, aptuveni 40 cm)
-- **pauze, ja nav fiksācijas** (satelītu fiksācijas nav vispār, vai tikai parasts GPS metru precizitātē)
+- **pauze pie Nav pozīcijas** (vispār nav satelītu fiksācijas vai ir tikai vienkāršs GPS ar metru precizitāti). Vērtē pēc diviem rādījumiem: pļāvēja pozicionēšanas karodziņa un paša RTK uztvērēja stāvokļa, ko uzraugs vaicā ik pēc dažām sekundēm — uztvērēja svaigs Fiksēts vai Float rādījums skaitās kā fiksācija, jo karodziņš viens pats pēc katras izbraukšanas no bāzes 5–30 sekundes rāda Tikai GPS, kamēr uztvērējs paliek Fiksēts ar centimetru precizitāti (v2.2.2)
 
 Abi papildu noteikumi ir pelēki, kamēr nav ieslēgta pati aizsardzība — opciju nekad nevar ieslēgt bez slēdža, kas tai
 vajadzīgs, un pieskāriens pelēkai opcijai nosauc šo slēdzi. Logs tiešraidē rāda, ko aizsardzība redz un ko tā darītu,

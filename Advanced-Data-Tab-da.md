@@ -22,9 +22,7 @@ Dine gennemførte klipninger og de løbende totaler: klippet areal, brugt tid, g
   Dette panel åbner stadig, når Home Assistants egen Lager-side ikke vil.
   Det fortæller også, når drevet er **skrivebeskyttet** (det gør Linux efter en diskfejl — drevet kan være ved at
   fejle): så kan intet gemmes, og kommandoer til plæneklipperen sendes stadig, men melder at der ikke blev gemt nogen sikkerhedskopi.
-- **RTK / GPS** — fix-kvalitet (Intet fix / Float / RTK fast), vandret præcision i meter,
-  antal sporede satellitter per bånd, signal-støj-forhold og alderen på korrektionsdataene fra
-  basen (lavere er friskere og bedre).
+- **RTK / GPS** — fixkvalitet (Intet fix / Float / RTK fast) som Toolkittets dom ud fra robottens positioneringsflag og RTK-modtagerens egen friske måling (en note siger, hvilken der afgjorde det, når de er uenige), vandret præcision i meter, fulgte satellitter pr. bånd, signal-støj-forhold og alderen på korrektionsdata fra basen (lavere er friskere og bedre).
 - **Netværk / mobilnet** — hvilken forbindelse plæneklipperen bruger, Wi-Fi-navn og -signal, LTE-signal, SIM-
   status.
 - **„Alt“** — hver eneste værdi plæneklipperen sender, råt. Nyttigt, når nogen beder dig tjekke
@@ -114,10 +112,7 @@ Til at spore LoRa-radio- eller GPS-navigationsproblemer.
   svagt fix, mens plæneklipperen står på ladestationen under tagudhænget, er normalt; de samme tal under
   **Klipning** er den fejl, du jagter. Begge kolonner er også med i CSV- og TXT-downloadene, med
   status skrevet ud i ord.
-- Derefter måletidspunktet og aflæsningerne: fix-kvalitet og præcision, korrektionsalder, LoRa-gennemløb
-  per kanal, basestatus og fejlrate, **satellitter i alt og antal per bånd (L1/L2/L5)**,
-  **signal-støj-forhold per bånd**, **radiointerferens (CW)** og **modtagerforstærkning (PAG)** per kanal,
-  og position.
+- Derefter måletidspunktet og målingerne: fixkvalitet som robottens eget flag (**Fix-kv.**) og som Toolkittets dom (**Fix** — flaget hævet af en frisk måling fra RTK-modtageren, den værdi præcisionsovervågningen bedømmer) side om side, præcision, korrektionsalder, LoRa-gennemløb pr. kanal, basestatus og fejlrate, **satellitter i alt og antal pr. bånd (L1/L2/L5)**, **signal-støj-forhold pr. bånd**, **radiointerferens (CW)** og **modtagerforstærkning (PAG)** pr. kanal, samt position.
 - Logfiler, du optog **før v1.41.1**, viser også begge kolonner — status blev altid
   optaget, den blev bare ikke vist. Intet skal optages igen.
 

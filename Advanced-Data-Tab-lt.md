@@ -23,9 +23,7 @@ Jūsų užbaigti pjovimai ir bendros sumos: nupjautas plotas, sugaištas laikas,
   bazė gali sugesti. Šis skydelis atsidaro net tada, kai paties Home Assistant puslapis Saugykla neatsidaro.
   Jis taip pat nurodo, kai diskas yra **tik skaitymui** (Linux tai padaro po disko klaidos — diskas gali gesti):
   tada nieko negalima išsaugoti, o vejapjovės komandos vis tiek išsiunčiamos, bet praneša, kad atsarginė kopija nebuvo išsaugota.
-- **RTK / GPS** — pozicijos kokybė (nėra pozicijos / Float / RTK fiksuota), horizontalus tikslumas
-  metrais, sekami palydovai pagal dažnių juostą, signalo ir triukšmo santykis bei pataisos duomenų
-  iš bazinės stoties amžius (kuo mažesnis, tuo šviežesnis ir geresnis).
+- **RTK / GPS** — fiksacijos kokybė (Nėra pozicijos / Float / RTK fiksuota) kaip Toolkit sprendimas pagal vejapjovės pozicionavimo žymę ir paties RTK imtuvo šviežią rodmenį (pastaba nurodo, kuris nusprendė, kai jie nesutampa), horizontalus tikslumas metrais, sekami palydovai pagal juostas, signalo ir triukšmo santykis bei bazės korekcijos duomenų amžius (mažesnis — šviežesnis ir geresnis).
 - **Tinklas / mobilusis ryšys** — kokiu ryšiu naudojasi vejapjovė, WiFi pavadinimas ir signalas,
   LTE signalas, SIM būsena.
 - **„Viskas“** — kiekviena vejapjovės siunčiama vertė, neapdorota. Naudinga, kai kas nors paprašo
@@ -117,10 +115,7 @@ Skirti LoRa radijo ar GPS navigacijos problemoms surasti.
   eilutės daliai. Silpna pozicija, kai vejapjovė stovi ant stotelės po palėpės kraštu, yra normalu; tie
   patys skaičiai **pjaunant** yra gedimas, kurio ieškote. Abu stulpeliai taip pat yra CSV ir TXT
   atsisiuntimuose, o būsena užrašyta žodžiais.
-- Toliau — atrankos laikas ir rodmenys: pozicijos kokybė ir tikslumas, pataisos amžius, LoRa pralaidumas
-  kiekvienam kanalui, bazinės stoties būsena ir klaidų dažnis, **bendras palydovų skaičius ir skaičiai
-  pagal juostą (L1/L2/L5)**, **signalo ir triukšmo santykis pagal juostą**, **radijo trukdžiai (CW)** ir
-  **imtuvo stiprinimas (PAG)** kiekvienam kanalui bei pozicija.
+- Tada mėginio laikas ir rodmenys: fiksacijos kokybė kaip pačios vejapjovės žymė (**Poz. kokybė**) ir kaip Toolkit sprendimas (**Fiksacija** — žymė, pakelta šviežiu RTK imtuvo rodmeniu; reikšmė, kurią vertina tikslumo apsauga) greta, tikslumas, korekcijų amžius, LoRa pralaidumas kiekvienam kanalui, bazės būsena ir klaidų dažnis, **iš viso palydovų ir skaičius pagal juostas (L1/L2/L5)**, **signalo ir triukšmo santykis pagal juostas**, **radijo trukdžiai (CW)** ir **imtuvo stiprinimas (PAG)** kiekvienam kanalui bei pozicija.
 - Žurnalai, kuriuos įrašėte **iki v1.41.1**, taip pat rodo abu stulpelius — būsena visada buvo įrašoma, tik
   nebuvo rodoma. Nieko nereikia įrašyti iš naujo.
 

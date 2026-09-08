@@ -146,7 +146,7 @@ Ochrana funguje sama o sebe: v Nastaveniach nemusí byť nič zapnuté. Spúšť
 
 - posúvač **„horšie ako“ presnosť**
 - **pauza pri fixe Float** (údaj Float z kosačky, zhruba 40 cm)
-- **pauza bez fixu** (vôbec žiadny satelitný fix, alebo len bežné GPS presné na metre)
+- **pauza pri Bez fixu** (vôbec žiadny satelitný fix, alebo len prosté GPS s presnosťou na metre). Posudzuje sa z dvoch údajov: z príznaku polohovania kosačky a z vlastného stavu RTK prijímača, na ktorý sa strážca pýta každých pár sekúnd — čerstvý údaj Fixed alebo Float z prijímača sa počíta ako fix, pretože samotný príznak ukazuje Len GPS 5 až 30 sekúnd po každom odchode z nabíjacej stanice, kým prijímač zostáva na Fixed s centimetrovou presnosťou (v2.2.2)
 
 Dve doplnkové pravidlá sú sivé, kým nie je zapnutá samotná ochrana — voľbu nikdy nemožno zapnúť bez prepínača,
 ktorý potrebuje, a ťuknutie na sivú voľbu tento prepínač pomenuje. Okno naživo ukazuje, čo ochrana vidí a čo by

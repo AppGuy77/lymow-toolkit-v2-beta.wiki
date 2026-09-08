@@ -145,7 +145,7 @@ Skyddet fungerar på egen hand: inget i Inställningar behöver vara på. Du vä
 
 - ett reglage för **precision ”sämre än”**
 - **paus vid Float**-fix (klipparens Float-avläsning, ungefär 40 cm)
-- **paus vid Ingen fix** (ingen satellitfix alls, eller bara vanlig GPS noggrann på meternivå)
+- **paus vid Ingen fix** (ingen satellitfix alls, eller bara vanlig GPS med meterprecision). Bedöms från två avläsningar: robotens positioneringsflagga och RTK-mottagarens egen status, som skyddet frågar om var några sekunder — en färsk Fast- eller Flytande-avläsning från mottagaren räknas som fix, eftersom flaggan ensam visar Endast GPS i 5 till 30 sekunder efter varje avfärd från laddstationen medan mottagaren stannar på Fast med centimeterprecision (v2.2.2)
 
 De två extra reglerna är nedtonade tills själva skyddet är på — ett alternativ går aldrig att slå på utan den
 brytare det kräver, och ett tryck på ett nedtonat alternativ namnger den brytaren. Fönstret visar live vad skyddet ser

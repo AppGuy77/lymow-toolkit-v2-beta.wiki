@@ -20,6 +20,8 @@ Un dispositivo con circa **70 entità**: batteria, stato ed errori, posizione RT
 ed età delle correzioni, WiFi o 4G con intensità del segnale, altezza di taglio, velocità delle lame e di avanzamento, area
 della sessione, tempo e avanzamento, totali complessivi, elenco delle mappe, firmware e numeri di serie.
 
+**RTK fix** è il verdetto del Toolkit, non l'indicatore grezzo: l'indicatore di posizionamento del robot, alzato dalla lettura recente del ricevitore RTK stesso quando dice Fisso o Float — lo stesso valore che la protezione di precisione giudica (v2.2.2). L'indicatore grezzo resta disponibile come **Position quality**.
+
 Le due più utili sono **Zona attuale** e **Corridoio attuale**. Il robot non riporta nessuna delle due — il
 Toolkit le ricava dalla sua posizione confrontata con la tua mappa. **Nel corridoio di rientro** che si attiva è un
 ottimo trigger per la porta del garage, molto meglio che indovinare dal solo stato.

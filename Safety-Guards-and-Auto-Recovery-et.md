@@ -144,7 +144,7 @@ Kaitse töötab iseseisvalt: Seadetes ei pea midagi sees olema. Päästikud vali
 
 - **„halvem kui“ täpsuse** liugur
 - **paus Float**-fiksi korral (niiduki Float-näit, umbes 40 cm)
-- **paus fiksi puudumisel** (satelliidifiksi pole üldse või on ainult meetri täpsusega tavaline GPS)
+- **paus, kui Fikseering puudub** (satelliitfikseeringut pole üldse või on ainult tavaline meetritäpsusega GPS). Hinnatakse kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda olek, mida valvur küsib iga paari sekundi tagant — vastuvõtja värske Fikseeritud- või Ujuv-näit loeb fikseeringuks, sest lipp üksi näitab pärast iga laadimisjaamast lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui vastuvõtja jääb sentimeetritäpsusega fikseerituks (v2.2.2)
 
 Kaks lisareeglit on hallid, kuni kaitse ise on sees — valikut ei saa kunagi sisse lülitada ilma lülitita, mida ta
 vajab, ja halli valiku puudutamine nimetab selle lüliti. Aken näitab otse, mida kaitse näeb ja teeks, iga paus

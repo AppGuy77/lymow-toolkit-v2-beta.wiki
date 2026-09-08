@@ -20,6 +20,8 @@ En enhed med omkring **70 entiteter**: batteri, status og fejl, RTK-fix, præcis
 og korrektionsalder, WiFi eller 4G med signalstyrke, klippehøjde, knivhastighed og kørehastighed, areal,
 tid og fremdrift for sessionen, totaler for hele levetiden, kortoversigt, firmware- og serienumre.
 
+**RTK fix** er Toolkittets dom, ikke det rå flag: robottens positioneringsflag, hævet af RTK-modtagerens egen friske måling, når den siger Fast eller Float — den samme værdi, præcisionsovervågningen bedømmer (v2.2.2). Det rå flag findes stadig som **Position quality**.
+
 De to mest nyttige er **Current zone** og **Current channel**. Plæneklipperen rapporterer ingen af dem — 
 Toolkit regner dem ud ud fra sin position i forhold til dit kort. Når **In dock channel** slår til, er det en
 ren trigger til garageporten, langt bedre end at gætte ud fra status alene.

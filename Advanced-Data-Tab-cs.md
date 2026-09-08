@@ -21,9 +21,7 @@ Vaše dokončená sekání a průběžné součty: posekaná plocha, strávený 
   Tento panel se otevře, i když se vlastní stránka Úložiště v Home Assistantu neotevře.
   Hlásí také, když je disk **pouze pro čtení** (Linux to udělá po chybě disku — disk může selhávat): nic se pak
   nedá uložit a příkazy sekačce se stále odesílají, ale hlásí, že nebyla uložena žádná záloha.
-- **RTK / GPS** — kvalita fixu (Bez fixu / Float / RTK fixed), vodorovná přesnost v metrech,
-  sledované satelity podle pásma, poměr signál/šum a stáří korekčních dat ze základny (nižší je
-  čerstvější a lepší).
+- **RTK / GPS** — kvalita fixu (Bez fixu / Float / RTK fixed) jako verdikt Toolkitu z příznaku polohování sekačky a z čerstvého vlastního údaje RTK přijímače (poznámka říká, který rozhodl, když se neshodnou), vodorovná přesnost v metrech, sledované satelity podle pásma, odstup signálu od šumu a stáří korekčních dat ze základny (nižší je čerstvější a lepší).
 - **Síť / mobilní síť** — na jakém spojení sekačka je, název a signál Wi-Fi, signál LTE, stav SIM.
 - **„Vše“** — každá hodnota, kterou sekačka posílá, v surové podobě. Užitečné, když vás někdo
   požádá o kontrolu něčeho konkrétního.
@@ -113,10 +111,7 @@ Pro dohledávání problémů s rádiem LoRa nebo navigací GPS.
   potřebuje. Slabý fix, když sekačka stojí ve stanici pod okapem, je normální; stejná čísla při stavu
   **Seká** jsou porucha, kterou hledáte. Oba sloupce jsou i ve staženém CSV a TXT, se stavem vypsaným
   slovy.
-- Pak čas vzorku a naměřené hodnoty: kvalita a přesnost fixu, stáří korekce, propustnost LoRa na
-  kanál, stav a chybovost základny, **celkový počet satelitů a počty podle pásem (L1/L2/L5)**,
-  **poměr signál/šum podle pásem**, **rádiové rušení (CW)** a **zisk přijímače (PAG)** na kanál a
-  poloha.
+- Pak čas vzorku a údaje: kvalita fixu jako vlastní příznak sekačky (**Kval. fixu**) a jako verdikt Toolkitu (**Fix** — příznak zvýšený čerstvým údajem z RTK přijímače, hodnota, kterou posuzuje hlídač přesnosti) vedle sebe, přesnost, stáří korekcí, propustnost LoRa na kanál, stav základny a chybovost, **satelity celkem a počty podle pásma (L1/L2/L5)**, **odstup signálu od šumu podle pásma**, **rádiové rušení (CW)** a **zisk přijímače (PAG)** na kanál a poloha.
 - Záznamy, které jste pořídili **před v1.41.1**, také ukazují oba sloupce — stav se zaznamenával
   vždy, jen se nezobrazoval. Nic není třeba zaznamenávat znovu.
 

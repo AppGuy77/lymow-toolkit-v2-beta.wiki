@@ -21,9 +21,7 @@ A befejezett nyírások és a folyamatos összesítők: nyírt terület, eltölt
   meghibásodhat. Ez a panel akkor is megnyílik, ha a Home Assistant saját Tárhely oldala nem.
   Azt is jelzi, ha a meghajtó **csak olvasható** (a Linux lemezhiba után teszi ezt – a meghajtó meghibásodhat):
   ekkor semmi nem menthető, a fűnyírónak szóló parancsok továbbra is kimennek, de jelzik, hogy nem készült biztonsági másolat.
-- **RTK / GPS** – a fix minősége (nincs fix / float / RTK fix), vízszintes pontosság méterben,
-  sávonként követett műholdak, jel-zaj viszony, valamint a bázistól érkező korrekciós adat kora
-  (az alacsonyabb frissebb és jobb).
+- **RTK / GPS** — fix minősége (Nincs fix / Float / RTK fix) a Toolkit ítéleteként a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját friss méréséből (egy megjegyzés megmondja, melyik döntött, ha nem értenek egyet), vízszintes pontosság méterben, sávonként követett műholdak, jel-zaj viszony és a bázisról érkező korrekciós adatok kora (az alacsonyabb frissebb és jobb).
 - **Hálózat / mobil** – melyik kapcsolatot használja a fűnyíró, a Wi-Fi neve és jele, LTE-jel, SIM-
   állapot.
 - **„Minden”** – minden érték, amit a fűnyíró küld, nyersen. Hasznos, ha valaki arra kéri, hogy ellenőrizzen
@@ -113,10 +111,7 @@ A LoRa rádió- vagy GPS-navigációs problémák felderítéséhez.
   többi részének szüksége van. Egy gyenge fix, miközben a fűnyíró az eresz alatt a töltőállomáson áll, normális; ugyanezek
   a számok **Nyírás** közben az a hiba, amit keres. Mindkét oszlop benne van a CSV- és TXT-letöltésekben is, az
   állapottal szavakba kiírva.
-- Ezután a mintavétel ideje, és az értékek: fixminőség és pontosság, korrekciós adat kora, LoRa-átvitel
-  csatornánként, bázisállapot és hibaarány, **összes műhold és sávonkénti darabszám (L1/L2/L5)**,
-  **sávonkénti jel-zaj viszony**, **rádiózavarás (CW)** és **vevőerősítés (PAG)** csatornánként,
-  valamint a pozíció.
+- Aztán a minta ideje és a mérések: a fix minősége a fűnyíró saját jelzőjeként (**Fix min.**) és a Toolkit ítéleteként (**Fix** — az RTK-vevő friss mérésével feljebb emelt jelző, az az érték, amelyet a pontosságőr vizsgál) egymás mellett, pontosság, a korrekció kora, LoRa-átvitel csatornánként, bázisállapot és hibaarány, **összes műhold és sávonkénti darabszám (L1/L2/L5)**, **jel-zaj viszony sávonként**, **rádióinterferencia (CW)** és **vevőerősítés (PAG)** csatornánként, valamint a pozíció.
 - A **v1.41.1 előtt** rögzített naplók is mutatják mindkét oszlopot – az állapot mindig is rögzítve volt, csak
   nem jelent meg. Semmit nem kell újrarögzíteni.
 

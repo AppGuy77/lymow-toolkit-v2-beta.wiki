@@ -14,8 +14,7 @@ Din huvudskärm: livestatus, kartan och de reglage som faktiskt flyttar klippare
 
 Ett kompakt fält längst upp, som också läggs över helskärmskameran och kartan:
 
-- **RTK-precisionsnål** — grön = Fast (centimeterprecision), orange = Flytande (ungefärlig),
-  röd = ingen fix — med det aktuella värdet, t.ex. ±0,02 m.
+- **RTK-precisionsnål** — grön = Fast (centimeterprecision), orange = Flytande (ungefärlig), röd = ingen fix — med det aktuella värdet, t.ex. ±0,02 m. Färgen är Toolkitens utslag från två avläsningar, robotens positioneringsflagga och RTK-mottagarens egen färska status; när de inte stämmer överens säger nålens hovertext vilken som avgjorde.
 - **Batteri**-mätare och procent.
 - **Status**-ord — Klipper, Pausad, Återgår till laddstationen, Laddar, Fel och så vidare.
 - **Wi-Fi**- och **4G**-ikoner — vilken länk klipparen faktiskt använder.

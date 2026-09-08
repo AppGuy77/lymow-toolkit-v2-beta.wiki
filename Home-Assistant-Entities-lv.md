@@ -20,6 +20,8 @@ Ierīci ar aptuveni **70 entītijām**: akumulators, statuss un kļūdas, RTK po
 un korekciju vecums, WiFi vai 4G ar signāla stiprumu, pļaušanas augstums, asmeņu un braukšanas ātrums,
 sesijas platība, laiks un progress, kopējie rādītāji, karšu inventārs, programmaparatūras un sērijas numuri.
 
+**RTK fix** ir Toolkit spriedums, nevis neapstrādātais karodziņš: pļāvēja pozicionēšanas karodziņš, ko paceļ paša RTK uztvērēja svaigais rādījums, kad tas saka Fiksēts vai Float — tā pati vērtība, ko vērtē precizitātes uzraugs (v2.2.2). Neapstrādātais karodziņš joprojām ir pieejams kā **Position quality**.
+
 Divas visnoderīgākās ir **Pašreizējā zona** un **Pašreizējais kanāls**. Pļāvējs neziņo nevienu no tām — Toolkit
 tās aprēķina no tā pozīcijas attiecībā pret jūsu karti. **Stacijas kanālā**, kad tas ieslēdzas, ir tīrs
 garāžas durvju trigeris — daudz labāks nekā minēšana tikai pēc statusa.

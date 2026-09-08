@@ -20,6 +20,8 @@ Um dispositivo com cerca de **70 entidades**: bateria, estado e erros, posição
 e idade das correções, WiFi ou 4G com intensidade do sinal, altura de corte, velocidade das lâminas e de deslocação, área,
 tempo e progresso da sessão, totais acumulados, inventário de mapas, firmware e números de série.
 
+**RTK fix** é o veredicto do Toolkit, não o indicador em bruto: o indicador de posicionamento do corta-relva, elevado pela leitura recente do próprio recetor RTK quando este diz Fixo ou Flutuante — o mesmo valor que a proteção de precisão avalia (v2.2.2). O indicador em bruto continua disponível como **Position quality**.
+
 As duas mais úteis são **Current zone** e **Current channel**. O robô não comunica nenhuma delas — o
 Toolkit calcula-as a partir da posição dele em relação ao seu mapa. **In dock channel** a ligar-se é um
 gatilho limpo para o portão da garagem, muito melhor do que adivinhar só pelo estado.

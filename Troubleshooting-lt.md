@@ -306,6 +306,8 @@ po paleidimo iš naujo.
 ir pozicija, ir radijo ryšys būtent ten yra prasti. Padidinkite **Praleisti prie stotelės** — abi apsaugos turi
 tokį nustatymą, iki 100 m.
 
+**Praėjus kelioms sekundėms po išvažiavimo iš stotelės ji sustojo su „Tik GPS“ ekrane, o oficiali programėlė rodė Fiksuota.** Iki v2.2.2 tikslumo apsauga vertino tik vejapjovės pozicionavimo žymę, o ši žymė po kiekvieno išvažiavimo 5–30 sekundžių rodo Tik GPS, nors RTK imtuvas lieka Fiksuota centimetrų tikslumu. Nuo v2.2.2 sprendimas priimamas pagal abu rodmenis, todėl atnaujinkite. Jei tai kartojasi, atidarykite RTK žurnalus: eilutė su **Poz. kokybė** 1 ir **RTK** 2 yra būtent tas įdubimas, už kurį laidavo imtuvas; eilutė su **Fiksacija** 0 arba 1 ir **RTK** 0 yra tikras fiksacijos praradimas toje vietoje.
+
 **Nustačiau laisvą ribą, o ji vis tiek pristabdoma.** Versijose iki v1.39 labai prastas rodmuo priversdavo
 Toolkit įvertinti didžiąją dalį sklypo iš karto ir taikyti griežčiausią bet kur rastą ribą, todėl
 tai vietai nustatyta laisva riba niekada negalėjo įsigalioti. Atnaujinkite. Taip pat patikrinkite, ar niekas, kas *persidengia*

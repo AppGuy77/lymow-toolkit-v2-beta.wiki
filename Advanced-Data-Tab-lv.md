@@ -22,9 +22,7 @@ Jūsu pabeigtās pļaušanas un kopējie rādītāji: nopļautā platība, patē
   sabojāties. Šis panelis atveras arī tad, kad paša Home Assistant lapa Krātuve neatveras.
   Tas arī paziņo, kad disks ir **tikai lasāms** (Linux tā dara pēc diska kļūdas — disks, iespējams, bojājas):
   tad nekas nevar tikt saglabāts, un pļāvēja komandas joprojām tiek nosūtītas, bet ziņo, ka dublējums netika saglabāts.
-- **RTK / GPS** — pozīcijas kvalitāte (Nav pozīcijas / Float / RTK fiksēts), horizontālā precizitāte metros,
-  izsekoto satelītu skaits katrā joslā, signāla un trokšņa attiecība un korekciju datu vecums no
-  bāzes (mazāks ir svaigāks un labāks).
+- **RTK / GPS** — fiksācijas kvalitāte (Nav pozīcijas / Float / RTK fiksēts) kā Toolkit spriedums no pļāvēja pozicionēšanas karodziņa un paša RTK uztvērēja svaigā rādījuma (piezīme norāda, kurš izšķīra, ja tie nesakrīt), horizontālā precizitāte metros, sekotie satelīti pa joslām, signāla un trokšņa attiecība un bāzes korekcijas datu vecums (mazāks ir svaigāks un labāks).
 - **Tīkls / mobilais tīkls** — kurā savienojumā pļāvējs atrodas, Wi-Fi nosaukums un signāls, LTE signāls, SIM
   statuss.
 - **„Viss”** — katra vērtība, ko pļāvējs sūta, neapstrādāta. Noder, kad kāds lūdz jums pārbaudīt
@@ -84,7 +82,7 @@ LoRa radio vai GPS navigācijas problēmu izsekošanai.
 - Kopš **v1.48.2**, kamēr ierakstīšana ir ieslēgta, Toolkit vaicā pļāvējam **aptuveni reizi 2 sekundēs** ierastā 30 vietā, kad neviens neskatās, — tik ātri, cik pļāvējs atbild. Tas ir svarīgi: agrāk žurnāls rādīja, cik bieži vaicāja *Toolkit*, nevis cik bieži *jūsu pļāvējs* ziņoja, tāpēc ātri ziņojošs pļāvējs izskatījās identisks lēni ziņojošam. **Kamēr tas ir ieslēgts, tas patērē manāmi vairāk datu — izslēdziet to, kad esat beiguši tvert.**
 - Šķirojiet to, filtrējiet pēc GPS vai LoRa, **📋 kopējiet** to vai **eksportējiet uz CSV vai TXT** — lejupielāde atbilst tam, kurā cilnē atrodaties.
 - Katra rinda sākas ar **Pļāvējs** — kura mašīna to radīja, lai vairāku mašīnu žurnāli paliktu atšķirami — kam seko **Statuss**: ko šis pļāvējs darīja tajā brīdī (Pļauj, Pauzē, Dodas uz staciju, Uzlādējas, Tālvadība un tā tālāk). Statuss ir konteksts, kas nepieciešams pārējai rindai. Vāja pozīcija, kamēr pļāvējs stāv stacijā zem jumta karnīzes, ir normāla; tie paši skaitļi **pļaušanas** laikā ir tā kļūme, ko jūs meklējat. Abas kolonnas ir arī CSV un TXT lejupielādēs, ar statusu, kas izrakstīts vārdiem.
-- Tad parauga laiks un nolasījumi: pozīcijas kvalitāte un precizitāte, korekciju vecums, LoRa caurlaidspēja katram kanālam, bāzes statuss un kļūdu īpatsvars, **kopējais satelītu skaits un skaits katrā joslā (L1/L2/L5)**, **signāla un trokšņa attiecība katrā joslā**, **radio traucējumi (CW)** un **uztvērēja pastiprinājums (PAG)** katram kanālam, un pozīcija.
+- Tad parauga laiks un rādījumi: fiksācijas kvalitāte kā pļāvēja paša karodziņš (**Poz. kval.**) un kā Toolkit spriedums (**Fiksācija** — karodziņš, ko paceļ svaigs RTK uztvērēja rādījums; vērtība, ko vērtē precizitātes uzraugs) blakus, precizitāte, korekciju vecums, LoRa caurlaidība katram kanālam, bāzes stāvoklis un kļūdu līmenis, **satelītu kopskaits un skaits pa joslām (L1/L2/L5)**, **signāla un trokšņa attiecība pa joslām**, **radio traucējumi (CW)** un **uztvērēja pastiprinājums (PAG)** katram kanālam, kā arī pozīcija.
 - Žurnāli, ko ierakstījāt **pirms v1.41.1**, arī rāda abas kolonnas — statuss vienmēr tika ierakstīts, tas vienkārši netika parādīts. Nekas nav jāieraksta no jauna.
 
 > Neesat drošs, ko kolonna nozīmē? **📖 glosārijs** (blakus versijai galvenē) definē katru

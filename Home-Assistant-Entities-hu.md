@@ -17,6 +17,8 @@ Együtt működnek, de bármelyik önmagában is használható. Ez az oldal a m�
 
 Egy eszközt körülbelül **70 entitással**: akkumulátor, állapot és hibák, RTK-fix, pontosság, műholdak és a korrekció kora, WiFi vagy 4G jelerősséggel, vágásmagasság, kés- és haladási sebesség, munkamenet-terület, idő és haladás, élettartam-összesítők, térképleltár, firmware- és sorozatszámok.
 
+Az **RTK fix** a Toolkit ítélete, nem a nyers jelző: a fűnyíró helymeghatározási jelzője, az RTK-vevő saját friss mérésével feljebb emelve, amikor az Fixet vagy Floatot jelent — ugyanaz az érték, amelyet a pontosságőr vizsgál (v2.2.2). A nyers jelző továbbra is elérhető **Position quality** néven.
+
 A két leghasznosabb a **Current zone** (aktuális zóna) és a **Current channel** (aktuális átjáró). Egyiket sem jelenti a fűnyíró – a Toolkit a pozíciójából és a térképéből számítja ki. Amikor az **In dock channel** bekapcsol, az tiszta garázsajtó-indító, sokkal jobb, mint pusztán az állapotból következtetni.
 
 A **vezérlés** bekapcsolása (alapból ki van kapcsolva) hozzáadja a következőket: Dokkolás, Dokkolás és feladat megszakítása, Feladat megszakítása, Hiba törlése, Önellenőrzés, egy WiFi/4G-kapcsoló, egy Világítás-kapcsoló, egy Vágásmagasság-vezérlő és a vezetőgombok. **A gyári visszaállítás soha nem érhető el.**

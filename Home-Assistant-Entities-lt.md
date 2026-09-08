@@ -17,6 +17,8 @@ Jie veikia kartu, ir kiekvieną galite naudoti atskirai. Šis puslapis skirtas a
 
 Įrenginys su maždaug **70 elementų**: akumuliatorius, būsena ir klaidos, RTK pozicija, tikslumas, palydovai ir korekcijos amžius, WiFi arba 4G su signalo stiprumu, pjovimo aukštis, peilių ir važiavimo greitis, sesijos plotas, laikas ir eiga, bendros viso naudojimo sumos, žemėlapių sąrašas, programinės aparatinės įrangos ir serijos numeriai.
 
+**RTK fix** yra Toolkit sprendimas, o ne neapdorota žymė: vejapjovės pozicionavimo žymė, pakelta paties RTK imtuvo šviežiu rodmeniu, kai jis sako Fiksuota arba Float — ta pati reikšmė, kurią vertina tikslumo apsauga (v2.2.2). Neapdorota žymė tebėra pasiekiama kaip **Position quality**.
+
 Du naudingiausi yra **Dabartinė zona** ir **Dabartinis koridorius**. Vejapjovė nė vieno iš jų nepraneša — Toolkit juos apskaičiuoja pagal jos padėtį jūsų žemėlapyje. Įsijungiantis **Stotelės koridoriuje** yra puikus garažo vartų paleidiklis, kur kas geresnis nei spėjimas vien iš būsenos.
 
 Įjungus **valdymą** (pagal numatymą išjungta) pridedama: Į stotelę, Į stotelę ir atšaukti užduotį, Atšaukti užduotį, Pašalinti klaidą, Savitikra, WiFi/4G jungiklis, Šviesų jungiklis, Pjovimo aukščio valdiklis ir važiavimo mygtukai. **Gamyklinių nustatymų atkūrimas niekada neteikiamas.**

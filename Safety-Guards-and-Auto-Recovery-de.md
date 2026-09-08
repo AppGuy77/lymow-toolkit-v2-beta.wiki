@@ -145,7 +145,7 @@ Der Schutz arbeitet für sich: nichts in den Einstellungen muss dafür an sein. 
 
 - einen Regler **„schlechter als“** für die Präzision
 - **Pause bei Float**-Fix (die Float-Messung des Mähers, etwa 40 cm)
-- **Pause bei keinem Fix** (gar kein Satellitenfix oder nur einfaches GPS auf Meter genau)
+- **Pause bei Kein Fix** (gar kein Satellitenfix oder nur reines GPS mit Metergenauigkeit). Beurteilt aus zwei Messwerten: dem Positionierungs-Flag des Mähers und dem eigenen Status des RTK-Empfängers, den die Überwachung alle paar Sekunden abfragt — eine aktuelle Fixed- oder Float-Meldung des Empfängers zählt als Fix, denn das Flag allein zeigt nach jeder Abfahrt von der Ladestation 5 bis 30 Sekunden lang Nur GPS, während der Empfänger mit Zentimetergenauigkeit auf Fixed bleibt (v2.2.2)
 
 Die beiden Zusatzregeln sind ausgegraut, bis der Schutz selbst an ist — eine Option lässt sich nie ohne den Schalter
 schalten, den sie braucht, und ein Tippen auf eine ausgegraute Option nennt diesen Schalter. Das Fenster zeigt live,

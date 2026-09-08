@@ -144,7 +144,7 @@ La protection fonctionne seule : rien dans les Réglages n’a besoin d’être 
 
 - un curseur de précision **« pire que »**
 - **pause sur fix Float** (la lecture Float de la tondeuse, environ 40 cm)
-- **pause sur Aucun fix** (aucun fix satellite, ou seulement du GPS ordinaire précis à quelques mètres)
+- **pause sur Aucune position** (aucune position satellite, ou seulement un GPS simple précis au mètre). Jugée à partir de deux lectures : l'indicateur de positionnement de la tondeuse et l'état du récepteur RTK lui-même, que la protection demande toutes les quelques secondes — une lecture récente Fixe ou Flottante du récepteur compte comme une position, car l'indicateur seul affiche GPS seul pendant 5 à 30 secondes après chaque départ de la station alors que le récepteur reste Fixe avec une précision centimétrique (v2.2.2)
 
 Les deux règles supplémentaires sont grisées tant que la protection elle-même n’est pas activée — une option n’est
 jamais activable sans l’interrupteur dont elle a besoin, et un appui sur une option grisée nomme cet interrupteur. La

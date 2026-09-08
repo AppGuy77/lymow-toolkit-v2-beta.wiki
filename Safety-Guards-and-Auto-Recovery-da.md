@@ -144,7 +144,7 @@ Værnet virker af sig selv: intet i Indstillinger behøver at være slået til. 
 
 - en **„dårligere end“-præcisions**skyder
 - **pause ved Float**-fix (plæneklipperens Float-måling, cirka 40 cm)
-- **pause ved Intet fix** (slet intet satellitfix, eller kun almindelig GPS præcis på meter)
+- **pause ved Intet fix** (slet intet satellitfix, eller kun almindelig GPS med meters præcision). Bedømt ud fra to målinger: robottens positioneringsflag og RTK-modtagerens egen status, som overvågningen spørger om med få sekunders mellemrum — en frisk Fast- eller Float-måling fra modtageren tæller som fix, fordi flaget alene viser Kun GPS i 5 til 30 sekunder efter hver afgang fra ladestationen, mens modtageren bliver på Fast med centimeterpræcision (v2.2.2)
 
 De to ekstra regler er nedtonede, indtil selve værnet er slået til — en indstilling kan aldrig slås til uden den
 kontakt, den kræver, og et tryk på en nedtonet indstilling nævner den kontakt. Vinduet viser live, hvad værnet ser og

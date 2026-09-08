@@ -24,9 +24,7 @@ I tuoi tagli completati e i totali progressivi: area tagliata, tempo impiegato, 
   Home Assistant non lo fa.
   Indica anche quando l'unità è in **sola lettura** (Linux lo fa dopo un errore del disco: l'unità potrebbe essere
   in avaria): allora non si può salvare nulla, e i comandi al robot partono comunque ma segnalano che nessun backup è stato conservato.
-- **RTK / GPS** — qualità della posizione (Nessuna posizione / Float / RTK fisso), precisione orizzontale in metri,
-  satelliti tracciati per banda, rapporto segnale/rumore ed età dei dati di correzione dalla
-  stazione base (più bassa è, più sono freschi e meglio è).
+- **RTK / GPS** — qualità della posizione (Nessuna posizione / Float / RTK fisso) come verdetto del Toolkit dall'indicatore di posizionamento del robot e dalla lettura recente del ricevitore RTK stesso (una nota dice quale ha deciso quando non concordano), precisione orizzontale in metri, satelliti seguiti per banda, rapporto segnale/rumore ed età dei dati di correzione dalla base (più bassa = più fresca e migliore).
 - **Rete / cellulare** — su quale collegamento si trova il robot, nome e segnale della rete Wi-Fi, segnale LTE, stato
   della SIM.
 - **«Tutto»** — ogni valore che il robot invia, grezzo. Utile quando qualcuno ti chiede di controllare
@@ -116,10 +114,7 @@ Per rintracciare problemi della radio LoRa o della navigazione GPS.
   posizione debole mentre il robot è fermo sulla base sotto la grondaia è normale; gli stessi numeri durante
   **In taglio** sono il problema che stai cercando. Entrambe le colonne sono anche nei download CSV e TXT, con
   lo stato scritto per esteso.
-- Poi l'ora del campione e le letture: qualità della posizione e precisione, età delle correzioni, velocità LoRa
-  per canale, stato della stazione base e tasso di errore, **satelliti totali e conteggi per banda (L1/L2/L5)**,
-  **rapporto segnale/rumore per banda**, **interferenze radio (CW)** e **guadagno del ricevitore (PAG)** per canale,
-  e posizione.
+- Poi l'ora del campione e le letture: la qualità della posizione come indicatore proprio del robot (**Qualità pos.**) e come verdetto del Toolkit (**Posizione** — l'indicatore alzato da una lettura recente del ricevitore RTK, il valore che la protezione di precisione giudica) fianco a fianco, precisione, età delle correzioni, portata LoRa per canale, stato della base e tasso di errore, **satelliti totali e per banda (L1/L2/L5)**, **rapporto segnale/rumore per banda**, **interferenze radio (CW)** e **guadagno del ricevitore (PAG)** per canale, e posizione.
 - Anche i registri che hai registrato **prima della v1.41.1** mostrano entrambe le colonne — lo stato veniva sempre
   registrato, solo non veniva mostrato. Non serve registrare nulla di nuovo.
 

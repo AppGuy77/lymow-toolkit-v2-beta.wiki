@@ -23,9 +23,7 @@ Vos tontes terminées et les totaux cumulés : surface tondue, temps passé, ton
   Home Assistant ne s'ouvre plus.
   Il indique aussi quand le disque est en **lecture seule** (Linux le fait après une erreur disque — le disque est
   peut-être défaillant) : plus rien ne peut être enregistré, et les commandes envoyées à la tondeuse partent quand même mais signalent qu'aucune sauvegarde n'a été conservée.
-- **RTK / GPS** — qualité de la position (Aucune position / Flottant / RTK fixe), précision horizontale en mètres,
-  satellites suivis par bande, rapport signal/bruit, et âge des données de correction provenant de la
-  base (plus il est bas, plus elles sont fraîches et meilleures).
+- **RTK / GPS** — qualité de la position (Aucune position / Flottante / RTK fixe) comme verdict du Toolkit à partir de l'indicateur de positionnement de la tondeuse et de la lecture récente du récepteur RTK lui-même (une note dit lequel a tranché quand ils divergent), précision horizontale en mètres, satellites suivis par bande, rapport signal/bruit et âge des données de correction de la base (plus bas = plus frais et meilleur).
 - **Réseau / cellulaire** — sur quelle liaison se trouve la tondeuse, nom et signal du Wi-Fi, signal LTE, état de la
   SIM.
 - **« Tout »** — chaque valeur envoyée par la tondeuse, brute. Utile quand quelqu'un vous demande de vérifier
@@ -115,10 +113,7 @@ Pour traquer les problèmes de radio LoRa ou de navigation GPS.
   position faible pendant que la tondeuse est sur la station sous l'avant-toit est normale ; les mêmes chiffres pendant
   **En tonte** sont l'erreur que vous cherchez. Les deux colonnes figurent aussi dans les téléchargements CSV et TXT, avec
   l'état écrit en toutes lettres.
-- Puis l'heure du relevé et les valeurs : qualité de la position et précision, âge des corrections, débit LoRa
-  par canal, état de la base et taux d'erreur, **satellites au total et par bande (L1/L2/L5)**,
-  **rapport signal/bruit par bande**, **interférences radio (CW)** et **gain du récepteur (PAG)** par canal,
-  et position.
+- Puis l'heure de l'échantillon et les lectures : la qualité de la position comme indicateur propre de la tondeuse (**Qual. pos.**) et comme verdict du Toolkit (**Position** — l'indicateur relevé par une lecture récente du récepteur RTK, la valeur que la protection de précision juge) côte à côte, précision, âge des corrections, débit LoRa par canal, état de la base et taux d'erreur, **total de satellites et nombre par bande (L1/L2/L5)**, **rapport signal/bruit par bande**, **interférences radio (CW)** et **gain du récepteur (PAG)** par canal, et position.
 - Les journaux enregistrés **avant la v1.41.1** affichent aussi les deux colonnes — l'état a toujours été
   enregistré, il n'était simplement pas affiché. Rien n'a besoin d'être réenregistré.
 

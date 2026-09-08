@@ -22,9 +22,7 @@ Os seus cortes concluídos e os totais acumulados: área cortada, tempo gasto, c
   de dados pode falhar. Este painel abre mesmo quando a página Armazenamento do Home Assistant não abre.
   Também indica quando a unidade está **só de leitura** (o Linux faz isso após um erro de disco — a unidade pode
   estar a falhar): nada pode então ser guardado, e os comandos para o corta-relva continuam a sair, mas avisam que não foi guardada nenhuma cópia de segurança.
-- **RTK / GPS** — qualidade da posição (Sem posição / Flutuante / RTK fixo), precisão horizontal em metros,
-  satélites seguidos por banda, relação sinal-ruído e a idade dos dados de correção vindos da
-  estação base (quanto mais baixa, mais recentes e melhores).
+- **RTK / GPS** — qualidade da posição (Sem posição / Flutuante / RTK fixo) como veredicto do Toolkit a partir do indicador de posicionamento do corta-relva e da leitura recente do próprio recetor RTK (uma nota diz qual decidiu quando discordam), precisão horizontal em metros, satélites seguidos por banda, relação sinal/ruído e idade dos dados de correção da base (mais baixa = mais recente e melhor).
 - **Rede / rede móvel** — em que ligação está o robô, nome e sinal do Wi-Fi, sinal LTE, estado do
   cartão SIM.
 - **«Tudo»** — todos os valores que o robô envia, em bruto. Útil quando alguém lhe pede para verificar
@@ -114,10 +112,7 @@ Para localizar problemas de rádio LoRa ou de navegação GPS.
   posição fraca enquanto o robô está na estação debaixo do beiral é normal; os mesmos números durante
   **A cortar** são a falha que anda a perseguir. Ambas as colunas estão também nas transferências CSV e TXT, com
   o estado escrito por extenso.
-- Depois a hora da amostra e as leituras: qualidade e precisão da posição, idade da correção, débito LoRa
-  por canal, estado da base e taxa de erro, **total de satélites e contagens por banda (L1/L2/L5)**,
-  **relação sinal-ruído por banda**, **interferência de rádio (CW)** e **ganho do recetor (PAG)** por canal,
-  e posição.
+- Depois a hora da amostra e as leituras: a qualidade da posição como indicador próprio do corta-relva (**Qual. pos.**) e como veredicto do Toolkit (**Posição** — o indicador elevado por uma leitura recente do recetor RTK, o valor que a proteção de precisão avalia) lado a lado, precisão, idade das correções, débito LoRa por canal, estado da base e taxa de erro, **total de satélites e contagem por banda (L1/L2/L5)**, **relação sinal/ruído por banda**, **interferência de rádio (CW)** e **ganho do recetor (PAG)** por canal, e posição.
 - Os registos que gravou **antes da v1.41.1** mostram também ambas as colunas — o estado esteve sempre a ser
   gravado, só não era apresentado. Não é preciso gravar nada de novo.
 

@@ -144,7 +144,7 @@ De beveiliging werkt op zichzelf: er hoeft niets in Instellingen aan te staan. J
 
 - een schuifregelaar **„slechter dan”** voor de nauwkeurigheid
 - **pauzeren bij Float**-fix (de Float-meting van de maaier, ongeveer 40 cm)
-- **pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen gewone gps op meters nauwkeurig)
+- **pauzeren bij Geen fix** (helemaal geen satellietfix, of alleen kale gps op meters nauwkeurig). Beoordeeld uit twee metingen: de positioneringsvlag van de maaier en de eigen status van de RTK-ontvanger, die de bewaking elke paar seconden opvraagt — een verse Fixed- of Float-melding van de ontvanger telt als fix, want de vlag alleen toont na elk vertrek van het dock 5 tot 30 seconden Alleen gps terwijl de ontvanger met centimeterprecisie op Fixed blijft (v2.2.2)
 
 De twee extra regels zijn grijs tot de beveiliging zelf aan staat — een optie is nooit in te schakelen zonder de
 schakelaar die ze nodig heeft, en een tik op een grijze optie noemt die schakelaar. Het venster laat live zien wat de

@@ -14,8 +14,7 @@ Votre écran principal : l'état en direct, la carte et les commandes qui font r
 
 Une barre compacte tout en haut, qui se superpose aussi à la caméra en plein écran et à la carte :
 
-- **Épingle de précision RTK** — vert = fixe (précision centimétrique), orange = flottant (approximatif),
-  rouge = aucune position — avec la valeur en direct, par ex. ±0,02 m.
+- **Épingle de précision RTK** — vert = Fixe (précision centimétrique), orange = Flottante (approximative), rouge = aucune position — avec la valeur en direct, p. ex. ±0,02 m. La couleur est le verdict du Toolkit à partir de deux lectures, l'indicateur de positionnement de la tondeuse et l'état récent du récepteur RTK lui-même ; quand ils divergent, le survol de l'épingle dit lequel a tranché.
 - Jauge de **batterie** et pourcentage.
 - Mot d'**état** — En tonte, En pause, Retour à la station, En charge, Erreur, etc.
 - Icônes **Wi-Fi** et **4G** — la liaison que la tondeuse utilise réellement.

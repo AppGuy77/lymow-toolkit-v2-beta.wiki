@@ -305,6 +305,8 @@ après un redémarrage.
 position satellite et la liaison radio sont toutes deux mauvaises à cet endroit précis. Augmentez **Ignorer près de la station** — les deux protections en
 ont un, jusqu'à 100 m.
 
+**La tondeuse s'est mise en pause quelques secondes après avoir quitté la station avec « GPS seul » à l'écran, et l'application officielle disait Fixe.** Avant la v2.2.2, la protection de précision ne jugeait que l'indicateur de positionnement de la tondeuse, et cet indicateur affiche GPS seul pendant 5 à 30 secondes après chaque départ alors que le récepteur RTK reste Fixe avec une précision centimétrique. Depuis la v2.2.2, le verdict vient des deux lectures : mettez à jour. Si cela se reproduit, ouvrez les journaux RTK : une ligne avec **Qual. pos.** 1 et **RTK** 2 est ce creux, garanti par le récepteur ; une ligne avec **Position** 0 ou 1 et **RTK** 0 est une vraie perte de position à cet endroit.
+
 **J'ai réglé une limite souple et elle se met quand même en pause.** Sur les versions antérieures à la v1.39, une très mauvaise mesure faisait
 que le Toolkit pesait la majeure partie du terrain d'un coup et appliquait la limite la plus stricte trouvée n'importe où, si bien qu'une
 limite souple définie pour cet endroit précis ne pouvait jamais s'appliquer. Mettez à jour. Vérifiez aussi que rien qui *chevauche*

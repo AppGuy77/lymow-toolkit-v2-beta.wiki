@@ -14,8 +14,7 @@ Pääruutusi: reaaliaikainen tila, kartta ja ne säätimet, jotka oikeasti liiku
 
 Tiivis palkki näytön yläreunassa, joka näkyy myös koko näytön kameran ja kartan päällä:
 
-- **RTK-tarkkuusmerkki** — vihreä = kiinnitetty (senttimetritarkkuus), oranssi = kelluva (likimääräinen),
-  punainen = ei paikannusta — sekä reaaliaikainen luku, esim. ±0,02 m.
+- **RTK-tarkkuusneula** — vihreä = Kiinnitetty (senttimetritarkkuus), oranssi = Kelluva (likimääräinen), punainen = ei paikannusta — reaaliaikaisen luvun kanssa, esim. ±0,02 m. Väri on Toolkitin tuomio kahdesta lukemasta, leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tuoreesta tilasta; kun ne ovat eri mieltä, neulan vihjeteksti kertoo, kumpi ratkaisi.
 - **Akun** mittari ja prosentti.
 - **Tila**sana — Leikkaa, Keskeytetty, Palaa latausasemalle, Lataa, Virhe ja niin edelleen.
 - **Wi-Fi**- ja **4G**-kuvakkeet — kumpaa yhteyttä leikkuri oikeasti käyttää.

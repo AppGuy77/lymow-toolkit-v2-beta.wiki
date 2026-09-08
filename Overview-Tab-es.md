@@ -14,8 +14,7 @@ Tu pantalla principal: estado en directo, el mapa y los controles que de verdad 
 
 Una barra compacta en la parte superior, que también se superpone a la cámara a pantalla completa y al mapa:
 
-- **Marcador de precisión RTK** — verde = Fijo (precisión centimétrica), naranja = Flotante (aproximada),
-  rojo = sin posición — con la cifra en directo, p. ej. ±0,02 m.
+- **Pin de precisión RTK** — verde = Fijo (precisión centimétrica), naranja = Flotante (aproximada), rojo = sin posición — con el valor en vivo, p. ej. ±0,02 m. El color es el veredicto del Toolkit a partir de dos lecturas, el indicador de posicionamiento del cortacésped y el estado reciente del propio receptor RTK; cuando discrepan, el texto al pasar el ratón por el pin dice cuál decidió.
 - Indicador de **batería** y porcentaje.
 - La palabra de **estado** — Cortando, En pausa, Volviendo a la estación, Cargando, Error, etc.
 - Iconos de **Wi-Fi** y **4G** — qué enlace está usando realmente el robot.

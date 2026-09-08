@@ -20,6 +20,8 @@ Un appareil avec environ **70 entités** : batterie, état et erreurs, position 
 et âge des corrections, WiFi ou 4G avec la force du signal, hauteur de coupe, vitesse des lames et de déplacement, surface,
 durée et progression de la session, totaux cumulés, inventaire des cartes, firmware et numéros de série.
 
+**RTK fix** est le verdict du Toolkit, pas l'indicateur brut : l'indicateur de positionnement de la tondeuse, relevé par la lecture récente du récepteur RTK lui-même quand il dit Fixe ou Flottante — la même valeur que juge la protection de précision (v2.2.2). L'indicateur brut est toujours là sous **Position quality**.
+
 Les deux plus utiles sont **Zone actuelle** et **Passage actuel**. La tondeuse ne signale ni l'une ni l'autre — le
 Toolkit les déduit de sa position par rapport à votre carte. Le passage à l'état actif de **Dans le passage d'accostage** est un
 déclencheur propre pour une porte de garage, bien meilleur qu'une supposition à partir du seul état.

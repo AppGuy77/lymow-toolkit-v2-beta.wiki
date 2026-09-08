@@ -20,9 +20,7 @@ Valmiit leikkuusi ja juoksevat kokonaismäärät: leikattu pinta-ala, käytetty 
   pettää. Tämä paneeli aukeaa silloinkin, kun Home Assistantin oma Tallennustila-sivu ei aukea.
   Se kertoo myös, kun asema on **vain luku -tilassa** (Linux tekee niin levyvirheen jälkeen — asema saattaa olla
   vikaantumassa): silloin mitään ei voi tallentaa, ja leikkurin komennot lähtevät silti, mutta ilmoittavat, ettei varmuuskopiota tallennettu.
-- **RTK / GPS** — paikannuksen laatu (Ei paikannusta / Kelluva / RTK kiinnitetty), vaakatarkkuus metreinä,
-  seuratut satelliitit kaistoittain, signaali-kohinasuhde ja tukiaseman korjaustietojen ikä (pienempi on
-  tuoreempi ja parempi).
+- **RTK / GPS** — paikannuksen laatu (Ei paikannusta / Kelluva / RTK kiinnitetty) Toolkitin tuomiona leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tuoreesta lukemasta (huomautus kertoo, kumpi ratkaisi, kun ne ovat eri mieltä), vaakasuuntainen tarkkuus metreinä, seuratut satelliitit taajuusalueittain, signaali-kohinasuhde ja tukiaseman korjaustiedon ikä (pienempi on tuoreempi ja parempi).
 - **Verkko / mobiiliverkko** — millä yhteydellä leikkuri on, Wi-Fi-verkon nimi ja signaali, LTE-signaali, SIM-kortin
   tila.
 - **”Kaikki”** — jokainen arvo, jonka leikkuri lähettää, raakana. Hyödyllinen, kun joku pyytää sinua tarkistamaan
@@ -112,10 +110,7 @@ LoRa-radion tai GPS-navigoinnin ongelmien jäljittämiseen.
   tarvitsee. Heikko paikannus leikkurin seisoessa latausasemalla räystään alla on normaalia; samat lukemat
   **Leikkaa**-tilan aikana ovat se vika, jota jäljität. Molemmat sarakkeet ovat myös CSV- ja TXT-latauksissa,
   tila sanoiksi kirjoitettuna.
-- Sitten näytteen aika ja lukemat: paikannuksen laatu ja tarkkuus, korjausten ikä, LoRan läpäisy kanavittain,
-  tukiaseman tila ja virhetaso, **satelliittien kokonaismäärä ja määrät kaistoittain (L1/L2/L5)**,
-  **signaali-kohinasuhde kaistoittain**, **radiohäiriö (CW)** ja **vastaanottimen vahvistus (PAG)** kanavittain
-  sekä sijainti.
+- Sitten näytteen aika ja lukemat: paikannuksen laatu leikkurin omana lippuna (**Paik. laatu**) ja Toolkitin tuomiona (**Paikannus** — lippu, jota RTK-vastaanottimen tuore lukema nostaa; arvo, jota tarkkuusvalvonta arvioi) rinnakkain, tarkkuus, korjaustiedon ikä, LoRa-läpäisy kanavittain, tukiaseman tila ja virhesuhde, **satelliitit yhteensä ja määrät taajuusalueittain (L1/L2/L5)**, **signaali-kohinasuhde taajuusalueittain**, **radiohäiriöt (CW)** ja **vastaanottimen vahvistus (PAG)** kanavittain sekä sijainti.
 - **Ennen versiota v1.41.1** tallentamasi lokit näyttävät myös molemmat sarakkeet — tila tallennettiin aina,
   sitä ei vain näytetty. Mitään ei tarvitse tallentaa uudelleen.
 

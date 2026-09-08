@@ -144,7 +144,7 @@ Vartija toimii itsenäisesti: Asetuksissa ei tarvitse olla mitään päällä. V
 
 - **”huonompi kuin” -tarkkuus** -liukusäädin
 - **tauko Float**-kiinnityksellä (leikkurin Float-lukema, noin 40 cm)
-- **tauko ilman kiinnitystä** (ei lainkaan satelliittikiinnitystä tai vain tavallinen GPS metrien tarkkuudella)
+- **tauko, kun Ei paikannusta** (ei lainkaan satelliittipaikannusta tai vain pelkkä GPS metrien tarkkuudella). Arvioidaan kahdesta lukemasta: leikkurin paikannuslipusta ja RTK-vastaanottimen omasta tilasta, jota valvonta kysyy muutaman sekunnin välein — vastaanottimen tuore Kiinnitetty- tai Kelluva-lukema lasketaan paikannukseksi, koska lippu yksin näyttää Vain GPS 5–30 sekuntia jokaisen latausasemalta lähdön jälkeen, vaikka vastaanotin pysyy kiinnitettynä senttimetritarkkuudella (v2.2.2)
 
 Kaksi lisäsääntöä ovat harmaina, kunnes itse vartija on päällä — asetusta ei koskaan voi kytkeä ilman kytkintä, jota
 se tarvitsee, ja harmaan asetuksen napautus nimeää sen kytkimen. Ikkuna näyttää livenä, mitä vartija näkee ja tekisi,

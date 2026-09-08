@@ -305,6 +305,8 @@ após um reinício.
 posição e a ligação de rádio são ambas fracas precisamente aí. Aumente **Ignorar perto da estação** — ambas as proteções têm
 um, até 100 m.
 
+**Fez pausa segundos depois de sair da base com «Só GPS» no ecrã, e a app oficial dizia Fixo.** Antes da v2.2.2 a proteção de precisão avaliava só o indicador de posicionamento do corta-relva, e esse indicador mostra Só GPS durante 5 a 30 segundos após cada saída enquanto o recetor RTK continua Fixo com precisão centimétrica. Desde a v2.2.2 o veredicto vem das duas leituras, por isso atualize. Se continuar a acontecer, abra os registos RTK: uma linha com **Qual. pos.** 1 e **RTK** 2 é essa quebra, avalizada pelo recetor; uma linha com **Posição** 0 ou 1 e **RTK** 0 é uma perda real de posição nesse ponto.
+
 **Defini um limite folgado e continua a pausar.** Nas versões anteriores à v1.39, uma leitura muito má fazia o
 Toolkit pesar a maior parte do terreno de uma vez e aplicar o limite mais rigoroso que encontrasse em qualquer lado, pelo que um
 limite folgado definido para esse sítio exato nunca podia ter efeito. Atualize. Verifique também se nada que *se sobreponha*

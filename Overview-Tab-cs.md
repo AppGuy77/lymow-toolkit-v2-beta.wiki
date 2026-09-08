@@ -14,8 +14,7 @@ Vaše hlavní obrazovka: živý stav, mapa a ovládací prvky, které sekačkou 
 
 Kompaktní lišta přes celý horní okraj, která se překrývá i s kamerou na celou obrazovku a s mapou:
 
-- **Špendlík přesnosti RTK** — zelená = fixed (centimetrová přesnost), oranžová = float (přibližná),
-  červená = bez fixu — s živou hodnotou, např. ±0,02 m.
+- **Špendlík přesnosti RTK** — zelená = Fixed (centimetrová přesnost), oranžová = Float (přibližná), červená = bez fixu — s aktuální hodnotou, např. ±0,02 m. Barva je verdikt Toolkitu ze dvou údajů, příznaku polohování sekačky a čerstvého vlastního stavu RTK přijímače; když se neshodnou, popisek špendlíku říká, který rozhodl.
 - Ukazatel **baterie** a procenta.
 - **Stavové** slovo — Seká, Pozastaveno, Vrací se do stanice, Nabíjí se, Chyba a tak dále.
 - Ikony **Wi-Fi** a **4G** — které spojení sekačka právě používá.

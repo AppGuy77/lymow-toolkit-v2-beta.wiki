@@ -301,6 +301,8 @@ ellenőrizze újra, hogy az érték újraindítás után is megvan-e.
 és a rádiókapcsolat is gyenge pont ott. Növelje a **Kihagyás a töltőállomás közelében** értékét – mindkét
 védelemnek van ilyen, legfeljebb 100 m-ig.
 
+**Néhány másodperccel a dokkoló elhagyása után szünetelt „Csak GPS” felirattal a képernyőn, a hivatalos alkalmazás pedig Fixet mutatott.** A v2.2.2 előtt a pontosságőr csak a fűnyíró helymeghatározási jelzőjét vette figyelembe, és ez a jelző minden indulás után 5–30 másodpercig Csak GPS-t mutat, miközben az RTK-vevő centiméteres pontossággal Fix marad. A v2.2.2-től az ítélet mindkét mérésből születik, ezért frissíts. Ha továbbra is előfordul, nyisd meg az RTK-naplókat: egy sor **Fix min.** 1 és **RTK** 2 értékkel ez a kihagyás, amelyért a vevő kezeskedett; egy sor **Fix** 0 vagy 1 és **RTK** 0 értékkel valódi fixvesztés azon a ponton.
+
 **Laza határt állítottam be, és mégis szünetel.** A v1.39 előtti verziókban egy nagyon rossz mérés miatt a
 Toolkit az ingatlan nagy részét egyszerre vette figyelembe, és a bárhol talált legszigorúbb határt alkalmazta,
 így a pontosan arra a pontra beállított laza határ sosem léphetett érvénybe. Frissítsen. Azt is ellenőrizze,

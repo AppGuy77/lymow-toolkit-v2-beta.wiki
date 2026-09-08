@@ -14,8 +14,7 @@ Vaša hlavná obrazovka: živý stav, mapa a ovládacie prvky, ktoré kosačku n
 
 Kompaktný riadok naprieč hornou časťou, ktorý sa prekrýva aj cez celoobrazovkovú kameru a mapu:
 
-- **Ukazovateľ presnosti RTK** — zelená = Fixed (centimetrová presnosť), oranžová = Float (približná),
-  červená = bez fixu — so živým číslom, napr. ±0,02 m.
+- **Špendlík presnosti RTK** — zelená = Fixed (centimetrová presnosť), oranžová = Float (približná), červená = bez fixu — s aktuálnou hodnotou, napr. ±0,02 m. Farba je verdikt Toolkitu z dvoch údajov, príznaku polohovania kosačky a čerstvého vlastného stavu RTK prijímača; keď sa nezhodnú, popis špendlíka hovorí, ktorý rozhodol.
 - Ukazovateľ a percento **batérie**.
 - Slovo **stavu** — Kosí, Pozastavené, Vracia sa do stanice, Nabíja sa, Chyba a tak ďalej.
 - Ikony **Wi-Fi** a **4G** — ktoré spojenie kosačka práve používa.

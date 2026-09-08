@@ -144,7 +144,7 @@ La protección funciona por sí sola: no hace falta que nada esté activado en A
 
 - un deslizador de **precisión «peor que»**
 - **pausar con fix Float** (la lectura Float del robot, unos 40 cm)
-- **pausar Sin fix** (ningún fix de satélite, o solo GPS normal con precisión de metros)
+- **pausa por Sin posición** (ninguna posición por satélite, o solo GPS simple con precisión de metros). Se juzga con dos lecturas: el indicador de posicionamiento del cortacésped y el estado del propio receptor RTK, que la protección consulta cada pocos segundos; una lectura reciente Fijo o Flotante del receptor cuenta como posición, porque el indicador solo muestra Solo GPS durante 5 a 30 segundos tras cada salida de la base mientras el receptor sigue en Fijo con precisión centimétrica (v2.2.2)
 
 Las dos reglas adicionales están en gris hasta que la propia protección esté activada — una opción nunca se puede
 activar sin el interruptor que necesita, y un toque en una opción en gris nombra ese interruptor. La ventana muestra

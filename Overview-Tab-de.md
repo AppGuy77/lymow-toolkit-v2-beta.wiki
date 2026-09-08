@@ -14,8 +14,7 @@ Dein Hauptbildschirm: Live-Status, die Karte und die Bedienelemente, die den Mä
 
 Eine kompakte Leiste am oberen Rand, die auch über der Vollbild-Kamera und der Karte liegt:
 
-- **RTK-Präzisionsnadel** — grün = Fixed (zentimetergenau), orange = Float (ungefähr),
-  rot = kein Fix — mit dem Live-Wert, z. B. ±0,02 m.
+- **RTK-Präzisionsnadel** — grün = Fixed (Zentimetergenauigkeit), orange = Float (ungefähr), rot = kein Fix — mit dem Live-Wert, z. B. ±0,02 m. Die Farbe ist das Urteil des Toolkits aus zwei Messwerten, dem Positionierungs-Flag des Mähers und dem aktuellen eigenen Status des RTK-Empfängers; wenn sie sich widersprechen, sagt der Hover der Nadel, welcher entschieden hat.
 - **Akku**-Anzeige und Prozentwert.
 - **Status**-Wort — Mäht, Pausiert, Kehrt zur Ladestation zurück, Lädt, Fehler und so weiter.
 - **WiFi**- und **4G**-Symbole — welche Verbindung der Mäher gerade tatsächlich nutzt.

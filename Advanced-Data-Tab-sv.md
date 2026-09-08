@@ -22,9 +22,7 @@ Dina slutförda klippningar och de löpande totalsummorna: klippt yta, nedlagd t
   öppnas även när Home Assistants egen Lagring-sida inte gör det.
   Den säger också när disken är **skrivskyddad** (det gör Linux efter ett diskfel — disken kan vara på väg att gå
   sönder): då kan inget sparas, och kommandon till klipparen skickas ändå men rapporterar att ingen säkerhetskopia sparades.
-- **RTK / GPS** — fixkvalitet (Ingen fix / Flytande / RTK fast), horisontell precision i meter,
-  antal spårade satelliter per band, signal-brus-förhållande och åldern på korrektionsdata från
-  basstationen (lägre är färskare och bättre).
+- **RTK / GPS** — fixkvalitet (Ingen fix / Flytande / RTK fast) som Toolkitens utslag från robotens positioneringsflagga och RTK-mottagarens egen färska avläsning (en notering säger vilken som avgjorde när de inte stämmer överens), horisontell precision i meter, följda satelliter per band, signal-brus-förhållande och åldern på korrektionsdata från basen (lägre är färskare och bättre).
 - **Nätverk / mobildata** — vilken länk klipparen använder, Wi-Fi-namn och signal, LTE-signal, SIM-
   status.
 - **”Allt”** — varje värde klipparen skickar, i råformat. Användbart när någon ber dig kontrollera
@@ -114,10 +112,7 @@ För att spåra problem med LoRa-radion eller GPS-navigeringen.
   svag fix medan klipparen står på laddstationen under takfoten är normalt; samma siffror under
   **Klipper** är felet du jagar. Båda kolumnerna finns även i CSV- och TXT-nedladdningarna, med
   statusen utskriven i ord.
-- Sedan provtagningstiden och avläsningarna: fixkvalitet och precision, korrektionsålder, LoRa-genomströmning
-  per kanal, basstationens status och felfrekvens, **totalt antal satelliter och antal per band (L1/L2/L5)**,
-  **signal-brus-förhållande per band**, **radiostörningar (CW)** och **mottagarförstärkning (PAG)** per kanal,
-  samt position.
+- Sedan provtidpunkten och avläsningarna: fixkvalitet som robotens egen flagga (**Fixkval.**) och som Toolkitens utslag (**Fix** — flaggan höjd av en färsk avläsning från RTK-mottagaren, värdet som precisionsskyddet bedömer) sida vid sida, precision, korrektionsålder, LoRa-genomströmning per kanal, basstatus och felfrekvens, **satelliter totalt och antal per band (L1/L2/L5)**, **signal-brus-förhållande per band**, **radiostörning (CW)** och **mottagarförstärkning (PAG)** per kanal, samt position.
 - Loggar du spelade in **före v1.41.1** visar också båda kolumnerna — statusen registrerades alltid,
   den visades bara inte. Inget behöver spelas in på nytt.
 

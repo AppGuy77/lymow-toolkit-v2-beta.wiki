@@ -20,6 +20,8 @@ Un dispositivo con unas **70 entidades**: batería, estado y errores, posición 
 y antigüedad de las correcciones, WiFi o 4G con intensidad de señal, altura de corte, velocidad de cuchillas y de desplazamiento, área,
 tiempo y progreso de la sesión, totales acumulados, inventario de mapas, firmware y números de serie.
 
+**RTK fix** es el veredicto del Toolkit, no el indicador en bruto: el indicador de posicionamiento del cortacésped, elevado por la lectura reciente del propio receptor RTK cuando dice Fijo o Flotante, el mismo valor que juzga la protección de precisión (v2.2.2). El indicador en bruto sigue ahí como **Position quality**.
+
 Las dos más útiles son **Zona actual** y **Pasillo actual**. El robot no informa de ninguna de las dos — el
 Toolkit las deduce de su posición sobre tu mapa. Que **En el pasillo de la estación** se active es un
 disparador limpio para la puerta del garaje, mucho mejor que adivinarlo solo por el estado.

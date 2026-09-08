@@ -28,7 +28,9 @@ stay disabled until the file is ready, so one tap is enough.
   the database can fail. This panel still opens when Home Assistant's own Storage page will not.
   It also says when the drive is **read-only** (Linux does that after a disk error — the drive may be
   failing): nothing can be saved then, and mower commands still go out but report that no backup was kept.
-- **RTK / GPS** — fix quality (No fix / Float / RTK fixed), horizontal precision in meters,
+- **RTK / GPS** — fix quality (No fix / Float / RTK fixed) as the Toolkit's verdict from the mower's
+  positioning flag and the RTK receiver's own fresh reading (a note says which decided when they
+  disagree), horizontal precision in meters,
   satellites tracked per band, signal-to-noise, and the age of the correction data from the
   base (lower is fresher and better).
 - **Network / cellular** — which link the mower is on, Wi-Fi name and signal, LTE signal, SIM
@@ -120,7 +122,9 @@ For tracking down LoRa radio or GPS navigation problems.
   weak fix while the mower sits on the dock under the eaves is normal; the same numbers during
   **Mowing** are the fault you're chasing. Both columns are in the CSV and TXT downloads too, with
   the status written out in words.
-- Then the sample time, and the readings: fix quality and precision, correction age, LoRa throughput
+- Then the sample time, and the readings: fix quality as the mower's own flag (**Fix q**) and the
+  Toolkit's verdict (**Fix** — the flag raised by a fresh reading from the RTK receiver, the value the
+  precision guard judges on) side by side, precision, correction age, LoRa throughput
   per channel, base status and error rate, **total satellites and counts per band (L1/L2/L5)**,
   **signal-to-noise per band**, **radio interference (CW)** and **receiver gain (PAG)** per channel,
   and position.

@@ -20,6 +20,8 @@ Zariadenie s približne **70 entitami**: batéria, stav a chyby, RTK fix, presno
 a vek korekcií, WiFi alebo 4G so silou signálu, výška kosenia, rýchlosť nožov a jazdy, plocha
 relácie, čas a priebeh, celoživotné súčty, inventár máp, firmvér a sériové čísla.
 
+**RTK fix** je verdikt Toolkitu, nie surový príznak: príznak polohovania kosačky, zvýšený čerstvým vlastným údajom RTK prijímača, keď hlási Fixed alebo Float — tá istá hodnota, ktorú posudzuje strážca presnosti (v2.2.2). Surový príznak je ďalej k dispozícii ako **Position quality**.
+
 Dve najužitočnejšie sú **Current zone** a **Current channel**. Kosačka nehlási ani jednu — Toolkit
 ich odvodí z jej polohy oproti vašej mape. Zapnutie **In dock channel** je čistý spúšťač pre garážovú
 bránu, oveľa lepší než odhadovanie zo samotného stavu.

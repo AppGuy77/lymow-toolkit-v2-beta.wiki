@@ -14,8 +14,7 @@ Pagrindinis jūsų ekranas: tiesioginė būsena, žemėlapis ir valdikliai, kuri
 
 Kompaktiška juosta ekrano viršuje, kuri taip pat matoma virš viso ekrano kameros ir žemėlapio:
 
-- **RTK tikslumo smeigtukas** — žalia = fiksuota (centimetro tikslumas), oranžinė = apytikslė (Float),
-  raudona = nėra pozicijos — su tiesioginiu skaičiumi, pvz. ±0,02 m.
+- **RTK tikslumo smeigtukas** — žalias = Fiksuota (centimetrų tikslumas), oranžinis = Float (apytikslis), raudonas = nėra pozicijos — su tiesiogine reikšme, pvz., ±0,02 m. Spalva yra Toolkit sprendimas pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo šviežią būseną; kai jie nesutampa, smeigtuko užuomina nurodo, kuris nusprendė.
 - **Akumuliatoriaus** matuoklis ir procentai.
 - **Būsenos** žodis — Pjauna, Pristabdyta, Grįžta į stotelę, Kraunasi, Klaida ir t. t.
 - **Wi-Fi** ir **4G** piktogramos — kurį ryšį vejapjovė iš tikrųjų naudoja.

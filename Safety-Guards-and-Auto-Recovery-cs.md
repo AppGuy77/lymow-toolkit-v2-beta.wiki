@@ -144,7 +144,7 @@ Ochrana funguje sama o sobě: v Nastavení nemusí být nic zapnuté. Spouště�
 
 - posuvník **„horší než“ přesnost**
 - **pauza při fixu Float** (údaj Float ze sekačky, zhruba 40 cm)
-- **pauza bez fixu** (vůbec žádný satelitní fix, nebo jen běžné GPS přesné na metry)
+- **pauza při Bez fixu** (vůbec žádný satelitní fix, nebo jen prosté GPS s přesností na metry). Posuzuje se ze dvou údajů: z příznaku polohování sekačky a z vlastního stavu RTK přijímače, na který se hlídač ptá každých pár sekund — čerstvý údaj Fixed nebo Float z přijímače se počítá jako fix, protože samotný příznak ukazuje Jen GPS 5 až 30 sekund po každém odjezdu z nabíjecí stanice, zatímco přijímač zůstává na Fixed s centimetrovou přesností (v2.2.2)
 
 Dvě doplňková pravidla jsou šedá, dokud není zapnutá samotná ochrana — volbu nikdy nelze zapnout bez přepínače,
 který potřebuje, a klepnutí na šedou volbu tento přepínač pojmenuje. Okno živě ukazuje, co ochrana vidí a co by

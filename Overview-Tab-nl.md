@@ -14,8 +14,7 @@ Je hoofdscherm: de live status, de kaart en de knoppen die de maaier echt in bew
 
 Een compacte balk bovenaan, die ook over de camera op volledig scherm en over de kaart heen ligt:
 
-- **RTK-nauwkeurigheidspin** — groen = Fixed (nauwkeurig tot op de centimeter), oranje = Float (bij benadering),
-  rood = geen fix — met het live getal erbij, bijvoorbeeld ±0,02 m.
+- **RTK-precisiespeld** — groen = Fixed (centimeterprecisie), oranje = Float (bij benadering), rood = geen fix — met de live waarde, bijv. ±0,02 m. De kleur is het oordeel van de Toolkit uit twee metingen, de positioneringsvlag van de maaier en de verse eigen status van de RTK-ontvanger; als ze verschillen, zegt de hover van de speld welke besliste.
 - **Accu**-meter en percentage.
 - **Status**-woord — Aan het maaien, Gepauzeerd, Terug naar laadstation, Aan het opladen, Fout, enzovoort.
 - **Wi-Fi**- en **4G**-iconen — welke verbinding de maaier op dat moment echt gebruikt.

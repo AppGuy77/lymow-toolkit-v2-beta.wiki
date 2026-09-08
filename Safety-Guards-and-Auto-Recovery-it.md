@@ -144,7 +144,7 @@ La protezione funziona da sola: nulla nelle Impostazioni deve essere attivo. Sce
 
 - un cursore **«precisione peggiore di»**
 - **pausa su fix Float** (la lettura Float del robot, circa 40 cm)
-- **pausa su Nessun fix** (nessun fix satellitare, o solo GPS normale preciso al metro)
+- **pausa su Nessuna posizione** (nessuna posizione satellitare, o solo GPS semplice preciso al metro). Giudicata da due letture: l'indicatore di posizionamento del robot e lo stato del ricevitore RTK stesso, richiesto dalla protezione ogni pochi secondi — una lettura recente Fisso o Float del ricevitore conta come posizione, perché l'indicatore da solo mostra Solo GPS per 5-30 secondi dopo ogni partenza dalla base mentre il ricevitore resta Fisso con precisione centimetrica (v2.2.2)
 
 Le due regole aggiuntive sono in grigio finché la protezione stessa non è attiva — un’opzione non è mai attivabile
 senza l’interruttore di cui ha bisogno, e un tocco su un’opzione in grigio nomina quell’interruttore. La finestra

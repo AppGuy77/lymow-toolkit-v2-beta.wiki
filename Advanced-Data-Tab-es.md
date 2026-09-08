@@ -22,9 +22,7 @@ Tus cortes completados y los totales acumulados: área cortada, tiempo empleado,
   y la base de datos puede fallar. Este panel se abre aunque la página Almacenamiento de Home Assistant no lo haga.
   También indica cuando la unidad está en **solo lectura** (Linux lo hace tras un error de disco: la unidad puede
   estar fallando): entonces no se puede guardar nada, y las órdenes al cortacésped siguen saliendo pero avisan de que no se guardó ninguna copia de seguridad.
-- **RTK / GPS** — calidad de la posición (Sin posición / Flotante / RTK fijo), precisión horizontal en metros,
-  satélites seguidos por banda, relación señal-ruido y la antigüedad de las correcciones de la
-  base (cuanto menor, más recientes y mejor).
+- **RTK / GPS** — calidad de la posición (Sin posición / Flotante / RTK fijo) como veredicto del Toolkit a partir del indicador de posicionamiento del cortacésped y de la lectura reciente del propio receptor RTK (una nota dice cuál decidió cuando discrepan), precisión horizontal en metros, satélites seguidos por banda, relación señal/ruido y antigüedad de los datos de corrección de la base (menos es más reciente y mejor).
 - **Red / móvil** — en qué enlace está el robot, nombre y señal del Wi-Fi, señal LTE, estado
   de la SIM.
 - **«Todo»** — cada valor que envía el robot, en bruto. Útil cuando alguien te pide que compruebes
@@ -114,10 +112,7 @@ Para rastrear problemas de la radio LoRa o de la navegación GPS.
   posición débil mientras el robot está en la estación bajo el alero es normal; los mismos números durante
   **Cortando** son el fallo que estás persiguiendo. Ambas columnas están también en las descargas CSV y TXT, con
   el estado escrito en palabras.
-- Después la hora de la muestra y las lecturas: calidad de la posición y precisión, antigüedad de las correcciones, caudal LoRa
-  por canal, estado de la base y tasa de errores, **satélites totales y recuento por banda (L1/L2/L5)**,
-  **relación señal-ruido por banda**, **interferencia de radio (CW)** y **ganancia del receptor (PAG)** por canal,
-  y posición.
+- Después la hora de la muestra y las lecturas: la calidad de la posición como indicador propio del cortacésped (**Cal. pos.**) y como veredicto del Toolkit (**Posición**: el indicador elevado por una lectura reciente del receptor RTK, el valor que juzga la protección de precisión) lado a lado, precisión, antigüedad de las correcciones, caudal LoRa por canal, estado de la base y tasa de error, **satélites totales y por banda (L1/L2/L5)**, **relación señal/ruido por banda**, **interferencias de radio (CW)** y **ganancia del receptor (PAG)** por canal, y posición.
 - Los registros que grabaste **antes de la v1.41.1** también muestran ambas columnas — el estado siempre se
   grababa, solo que no se mostraba. No hace falta volver a grabar nada.
 

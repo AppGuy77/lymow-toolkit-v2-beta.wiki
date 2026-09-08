@@ -144,7 +144,7 @@ Apsauga veikia savarankiškai: Nustatymuose niekas neturi būti įjungta. Paleid
 
 - **„blogiau nei“ tikslumo** slankiklis
 - **pauzė esant Float** fiksacijai (vejapjovės Float rodmuo, maždaug 40 cm)
-- **pauzė nesant fiksacijos** (visai nėra palydovinės fiksacijos arba tik įprastas GPS metrų tikslumu)
+- **pauzė, kai Nėra pozicijos** (visai nėra palydovinės fiksacijos arba tik paprastas GPS metrų tikslumu). Vertinama pagal du rodmenis: vejapjovės pozicionavimo žymę ir paties RTK imtuvo būseną, kurios apsauga klausia kas kelias sekundes — šviežias imtuvo rodmuo Fiksuota arba Float laikomas fiksacija, nes vien žymė po kiekvieno išvažiavimo iš stotelės 5–30 sekundžių rodo Tik GPS, kol imtuvas lieka Fiksuota centimetrų tikslumu (v2.2.2)
 
 Dvi papildomos taisyklės lieka pilkos, kol neįjungta pati apsauga — parinkties niekada negalima įjungti be jai
 reikalingo jungiklio, o palietus pilką parinktį nurodomas tas jungiklis. Langas gyvai rodo, ką apsauga mato ir ką

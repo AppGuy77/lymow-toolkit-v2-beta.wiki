@@ -14,8 +14,7 @@ O seu ecrã principal: estado em direto, o mapa e os controlos que fazem mesmo o
 
 Uma barra compacta no topo, que também aparece sobre a câmara em ecrã inteiro e sobre o mapa:
 
-- **Marcador de precisão RTK** — verde = Fixo (precisão ao centímetro), laranja = Flutuante (aproximado),
-  vermelho = sem posição — com o valor em direto, p. ex. ±0,02 m.
+- **Pino de precisão RTK** — verde = Fixo (precisão centimétrica), laranja = Flutuante (aproximada), vermelho = sem posição — com o valor em direto, p. ex. ±0,02 m. A cor é o veredicto do Toolkit a partir de duas leituras, o indicador de posicionamento do corta-relva e o estado recente do próprio recetor RTK; quando discordam, o texto ao passar o rato pelo pino diz qual decidiu.
 - **Bateria** — indicador e percentagem.
 - **Estado** por palavras — A cortar, Em pausa, A regressar à estação, A carregar, Erro, e por aí adiante.
 - Ícones de **Wi-Fi** e **4G** — qual a ligação que o robô está realmente a usar.

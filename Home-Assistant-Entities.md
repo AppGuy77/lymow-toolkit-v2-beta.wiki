@@ -20,6 +20,10 @@ A device with around **70 entities**: battery, status and errors, RTK fix, preci
 and correction age, WiFi or 4G with signal strength, cut height, blade and travel speed, session
 area, time and progress, lifetime totals, map inventory, firmware and serial numbers.
 
+**RTK fix** is the Toolkit's verdict, not the raw flag: the mower's positioning flag, raised by the RTK
+receiver's own fresh reading when it says Fixed or Float — the same value the precision guard judges on
+(v2.2.2). The raw flag is still there as **Position quality**.
+
 The two most useful are **Current zone** and **Current channel**. The mower reports neither — the
 Toolkit works them out from its position against your map. **In dock channel** turning on is a
 clean garage-door trigger, far better than guessing from status alone.

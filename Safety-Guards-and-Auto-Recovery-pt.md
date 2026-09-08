@@ -144,7 +144,7 @@ A proteção funciona sozinha: nada nas Definições precisa de estar ligado. Vo
 
 - um cursor de **precisão «pior do que»**
 - **pausar com fix Float** (a leitura Float do robô, cerca de 40 cm)
-- **pausar Sem fix** (nenhum fix de satélite, ou apenas GPS normal com precisão de metros)
+- **pausa em Sem posição** (nenhuma posição por satélite, ou só GPS simples com precisão de metros). Avaliada com duas leituras: o indicador de posicionamento do corta-relva e o estado do próprio recetor RTK, que a proteção pede a cada poucos segundos — uma leitura recente Fixo ou Flutuante do recetor conta como posição, porque o indicador sozinho mostra Só GPS durante 5 a 30 segundos após cada saída da base enquanto o recetor continua Fixo com precisão centimétrica (v2.2.2)
 
 As duas regras extra ficam a cinzento até a própria proteção estar ligada — uma opção nunca é ativável sem o
 interruptor de que precisa, e um toque numa opção a cinzento nomeia esse interruptor. A janela mostra em direto o que

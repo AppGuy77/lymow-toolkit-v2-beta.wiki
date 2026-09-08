@@ -14,8 +14,7 @@ Sinu peamine kuva: reaalajas olek, kaart ja juhtnupud, mis niidukit päriselt li
 
 Kompaktne riba ülaservas, mis kuvatakse ka täisekraankaamera ja kaardi peal:
 
-- **RTK täpsusnõel** — roheline = fikseeritud (sentimeetritäpsus), oranž = ujuv (ligikaudne),
-  punane = fikseering puudub — koos reaalajas numbriga, nt ±0.02 m.
+- **RTK täpsusnõel** — roheline = Fikseeritud (sentimeetritäpsus), oranž = Ujuv (ligikaudne), punane = fikseering puudub — koos reaalajas väärtusega, nt ±0,02 m. Värv on Toolkiti otsus kahe näidu põhjal: niiduki positsioneerimislipp ja RTK-vastuvõtja enda värske olek; kui need lähevad lahku, ütleb nõela kohtspikker, kumb otsustas.
 - **Aku** näidik ja protsent.
 - **Oleku**sõna — Niidab, Pausil, Naaseb laadimisjaama, Laeb, Viga jne.
 - **Wi-Fi** ja **4G** ikoonid — millist ühendust niiduk tegelikult kasutab.

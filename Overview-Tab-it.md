@@ -14,8 +14,7 @@ La tua schermata principale: stato in tempo reale, la mappa e i comandi che muov
 
 Una barra compatta in alto, che compare anche sopra la telecamera a schermo intero e sopra la mappa:
 
-- **Spia precisione RTK** — verde = Fisso (precisione al centimetro), arancione = Float (approssimata),
-  rosso = nessuna posizione — con il valore in tempo reale, ad es. ±0,02 m.
+- **Segnaposto di precisione RTK** — verde = Fisso (precisione centimetrica), arancione = Float (approssimata), rosso = nessuna posizione — con il valore dal vivo, per es. ±0,02 m. Il colore è il verdetto del Toolkit da due letture, l'indicatore di posizionamento del robot e lo stato recente del ricevitore RTK stesso; quando non concordano, il testo al passaggio del mouse sul segnaposto dice quale ha deciso.
 - Indicatore e percentuale della **batteria**.
 - Parola di **stato** — In taglio, In pausa, Rientro alla base, In carica, Errore e così via.
 - Icone **Wi-Fi** e **4G** — quale collegamento sta usando davvero il robot.

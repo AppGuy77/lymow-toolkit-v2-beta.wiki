@@ -14,8 +14,7 @@ Jūsu galvenais ekrāns: tiešais statuss, karte un vadīklas, kas patiešām ku
 
 Kompakta josla ekrāna augšā, kas pārklāj arī pilnekrāna kameru un karti:
 
-- **RTK precizitātes tapiņa** — zaļa = Fiksēts (centimetru precizitāte), oranža = Aptuvens (Float),
-  sarkana = nav pozīcijas — ar tiešo skaitli, piem., ±0,02 m.
+- **RTK precizitātes adata** — zaļa = Fiksēts (centimetru precizitāte), oranža = Float (aptuvena), sarkana = nav pozīcijas — ar tiešraides vērtību, piem., ±0,02 m. Krāsa ir Toolkit spriedums no diviem rādījumiem: pļāvēja pozicionēšanas karodziņa un RTK uztvērēja svaigā stāvokļa; ja tie nesakrīt, adatas uzvedne norāda, kurš izšķīra.
 - **Akumulatora** rādītājs un procenti.
 - **Statusa** vārds — Pļauj, Pauzē, Atgriežas uzlādes stacijā, Uzlādējas, Kļūda un tā tālāk.
 - **Wi-Fi** un **4G** ikonas — kuru savienojumu pļāvējs patiešām izmanto.

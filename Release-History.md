@@ -1,5 +1,21 @@
 # Release History (v2 Beta)
 
+## v2.2.2-beta — 2026-09-08
+
+**The precision guard no longer pauses the mower at the dock for "No fix" while the RTK receiver is Fixed.** After
+every dock departure the mower's positioning flag reads "GPS only" for 5 to 30 seconds while the RTK receiver stays
+Fixed at centimeter precision, and sometimes mid-mow. The Toolkit judged that flag alone, so with "Also pause on No
+fix" on it paused the mower seconds after it left the dock and, standing still, never resumed; the official app, which
+reads the receiver, looked fine. The fix verdict now comes from both readings: the flag, raised by the receiver's own
+fresh Fixed or Float reading, which the guard asks for every few seconds. The status pin, the GPS / RTK card, the
+diagnostics row, the RTK log (a new **Fix** column beside **Fix q**) and the Home Assistant RTK fix sensor all show
+the same verdict, with a note when the two disagree, and the event log records when the receiver vouched for a fix.
+The precision limit is unchanged and still pauses a real degradation.
+
+**Phone notifications name the cloud link correctly.** "RTK base link dropped / restored" was the Toolkit's cloud
+connection to the mower dropping and returning, not the RTK base. The rows now say "Cloud link to the mower dropped /
+restored".
+
 ## v2.2.1-beta — 2026-09-07
 
 **The mower's own messages have their own rows too.** Rain detected, charging abnormal, geo-fence lock, new firmware, its

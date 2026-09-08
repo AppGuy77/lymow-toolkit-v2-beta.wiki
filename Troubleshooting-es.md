@@ -305,6 +305,8 @@ tras un reinicio.
 posición y el enlace de radio son malos justo ahí. Sube **Omitir cerca de la estación** — las dos protecciones lo
 tienen, hasta 100 m.
 
+**Se pausó segundos después de salir de la base con «Solo GPS» en pantalla, y la app oficial decía Fijo.** Antes de la v2.2.2 la protección de precisión juzgaba solo el indicador de posicionamiento del cortacésped, y ese indicador muestra Solo GPS durante 5 a 30 segundos tras cada salida mientras el receptor RTK sigue en Fijo con precisión centimétrica. Desde la v2.2.2 el veredicto sale de ambas lecturas, así que actualiza. Si sigue pasando, abre los registros RTK: una fila con **Cal. pos.** 1 y **RTK** 2 es ese bache, avalado por el receptor; una fila con **Posición** 0 o 1 y **RTK** 0 es una pérdida real de posición en ese punto.
+
 **He puesto un límite laxo y aun así se pausa.** En versiones anteriores a la v1.39, una lectura muy mala hacía que el
 toolkit evaluara la mayor parte de la propiedad a la vez y aplicara el límite más estricto que encontrara en cualquier sitio, así que un
 límite laxo puesto para ese punto exacto nunca podía surtir efecto. Actualiza. Comprueba también que nada que *se solape*

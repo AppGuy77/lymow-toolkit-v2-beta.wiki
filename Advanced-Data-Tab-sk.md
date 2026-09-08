@@ -22,9 +22,7 @@ Vaše dokončené kosenia a priebežné súčty: pokosená plocha, strávený č
   sa otvorí, aj keď sa vlastná stránka Úložisko v Home Assistante neotvorí.
   Hlási aj to, keď je disk **iba na čítanie** (Linux to urobí po chybe disku – disk môže zlyhávať): nič sa potom
   nedá uložiť a príkazy kosačke sa stále odosielajú, ale hlásia, že sa neuložila žiadna záloha.
-- **RTK / GPS** — kvalita fixu (bez fixu / Float / RTK fixed), horizontálna presnosť v metroch,
-  počet sledovaných satelitov v každom pásme, pomer signálu k šumu a vek korekčných dát zo
-  základňovej stanice (nižší je čerstvejší a lepší).
+- **RTK / GPS** — kvalita fixu (Bez fixu / Float / RTK fixed) ako verdikt Toolkitu z príznaku polohovania kosačky a z čerstvého vlastného údaja RTK prijímača (poznámka hovorí, ktorý rozhodol, keď sa nezhodnú), vodorovná presnosť v metroch, sledované satelity podľa pásma, odstup signálu od šumu a vek korekčných dát zo základne (nižší je čerstvejší a lepší).
 - **Sieť / mobilná sieť** — na akom spojení kosačka je, názov a signál Wi-Fi, signál LTE, stav
   SIM.
 - **„Všetko“** — každá hodnota, ktorú kosačka posiela, v surovej podobe. Užitočné, keď vás niekto
@@ -115,10 +113,7 @@ Na hľadanie problémov s rádiom LoRa alebo s navigáciou GPS.
   kontext, ktorý zvyšok riadka potrebuje. Slabý fix, kým kosačka stojí na stanici pod odkvapom, je
   normálny; tie isté čísla počas **kosenia** sú poruchou, ktorú hľadáte. Oba stĺpce sú aj v stiahnutých
   súboroch CSV a TXT, so stavom vypísaným slovami.
-- Potom čas vzorky a namerané hodnoty: kvalita a presnosť fixu, vek korekcií, priepustnosť LoRa na
-  kanál, stav a chybovosť základňovej stanice, **celkový počet satelitov a počty na pásmo (L1/L2/L5)**,
-  **pomer signálu k šumu na pásmo**, **rádiové rušenie (CW)** a **zisk prijímača (PAG)** na kanál a
-  poloha.
+- Potom čas vzorky a údaje: kvalita fixu ako vlastný príznak kosačky (**Kval. fixu**) a ako verdikt Toolkitu (**Fix** — príznak zvýšený čerstvým údajom z RTK prijímača, hodnota, ktorú posudzuje strážca presnosti) vedľa seba, presnosť, vek korekcií, priepustnosť LoRa na kanál, stav základne a chybovosť, **satelity spolu a počty podľa pásma (L1/L2/L5)**, **odstup signálu od šumu podľa pásma**, **rádiové rušenie (CW)** a **zisk prijímača (PAG)** na kanál a poloha.
 - Denníky, ktoré ste zaznamenali **pred v1.41.1**, zobrazujú oba stĺpce takisto — stav sa
   zaznamenával vždy, len sa nezobrazoval. Nič netreba nahrávať nanovo.
 

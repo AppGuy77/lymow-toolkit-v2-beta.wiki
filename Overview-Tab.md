@@ -15,7 +15,9 @@ Your main screen: live status, the map, and the controls that actually move the 
 A compact bar across the top, which also overlays the fullscreen camera and the map:
 
 - **RTK precision pin** — green = Fixed (centimeter precision), orange = Float (approximate),
-  red = no fix — with the live number, e.g. ±0.02 m.
+  red = no fix — with the live number, e.g. ±0.02 m. The color is the Toolkit's verdict from two
+  readings, the mower's positioning flag and the RTK receiver's own fresh status; when they
+  disagree, the pin's hover says which one decided.
 - **Battery** gauge and percentage.
 - **Status** word — Mowing, Paused, Returning to dock, Charging, Error, and so on.
 - **Wi-Fi** and **4G** icons — which link the mower is actually using.

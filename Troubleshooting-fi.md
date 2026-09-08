@@ -304,6 +304,8 @@ uudelleenkäynnistyksen jälkeen.
 sekä paikannus että radioyhteys ovat juuri siinä heikkoja. Nosta **Ohita latausaseman lähellä** -arvoa — molemmilla vahdeilla on
 sellainen, enintään 100 m.
 
+**Se keskeytyi muutama sekunti latausasemalta lähdön jälkeen ”Vain GPS” näytöllä, ja virallinen sovellus sanoi Kiinnitetty.** Ennen versiota v2.2.2 tarkkuusvalvonta arvioi vain leikkurin paikannuslippua, ja se lippu näyttää Vain GPS 5–30 sekuntia jokaisen lähdön jälkeen, vaikka RTK-vastaanotin pysyy kiinnitettynä senttimetritarkkuudella. Versiosta v2.2.2 alkaen tuomio tulee molemmista lukemista, joten päivitä. Jos se toistuu, avaa RTK-lokit: rivi, jossa **Paik. laatu** on 1 ja **RTK** 2, on tuo notkahdus, jonka vastaanotin takasi; rivi, jossa **Paikannus** on 0 tai 1 ja **RTK** 0, on todellinen paikannuksen menetys siinä kohdassa.
+
 **Asetin löysän rajan, ja se keskeyttää silti.** Versiota v1.39 vanhemmissa hyvin heikko lukema sai
 Toolkitin punnitsemaan suurinta osaa kiinteistöstä kerralla ja soveltamaan tiukinta mistä tahansa löytämäänsä rajaa, joten
 juuri sille kohdalle asetettu löysä raja ei voinut koskaan tulla voimaan. Päivitä. Tarkista myös, ettei millään tuon kohdan kanssa

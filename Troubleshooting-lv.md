@@ -304,6 +304,8 @@ pēc restarta.
 tieši tur gan pozīcija, gan radiosavienojums ir vāji. Palieliniet **Izlaist stacijas tuvumā** — abiem aizsargiem tāds
 ir, līdz 100 m.
 
+**Dažas sekundes pēc izbraukšanas no bāzes tas apstājās ar „Tikai GPS“ uz ekrāna, un oficiālā lietotne rādīja Fiksēts.** Pirms v2.2.2 precizitātes uzraugs vērtēja tikai pļāvēja pozicionēšanas karodziņu, un šis karodziņš pēc katras izbraukšanas 5–30 sekundes rāda Tikai GPS, kamēr RTK uztvērējs paliek Fiksēts ar centimetru precizitāti. Kopš v2.2.2 spriedums nāk no abiem rādījumiem, tāpēc atjauniniet. Ja tas turpinās, atveriet RTK žurnālus: rinda ar **Poz. kval.** 1 un **RTK** 2 ir tieši šis iekritums, par ko uztvērējs galvoja; rinda ar **Fiksācija** 0 vai 1 un **RTK** 0 ir īsts fiksācijas zudums tajā vietā.
+
 **Iestatīju brīvu robežu, un tas joprojām apstājas.** Versijās pirms v1.39 ļoti slikts rādījums lika
 Toolkit vērtēt lielāko daļu īpašuma uzreiz un piemērot stingrāko robežu, ko tas atrada jebkur, tāpēc
 brīva robeža, kas iestatīta tieši šai vietai, nekad nevarēja stāties spēkā. Atjauniniet. Pārbaudiet arī, vai nekam, kas

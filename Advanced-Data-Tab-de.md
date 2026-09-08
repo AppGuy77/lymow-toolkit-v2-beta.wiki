@@ -22,9 +22,7 @@ Deine abgeschlossenen Mähvorgänge und die laufenden Summen: gemähte Fläche, 
   ausfallen kann. Dieses Feld öffnet sich auch dann, wenn die Speicher-Seite von Home Assistant nicht mehr lädt.
   Es meldet auch, wenn das Laufwerk **nur lesbar** ist (Linux schaltet nach einem Festplattenfehler darauf um — das
   Laufwerk könnte ausfallen): dann kann nichts gespeichert werden, Mäherbefehle gehen weiter raus, melden aber, dass keine Sicherung angelegt wurde.
-- **RTK / GPS** — Fix-Qualität (kein Fix / Float / RTK Fixed), horizontale Präzision in Metern,
-  verfolgte Satelliten pro Band, Signal-Rausch-Verhältnis und das Alter der Korrekturdaten von der
-  Basisstation (niedriger ist frischer und besser).
+- **RTK / GPS** — Fixqualität (Kein Fix / Float / RTK Fixed) als Urteil des Toolkits aus dem Positionierungs-Flag des Mähers und der aktuellen eigenen Messung des RTK-Empfängers (ein Hinweis sagt, welcher entschieden hat, wenn sie sich widersprechen), horizontale Präzision in Metern, verfolgte Satelliten pro Band, Signal-Rausch-Verhältnis und das Alter der Korrekturdaten von der Basis (niedriger ist frischer und besser).
 - **Netzwerk / Mobilfunk** — welche Verbindung der Mäher nutzt, WiFi-Name und -Signal, LTE-Signal, SIM-Status.
 - **„Alles“** — jeder Wert, den der Mäher sendet, roh. Nützlich, wenn dich jemand bittet, etwas Bestimmtes
   nachzusehen.
@@ -114,10 +112,7 @@ Zum Aufspüren von Problemen mit dem LoRa-Funk oder der GPS-Navigation.
   braucht. Ein schwacher Fix, während der Mäher unter dem Dachvorsprung auf der Ladestation steht, ist normal; dieselben
   Zahlen bei **Mäht** sind der Fehler, den du suchst. Beide Spalten sind auch in den CSV- und TXT-Downloads enthalten,
   mit dem Status in Worten ausgeschrieben.
-- Dann die Messzeit und die Messwerte: Fix-Qualität und Präzision, Korrekturalter, LoRa-Durchsatz
-  pro Kanal, Status und Fehlerrate der Basisstation, **Satelliten gesamt und Anzahl pro Band (L1/L2/L5)**,
-  **Signal-Rausch-Verhältnis pro Band**, **Funkstörungen (CW)** und **Empfängerverstärkung (PAG)** pro Kanal
-  sowie Position.
+- Dann die Zeit der Messung und die Werte: Fixqualität als eigenes Flag des Mähers (**Fix-Qual.**) und als Urteil des Toolkits (**Fix** — das Flag, angehoben durch eine aktuelle Messung des RTK-Empfängers, der Wert, den die Präzisionsüberwachung beurteilt) nebeneinander, Präzision, Korrekturalter, LoRa-Durchsatz pro Kanal, Basisstatus und Fehlerrate, **Satelliten gesamt und pro Band (L1/L2/L5)**, **Signal-Rausch-Verhältnis pro Band**, **Funkstörungen (CW)** und **Empfängerverstärkung (PAG)** pro Kanal sowie die Position.
 - Protokolle, die du **vor v1.41.1** aufgezeichnet hast, zeigen ebenfalls beide Spalten — der Status wurde schon immer
   aufgezeichnet, nur nicht angezeigt. Nichts muss neu aufgezeichnet werden.
 

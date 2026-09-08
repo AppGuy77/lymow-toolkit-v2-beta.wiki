@@ -144,7 +144,11 @@ The guard works on its own: nothing in Settings needs to be on for it. You choos
 
 - a **"worse than" precision** slider
 - **pause on Float** fix (the mower's Float reading, roughly 40 cm)
-- **pause on No-fix** (no satellite fix at all, or only plain GPS accurate to meters)
+- **pause on No-fix** (no satellite fix at all, or only plain GPS accurate to meters). Judged from
+  two readings: the mower's positioning flag and the RTK receiver's own status, which the guard asks
+  for every few seconds — a fresh Fixed or Float reading from the receiver counts as a fix, because
+  the flag alone reads GPS only for 5 to 30 seconds after every dock departure while the receiver
+  stays Fixed at centimeter precision (v2.2.2)
 
 The two extra rules are greyed until the guard itself is on — an option is never switchable without
 the switch it needs, and a tap on a greyed option names that switch. The window shows live what the

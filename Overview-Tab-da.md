@@ -14,8 +14,7 @@ Din hovedskærm: livestatus, kortet og de knapper, der faktisk flytter plænekli
 
 En kompakt linje hen over toppen, som også lægger sig over kameraet i fuld skærm og kortet:
 
-- **RTK-præcisionsnål** — grøn = Fast (centimeterpræcision), orange = Float (omtrentlig),
-  rød = intet fix — med det aktuelle tal, f.eks. ±0,02 m.
+- **RTK-præcisionsnål** — grøn = Fast (centimeterpræcision), orange = Float (omtrentlig), rød = intet fix — med den aktuelle værdi, f.eks. ±0,02 m. Farven er Toolkittets dom ud fra to målinger, robottens positioneringsflag og RTK-modtagerens egen friske status; når de er uenige, siger nålens hover-tekst, hvilken der afgjorde det.
 - **Batteri**-måler og procent.
 - **Status**-ord — Klipper, På pause, Kører til ladestationen, Oplader, Fejl og så videre.
 - **WiFi**- og **4G**-ikoner — hvilken forbindelse plæneklipperen faktisk bruger.

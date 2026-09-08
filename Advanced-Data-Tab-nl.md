@@ -22,9 +22,7 @@ Je voltooide maaibeurten en de lopende totalen: gemaaide oppervlakte, bestede ti
   uitvallen. Dit paneel opent ook als Home Assistants eigen Opslag-pagina dat niet doet.
   Het meldt ook wanneer de schijf **alleen-lezen** is (Linux doet dat na een schijffout — de schijf is mogelijk
   defect): er kan dan niets worden opgeslagen, en maaiercommando's gaan nog steeds uit maar melden dat er geen back-up is bewaard.
-- **RTK / GPS** — kwaliteit van de fix (Geen fix / Float / RTK fixed), horizontale nauwkeurigheid in meters,
-  gevolgde satellieten per band, signaal-ruisverhouding en de ouderdom van de correctiegegevens van het
-  basisstation (lager is verser en beter).
+- **RTK / GPS** — fixkwaliteit (Geen fix / Float / RTK fixed) als oordeel van de Toolkit uit de positioneringsvlag van de maaier en de verse eigen meting van de RTK-ontvanger (een notitie zegt welke besliste als ze verschillen), horizontale precisie in meters, gevolgde satellieten per band, signaal-ruisverhouding en de ouderdom van de correctiegegevens van het basisstation (lager is verser en beter).
 - **Netwerk / mobiel** — welke verbinding de maaier gebruikt, Wi-Fi-naam en signaal, LTE-signaal,
   simstatus.
 - **„Alles”** — elke waarde die de maaier stuurt, onbewerkt. Handig als iemand je vraagt iets
@@ -114,10 +112,7 @@ Om LoRa-radio- of GPS-navigatieproblemen op te sporen.
   zwakke fix terwijl de maaier onder de dakrand op het laadstation staat, is normaal; dezelfde getallen tijdens
   **Aan het maaien** zijn de storing die je zoekt. Beide kolommen zitten ook in de CSV- en TXT-downloads, met
   de status voluit in woorden.
-- Dan het tijdstip van de meting, en de meetwaarden: kwaliteit en nauwkeurigheid van de fix, ouderdom van de correcties, LoRa-doorvoer
-  per kanaal, status en foutpercentage van het basisstation, **totaal aantal satellieten en aantallen per band (L1/L2/L5)**,
-  **signaal-ruisverhouding per band**, **radiostoring (CW)** en **ontvangerversterking (PAG)** per kanaal,
-  en positie.
+- Dan het tijdstip van de meting en de waarden: fixkwaliteit als de eigen vlag van de maaier (**Fixkwal.**) en als oordeel van de Toolkit (**Fix** — de vlag verhoogd door een verse meting van de RTK-ontvanger, de waarde waarop de precisiebewaking oordeelt) naast elkaar, precisie, ouderdom van de correcties, LoRa-doorvoer per kanaal, status en foutpercentage van het basisstation, **totaal aantal satellieten en aantallen per band (L1/L2/L5)**, **signaal-ruisverhouding per band**, **radiostoring (CW)** en **ontvangerversterking (PAG)** per kanaal, en positie.
 - Logboeken die je **vóór v1.41.1** hebt opgenomen, tonen beide kolommen ook — de status werd altijd al
   vastgelegd, hij werd alleen niet getoond. Niets hoeft opnieuw opgenomen te worden.
 

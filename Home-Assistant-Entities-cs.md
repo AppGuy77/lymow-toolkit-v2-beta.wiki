@@ -19,6 +19,8 @@ Zařízení s přibližně **70 entitami**: baterie, stav a chyby, fix RTK, pře
 korekce, WiFi nebo 4G se sílou signálu, výška sekání, rychlost nožů a pojezdu, plocha, čas a průběh
 aktuálního sekání, celkové součty, seznam map, firmware a sériová čísla.
 
+**RTK fix** je verdikt Toolkitu, ne surový příznak: příznak polohování sekačky, zvýšený čerstvým vlastním údajem RTK přijímače, když hlásí Fixed nebo Float — stejná hodnota, kterou posuzuje hlídač přesnosti (v2.2.2). Surový příznak je dál k dispozici jako **Position quality**.
+
 Dvě nejužitečnější jsou **Aktuální zóna** a **Aktuální průchod**. Sekačka nehlásí ani jednu — Toolkit
 je odvozuje z její polohy vůči vaší mapě. Zapnutí entity **V průchodu ke stanici** je čistý spouštěč
 pro garážová vrata, mnohem lepší než odhadovat jen ze stavu.

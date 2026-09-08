@@ -305,6 +305,8 @@ een herstart nog staat.
 de fix en de radioverbinding precies daar allebei slecht. Zet **Bij het laadstation overslaan** hoger — beide bewakingen hebben
 er een, tot 100 m.
 
+**Hij pauzeerde seconden na het vertrek van het dock met „Alleen gps” op het scherm, en de officiële app zei Fixed.** Vóór v2.2.2 oordeelde de precisiebewaking alleen op de positioneringsvlag van de maaier, en die vlag toont na elk vertrek 5 tot 30 seconden Alleen gps terwijl de RTK-ontvanger met centimeterprecisie op Fixed blijft. Sinds v2.2.2 komt het oordeel uit beide metingen, dus werk bij. Gebeurt het nog steeds, open dan de RTK-logs: een rij met **Fixkwal.** 1 en **RTK** 2 is die dip, waar de ontvanger voor instond; een rij met **Fix** 0 of 1 en **RTK** 0 is een echt verlies van de fix op die plek.
+
 **Ik heb een ruime limiet ingesteld en hij pauzeert nog steeds.** Op versies vóór v1.39 liet een heel slechte meting de
 Toolkit het grootste deel van het terrein in één keer meewegen en de strengste limiet toepassen die hij ergens vond, zodat een
 ruime limiet voor precies die plek nooit effect kon hebben. Werk bij. Controleer ook of niets dat die plek *overlapt*

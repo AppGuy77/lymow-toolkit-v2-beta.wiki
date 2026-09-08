@@ -303,6 +303,8 @@ ikka alles.
 fikseering kui ka raadioühendus just seal kehvad. Suurenda väärtust **Jäta laadimisjaama lähedal vahele** — see on mõlemal kaitsel
 olemas, kuni 100 m.
 
+**See jäi mõni sekund pärast laadimisjaamast lahkumist pausile, ekraanil „Ainult GPS“, ja ametlik rakendus ütles Fikseeritud.** Enne versiooni v2.2.2 hindas täpsusvalvur ainult niiduki positsioneerimislippu ja see lipp näitab pärast iga lahkumist 5–30 sekundit Ainult GPS-i, samal ajal kui RTK-vastuvõtja jääb sentimeetritäpsusega fikseerituks. Alates v2.2.2 tuleb otsus mõlemast näidust, seega uuenda. Kui see kordub, ava RTK-logid: rida, kus **Fiks. kval.** on 1 ja **RTK** 2, on see auk, mille eest vastuvõtja vastutas; rida, kus **Fikseering** on 0 või 1 ja **RTK** 0, on tõeline fikseeringu kadu selles kohas.
+
 **Määrasin lõdva piirmäära ja ta jääb ikka pausile.** Versioonides enne v1.39 pani väga kehv näit
 Toolkiti korraga arvestama suuremat osa kinnistust ja rakendama kõige rangemat piirmäära, mille ta kusagilt leidis, nii et
 just selle koha jaoks määratud lõdvem piirmäär ei saanud kunagi jõustuda. Uuenda. Kontrolli ka, et ükski selle kohaga *kattuv*

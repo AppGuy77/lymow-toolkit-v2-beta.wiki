@@ -14,7 +14,7 @@ A fő képernyő: élő állapot, a térkép, és a vezérlők, amelyek tényleg
 
 Egy tömör sáv a tetején, amely a teljes képernyős kamerára és a térképre is ráúszik:
 
-- **RTK-pontosság jelző** – zöld = Fix (centiméteres pontosság), narancssárga = Float (közelítő), piros = nincs fix – az élő számmal, pl. ±0,02 m.
+- **RTK-pontosságtű** — zöld = Fix (centiméteres pontosság), narancs = Float (közelítő), piros = nincs fix — az élő értékkel, pl. ±0,02 m. A szín a Toolkit ítélete két mérésből, a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját friss állapotából; ha nem értenek egyet, a tű súgója megmondja, melyik döntött.
 - **Akkumulátor** kijelző és százalék.
 - **Állapot** szó – Nyírás, Szüneteltetve, Visszatérés a töltőállomásra, Töltés, Hiba és így tovább.
 - **Wi-Fi** és **4G** ikonok – melyik kapcsolatot használja épp a fűnyíró.

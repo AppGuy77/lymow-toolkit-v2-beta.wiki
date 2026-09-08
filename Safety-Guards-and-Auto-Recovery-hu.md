@@ -142,7 +142,7 @@ A védelem önállóan működik: a Beállításokban semminek nem kell bekapcso
 
 - egy **„rosszabb mint” pontosság** csúszka
 - **szünet Float** fixnél (a fűnyíró Float mérése, nagyjából 40 cm)
-- **szünet, ha nincs fix** (egyáltalán nincs műholdas fix, vagy csak méteres pontosságú hagyományos GPS)
+- **szünet Nincs fix esetén** (egyáltalán nincs műholdas fix, vagy csak egyszerű, méterpontos GPS). Két mérésből ítélve: a fűnyíró helymeghatározási jelzőjéből és az RTK-vevő saját állapotából, amelyet az őr néhány másodpercenként lekérdez — a vevő friss Fix vagy Float mérése fixnek számít, mert a jelző önmagában minden dokkolóból való indulás után 5–30 másodpercig Csak GPS-t mutat, miközben a vevő centiméteres pontossággal Fix marad (v2.2.2)
 
 A két kiegészítő szabály szürke, amíg maga a védelem nincs bekapcsolva — egy beállítás soha nem kapcsolható be a
 szükséges kapcsoló nélkül, és a szürke beállításra koppintva megjelenik, melyik kapcsoló kell hozzá. Az ablak élőben

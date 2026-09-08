@@ -314,6 +314,8 @@ Neustart auf 0 zurückfiel. Aktualisiere und prüfe dann, ob der Wert nach einem
 Haus, sind Fix und Funkverbindung genau dort beide schlecht. Erhöhe **Nahe der Ladestation überspringen** —
 beide Schutzfunktionen haben die Einstellung, bis zu 100 m.
 
+**Der Mäher hat Sekunden nach der Abfahrt von der Ladestation mit „Nur GPS“ auf dem Bildschirm pausiert, und die offizielle App sagte Fixed.** Vor v2.2.2 hat die Präzisionsüberwachung nur das Positionierungs-Flag des Mähers beurteilt, und dieses Flag zeigt nach jeder Abfahrt 5 bis 30 Sekunden lang Nur GPS, während der RTK-Empfänger mit Zentimetergenauigkeit auf Fixed bleibt. Seit v2.2.2 kommt das Urteil aus beiden Messwerten — also aktualisieren. Passiert es weiterhin, öffne die RTK-Logs: eine Zeile mit **Fix-Qual.** 1 und **RTK** 2 ist genau dieser Aussetzer, für den der Empfänger gebürgt hat; eine Zeile mit **Fix** 0 oder 1 und **RTK** 0 ist ein echter Fixverlust an dieser Stelle.
+
 **Ich habe eine lockere Grenze gesetzt, und er pausiert trotzdem.** In Versionen vor v1.39 ließ ein sehr
 schlechter Messwert das Toolkit den Großteil des Grundstücks auf einmal einbeziehen und die strengste Grenze
 anwenden, die es irgendwo fand, sodass eine lockere Grenze für genau diese Stelle nie greifen konnte.

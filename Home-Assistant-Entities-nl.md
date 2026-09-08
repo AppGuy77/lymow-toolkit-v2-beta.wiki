@@ -20,6 +20,8 @@ Een apparaat met ongeveer **70 entiteiten**: accu, status en fouten, RTK-fix, na
 en correctieleeftijd, WiFi of 4G met signaalsterkte, maaihoogte, mes- en rijsnelheid, oppervlakte,
 tijd en voortgang van de sessie, totalen over de hele levensduur, kaartoverzicht, firmware en serienummers.
 
+**RTK fix** is het oordeel van de Toolkit, niet de ruwe vlag: de positioneringsvlag van de maaier, verhoogd door de verse eigen meting van de RTK-ontvanger wanneer die Fixed of Float meldt — dezelfde waarde waarop de precisiebewaking oordeelt (v2.2.2). De ruwe vlag is er nog steeds als **Position quality**.
+
 De twee nuttigste zijn **Huidige zone** en **Huidige doorgang**. De maaier meldt geen van beide — de
 Toolkit leidt ze af uit zijn positie op je kaart. **In doorgang naar het laadstation** dat aan gaat is een
 schone trigger voor de garagedeur, veel beter dan gokken op basis van alleen de status.

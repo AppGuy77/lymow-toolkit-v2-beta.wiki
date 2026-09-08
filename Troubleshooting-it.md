@@ -208,6 +208,8 @@ Il **Registro eventi** in **[Dati avanzati](Advanced-Data-Tab-it)** dice quale d
 
 **Non esce dalla base.** Se la base si trova in un garage, in un capanno o attaccata alla casa, la posizione satellitare e il collegamento radio sono entrambi scarsi proprio lì. Alza **Salta vicino alla base** — entrambe le protezioni ce l'hanno, fino a 100 m.
 
+**Si è messo in pausa pochi secondi dopo aver lasciato la base con «Solo GPS» sullo schermo, e l'app ufficiale diceva Fisso.** Prima della v2.2.2 la protezione di precisione giudicava solo l'indicatore di posizionamento del robot, e quell'indicatore mostra Solo GPS per 5-30 secondi dopo ogni partenza mentre il ricevitore RTK resta Fisso con precisione centimetrica. Dalla v2.2.2 il verdetto viene da entrambe le letture: aggiorna. Se succede ancora, apri i registri RTK: una riga con **Qualità pos.** 1 e **RTK** 2 è quel calo, garantito dal ricevitore; una riga con **Posizione** 0 o 1 e **RTK** 0 è una vera perdita di posizione in quel punto.
+
 **Ho impostato un limite largo e si mette ancora in pausa.** Nelle versioni precedenti alla v1.39, una lettura molto scarsa faceva considerare al Toolkit gran parte della proprietà in una volta sola e applicare il limite più severo trovato ovunque, quindi un limite largo impostato per quel punto preciso non poteva mai avere effetto. Aggiorna. Controlla anche che nulla che si *sovrappone* a quel punto abbia un'impostazione più severa — vince sempre la più severa.
 
 **Non si mette mai in pausa.** Verifica che l'interruttore principale della protezione sia attivo nella finestra ⚙️, e che il Toolkit sia davvero in esecuzione — le protezioni funzionano solo mentre lo è.

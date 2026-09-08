@@ -302,6 +302,8 @@ po reštarte stále zostala.
 rádiové spojenie sú práve tam slabé. Zvýšte **Preskočiť blízko stanice** – obe ochrany to majú,
 až do 100 m.
 
+**Pár sekúnd po odchode z nabíjacej stanice sa pozastavila s „Len GPS“ na obrazovke a oficiálna aplikácia hlásila Fixed.** Pred v2.2.2 strážca presnosti posudzoval len príznak polohovania kosačky a ten príznak ukazuje Len GPS 5 až 30 sekúnd po každom odchode, kým RTK prijímač zostáva na Fixed s centimetrovou presnosťou. Od v2.2.2 verdikt vychádza z oboch údajov, takže aktualizujte. Ak sa to deje ďalej, otvorte RTK logy: riadok s **Kval. fixu** 1 a **RTK** 2 je práve ten výpadok, za ktorý sa prijímač zaručil; riadok s **Fix** 0 alebo 1 a **RTK** 0 je skutočná strata fixu na tom mieste.
+
 **Nastavil som voľný limit a aj tak sa pozastavuje.** Vo verziách pred v1.39 spôsobila veľmi zlá hodnota, že
 Toolkit vyhodnotil väčšinu pozemku naraz a použil najprísnejší limit, ktorý kdekoľvek našiel, takže
 voľný limit nastavený presne pre to miesto sa nikdy nemohol uplatniť. Aktualizujte. Skontrolujte tiež, či nič, čo sa

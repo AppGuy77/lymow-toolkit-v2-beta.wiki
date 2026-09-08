@@ -208,6 +208,8 @@ I sannolikhetsordning:
 
 **Den vägrar lämna laddstationen.** Om laddstationen står i ett garage, en lada eller tätt intill huset är både fixen och radiolänken dåliga precis där. Höj **Hoppa över nära laddstationen** — båda vakterna har en, upp till 100 m.
 
+**Den pausade några sekunder efter att ha lämnat laddstationen med ”Endast GPS” på skärmen, och den officiella appen sa Fast.** Före v2.2.2 bedömde precisionsskyddet bara robotens positioneringsflagga, och den flaggan visar Endast GPS i 5 till 30 sekunder efter varje avfärd medan RTK-mottagaren stannar på Fast med centimeterprecision. Från v2.2.2 kommer utslaget från båda avläsningarna, så uppdatera. Händer det fortfarande, öppna RTK-loggarna: en rad med **Fixkval.** 1 och **RTK** 2 är den svackan, som mottagaren gick i god för; en rad med **Fix** 0 eller 1 och **RTK** 0 är en verklig förlust av fixen på den platsen.
+
 **Jag satte en lös gräns och den pausar ändå.** På versioner före v1.39 fick en mycket dålig avläsning Toolkit att väga in större delen av tomten på en gång och tillämpa den strängaste gräns den hittade någonstans, så en lös gräns satt för just det stället kunde aldrig få effekt. Uppdatera. Kontrollera också att inget som *överlappar* det stället har en strängare inställning — strängast vinner alltid.
 
 **Den pausar aldrig.** Bekräfta att vaktens huvudomkopplare är på i ⚙️-fönstret, och att Toolkit faktiskt är igång — vakterna fungerar bara medan det är det.

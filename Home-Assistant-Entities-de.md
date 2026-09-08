@@ -20,6 +20,8 @@ Ein Gerät mit rund **70 Entitäten**: Akku, Status und Fehler, RTK-Fix, Präzis
 Korrekturalter, WiFi oder 4G mit Signalstärke, Schnitthöhe, Messer- und Fahrgeschwindigkeit, Fläche, Zeit und
 Fortschritt der Sitzung, Gesamtwerte, Kartenbestand, Firmware- und Seriennummern.
 
+**RTK fix** ist das Urteil des Toolkits, nicht das rohe Flag: das Positionierungs-Flag des Mähers, angehoben durch die aktuelle eigene Messung des RTK-Empfängers, wenn dieser Fixed oder Float meldet — derselbe Wert, den die Präzisionsüberwachung beurteilt (v2.2.2). Das rohe Flag gibt es weiterhin als **Position quality**.
+
 Die zwei nützlichsten sind **Current zone** (aktuelle Zone) und **Current channel** (aktueller Verbindungsweg). Der Mäher meldet keines von beiden —
 das Toolkit ermittelt sie aus seiner Position gegen deine Karte. Wenn **In dock channel** einschaltet, ist das ein
 sauberer Auslöser für das Garagentor, weit besser als eine Vermutung allein aus dem Status.

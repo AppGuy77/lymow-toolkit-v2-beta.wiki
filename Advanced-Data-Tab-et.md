@@ -21,9 +21,7 @@ Sinu lõpetatud niitmised ja jooksvad kogusummad: niidetud pindala, kulunud aeg,
   See paneel avaneb ka siis, kui Home Assistanti enda Salvestusruumi leht ei avane.
   See ütleb ka, kui ketas on **kirjutuskaitstud** (Linux teeb seda pärast kettaviga — ketas võib olla rikkis):
   siis ei saa midagi salvestada, niiduki käsud lähevad ikka välja, aga teatavad, et varukoopiat ei tehtud.
-- **RTK / GPS** — fikseeringu kvaliteet (fikseering puudub / ujuv / RTK fikseeritud), horisontaalne
-  täpsus meetrites, jälgitavad satelliidid riba kohta, signaali-müra suhe ja tugijaamalt tuleva
-  korrektsiooniandmete vanus (madalam on värskem ja parem).
+- **RTK / GPS** — fikseeringu kvaliteet (Fikseering puudub / Ujuv / RTK fikseeritud) Toolkiti otsusena niiduki positsioneerimislipu ja RTK-vastuvõtja enda värske näidu põhjal (märkus ütleb, kumb otsustas, kui need lahku lähevad), horisontaalne täpsus meetrites, jälgitavad satelliidid sageduste kaupa, signaali-müra suhe ja tugijaama parandusandmete vanus (väiksem on värskem ja parem).
 - **Võrk / mobiilne** — millisel ühendusel niiduk on, WiFi nimi ja signaal, LTE signaal, SIM-i olek.
 - **„Kõik“** — kõik niiduki saadetud väärtused, töötlemata kujul. Kasulik, kui keegi palub sul midagi
   konkreetset kontrollida.
@@ -112,10 +110,7 @@ LoRa raadio või GPS-navigatsiooni probleemide jälitamiseks.
   fikseering, kui niiduk seisab räästa all laadimisjaamas, on normaalne; samad numbrid **niitmise** ajal
   on rike, mida jälitad. Mõlemad veerud on ka CSV- ja TXT-allalaadimistes, kus olek on sõnadega välja
   kirjutatud.
-- Seejärel proovi aeg ja lugemid: fikseeringu kvaliteet ja täpsus, korrektsiooni vanus, LoRa
-  läbilaskevõime kanali kohta, tugijaama olek ja veamäär, **satelliitide koguarv ja arv riba kohta
-  (L1/L2/L5)**, **signaali-müra suhe riba kohta**, **raadiohäired (CW)** ja **vastuvõtja võimendus (PAG)**
-  kanali kohta ning asukoht.
+- Seejärel näidu aeg ja näidud: fikseeringu kvaliteet niiduki enda lipuna (**Fiks. kval.**) ja Toolkiti otsusena (**Fikseering** — lipp, mida RTK-vastuvõtja värske näit tõstab; väärtus, mida täpsusvalvur hindab) kõrvuti, täpsus, paranduste vanus, LoRa läbilaskevõime kanali kohta, tugijaama olek ja veamäär, **satelliite kokku ja arv sageduste kaupa (L1/L2/L5)**, **signaali-müra suhe sageduste kaupa**, **raadiohäired (CW)** ja **vastuvõtja võimendus (PAG)** kanali kohta ning asukoht.
 - Logid, mille salvestasid **enne versiooni v1.41.1**, näitavad samuti mõlemat veergu — olekut salvestati
   alati, seda lihtsalt ei kuvatud. Midagi pole vaja uuesti salvestada.
 

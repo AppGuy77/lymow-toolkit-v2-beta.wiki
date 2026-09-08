@@ -19,6 +19,8 @@ Seade umbes **70 olemiga**: aku, olek ja vead, RTK fikseering, täpsus, satellii
 vanus, WiFi või 4G koos signaalitugevusega, lõikekõrgus, terade ja sõidukiirus, seansi pindala, aeg
 ja edenemine, kogusummad, kaartide loend, püsivara ja seerianumbrid.
 
+**RTK fix** on Toolkiti otsus, mitte toorlipp: niiduki positsioneerimislipp, mida RTK-vastuvõtja enda värske näit tõstab, kui see ütleb Fikseeritud või Ujuv — sama väärtus, mida täpsusvalvur hindab (v2.2.2). Toorlipp on endiselt olemas nimega **Position quality**.
+
 Kaks kõige kasulikumat on **Praegune tsoon** ja **Praegune koridor**. Niiduk ei teata kumbagi — Toolkit
 arvutab need välja oma asukohast sinu kaardil. **Laadimisjaama koridoris**, mis lülitub sisse, on puhas
 garaažiukse käivitaja, palju parem kui pelgalt olekust oletamine.

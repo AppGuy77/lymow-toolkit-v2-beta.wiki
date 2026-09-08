@@ -20,6 +20,8 @@ Laitteen, jossa on noin **70 entiteettiä**: akku, tila ja virheet, RTK-paikannu
 ja korjauksen ikä, WiFi tai 4G signaalin voimakkuuden kera, leikkuukorkeus, terien ja ajon nopeus, leikkuukerran
 pinta-ala, aika ja edistyminen, elinaikaiset kokonaismäärät, karttaluettelo, laiteohjelmisto- ja sarjanumerot.
 
+**RTK fix** on Toolkitin tuomio, ei raaka lippu: leikkurin paikannuslippu, jota RTK-vastaanottimen oma tuore lukema nostaa, kun se sanoo Kiinnitetty tai Kelluva — sama arvo, jota tarkkuusvalvonta arvioi (v2.2.2). Raaka lippu on edelleen saatavilla nimellä **Position quality**.
+
 Kaksi hyödyllisintä ovat **Nykyinen alue** ja **Nykyinen käytävä**. Leikkuri ei ilmoita kumpaakaan —
 Toolkit päättelee ne sijainnistaan karttaasi vasten. **Latausaseman käytävässä** -tilan syttyminen on
 siisti autotallin oven avaaja, paljon parempi kuin pelkän tilan arvailu.
