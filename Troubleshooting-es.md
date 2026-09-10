@@ -315,10 +315,14 @@ con ese punto tenga un ajuste más estricto — el más estricto siempre gana.
 **No se pausa nunca.** Confirma que el interruptor principal de la protección está activado en la ventana ⚙️, y que el toolkit
 está realmente en ejecución — las protecciones solo funcionan mientras lo está.
 
+**Pausas aleatorias, ambas guardias RTK apagadas, nada de la app oficial, Reanudar siempre funciona.** Era la regla de resistencia. El robot informa «atascado: liberándose» cada vez que retrocede y gira para pasar algo, y todas las versiones anteriores a v2.2.3 lo pausaban en el instante en que aparecía ese estado — interrumpiendo una maniobra que el robot habría terminado solo — y, con la reanudación automática apagada, quedaba en pausa sin código de fallo (y por tanto sin notificación de la app). Los puntos con mal RTK lo empeoran: allí el robot se desvía y patina más. Desde v2.2.3 la regla da primero al robot **30 segundos** para liberarse solo, como hace la app oficial. Actualice y abra el registro de eventos: cada línea **Corte en pausa** dice ahora **quién lo pausó** — el Toolkit (y qué regla, guardia o botón) o «no ordenado por el Toolkit», que significa que el robot se pausó solo u otra app lo hizo. Esa línea es lo primero que hay que leer ante cualquier pausa inesperada.
+
 ## 🎮 El control remoto ha terminado mi corte
 
 Corregido en la v1.41. Salir del control manual antes cancelaba el corte y descartaba su progreso. Ahora
 **pausa** el corte en su lugar, así que pulsas **Reanudar** y continúa.
+
+Desde v2.2.3 esa pausa solo ocurre cuando el robot estaba realmente bajo control remoto. Las acciones de parar, volver a la base y cancelar de Home Assistant también sacan al robot del modo remoto por seguridad, y antes de v2.2.3 ese paso pausaba un robot que simplemente estaba cortando. El registro de eventos dice **Control remoto abandonado — corte en pausa** o **Control remoto abandonado — el corte no se pausó**.
 
 ## 🔒 «La comprobación de actualizaciones ha fallado — certificate verify failed»
 

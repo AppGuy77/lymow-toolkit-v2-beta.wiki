@@ -133,7 +133,15 @@ used to clear instantly whatever you had set there, which made the setting look 
 
 ## Stuck / resistance ("Escaping")
 
-Pauses the mower when it's fighting to free itself, rather than letting it grind away.
+"Stuck — escaping" is the mower's **own maneuver**: it has run into something, and it backs up, turns
+and tries again — usually free within seconds. **Stop the mower when it hits resistance** gives it
+**30 seconds** to work itself free first, the way the official app does, and pauses only if it is
+still stuck after that. Every version before v2.2.3 paused it the instant that state appeared. A
+blade-stall code (a jammed cutter) is still acted on at once. Whether it is restarted afterwards is
+the "Mower stuck — trying to free itself" row under Stuck, slipping & obstacles.
+
+The event log records the moment it starts: **Mower hit resistance — letting it free itself**. If you
+see that several times a day in one spot, that spot has an obstacle or a lip the mower keeps catching.
 
 ## 🛰 RTK precision guard
 

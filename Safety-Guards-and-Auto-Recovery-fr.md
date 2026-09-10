@@ -133,7 +133,9 @@ effaçait instantanément quelle que soit la valeur réglée, ce qui donnait l'i
 
 ## Blocage / résistance (« Dégagement »)
 
-Met la tondeuse en pause quand elle lutte pour se dégager, plutôt que de la laisser forcer.
+« Bloquée – se dégage » est la **manœuvre propre** de la tondeuse : elle a heurté quelque chose, recule, tourne et réessaie — généralement libre en quelques secondes. **Arrêter la tondeuse quand elle rencontre une résistance** lui laisse d'abord **30 secondes** pour se dégager seule, comme le fait l'application officielle, et ne la met en pause que si elle est encore bloquée ensuite. Toutes les versions antérieures à v2.2.3 la mettaient en pause dès que cet état apparaissait. Un code de blocage de lame (une lame coincée) est toujours traité immédiatement. Le redémarrage ensuite dépend de la ligne « Tondeuse bloquée – tente de se dégager » sous Blocage, patinage & obstacles.
+
+Le journal des événements enregistre le moment où cela commence : **La tondeuse a rencontré une résistance — on la laisse se dégager**. Si vous voyez cela plusieurs fois par jour au même endroit, cet endroit a un obstacle ou un rebord que la tondeuse accroche sans cesse.
 
 ## 🛰 Protection de précision RTK
 

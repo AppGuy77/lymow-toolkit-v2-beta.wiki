@@ -133,7 +133,9 @@ kustutas see kohe, mis iganes seal seadsid, mistõttu seade näis katki olevat.
 
 ## Kinni / takistus („Vabaneb“)
 
-Paneb niiduki pausile, kui see rabeleb end vabaks, selle asemel et lasta sel edasi tampida.
+„Kinni – vabastab end“ on niiduki **enda manööver**: ta on millegi vastu sõitnud, tagurdab, pöörab ja proovib uuesti — tavaliselt saab ta sekunditega vabaks. **Peata niiduk, kui ta tabab takistust** annab talle kõigepealt **30 sekundit** end ise vabastada, nagu teeb ametlik rakendus, ja paneb ta pausile ainult siis, kui ta on pärast seda ikka veel kinni. Iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus. Tera ummistuse kood (kinni kiilunud tera) käsitletakse endiselt kohe. Kas ta seejärel taaskäivitatakse, otsustab rida „Niiduk kinni – püüab vabaneda“ jaotises Kinnijäämine, libisemine ja takistused.
+
+Sündmuste logi salvestab hetke, mil see algab: **Niiduk tabas takistust — tal lastakse end ise vabastada**. Kui näete seda ühes kohas mitu korda päevas, on seal takistus või serv, mille taha niiduk aina kinni jääb.
 
 ## 🛰 RTK täpsuse kaitse
 

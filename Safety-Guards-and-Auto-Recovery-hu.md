@@ -131,7 +131,9 @@ azonnal törölt, bármit is állított be ott, amitől a beállítás hibásnak
 
 ## Elakadás / ellenállás („kiszabadulás”)
 
-Szünetelteti a fűnyírót, amikor a kiszabadulásáért küzd, ahelyett hogy hagyná tovább őrlődni.
+Az „elakadt – szabadul” a fűnyíró **saját manővere**: nekiment valaminek, tolat, fordul és újra próbálkozik — általában másodperceken belül kiszabadul. **A fűnyíró leállítása, ha ellenállásba ütközik** először **30 másodpercet** ad neki, hogy magától kiszabaduljon, ahogy a hivatalos app is teszi, és csak akkor szünetelteti, ha ezután is elakadva marad. A v2.2.3 előtti minden verzió abban a pillanatban szüneteltette, amint ez az állapot megjelent. A kés-elakadás kód (beszorult kés) továbbra is azonnal kezelve van. Az újraindításról ezután a „Fűnyíró elakadt – próbál kiszabadulni” sor dönt az Elakadás, csúszás és akadályok alatt.
+
+Az eseménynapló rögzíti a pillanatot, amikor elkezdődik: **A fűnyíró ellenállásba ütközött — hagyjuk kiszabadulni**. Ha ezt naponta többször látja egy helyen, ott akadály vagy perem van, amelyen a fűnyíró újra és újra fennakad.
 
 ## 🛰 RTK pontosságvédelem
 

@@ -315,10 +315,14 @@ cet endroit n'a un réglage plus strict — le plus strict l'emporte toujours.
 **Elle ne se met jamais en pause.** Vérifiez que l'interrupteur principal de la protection est activé dans la fenêtre ⚙️, et que le Toolkit
 est bien en cours d'exécution — les protections ne fonctionnent que pendant qu'il tourne.
 
+**Pauses aléatoires, les deux gardes RTK désactivées, rien de l'application officielle, Reprendre fonctionne toujours.** C'était la règle de résistance. La tondeuse signale « bloquée – se dégage » chaque fois qu'elle recule et tourne pour passer un obstacle, et toutes les versions antérieures à v2.2.3 la mettaient en pause dès que cet état apparaissait — interrompant une manœuvre que la tondeuse aurait terminée seule — et, avec la reprise automatique désactivée, elle restait ensuite en pause sans code de défaut (donc sans notification de l'application). Les zones à mauvais RTK aggravent les choses : la tondeuse y dévie et patine davantage. Depuis v2.2.3 la règle laisse d'abord à la tondeuse **30 secondes** pour se dégager seule, comme le fait l'application officielle. Mettez à jour, puis ouvrez le journal des événements : chaque ligne **Tonte en pause** dit désormais **qui l'a mise en pause** — le Toolkit (et quelle règle, garde ou bouton), ou « non commandé par le Toolkit », ce qui signifie que la tondeuse s'est arrêtée elle-même ou qu'une autre application l'a fait. Cette ligne est la première chose à lire pour toute pause inattendue.
+
 ## 🎮 La télécommande a mis fin à ma tonte
 
 Corrigé en v1.41. Quitter le contrôle manuel annulait auparavant la tonte et en perdait la progression. Il la
 **met maintenant en pause** à la place, vous appuyez donc sur **Reprendre** et elle continue.
+
+Depuis v2.2.3 cette pause ne se produit que si la tondeuse était réellement sous télécommande. Les actions stop, retour à la station et annulation de Home Assistant font aussi sortir la tondeuse du mode télécommande par sécurité, et avant v2.2.3 cette étape mettait en pause une tondeuse qui tondait simplement. Le journal des événements indique soit **Télécommande quittée — tonte en pause**, soit **Télécommande quittée — la tonte n'a pas été mise en pause**.
 
 ## 🔒 « Update check failed — certificate verify failed »
 

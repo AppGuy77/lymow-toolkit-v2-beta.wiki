@@ -312,10 +312,14 @@ volný limit nastavený pro to přesné místo nemohl nikdy platit. Aktualizujte
 **Nikdy se nepozastaví.** Ověřte, že hlavní přepínač pojistky je v okně ⚙️ zapnutý a že Toolkit
 skutečně běží — pojistky fungují jen tehdy, když běží.
 
+**Náhodné pauzy, oba RTK hlídače vypnuté, nic z oficiální aplikace, Pokračovat vždy funguje.** To bylo pravidlo odporu. Sekačka hlásí „zaseknutá – uvolňuje se“ pokaždé, když couvne a otočí se, aby něco objela, a každá verze před v2.2.3 ji pozastavila v okamžiku, kdy se tento stav objevil — a přerušila tak manévr, který by sekačka sama dokončila — a při vypnutém automatickém pokračování pak stála pozastavená bez kódu poruchy (tedy bez upozornění v aplikaci). Místa se špatným RTK to zhoršují: sekačka tam více uhýbá a prokluzuje. Od v2.2.3 dává pravidlo sekačce nejprve **30 sekund**, aby se uvolnila sama, jako to dělá oficiální aplikace. Aktualizujte a pak otevřete protokol událostí: každý řádek **Sekání pozastaveno** nyní říká, **kdo pozastavil** — Toolkit (a které pravidlo, hlídač nebo tlačítko), nebo „nepříkázáno Toolkitem“, což znamená, že se sekačka pozastavila sama nebo to udělala jiná aplikace. Tento řádek je první, co si u každé nečekané pauzy přečíst.
+
 ## 🎮 Dálkové ovládání mi ukončilo sekání
 
 Opraveno ve v1.41. Opuštění ručního ovládání dříve sekání zrušilo a zahodilo jeho průběh. Nyní
 sekání místo toho **pozastaví**, takže stisknete **Pokračovat** a pokračuje dál.
+
+Od v2.2.3 k této pauze dochází jen tehdy, když sekačka skutečně byla dálkově ovládána. Akce zastavit, dokovat a zrušit z Home Assistantu také pro jistotu vyvedou sekačku z režimu dálkového ovládání, a před v2.2.3 tento krok pozastavil sekačku, která prostě jen sekala. Protokol událostí říká buď **Dálkové ovládání opuštěno — sekání pozastaveno**, nebo **Dálkové ovládání opuštěno — sekání nebylo pozastaveno**.
 
 ## 🔒 „Update check failed — certificate verify failed“
 

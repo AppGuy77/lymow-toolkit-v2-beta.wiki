@@ -134,7 +134,9 @@ löschte es sofort, egal, was du dort eingestellt hattest — dadurch wirkte die
 
 ## Festgefahren / Widerstand („Befreit sich“)
 
-Pausiert den Mäher, wenn er sich mühsam freikämpft, statt ihn weiter durchdrehen zu lassen.
+„Festgefahren – befreit sich“ ist das **eigene Manöver** des Mähers: Er ist auf etwas gestoßen, setzt zurück, dreht und versucht es erneut — meist ist er innerhalb von Sekunden frei. **Mäher anhalten, wenn er auf Widerstand stößt** gibt ihm zuerst **30 Sekunden**, um sich selbst freizuarbeiten, so wie die offizielle App, und pausiert nur, wenn er danach noch feststeckt. Jede Version vor v2.2.3 hat ihn in dem Moment pausiert, in dem dieser Zustand auftrat. Ein Messer-Blockier-Code (ein verklemmtes Messer) wird weiterhin sofort behandelt. Ob er danach neu gestartet wird, entscheidet die Zeile „Mäher festgefahren – versucht sich zu befreien“ unter Festgefahren, Rutschen & Hindernisse.
+
+Das Ereignisprotokoll hält den Moment fest, in dem es beginnt: **Mäher auf Widerstand gestoßen — er darf sich selbst befreien**. Wenn Sie das mehrmals am Tag an einer Stelle sehen, hat diese Stelle ein Hindernis oder eine Kante, an der der Mäher immer wieder hängen bleibt.
 
 ## 🛰 RTK-Präzisionsschutz
 

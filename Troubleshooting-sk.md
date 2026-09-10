@@ -312,10 +312,14 @@ s tým miestom *prekrýva*, nemá prísnejšie nastavenie – najprísnejšie v�
 **Nikdy sa nepozastaví.** Overte, že hlavný vypínač ochrany je v okne ⚙️ zapnutý a že Toolkit
 naozaj beží – ochrany fungujú iba vtedy, keď beží.
 
+**Náhodné pauzy, oba RTK strážcovia vypnutí, nič z oficiálnej aplikácie, Pokračovať vždy funguje.** To bolo pravidlo odporu. Kosačka hlási „zaseknutá – uvoľňuje sa“ vždy, keď cúvne a otočí sa, aby niečo obišla, a každá verzia pred v2.2.3 ju pozastavila v okamihu, keď sa tento stav objavil — a prerušila tak manéver, ktorý by kosačka sama dokončila — a pri vypnutom automatickom pokračovaní potom stála pozastavená bez kódu poruchy (teda bez upozornenia v aplikácii). Miesta so zlým RTK to zhoršujú: kosačka tam viac uhýba a prešmykuje. Od v2.2.3 dáva pravidlo kosačke najprv **30 sekúnd**, aby sa uvoľnila sama, ako to robí oficiálna aplikácia. Aktualizujte a potom otvorte protokol udalostí: každý riadok **Kosenie pozastavené** teraz hovorí, **kto pozastavil** — Toolkit (a ktoré pravidlo, strážca alebo tlačidlo), alebo „neprikázané Toolkitom“, čo znamená, že sa kosačka pozastavila sama alebo to urobila iná aplikácia. Tento riadok je prvé, čo si pri každej nečakanej pauze prečítať.
+
 ## 🎮 Diaľkové ovládanie ukončilo moje kosenie
 
 Opravené vo v1.41. Opustenie ručného ovládania predtým zrušilo kosenie a zahodilo jeho priebeh. Teraz
 kosenie namiesto toho **pozastaví**, takže stlačíte **Pokračovať** a kosačka pokračuje ďalej.
+
+Od v2.2.3 k tejto pauze dochádza len vtedy, keď kosačka skutočne bola diaľkovo ovládaná. Akcie zastaviť, dokovať a zrušiť z Home Assistantu tiež pre istotu vyvedú kosačku z režimu diaľkového ovládania, a pred v2.2.3 tento krok pozastavil kosačku, ktorá jednoducho len kosila. Protokol udalostí hovorí buď **Diaľkové ovládanie opustené — kosenie pozastavené**, alebo **Diaľkové ovládanie opustené — kosenie nebolo pozastavené**.
 
 ## 🔒 „Update check failed — certificate verify failed“
 

@@ -315,10 +315,14 @@ a esse sítio tem uma definição mais rigorosa — o mais rigoroso ganha sempre
 **Nunca pausa.** Confirme que o interruptor principal da proteção está ligado na janela ⚙️, e que o Toolkit
 está mesmo a correr — as proteções só funcionam enquanto ele corre.
 
+**Pausas aleatórias, ambas as guardas RTK desligadas, nada da app oficial, Retomar funciona sempre.** Era a regra de resistência. O robô comunica «preso: a libertar-se» sempre que recua e vira para passar algo, e todas as versões anteriores à v2.2.3 pausavam-no no instante em que esse estado surgia — interrompendo uma manobra que o robô teria terminado sozinho — e, com a retoma automática desligada, ficava depois em pausa sem código de falha (logo sem notificação da app). Os pontos com mau RTK agravam: aí o robô desvia-se e derrapa mais. Desde a v2.2.3 a regra dá primeiro ao robô **30 segundos** para se libertar sozinho, como faz a app oficial. Atualize e abra o registo de eventos: cada linha **Corte em pausa** diz agora **quem o pausou** — o Toolkit (e que regra, guarda ou botão) ou «não ordenado pelo Toolkit», o que significa que o robô se pausou sozinho ou outra app o fez. Essa linha é a primeira coisa a ler para qualquer pausa inesperada.
+
 ## 🎮 O controlo remoto terminou o meu corte
 
 Corrigido na v1.41. Sair do controlo manual costumava cancelar o corte e descartar o seu progresso. Agora
 **pausa** o corte, pelo que basta premir **Retomar** e ele continua.
+
+Desde a v2.2.3 essa pausa só acontece quando o robô estava realmente sob controlo remoto. As ações parar, regressar à base e cancelar do Home Assistant também tiram o robô do modo remoto por segurança, e antes da v2.2.3 esse passo pausava um robô que estava simplesmente a cortar. O registo de eventos diz **Saiu do controlo remoto — corte em pausa** ou **Saiu do controlo remoto — o corte não foi pausado**.
 
 ## 🔒 «Update check failed — certificate verify failed»
 

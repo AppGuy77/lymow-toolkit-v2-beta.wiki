@@ -315,10 +315,14 @@ een strengere instelling heeft — de strengste wint altijd.
 **Hij pauzeert nooit.** Controleer of de hoofdschakelaar van de bewaking aan staat in het ⚙️-venster, en of de Toolkit
 echt draait — bewakingen werken alleen zolang dat zo is.
 
+**Willekeurige pauzes, beide RTK-bewakers uit, niets van de officiële app, Hervatten werkt altijd.** Dat was de weerstandsregel. De maaier meldt 'vast – werkt zich los' telkens als hij achteruit rijdt en draait om ergens langs te komen, en elke versie vóór v2.2.3 pauzeerde hem op het moment dat die toestand verscheen — waarmee een manoeuvre werd afgebroken die de maaier zelf had afgemaakt — en met automatisch hervatten uit stond hij daarna gepauzeerd zonder storingscode (dus zonder app-melding). Plekken met slechte RTK maken het erger: daar wijkt de maaier vaker af en slipt hij meer. Sinds v2.2.3 geeft de regel de maaier eerst **30 seconden** om zich los te werken, zoals de officiële app doet. Werk bij en open het gebeurtenislogboek: elke regel **Maaien gepauzeerd** zegt nu **wie hem pauzeerde** — de Toolkit (en welke regel, bewaker of knop), of 'niet door de Toolkit opgedragen', wat betekent dat de maaier zelf pauzeerde of een andere app dat deed. Die regel is het eerste wat je leest bij elke onverwachte pauze.
+
 ## 🎮 De afstandsbediening heeft mijn maaibeurt beëindigd
 
 Opgelost in v1.41. Handmatige besturing verlaten annuleerde vroeger de maaibeurt en gooide de voortgang weg. Nu wordt
 de maaibeurt **gepauzeerd**, zodat je op **Hervatten** drukt en hij verdergaat.
+
+Sinds v2.2.3 gebeurt die pauze alleen als de maaier echt onder afstandsbediening stond. De acties stop, dock en annuleren van Home Assistant halen de maaier voor de zekerheid ook uit de afstandsbedieningsmodus, en vóór v2.2.3 pauzeerde die stap een maaier die gewoon aan het maaien was. Het gebeurtenislogboek zegt **Afstandsbediening verlaten — maaien gepauzeerd** of **Afstandsbediening verlaten — het maaien is niet gepauzeerd**.
 
 ## 🔒 "Update check failed — certificate verify failed"
 

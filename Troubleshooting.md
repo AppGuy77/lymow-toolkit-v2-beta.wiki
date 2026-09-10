@@ -319,10 +319,26 @@ that spot has a stricter setting — strictest always wins.
 **It never pauses.** Confirm the guard's master switch is on in the ⚙️ window, and that the toolkit
 is actually running — guards only work while it is.
 
+**Random pauses, both RTK guards off, nothing from the official app, Resume always works.** That was
+the resistance rule. The mower reports "stuck — escaping" whenever it backs up and turns to get past
+something, and every version before v2.2.3 paused it the instant that state appeared — cutting off a
+maneuver the mower would have finished on its own — and with Auto-resume off it then sat Paused with
+no fault code (so no app notification). Poor-RTK spots make it worse: the mower veers and slips more
+there. Since v2.2.3 the rule gives the mower **30 seconds** to free itself first, the way the official
+app does. Update, then open the event log: every **Mowing paused** line now says **who paused it**
+— the Toolkit (and which rule, guard or button), or "not commanded by the Toolkit", which means the
+mower paused itself or another app did. That line is the first thing to read for any pause you did
+not expect.
+
 ## 🎮 Remote control ended my mow
 
 Fixed in v1.41. Leaving manual control used to cancel the mow and discard its progress. It now
 **pauses** the mow instead, so you press **Resume** and it carries on.
+
+Since v2.2.3 that pause only happens when the mower really was under remote control. Home Assistant's
+stop, dock and cancel actions also step the mower out of remote mode to be sure, and before v2.2.3 that
+step paused a mower that was simply mowing. The event log says either **Left remote control — mow paused**
+or **Left remote control — the mow was not paused**.
 
 ## 🔒 "Update check failed — certificate verify failed"
 

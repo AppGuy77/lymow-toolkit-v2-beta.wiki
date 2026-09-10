@@ -313,10 +313,14 @@ ala pole rangema seadega — kõige rangem võidab alati.
 **Ta ei jää kunagi pausile.** Veendu, et kaitse pealüliti on ⚙️ aknas sees ja et Toolkit
 tõesti töötab — kaitsed töötavad ainult siis, kui see töötab.
 
+**Juhuslikud pausid, mõlemad RTK valvurid väljas, ametlikust rakendusest ei midagi, Jätka töötab alati.** See oli takistuse reegel. Niiduk teatab „kinni – vabastab end“ iga kord, kui ta tagurdab ja pöörab, et millestki mööda pääseda, ja iga versioon enne v2.2.3 pani ta pausile hetkel, mil see olek ilmus — katkestades manöövri, mille niiduk oleks ise lõpetanud — ja kui automaatne jätkamine oli välja lülitatud, seisis ta seejärel pausil ilma veakoodita (seega ilma rakenduse teavituseta). Halva RTK-ga kohad teevad asja hullemaks: seal kaldub niiduk rohkem kõrvale ja libiseb rohkem. Alates v2.2.3 annab reegel niidukile kõigepealt **30 sekundit** end ise vabastada, nagu teeb ametlik rakendus. Uuendage ja avage seejärel sündmuste logi: iga rida **Niitmine pausil** ütleb nüüd, **kes pausile pani** — Toolkit (ja milline reegel, valvur või nupp) või „Toolkit ei käskinud“, mis tähendab, et niiduk pani end ise pausile või tegi seda teine rakendus. See rida on esimene, mida iga ootamatu pausi puhul lugeda.
+
 ## 🎮 Kaugjuhtimine lõpetas mu niitmise
 
 Parandatud versioonis v1.41. Käsitsi juhtimisest lahkumine tühistas varem niitmise ja kaotas selle edenemise. Nüüd
 paneb see niitmise hoopis **pausile**, nii et vajutad **Jätka** ja see läheb edasi.
+
+Alates v2.2.3 toimub see paus ainult siis, kui niiduk oli tõesti kaugjuhtimise all. Home Assistanti toimingud peata, dokki ja tühista viivad niiduki kindluse mõttes samuti kaugjuhtimisrežiimist välja, ja enne v2.2.3 pani see samm pausile niiduki, mis lihtsalt niitis. Sündmuste logi ütleb kas **Kaugjuhtimisest väljutud — niitmine pausil** või **Kaugjuhtimisest väljutud — niitmist ei pandud pausile**.
 
 ## 🔒 „Update check failed — certificate verify failed”
 

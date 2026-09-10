@@ -1,5 +1,25 @@
 # Release History (v2 Beta)
 
+## v2.2.3-beta — 2026-09-10
+
+**The mower gets time to free itself before the resistance rule pauses it.** "Stuck — escaping" is the
+mower's own maneuver — it backs up, turns and tries again, usually free within seconds — and "Stop the mower
+when it hits resistance" paused it the instant that state appeared, cutting the maneuver off. With Auto-resume
+off, or that row excluded, the mower then sat Paused with no fault code and no app notification until someone
+pressed Resume; poor-RTK spots made it worse, because the mower veers and slips more there. The rule now gives the
+mower 30 seconds to work itself free first, the way the official app does, and pauses only if it is still stuck
+after that; a blade-stall code is still acted on at once. The event log records the moment it starts: "Mower hit
+resistance — letting it free itself".
+
+**Every "Mowing paused" line says who paused the mower.** A pause the Toolkit sent — a button, Home Assistant, a
+guard, a safety rule, a recovery clear, leaving remote control — is named with its origin; anything else reads
+"not commanded by the Toolkit", meaning the mower paused itself or another app did (the official app, Home
+Assistant, or a second Toolkit on the account).
+
+**Leaving remote control pauses only a mower that was under remote control.** Home Assistant's stop, dock and
+cancel also step the mower out of remote mode to be sure; that step used to pause a mower that was simply
+mowing.
+
 ## v2.2.2-beta — 2026-09-08
 
 **The precision guard no longer pauses the mower at the dock for "No fix" while the RTK receiver is Fixed.** After

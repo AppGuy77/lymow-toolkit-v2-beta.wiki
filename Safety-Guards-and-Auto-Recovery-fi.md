@@ -133,7 +133,9 @@ tapasi kuitata heti riippumatta siitä, mitä olit sinne asettanut, mikä sai as
 
 ## Jumissa / vastus (”Irrottautuu”)
 
-Keskeyttää leikkurin, kun se kamppailee vapauttaakseen itsensä, sen sijaan että antaisi sen jauhaa paikallaan.
+”Jumissa – irrottautuu” on leikkurin **oma liike**: se on osunut johonkin, peruuttaa, kääntyy ja yrittää uudelleen — yleensä irti muutamassa sekunnissa. **Pysäytä leikkuri, kun se kohtaa vastusta** antaa sille ensin **30 sekuntia** irrottautua itse, kuten virallinen sovellus tekee, ja keskeyttää sen vain, jos se on sen jälkeen yhä jumissa. Jokainen versio ennen v2.2.3:a keskeytti sen heti, kun tila ilmestyi. Terän tukoskoodi (jumiutunut terä) käsitellään edelleen heti. Uudelleenkäynnistyksen päättää rivi ”Leikkuri jumissa – yrittää päästä irti” kohdassa Jumissa, luisto & esteet.
+
+Tapahtumaloki kirjaa hetken, jolloin se alkaa: **Leikkuri kohtasi vastusta — sen annetaan irrottautua itse**. Jos näet sen useita kertoja päivässä samassa paikassa, siinä paikassa on este tai reuna, johon leikkuri takertuu yhä uudelleen.
 
 ## 🛰 RTK-tarkkuusvahti
 

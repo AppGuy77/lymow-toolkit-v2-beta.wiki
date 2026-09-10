@@ -133,7 +133,9 @@ cancellava all'istante qualunque cosa avessi impostato lì, il che faceva sembra
 
 ## Bloccato / resistenza («Si sta liberando»)
 
-Mette in pausa il robot quando sta lottando per liberarsi, invece di lasciarlo consumarsi.
+«Bloccato: si libera» è la **manovra propria** del robot: ha urtato qualcosa, indietreggia, gira e riprova — di solito libero in pochi secondi. **Ferma il robot quando incontra resistenza** gli concede prima **30 secondi** per liberarsi da solo, come fa l'app ufficiale, e lo mette in pausa solo se dopo è ancora bloccato. Tutte le versioni precedenti alla v2.2.3 lo mettevano in pausa nell'istante in cui compariva quello stato. Un codice di blocco lama (lama inceppata) viene comunque trattato subito. Il riavvio successivo lo decide la riga «Robot bloccato: sta cercando di liberarsi» in Blocchi, slittamenti e ostacoli.
+
+Il registro eventi annota il momento in cui inizia: **Il robot ha incontrato resistenza — lo si lascia liberare**. Se lo vedi più volte al giorno nello stesso punto, quel punto ha un ostacolo o un bordo in cui il robot continua a impigliarsi.
 
 ## 🛰 Protezione precisione RTK
 

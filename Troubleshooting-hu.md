@@ -311,10 +311,14 @@ hogy semmi, ami *átfedi* azt a pontot, nem szigorúbb-e – mindig a legszigor�
 **Sosem szünetel.** Győződjön meg róla, hogy a védelem főkapcsolója be van kapcsolva a ⚙️ ablakban, és hogy a
 Toolkit ténylegesen fut – a védelmek csak addig működnek, amíg fut.
 
+**Véletlenszerű szünetek, mindkét RTK-őr kikapcsolva, semmi a hivatalos appból, a Folytatás mindig működik.** Ez az ellenállás-szabály volt. A fűnyíró „elakadt – szabadul” állapotot jelent, valahányszor tolat és fordul, hogy elkerüljön valamit, és a v2.2.3 előtti minden verzió abban a pillanatban szüneteltette, amint ez az állapot megjelent — megszakítva egy manővert, amelyet a fűnyíró magától befejezett volna —, és kikapcsolt automatikus folytatás mellett ezután hibakód nélkül állt szüneteltetve (tehát app-értesítés nélkül). A rossz RTK-jú helyek rontanak a helyzeten: ott a fűnyíró többet tér el és csúszik. A v2.2.3-tól a szabály először **30 másodpercet** ad a fűnyírónak, hogy magától kiszabaduljon, ahogy a hivatalos app is teszi. Frissítsen, majd nyissa meg az eseménynaplót: minden **Nyírás szüneteltetve** sor most megmondja, **ki szüneteltette** — a Toolkit (és melyik szabály, őr vagy gomb), vagy „nem a Toolkit utasította”, ami azt jelenti, hogy a fűnyíró magától állt meg, vagy egy másik alkalmazás tette. Minden váratlan szünetnél ez a sor az első, amit el kell olvasni.
+
 ## 🎮 A távirányítás befejezte a nyírásomat
 
 A v1.41-ben javítva. A kézi vezérlés elhagyása korábban megszakította a nyírást, és eldobta az előrehaladását.
 Most ehelyett **szünetelteti** a nyírást, így a **Folytatás** megnyomásával folytatódik.
+
+A v2.2.3-tól ez a szünet csak akkor történik meg, ha a fűnyíró valóban távirányítás alatt volt. A Home Assistant leállítás, dokkolás és megszakítás műveletei a biztonság kedvéért szintén kiléptetik a fűnyírót a távirányítási módból, és a v2.2.3 előtt ez a lépés szüneteltetett egy egyszerűen csak nyíró fűnyírót. Az eseménynapló vagy azt írja: **Távirányítás elhagyva — nyírás szüneteltetve**, vagy azt: **Távirányítás elhagyva — a nyírás nem lett szüneteltetve**.
 
 ## 🔒 „Update check failed — certificate verify failed”
 

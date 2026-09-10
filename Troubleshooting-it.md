@@ -214,9 +214,13 @@ Il **Registro eventi** in **[Dati avanzati](Advanced-Data-Tab-it)** dice quale d
 
 **Non si mette mai in pausa.** Verifica che l'interruttore principale della protezione sia attivo nella finestra ⚙️, e che il Toolkit sia davvero in esecuzione — le protezioni funzionano solo mentre lo è.
 
+**Pause casuali, entrambe le guardie RTK spente, niente dall'app ufficiale, Riprendi funziona sempre.** Era la regola di resistenza. Il robot segnala «bloccato: si libera» ogni volta che indietreggia e gira per superare qualcosa, e tutte le versioni precedenti alla v2.2.3 lo mettevano in pausa nell'istante in cui compariva quello stato — interrompendo una manovra che il robot avrebbe completato da solo — e, con la ripresa automatica spenta, restava poi in pausa senza codice di guasto (quindi senza notifica dell'app). I punti con RTK scarso peggiorano le cose: lì il robot devia e slitta di più. Dalla v2.2.3 la regola concede prima al robot **30 secondi** per liberarsi da solo, come fa l'app ufficiale. Aggiorna, poi apri il registro eventi: ogni riga **Taglio in pausa** dice ora **chi l'ha messo in pausa** — il Toolkit (e quale regola, guardia o pulsante) oppure «non comandato dal Toolkit», cioè il robot si è fermato da solo o l'ha fatto un'altra app. Quella riga è la prima cosa da leggere per ogni pausa inattesa.
+
 ## 🎮 Il controllo remoto ha terminato il mio taglio
 
 Risolto nella v1.41. Uscire dal controllo manuale annullava il taglio e ne scartava l'avanzamento. Ora invece **mette in pausa** il taglio, quindi premi **Riprendi** e continua.
+
+Dalla v2.2.3 quella pausa avviene solo se il robot era davvero sotto controllo remoto. Anche le azioni stop, rientro alla base e annulla di Home Assistant fanno uscire il robot dalla modalità remota per sicurezza, e prima della v2.2.3 quel passaggio metteva in pausa un robot che stava semplicemente tagliando. Il registro eventi riporta **Controllo remoto abbandonato — taglio in pausa** oppure **Controllo remoto abbandonato — il taglio non è stato messo in pausa**.
 
 ## 🔒 «Controllo aggiornamenti non riuscito — certificate verify failed»
 

@@ -314,10 +314,14 @@ juuri sille kohdalle asetettu löysä raja ei voinut koskaan tulla voimaan. Päi
 **Se ei keskeytä koskaan.** Varmista, että vahdin pääkytkin on päällä ⚙️-ikkunassa ja että Toolkit
 on oikeasti käynnissä — vahdit toimivat vain silloin.
 
+**Satunnaisia keskeytyksiä, molemmat RTK-vahdit pois, ei mitään virallisesta sovelluksesta, Jatka toimii aina.** Se oli vastussääntö. Leikkuri ilmoittaa ”jumissa – irrottautuu” aina, kun se peruuttaa ja kääntyy päästäkseen jonkin ohi, ja jokainen versio ennen v2.2.3:a keskeytti sen heti, kun tila ilmestyi — katkaisten liikkeen, jonka leikkuri olisi saanut itse päätökseen — ja kun automaattinen jatkaminen oli pois, se jäi keskeytettynä seisomaan ilman vikakoodia (siis ilman sovelluksen ilmoitusta). Huonon RTK:n paikat pahentavat asiaa: siellä leikkuri poikkeaa ja luistaa enemmän. Versiosta v2.2.3 alkaen sääntö antaa leikkurille ensin **30 sekuntia** irrottautua itse, kuten virallinen sovellus tekee. Päivitä ja avaa sitten tapahtumaloki: jokainen rivi **Leikkuu keskeytetty** kertoo nyt, **kuka keskeytti** — Toolkit (ja mikä sääntö, vahti tai painike) tai ”ei Toolkitin komentama”, mikä tarkoittaa, että leikkuri keskeytti itse tai toinen sovellus teki sen. Se rivi on ensimmäinen luettava asia missä tahansa odottamattomassa keskeytyksessä.
+
 ## 🎮 Kauko-ohjaus lopetti leikkuuni
 
 Korjattu versiossa v1.41. Manuaaliohjauksesta poistuminen peruutti aiemmin leikkuun ja hylkäsi sen edistymisen. Nyt se
 **keskeyttää** leikkuun sen sijaan, joten painat **Jatka**, ja se jatkaa siitä.
+
+Versiosta v2.2.3 alkaen tuo keskeytys tapahtuu vain, kun leikkuri todella oli kauko-ohjauksessa. Home Assistantin pysäytys-, telakointi- ja peruutustoiminnot vievät leikkurin varmuuden vuoksi myös pois kauko-ohjaustilasta, ja ennen v2.2.3:a tuo vaihe keskeytti leikkurin, joka vain leikkasi. Tapahtumaloki sanoo joko **Kauko-ohjaus lopetettu — leikkuu keskeytetty** tai **Kauko-ohjaus lopetettu — leikkuuta ei keskeytetty**.
 
 ## 🔒 ”Update check failed — certificate verify failed”
 

@@ -314,10 +314,14 @@ brīva robeža, kas iestatīta tieši šai vietai, nekad nevarēja stāties spē
 **Tas nekad neapstājas.** Pārliecinieties, ka aizsarga galvenais slēdzis ⚙️ logā ir ieslēgts un ka Toolkit
 patiešām darbojas — aizsargi strādā tikai, kamēr tas darbojas.
 
+**Nejaušas pauzes, abi RTK sargi izslēgti, nekas no oficiālās lietotnes, Turpināt vienmēr darbojas.** Tas bija pretestības noteikums. Pļāvējs ziņo „iestrēdzis – atbrīvojas“ ikreiz, kad tas atkāpjas un pagriežas, lai tiktu kam garām, un katra versija pirms v2.2.3 to pauzēja tajā pašā brīdī, kad šis stāvoklis parādījās — pārtraucot manevru, ko pļāvējs būtu pabeidzis pats —, un ar izslēgtu automātisko turpināšanu tas pēc tam stāvēja pauzēts bez kļūdas koda (tātad bez lietotnes paziņojuma). Vietas ar sliktu RTK to pasliktina: tur pļāvējs vairāk novirzās un slīd. Kopš v2.2.3 noteikums vispirms dod pļāvējam **30 sekundes**, lai tas atbrīvotos pats, kā to dara oficiālā lietotne. Atjauniniet un tad atveriet notikumu žurnālu: katra rinda **Pļaušana pauzēta** tagad pasaka, **kas pauzēja** — Toolkit (un kurš noteikums, sargs vai poga) vai „Toolkit nav devis komandu“, kas nozīmē, ka pļāvējs pauzēja pats vai to izdarīja cita lietotne. Šī rinda ir pirmā, kas jālasa pie jebkuras negaidītas pauzes.
+
 ## 🎮 Tālvadība pārtrauca manu pļaušanu
 
 Novērsts v1.41. Agrāk manuālās vadības pamešana atcēla pļaušanu un atmeta tās progresu. Tagad tā vietā
 tā pļaušanu **aptur pauzē**, tāpēc jūs nospiežat **Turpināt**, un tā turpinās.
+
+Kopš v2.2.3 šī pauze notiek tikai tad, kad pļāvējs tiešām bija tālvadībā. Home Assistant darbības apturēt, dokot un atcelt drošības pēc arī izved pļāvēju no tālvadības režīma, un pirms v2.2.3 šis solis pauzēja pļāvēju, kas vienkārši pļāva. Notikumu žurnāls saka vai nu **Tālvadība pamesta — pļaušana pauzēta**, vai **Tālvadība pamesta — pļaušana netika pauzēta**.
 
 ## 🔒 „Update check failed — certificate verify failed”
 

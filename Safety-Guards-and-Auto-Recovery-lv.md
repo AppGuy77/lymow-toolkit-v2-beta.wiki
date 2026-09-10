@@ -133,7 +133,9 @@ notīrīja uzreiz neatkarīgi no tā, ko tur bijāt iestatījis, un tāpēc iest
 
 ## Iestrēgšana / pretestība (“izkļūst”)
 
-Aptur pļāvēju, kad tas cīnās, lai atbrīvotos, tā vietā, lai ļautu tam beržoties izsmelties.
+„Iestrēdzis – atbrīvojas“ ir pļāvēja **paša manevrs**: tas ir ietriecies kaut kur, atkāpjas, pagriežas un mēģina vēlreiz — parasti atbrīvojas dažu sekunžu laikā. **Apturēt pļāvēju, kad tas sastop pretestību** vispirms dod tam **30 sekundes**, lai tas atbrīvotos pats, kā to dara oficiālā lietotne, un pauzē to tikai tad, ja pēc tam tas joprojām ir iestrēdzis. Katra versija pirms v2.2.3 to pauzēja tajā pašā brīdī, kad šis stāvoklis parādījās. Asmens nosprostojuma kods (iesprūdis asmens) joprojām tiek apstrādāts nekavējoties. Vai pēc tam restartēt, izlemj rinda „Pļāvējs iestrēdzis – mēģina atbrīvoties“ sadaļā Iestrēgšana, slīdēšana un šķēršļi.
+
+Notikumu žurnāls ieraksta brīdi, kad tas sākas: **Pļāvējs sastapa pretestību — tam ļauj atbrīvoties pašam**. Ja vienā vietā to redzat vairākas reizes dienā, tur ir šķērslis vai mala, aiz kuras pļāvējs arvien aizķeras.
 
 ## 🛰 RTK precizitātes aizsargs
 

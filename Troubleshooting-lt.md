@@ -316,10 +316,14 @@ su ta vieta, neturi griežtesnio nustatymo — griežčiausias visada laimi.
 **Ji niekada nepristabdoma.** Įsitikinkite, kad ⚙️ lange įjungtas pagrindinis apsaugos jungiklis ir kad Toolkit
 iš tikrųjų veikia — apsaugos veikia tik tol, kol veikia jis.
 
+**Atsitiktiniai pristabdymai, abu RTK sargai išjungti, nieko iš oficialios programėlės, Tęsti visada veikia.** Tai buvo pasipriešinimo taisyklė. Vejapjovė praneša „įstrigo – laisvinasi“ kaskart, kai pavažiuoja atgal ir pasisuka, kad kažką apvažiuotų, ir kiekviena versija iki v2.2.3 ją pristabdydavo tą pačią akimirką, kai ši būsena atsirasdavo — nutraukdama manevrą, kurį vejapjovė būtų užbaigusi pati — ir, išjungus automatinį tęsimą, ji likdavo pristabdyta be gedimo kodo (taigi be programėlės pranešimo). Vietos su prastu RTK viską pablogina: ten vejapjovė labiau nukrypsta ir slysta. Nuo v2.2.3 taisyklė pirmiausia suteikia vejapjovei **30 sekundžių** išsilaisvinti pačiai, kaip daro oficiali programėlė. Atnaujinkite ir atidarykite įvykių žurnalą: kiekviena eilutė **Pjovimas pristabdytas** dabar pasako, **kas pristabdė** — Toolkit (ir kuri taisyklė, sargas ar mygtukas) arba „Toolkit nenurodė“, o tai reiškia, kad vejapjovė pristabdė pati arba tai padarė kita programėlė. Ši eilutė yra pirmas dalykas, kurį reikia perskaityti esant bet kokiam netikėtam pristabdymui.
+
 ## 🎮 Nuotolinis valdymas nutraukė mano pjovimą
 
 Pataisyta v1.41. Anksčiau išėjus iš rankinio valdymo pjovimas būdavo atšaukiamas, o jo pažanga prarandama. Dabar
 pjovimas **pristabdomas**, todėl spaudžiate **Tęsti** ir jis tęsiamas.
+
+Nuo v2.2.3 šis pristabdymas įvyksta tik tada, kai vejapjovė tikrai buvo valdoma nuotoliniu būdu. Home Assistant veiksmai sustabdyti, parkuoti ir atšaukti dėl viso pikto taip pat išveda vejapjovę iš nuotolinio valdymo režimo, o iki v2.2.3 šis žingsnis pristabdydavo vejapjovę, kuri tiesiog pjovė. Įvykių žurnale rašoma arba **Nuotolinis valdymas paliktas — pjovimas pristabdytas**, arba **Nuotolinis valdymas paliktas — pjovimas nebuvo pristabdytas**.
 
 ## 🔒 „Update check failed — certificate verify failed“
 

@@ -133,7 +133,9 @@ limpava instantaneamente, fosse qual fosse o valor que aí tivesse definido, o q
 
 ## Preso / resistência («A libertar-se»)
 
-Pausa o robô quando ele está a lutar para se libertar, em vez de o deixar a ralar-se.
+«Preso: a libertar-se» é a **manobra própria** do robô: bateu em algo, recua, vira e tenta de novo — normalmente livre em segundos. **Parar o robô quando encontra resistência** dá-lhe primeiro **30 segundos** para se libertar sozinho, como faz a app oficial, e só o pausa se continuar preso depois disso. Todas as versões anteriores à v2.2.3 pausavam-no no instante em que esse estado surgia. Um código de bloqueio da lâmina (lâmina encravada) continua a ser tratado de imediato. Reiniciar depois é decidido pela linha «Robô preso: a tentar libertar-se» em Preso, a deslizar e obstáculos.
+
+O registo de eventos anota o momento em que começa: **O robô encontrou resistência — deixa-se libertar**. Se o vir várias vezes por dia no mesmo ponto, esse ponto tem um obstáculo ou um rebordo em que o robô fica sempre preso.
 
 ## 🛰 Proteção de precisão RTK
 

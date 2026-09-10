@@ -133,7 +133,9 @@ jis pašalindavo iškart, kad ir ką ten būtumėte nustatę, dėl to nustatymas
 
 ## Įstrigimas / pasipriešinimas („laisvinasi“)
 
-Pristabdo vejapjovę, kai ji grumiasi bandydama išsilaisvinti, užuot leidusi jai trintis.
+„Įstrigo – laisvinasi“ yra **pačios vejapjovės manevras**: ji į kažką atsitrenkė, pavažiuoja atgal, pasisuka ir bando dar kartą — paprastai išsilaisvina per kelias sekundes. **Sustabdyti vejapjovę, kai ji susiduria su pasipriešinimu** pirmiausia duoda jai **30 sekundžių** išsilaisvinti pačiai, kaip daro oficiali programėlė, ir pristabdo ją tik tada, jei po to ji vis dar įstrigusi. Kiekviena versija iki v2.2.3 ją pristabdydavo tą pačią akimirką, kai ši būsena atsirasdavo. Peilio užsikirtimo kodas (užstrigęs peilis) vis tiek apdorojamas iš karto. Ar paskui paleisti iš naujo, sprendžia eilutė „Vejapjovė įstrigo – bando išsilaisvinti“ skiltyje Įstrigimas, slydimas ir kliūtys.
+
+Įvykių žurnale įrašoma akimirka, kai tai prasideda: **Vejapjovė susidūrė su pasipriešinimu — leidžiama jai išsilaisvinti pačiai**. Jei tai matote kelis kartus per dieną vienoje vietoje, ten yra kliūtis arba kraštas, už kurio vejapjovė vis užkliūva.
 
 ## 🛰 RTK tikslumo apsauga
 

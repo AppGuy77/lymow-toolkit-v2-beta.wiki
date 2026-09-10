@@ -133,7 +133,9 @@ se borraba al instante, pusieras lo que pusieras ahí, lo que hacía que el ajus
 
 ## Atascado / resistencia («Liberándose»)
 
-Pausa el robot cuando está luchando por liberarse, en lugar de dejarlo forcejear sin parar.
+«Atascado: liberándose» es la **maniobra propia** del robot: ha chocado con algo, retrocede, gira y vuelve a intentarlo — normalmente libre en segundos. **Detener el robot cuando encuentre resistencia** le da primero **30 segundos** para liberarse por sí mismo, como hace la app oficial, y solo lo pausa si sigue atascado después. Todas las versiones anteriores a v2.2.3 lo pausaban en el instante en que aparecía ese estado. Un código de bloqueo de cuchilla (cuchilla atascada) se sigue tratando de inmediato. Si después se reinicia lo decide la fila «Robot atascado: intentando liberarse» en Atascos, deslizamientos y obstáculos.
+
+El registro de eventos anota el momento en que empieza: **El robot encontró resistencia — se le deja liberarse**. Si lo ve varias veces al día en un mismo punto, ese punto tiene un obstáculo o un borde con el que el robot se engancha una y otra vez.
 
 ## 🛰 Protección de precisión RTK
 

@@ -133,7 +133,9 @@ wiste hij meteen, wat je daar ook had ingesteld, waardoor de instelling kapot le
 
 ## Vast / weerstand („Aan het losmaken”)
 
-Pauzeert de maaier als hij vecht om zich los te maken, in plaats van hem te laten doorworstelen.
+'Vast – werkt zich los' is de **eigen manoeuvre** van de maaier: hij is ergens tegenaan gereden, rijdt achteruit, draait en probeert opnieuw — meestal binnen seconden los. **Maaier stoppen als hij weerstand voelt** geeft hem eerst **30 seconden** om zichzelf los te werken, zoals de officiële app doet, en pauzeert alleen als hij daarna nog vastzit. Elke versie vóór v2.2.3 pauzeerde hem op het moment dat die toestand verscheen. Een mesblokkeringscode (een vastgelopen mes) wordt nog steeds direct afgehandeld. Of hij daarna opnieuw start bepaalt de rij 'Maaier vast – probeert zich los te werken' onder Vast, slippen & obstakels.
+
+Het gebeurtenislogboek legt het moment vast waarop het begint: **Maaier voelde weerstand — hij mag zichzelf bevrijden**. Zie je dat meerdere keren per dag op één plek, dan zit daar een obstakel of een rand waar de maaier steeds achter blijft haken.
 
 ## 🛰 RTK-nauwkeurigheidsbewaking
 

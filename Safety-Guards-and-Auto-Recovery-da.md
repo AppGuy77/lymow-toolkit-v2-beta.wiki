@@ -133,7 +133,9 @@ plejede at rydde med det samme, uanset hvad du havde sat der, hvilket fik indsti
 
 ## Sidder fast / modstand („Frigør sig“)
 
-Sætter plæneklipperen på pause, når den kæmper for at frigøre sig, i stedet for at lade den male løs.
+»Sidder fast – slipper fri« er plæneklipperens **egen manøvre**: den er kørt ind i noget, bakker, drejer og prøver igen — som regel fri inden for få sekunder. **Stop plæneklipperen, når den møder modstand** giver den først **30 sekunder** til at arbejde sig fri, som den officielle app gør, og sætter den kun på pause, hvis den stadig sidder fast derefter. Alle versioner før v2.2.3 satte den på pause i samme øjeblik, den tilstand dukkede op. En kniv-blokeringskode (en fastklemt kniv) håndteres stadig straks. Om den genstartes bagefter, afgøres af rækken »Plæneklipper sidder fast – prøver at slippe fri« under Fastkørt, glider & forhindringer.
+
+Hændelsesloggen registrerer det øjeblik, det begynder: **Plæneklipperen mødte modstand — den får lov at slippe fri selv**. Ser du det flere gange om dagen på ét sted, har det sted en forhindring eller en kant, som plæneklipperen bliver ved med at hænge i.
 
 ## 🛰 RTK-præcisionsvagt
 

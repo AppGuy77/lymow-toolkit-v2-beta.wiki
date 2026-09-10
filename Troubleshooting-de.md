@@ -325,11 +325,15 @@ strengste gewinnt immer.
 **Er pausiert nie.** Prüfe, ob der Hauptschalter der Schutzfunktion im ⚙️-Fenster an ist und ob das Toolkit
 überhaupt läuft — Schutzfunktionen arbeiten nur, solange es läuft.
 
+**Zufällige Pausen, beide RTK-Wächter aus, nichts von der offiziellen App, Fortsetzen funktioniert immer.** Das war die Widerstandsregel. Der Mäher meldet „festgefahren – befreit sich“, sobald er zurücksetzt und dreht, um an etwas vorbeizukommen, und jede Version vor v2.2.3 hat ihn in dem Moment pausiert, in dem dieser Zustand auftrat — und damit ein Manöver abgebrochen, das der Mäher selbst beendet hätte —, und bei ausgeschalteter Auto-Wiederaufnahme stand er dann pausiert ohne Fehlercode da (also ohne App-Benachrichtigung). Stellen mit schlechtem RTK verschlimmern es: Dort weicht der Mäher öfter ab und rutscht mehr. Seit v2.2.3 gibt die Regel dem Mäher zuerst **30 Sekunden**, um sich selbst zu befreien, so wie die offizielle App. Aktualisieren, dann das Ereignisprotokoll öffnen: Jede Zeile **Mähvorgang pausiert** sagt jetzt, **wer pausiert hat** — das Toolkit (und welche Regel, welcher Wächter oder welche Schaltfläche) oder „nicht vom Toolkit befohlen“, was bedeutet, dass der Mäher selbst pausiert hat oder eine andere App. Diese Zeile ist das Erste, was man bei jeder unerwarteten Pause liest.
+
 ## 🎮 Die Fernsteuerung hat meinen Mähvorgang beendet
 
 Behoben in v1.41. Das Verlassen der manuellen Steuerung brach den Mähvorgang früher ab und verwarf seinen
 Fortschritt. Jetzt wird der Mähvorgang stattdessen **pausiert**, du drückst also **Fortsetzen**, und er macht
 weiter.
+
+Seit v2.2.3 passiert diese Pause nur, wenn der Mäher wirklich ferngesteuert war. Die Aktionen Stopp, Andocken und Abbrechen von Home Assistant holen den Mäher sicherheitshalber ebenfalls aus dem Fernsteuerungsmodus, und vor v2.2.3 hat dieser Schritt einen Mäher pausiert, der einfach nur gemäht hat. Das Ereignisprotokoll sagt entweder **Fernsteuerung verlassen — Mähen pausiert** oder **Fernsteuerung verlassen — das Mähen wurde nicht pausiert**.
 
 ## 🔒 „Update-Prüfung fehlgeschlagen — certificate verify failed“
 

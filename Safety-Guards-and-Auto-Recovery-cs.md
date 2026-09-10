@@ -133,7 +133,9 @@ vymazávala okamžitě, ať jste tam nastavili cokoli, což to nastavení dělal
 
 ## Uvíznutí / odpor („Vyprošťování“)
 
-Pozastaví sekačku, když se pere o vlastní vyproštění, místo aby ji nechala se dál trápit.
+„Zaseknutá – uvolňuje se“ je **vlastní manévr** sekačky: do něčeho narazila, couvne, otočí se a zkusí to znovu — obvykle je volná během několika sekund. **Zastavit sekačku, když narazí na odpor** jí nejprve dá **30 sekund**, aby se uvolnila sama, jako to dělá oficiální aplikace, a pozastaví ji jen tehdy, když je poté stále zaseknutá. Každá verze před v2.2.3 ji pozastavila v okamžiku, kdy se tento stav objevil. Kód zablokování nože (zaseknutý nůž) se stále řeší okamžitě. Zda se poté restartuje, rozhoduje řádek „Sekačka zaseknutá – snaží se uvolnit“ v části Zaseknutí, prokluz a překážky.
+
+Protokol událostí zaznamená okamžik, kdy to začne: **Sekačka narazila na odpor — nechává se uvolnit sama**. Pokud to vidíte několikrát denně na jednom místě, je tam překážka nebo hrana, o kterou se sekačka stále zachytává.
 
 ## 🛰 Pojistka přesnosti RTK
 

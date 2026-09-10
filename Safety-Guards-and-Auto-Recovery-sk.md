@@ -135,7 +135,9 @@ vymazal okamžite bez ohľadu na to, čo ste tam nastavili, čo pôsobilo, akoby
 
 ## Uviaznutie / odpor („Vyslobodzuje sa“)
 
-Pozastaví kosačku, keď zápasí o vlastné vyslobodenie, namiesto toho, aby ju nechala drieť ďalej.
+„Zaseknutá – uvoľňuje sa“ je **vlastný manéver** kosačky: do niečoho narazila, cúvne, otočí sa a skúsi to znova — zvyčajne je voľná do niekoľkých sekúnd. **Zastaviť kosačku, keď narazí na odpor** jej najprv dá **30 sekúnd**, aby sa uvoľnila sama, ako to robí oficiálna aplikácia, a pozastaví ju len vtedy, keď je potom stále zaseknutá. Každá verzia pred v2.2.3 ju pozastavila v okamihu, keď sa tento stav objavil. Kód zablokovania noža (zaseknutý nôž) sa stále rieši okamžite. Či sa potom reštartuje, rozhoduje riadok „Kosačka zaseknutá – snaží sa uvoľniť“ v časti Zaseknutie, preklz a prekážky.
+
+Protokol udalostí zaznamená okamih, keď to začne: **Kosačka narazila na odpor — necháva sa uvoľniť sama**. Ak to vidíte niekoľkokrát denne na jednom mieste, je tam prekážka alebo hrana, o ktorú sa kosačka stále zachytáva.
 
 ## 🛰 Ochrana presnosti RTK
 

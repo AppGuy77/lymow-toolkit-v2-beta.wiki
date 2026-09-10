@@ -133,7 +133,9 @@ brukade kvittera direkt oavsett vad du ställt in där, vilket fick inställning
 
 ## Fastkörd / motstånd (”Tar sig loss”)
 
-Pausar klipparen när den kämpar för att ta sig loss, i stället för att låta den slita på.
+”Fast – tar sig loss” är klipparens **egen manöver**: den har kört in i något, backar, svänger och försöker igen — oftast loss inom några sekunder. **Stoppa klipparen när den stöter på motstånd** ger den först **30 sekunder** att arbeta sig loss, som den officiella appen gör, och pausar den bara om den fortfarande sitter fast därefter. Alla versioner före v2.2.3 pausade den i samma ögonblick som det tillståndet dök upp. En knivblockeringskod (en fastkilad kniv) hanteras fortfarande genast. Om den startas om efteråt avgörs av raden ”Klipparen sitter fast – försöker ta sig loss” under Fast, slirar & hinder.
+
+Händelseloggen antecknar ögonblicket då det börjar: **Klipparen stötte på motstånd — den får ta sig loss själv**. Ser du det flera gånger om dagen på ett ställe har det stället ett hinder eller en kant som klipparen fastnar i gång på gång.
 
 ## 🛰 RTK-precisionsvakt
 

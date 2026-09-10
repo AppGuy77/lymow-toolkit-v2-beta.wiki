@@ -214,9 +214,13 @@ I sannolikhetsordning:
 
 **Den pausar aldrig.** Bekräfta att vaktens huvudomkopplare är på i ⚙️-fönstret, och att Toolkit faktiskt är igång — vakterna fungerar bara medan det är det.
 
+**Slumpmässiga pauser, båda RTK-vakterna av, inget från den officiella appen, Återuppta fungerar alltid.** Det var motståndsregeln. Klipparen rapporterar ”fast – tar sig loss” varje gång den backar och svänger för att komma förbi något, och alla versioner före v2.2.3 pausade den i samma ögonblick som det tillståndet dök upp — och avbröt därmed en manöver som klipparen hade klarat själv — och med automatisk återupptagning av stod den sedan pausad utan felkod (alltså utan app-avisering). Platser med dålig RTK gör det värre: där viker klipparen av och slirar mer. Sedan v2.2.3 ger regeln först klipparen **30 sekunder** att ta sig loss själv, som den officiella appen gör. Uppdatera och öppna sedan händelseloggen: varje rad **Klippning pausad** säger nu **vem som pausade** — Toolkit (och vilken regel, vakt eller knapp), eller ”inte beordrat av Toolkit”, vilket betyder att klipparen pausade själv eller att en annan app gjorde det. Den raden är det första att läsa vid varje oväntad paus.
+
 ## 🎮 Fjärrstyrningen avslutade min klippning
 
 Åtgärdat i v1.41. Att lämna manuell styrning brukade avbryta klippningen och kasta bort dess förlopp. Nu **pausar** den klippningen i stället, så du trycker på **Återuppta** och den fortsätter.
+
+Sedan v2.2.3 sker den pausen bara när klipparen verkligen var fjärrstyrd. Home Assistants åtgärder stopp, docka och avbryt tar också klipparen ur fjärrstyrningsläget för säkerhets skull, och före v2.2.3 pausade det steget en klippare som helt enkelt klippte. Händelseloggen säger antingen **Lämnade fjärrstyrning — klippning pausad** eller **Lämnade fjärrstyrning — klippningen pausades inte**.
 
 ## 🔒 ”Uppdateringskontrollen misslyckades — certificate verify failed”
 

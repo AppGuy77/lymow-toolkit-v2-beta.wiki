@@ -213,9 +213,13 @@ I rækkefølge efter sandsynlighed:
 
 **Den går aldrig på pause.** Bekræft, at vagtens hovedkontakt er slået til i ⚙️-vinduet, og at Toolkittet faktisk kører — vagterne virker kun, mens det gør.
 
+**Tilfældige pauser, begge RTK-vagter slået fra, intet fra den officielle app, Genoptag virker altid.** Det var modstandsreglen. Plæneklipperen melder »sidder fast – slipper fri«, hver gang den bakker og drejer for at komme forbi noget, og alle versioner før v2.2.3 satte den på pause i samme øjeblik, den tilstand dukkede op — og afbrød dermed en manøvre, plæneklipperen selv ville have fuldført — og med automatisk genoptagelse slået fra stod den derefter på pause uden fejlkode (og dermed uden app-besked). Steder med dårlig RTK gør det værre: der afviger og glider plæneklipperen mere. Siden v2.2.3 giver reglen først plæneklipperen **30 sekunder** til at slippe fri selv, som den officielle app gør. Opdatér, og åbn så hændelsesloggen: hver linje **Klipning på pause** siger nu, **hvem der satte den på pause** — Toolkit (og hvilken regel, vagt eller knap), eller »ikke beordret af Toolkit«, som betyder, at plæneklipperen selv holdt pause, eller at en anden app gjorde det. Den linje er det første, man læser ved enhver uventet pause.
+
 ## 🎮 Fjernstyring afsluttede min klipning
 
 Rettet i v1.41. At forlade manuel styring annullerede tidligere klipningen og smed dens fremgang væk. Nu sætter det i stedet klipningen **på pause**, så du trykker på **Genoptag**, og den fortsætter.
+
+Siden v2.2.3 sker den pause kun, når plæneklipperen virkelig var under fjernstyring. Home Assistants handlinger stop, dock og annullér tager også plæneklipperen ud af fjernstyringstilstand for en sikkerheds skyld, og før v2.2.3 satte det trin en plæneklipper på pause, som blot klippede. Hændelsesloggen siger enten **Forlod fjernstyring — klipning på pause** eller **Forlod fjernstyring — klipningen blev ikke sat på pause**.
 
 ## 🔒 „Opdateringstjek mislykkedes — certificate verify failed“
 
