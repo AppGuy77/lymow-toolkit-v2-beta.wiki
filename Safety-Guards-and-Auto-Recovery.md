@@ -85,10 +85,12 @@ v1.46 and now wait for you unless you switch them on.
 
 ### RTK fault recovery
 
-Set on the **Map tab** beside the precision guard, not in the fault categories: one switch and one
-count covering the firmware's own RTK and positioning **errors**. That is a different thing from the
-precision and link guards below — those watch measured quality and wait for it to **recover**, with no
-counting at all.
+The firmware's own RTK and positioning **errors** are ordinary rows in the fault list now, under **RTK &
+positioning**, recovered unless you exclude them — there is no longer a separate switch on the Map tab.
+What is special about them is unchanged: a bad fix is a **condition, not an event**, so clearing one while
+the fix is still bad only re-raises it. The Toolkit therefore waits for the fix to come back and **stay
+back** before each attempt, and a held attempt costs nothing. That is a different thing from the precision
+and link guards below — those watch measured quality and wait for it to **recover**, with no counting.
 
 ## 🛟 Raise the deck to get unstuck
 
@@ -261,7 +263,7 @@ the Toolkit do at 3am?" is a question you can actually answer the next morning.
 | Guard | Suggested |
 |---|---|
 | Bumper jam (E44) auto-clear | **On** — it's nearly always a false alarm |
-| Fault restarts | Leave the default-on jams as they are; give each a **modest** count (a handful, not dozens) |
+| Fault restarts | Everything restarts by default now — switch **off** the faults you would rather look at yourself, and keep the global **Attempts** modest (a handful, not dozens) |
 | Blade resistance | **On** |
 | RTK precision guard | **On**, loose globally, strict on zones near roads or drop-offs |
 | RTK link guard | **On** if you've ever had the mower go offline mid-mow — then exempt the specific dead spots you've confirmed on the Link heat map |

@@ -85,10 +85,7 @@ de la v1.46 y ahora esperan a que intervengas salvo que los actives.
 
 ### Recuperación de fallos de RTK
 
-Se configura en la **pestaña Mapa**, junto a la protección de precisión, no en las categorías de fallos: un único interruptor y un único
-contador que cubren los **errores** de RTK y posicionamiento del propio firmware. Eso es distinto de las
-protecciones de precisión y de enlace de abajo: esas vigilan la calidad medida y esperan a que se **recupere**, sin
-contar en absoluto.
+Los **errores** de RTK y posicionamiento del propio firmware son ahora filas normales en la lista de fallos, bajo **RTK y posicionamiento**, reiniciados salvo que los excluya — ya no hay un interruptor separado en la pestaña Mapa. Lo que tienen de especial no cambia: un fix malo es una **condición, no un evento**, así que borrar uno mientras el fix sigue mal solo lo vuelve a generar. Por eso el Toolkit espera a que el fix vuelva y **se mantenga** antes de cada intento, y un intento retenido no cuesta nada. Es algo distinto de las guardias de precisión y de enlace de abajo — esas vigilan la calidad medida y esperan a que se **recupere**, sin contar.
 
 ## 🛟 Subir el plato para desatascarse
 
@@ -252,7 +249,7 @@ hizo el Toolkit a las 3 de la madrugada?» es una pregunta que de verdad puedes 
 | Protección | Sugerido |
 |---|---|
 | Borrado automático del atasco del parachoques (E44) | **Activado** — casi siempre es una falsa alarma |
-| Reinicios de fallos | Deja los atascos activados por defecto tal cual; dale a cada uno un contador **moderado** (unos pocos, no docenas) |
+| Reinicios de fallo | Ahora todo se reinicia por defecto — apague los fallos que prefiera revisar usted mismo, y mantenga los **Intentos** globales modestos (un puñado, no docenas) |
 | Resistencia de las cuchillas | **Activado** |
 | Protección de precisión RTK | **Activada**, laxa de forma global, estricta en zonas cerca de carreteras o desniveles |
 | Protección del enlace RTK | **Activada** si alguna vez has tenido que el robot se desconecte a mitad del corte; luego exime los puntos muertos concretos que has confirmado en el Mapa de calor del enlace |

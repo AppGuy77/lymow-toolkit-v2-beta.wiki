@@ -85,10 +85,7 @@ en wachten nu op jou, tenzij je ze aanzet.
 
 ### Herstel na RTK-storing
 
-Stel je in op het **tabblad Kaart** naast de nauwkeurigheidsbewaking, niet in de storingscategorieën: één schakelaar en één
-aantal voor de eigen RTK- en positionerings**fouten** van de firmware. Dat is iets anders dan de
-nauwkeurigheids- en verbindingsbewaking hieronder — die kijken naar gemeten kwaliteit en wachten tot die **herstelt**, zonder
-enig tellen.
+De eigen RTK- en positionerings-**fouten** van de firmware zijn nu gewone rijen in de foutenlijst, onder **RTK & positionering**, die opnieuw worden gestart tenzij je ze uitsluit — er is geen aparte schakelaar meer op het tabblad Kaart. Wat er bijzonder aan is verandert niet: een slechte fix is een **toestand, geen gebeurtenis**, dus er een wissen terwijl de fix nog slecht is roept hem alleen opnieuw op. De Toolkit wacht daarom tot de fix terug is en **terug blijft** voor elke poging, en een uitgestelde poging kost niets. Dat is iets anders dan de precisie- en verbindingsbewakers hieronder — die letten op de gemeten kwaliteit en wachten tot die zich **herstelt**, zonder te tellen.
 
 ## 🛟 Maaidek omhoog om los te komen
 
@@ -252,7 +249,7 @@ de Toolkit om 3 uur 's nachts?” is een vraag die je de volgende ochtend echt k
 | Bewaking | Aanbevolen |
 |---|---|
 | Bumperblokkade (E44) automatisch wissen | **Aan** — het is bijna altijd een vals alarm |
-| Herstarten na storingen | Laat de standaard-aan blokkades zoals ze zijn; geef elk een **bescheiden** aantal (een handvol, geen tientallen) |
+| Fout-herstarts | Alles wordt nu standaard opnieuw gestart — zet de fouten **uit** die je liever zelf bekijkt, en houd de globale **Pogingen** bescheiden (een handvol, geen tientallen) |
 | Mesweerstand | **Aan** |
 | RTK-nauwkeurigheidsbewaking | **Aan**, globaal soepel, streng in zones bij wegen of steile randen |
 | RTK-verbindingsbewaking | **Aan** als je maaier ooit midden in een maaibeurt offline is gegaan — en zonder daarna de specifieke dode plekken uit die je op de Verbindingskaart hebt bevestigd |

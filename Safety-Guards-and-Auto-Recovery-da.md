@@ -85,10 +85,7 @@ v1.46 og venter nu på dig, medmindre du slår dem til.
 
 ### RTK-fejlgenopretning
 
-Indstilles på **Kort-fanen** ved siden af præcisionsvagten, ikke i fejlkategorierne: én kontakt og ét
-antal, der dækker firmwarens egne RTK- og positionerings**fejl**. Det er noget andet end
-præcisions- og forbindelsesvagterne nedenfor — de holder øje med målt kvalitet og venter på, at den **genopretter sig**, helt uden
-tælling.
+Firmwarens egne RTK- og positionerings-**fejl** er nu almindelige rækker i fejllisten, under **RTK & positionering**, genstartet medmindre du udelukker dem — der er ikke længere en separat kontakt på Kort-fanen. Det særlige ved dem er uændret: et dårligt fix er en **tilstand, ikke en hændelse**, så at rydde et mens fixet stadig er dårligt får det bare til at dukke op igen. Toolkit venter derfor på, at fixet kommer tilbage og **bliver**, før hvert forsøg, og et tilbageholdt forsøg koster ingenting. Det er noget andet end præcisions- og forbindelsesvagterne nedenfor — de holder øje med den målte kvalitet og venter på, at den **retter sig**, uden at tælle.
 
 ## 🛟 Hæv klippedækket for at komme fri
 
@@ -251,7 +248,7 @@ Toolkit kl. 3 om natten?“ er et spørgsmål, du faktisk kan besvare næste mor
 | Vagt | Foreslået |
 |---|---|
 | Automatisk rydning af kofangerblokering (E44) | **Til** — det er næsten altid en falsk alarm |
-| Genstart ved fejl | Lad de blokeringer, der er slået til som standard, være; giv hver et **beskedent** antal (en håndfuld, ikke dusinvis) |
+| Fejl-genstarter | Alt genstartes nu som standard — slå de fejl **fra**, du hellere selv vil se på, og hold de globale **Forsøg** beskedne (en håndfuld, ikke snesevis) |
 | Knivmodstand | **Til** |
 | RTK-præcisionsvagt | **Til**, løs globalt, streng på zoner nær veje eller afsatser |
 | RTK-forbindelsesvagt | **Til**, hvis du nogensinde har oplevet, at plæneklipperen gik offline midt i en klipning — undtag så de bestemte dødzoner, du har bekræftet på forbindelsesvarmekortet |

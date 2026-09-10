@@ -86,10 +86,7 @@ warten jetzt auf dich, sofern du sie nicht einschaltest.
 
 ### Wiederaufnahme nach RTK-Fehlern
 
-Wird im **Tab „Karte“** neben dem Präzisionsschutz eingestellt, nicht in den Fehlerkategorien: ein Schalter und
-eine Anzahl für die eigenen RTK- und Positions-**Fehler** der Firmware. Das ist etwas anderes als der Präzisions-
-und der Verbindungsschutz weiter unten — die beobachten die gemessene Qualität und warten, bis sie sich **erholt**,
-ganz ohne Zählen.
+Die eigenen RTK- und Positionierungs-**Fehler** der Firmware sind jetzt gewöhnliche Zeilen in der Fehlerliste unter **RTK & Positionierung**, die neu gestartet werden, sofern du sie nicht ausschließt — es gibt keinen separaten Schalter mehr auf der Karten-Registerkarte. Was an ihnen besonders ist, bleibt unverändert: ein schlechter Fix ist ein **Zustand, kein Ereignis**, also löst ein Löschen bei noch schlechtem Fix ihn nur erneut aus. Das Toolkit wartet daher, bis der Fix zurück ist und **zurück bleibt**, bevor es einen Versuch macht, und ein zurückgehaltener Versuch kostet nichts. Das ist etwas anderes als die Präzisions- und Link-Wächter unten — die beobachten die gemessene Qualität und warten, bis sie sich **erholt**, ohne zu zählen.
 
 ## 🛟 Mähwerk anheben zum Befreien
 
@@ -256,7 +253,7 @@ das Toolkit um 3 Uhr nachts gemacht?“ ist also eine Frage, die du am nächsten
 | Schutz | Empfehlung |
 |---|---|
 | Stoßstange klemmt (E44) automatisch löschen | **Ein** — es ist fast immer ein Fehlalarm |
-| Fehler-Neustarts | Die standardmäßig aktiven Blockaden so lassen; jeder eine **moderate** Anzahl geben (eine Handvoll, keine Dutzende) |
+| Fehler-Neustarts | Alles wird jetzt standardmäßig neu gestartet — schalte die Fehler **aus**, die du lieber selbst ansiehst, und halte die globalen **Versuche** moderat (eine Handvoll, nicht Dutzende) |
 | Messerwiderstand | **Ein** |
 | RTK-Präzisionsschutz | **Ein**, global locker, streng in Zonen nahe Straßen oder Abhängen |
 | RTK-Verbindungsschutz | **Ein**, wenn dein Mäher jemals mitten im Mähen offline gegangen ist — dann die konkreten Funklöcher ausnehmen, die du auf der Verbindungs-Heatmap bestätigt hast |

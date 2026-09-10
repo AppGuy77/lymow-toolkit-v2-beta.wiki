@@ -85,9 +85,7 @@ A **Motor túlmelegedés (#2)** és a **Kés túlmelegedés (W#11)** a v1.46 el�
 
 ### RTK-hiba helyreállítása
 
-A **Térkép lapon** állítható be a pontosságvédelem mellett, nem a hibakategóriákban: egyetlen kapcsoló és egyetlen
-szám a firmware saját RTK- és pozicionálási **hibáira**. Ez más, mint a lenti pontosság- és kapcsolatvédelem —
-azok a mért minőséget figyelik, és megvárják, amíg **helyreáll**, mindenféle számlálás nélkül.
+A firmware saját RTK- és helymeghatározási **hibái** mostantól közönséges sorok a hibalistában, az **RTK és helymeghatározás** alatt, és újraindulnak, hacsak ki nem zárja őket — a Térkép lapon már nincs külön kapcsoló. Ami különleges bennük, az változatlan: a rossz fix egy **állapot, nem esemény**, ezért egyet törölni, amíg a fix még rossz, csak újra kiváltja. A Toolkit ezért minden próbálkozás előtt megvárja, amíg a fix visszatér és **marad**, és egy visszatartott próbálkozás nem kerül semmibe. Ez más, mint az alábbi pontossági és kapcsolat-őrök — azok a mért minőséget figyelik, és megvárják, amíg **helyreáll**, számolás nélkül.
 
 ## 🛟 Vágóegység emelése kiszabaduláshoz
 
@@ -251,7 +249,7 @@ A naplón lévő **📋 Másolás** az, amit egy hibajelentéshez mellékelni ke
 | Védelem | Javasolt |
 |---|---|
 | Lökhárító-beszorulás (E44) automatikus törlése | **Be** — szinte mindig téves riasztás |
-| Hiba-újraindítások | Hagyja az alapból bekapcsolt beszorulásokat úgy, ahogy vannak; adjon mindegyiknek **mérsékelt** számot (néhányat, nem tucatnyit) |
+| Hiba-újraindítások | Most már minden alapból újraindul — kapcsolja **ki** azokat a hibákat, amelyeket inkább maga néz meg, és tartsa a globális **Próbálkozásokat** mérsékelten (néhány, nem tucatnyi) |
 | Késellenállás | **Be** |
 | RTK pontosságvédelem | **Be**, globálisan laza, szigorú az utak vagy leszakadások melletti zónákban |
 | RTK kapcsolatvédelem | **Be**, ha a fűnyíró valaha nyírás közben offline-ba került — majd mentesítse a Kapcsolati hőtérképen megerősített konkrét holtpontokat |

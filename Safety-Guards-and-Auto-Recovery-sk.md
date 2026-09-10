@@ -87,10 +87,7 @@ preniesli.
 
 ### Obnovenie po chybe RTK
 
-Nastavuje sa na **karte Mapa** vedľa ochrany presnosti, nie v kategóriách chýb: jeden vypínač
-a jeden počet pokrývajúci vlastné **chyby** firmvéru pri RTK a určovaní polohy. To je niečo iné než
-ochrana presnosti a ochrana spojenia nižšie — tie sledujú nameranú kvalitu a čakajú na jej
-**zotavenie**, bez akéhokoľvek počítania.
+Vlastné RTK a polohovacie **chyby** firmvéru sú teraz bežné riadky v zozname porúch pod **RTK a polohovanie**, reštartované, pokiaľ ich nevylúčite — na karte Mapa už nie je samostatný prepínač. Čo je na nich zvláštne, sa nemení: zlý fix je **stav, nie udalosť**, takže jeho vymazanie, keď je fix stále zlý, ho len znova vyvolá. Toolkit preto pred každým pokusom čaká, kým sa fix vráti a **zostane**, a zadržaný pokus nič nestojí. To je niečo iné než strážcovia presnosti a spojenia nižšie — tí sledujú nameranú kvalitu a čakajú, kým sa **obnoví**, bez počítania.
 
 ## 🛟 Zdvihnutie mechanizmu na vyslobodenie
 
@@ -255,7 +252,7 @@ vypli.
 | Ochrana | Odporúčané |
 |---|---|
 | Automatické vymazanie zaseknutia nárazníka (E44) | **Zapnuté** — takmer vždy je to falošný poplach |
-| Reštarty pri chybách | Predvolene zapnuté zaseknutia nechajte tak, ako sú; každému dajte **mierny** počet (zopár, nie desiatky) |
+| Reštarty porúch | Všetko sa teraz predvolene reštartuje — vypnite poruchy, na ktoré sa radšej pozriete sami, a udržujte globálne **Pokusy** mierne (hrsť, nie desiatky) |
 | Odpor nožov | **Zapnuté** |
 | Ochrana presnosti RTK | **Zapnuté**, globálne voľne, prísne v zónach pri cestách alebo zrázoch |
 | Ochrana spojenia RTK | **Zapnuté**, ak sa vám niekedy stalo, že kosačka počas kosenia prešla do offline — potom vyňmite konkrétne hluché miesta, ktoré ste potvrdili na Teplotnej mape spojenia |

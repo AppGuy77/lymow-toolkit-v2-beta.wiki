@@ -85,10 +85,7 @@ a nyní čekají na vás, pokud je nezapnete.
 
 ### Obnovení po poruše RTK
 
-Nastavuje se na **kartě Mapa** vedle pojistky přesnosti, ne v kategoriích poruch: jeden přepínač a jeden
-počet pokrývající vlastní **chyby** RTK a určování polohy firmwaru. To je něco jiného než
-pojistky přesnosti a spojení níže — ty sledují naměřenou kvalitu a čekají, až se **obnoví**, bez
-žádného počítání.
+Vlastní RTK a polohovací **chyby** firmwaru jsou nyní běžné řádky v seznamu poruch pod **RTK a polohování**, restartované, pokud je nevyloučíte — na kartě Mapa už není samostatný přepínač. Co je na nich zvláštního, se nemění: špatný fix je **stav, nikoli událost**, takže jeho vymazání, když je fix stále špatný, ho jen znovu vyvolá. Toolkit proto před každým pokusem čeká, až se fix vrátí a **zůstane**, a zadržený pokus nic nestojí. To je něco jiného než hlídače přesnosti a spojení níže — ti sledují naměřenou kvalitu a čekají, až se **obnoví**, bez počítání.
 
 ## 🛟 Zvednout žací ústrojí pro vyproštění
 
@@ -251,7 +248,7 @@ Toolkit ve 3 ráno?“ je otázka, na kterou si druhý den ráno opravdu můžet
 | Pojistka | Doporučení |
 |---|---|
 | Automatické vymazání zaseknutí nárazníku (E44) | **Zapnuto** — téměř vždy jde o planý poplach |
-| Restarty poruch | Nechte ve výchozím nastavení zapnutá zaseknutí, jak jsou; každému dejte **skromný** počet (pár, ne tucty) |
+| Restarty poruch | Vše se nyní ve výchozím nastavení restartuje — vypněte poruchy, na které se raději podíváte sami, a udržujte globální **Pokusy** mírné (hrstka, ne desítky) |
 | Odpor nožů | **Zapnuto** |
 | Pojistka přesnosti RTK | **Zapnuto**, globálně volně, přísně u zón poblíž silnic nebo srázů |
 | Pojistka spojení RTK | **Zapnuto**, pokud vám sekačka někdy během sekání spadla offline — pak vyjměte konkrétní mrtvá místa, která jste potvrdili na teplotní mapě spojení |

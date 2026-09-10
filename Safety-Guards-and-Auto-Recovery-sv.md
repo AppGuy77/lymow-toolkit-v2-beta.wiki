@@ -85,10 +85,7 @@ v1.46 och väntar nu på dig om du inte slår på dem.
 
 ### Återhämtning från RTK-fel
 
-Ställs in på **fliken Karta** bredvid precisionsvakten, inte i felkategorierna: en brytare och ett
-antal som täcker firmwarens egna RTK- och positionerings**fel**. Det är en annan sak än
-precisions- och länkvakterna nedan — de bevakar uppmätt kvalitet och väntar tills den
-**återhämtar sig**, helt utan någon räkning.
+Firmwarens egna RTK- och positionerings-**fel** är nu vanliga rader i fellistan, under **RTK & positionering**, som startas om om du inte utesluter dem — det finns inte längre någon separat brytare på Karta-fliken. Det som är särskilt med dem är oförändrat: ett dåligt fix är ett **tillstånd, inte en händelse**, så att rensa ett medan fixet fortfarande är dåligt får det bara att komma tillbaka. Toolkit väntar därför på att fixet kommer tillbaka och **stannar** före varje försök, och ett återhållet försök kostar ingenting. Det är något annat än precisions- och länkvakterna nedan — de bevakar den uppmätta kvaliteten och väntar på att den ska **återhämta sig**, utan att räkna.
 
 ## 🛟 Höj klippaggregatet för att komma loss
 
@@ -256,7 +253,7 @@ så ”vad gjorde Toolkit klockan 3 på natten?” är en fråga du faktiskt kan
 | Vakt | Föreslaget |
 |---|---|
 | Kvittera fastklämd stötfångare (E44) automatiskt | **På** — det är nästan alltid ett falsklarm |
-| Omstart vid fel | Låt de fastklämningar som är på som standard vara — ge varje ett **måttligt** antal (en handfull, inte dussintals) |
+| Fel-omstarter | Allt startar nu om som standard — stäng **av** de fel du hellre vill titta på själv, och håll de globala **Försöken** måttliga (en handfull, inte dussintals) |
 | Knivmotstånd | **På** |
 | RTK-precisionsvakt | **På**, löst globalt, strikt på zoner nära vägar eller stup |
 | RTK-länkvakt | **På** om du någonsin haft klipparen offline mitt i en klippning — undanta sedan de specifika döda punkter du bekräftat på länkvärmekartan |

@@ -1,5 +1,19 @@
 # Release History (v2 Beta)
 
+## v2.2.4-beta — 2026-09-10
+
+**Every fault now recovers by default, unless you switch it off.** The fault list under Settings → Warnings &
+errors is an exclusion list now: after a stop the Toolkit clears the fault and resumes the mow for every fault the
+mower can report — including many codes that were never shown before — up to your Attempts, unless you exclude that
+fault. Before, only a short recommended set recovered and everything else stayed off until you turned it on. The
+safety-critical faults (lifted, tilted, unsafe drop, out of bounds) are shown locked and are never restarted. A fault
+you switch off still stops the mower and alerts you; it is simply not restarted for you.
+
+**RTK and positioning faults recover on their own now.** They used to need a separate "Clear and resume on RTK
+faults" switch on the Map tab, off by default. That switch is gone: the RTK and positioning faults are ordinary rows
+in the fault list, recovered unless you exclude them. What is special about them is unchanged — a bad fix is a
+condition, not an event, so the Toolkit waits for the fix to come back and stay back before each attempt.
+
 ## v2.2.3-beta — 2026-09-10
 
 **The mower gets time to free itself before the resistance rule pauses it.** "Stuck — escaping" is the

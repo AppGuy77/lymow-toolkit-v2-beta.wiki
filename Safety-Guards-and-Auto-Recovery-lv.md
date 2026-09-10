@@ -85,10 +85,7 @@ bet tagad gaida jūs, ja vien tās neieslēdzat.
 
 ### RTK kļūmju atkopšana
 
-Iestata **cilnē Karte** līdzās precizitātes aizsargam, nevis kļūmju kategorijās: viens slēdzis un viens
-skaits, kas aptver pašas programmaparatūras RTK un pozicionēšanas **kļūdas**. Tā ir cita lieta nekā
-precizitātes un savienojuma aizsargi zemāk — tie vēro izmērīto kvalitāti un gaida, līdz tā **atjaunojas**, bez nekādas
-skaitīšanas.
+Aparātprogrammatūras pašas RTK un pozicionēšanas **kļūdas** tagad ir parastas rindas kļūdu sarakstā sadaļā **RTK un pozicionēšana**, kas tiek restartētas, ja vien tās neizslēdzat — cilnē Karte vairs nav atsevišķa slēdža. Tas, kas tajās ir īpašs, nemainās: slikts fix ir **stāvoklis, nevis notikums**, tāpēc tā notīrīšana, kamēr fix joprojām ir slikts, to tikai atkal izraisa. Tāpēc Toolkit pirms katra mēģinājuma gaida, līdz fix atgriežas un **paliek**, un aizturēts mēģinājums neko nemaksā. Tas ir kaut kas cits nekā precizitātes un savienojuma sargi zemāk — tie vēro izmērīto kvalitāti un gaida, līdz tā **atjaunojas**, neskaitot.
 
 ## 🛟 Pacelt mehānismu, lai atbrīvotos
 
@@ -251,7 +248,7 @@ Toolkit izdarīja pulksten 3 naktī?” ir jautājums, uz kuru nākamajā rītā
 | Aizsargs | Ieteikums |
 |---|---|
 | Bufera iesprūšanas (E44) automātiska notīrīšana | **Ieslēgts** — tas gandrīz vienmēr ir viltus trauksmes signāls |
-| Kļūmju restarti | Atstājiet pēc noklusējuma ieslēgtās iesprūšanas kā ir; katrai piešķiriet **pieticīgu** skaitu (dažus, ne desmitiem) |
+| Kļūdu restarti | Tagad viss pēc noklusējuma tiek restartēts — izslēdziet kļūdas, kuras labprātāk apskatāt pats, un turiet globālos **Mēģinājumus** pieticīgus (sauja, nevis desmiti) |
 | Asmens pretestība | **Ieslēgts** |
 | RTK precizitātes aizsargs | **Ieslēgts**, globāli vaļīgs, stingrs zonās gar ceļiem vai nolaidumiem |
 | RTK savienojuma aizsargs | **Ieslēgts**, ja pļāvējs jebkad ir pazudis bezsaistē pļaušanas vidū — tad atbrīvojiet konkrētās mirušās vietas, ko esat apstiprinājis savienojuma kartē |

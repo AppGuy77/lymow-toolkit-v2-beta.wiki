@@ -85,10 +85,7 @@ la v1.46 ; elles vous attendent désormais, sauf si vous les activez.
 
 ### Récupération des erreurs RTK
 
-Elle se règle dans l'**onglet Carte**, à côté de la protection de précision, et non dans les catégories d'erreurs : un interrupteur et un
-nombre couvrant les **erreurs** RTK et de positionnement propres au firmware. C'est autre chose que les
-protections de précision et de liaison ci-dessous — celles-ci surveillent une qualité mesurée et attendent qu'elle **se rétablisse**, sans
-aucun comptage.
+Les **erreurs** RTK et de positionnement propres au firmware sont désormais des lignes ordinaires dans la liste des défauts, sous **RTK et positionnement**, redémarrées sauf si vous les excluez — il n'y a plus de commutateur séparé sur l'onglet Carte. Ce qu'elles ont de particulier ne change pas : un mauvais fix est une **condition, pas un événement**, donc en effacer un pendant que le fix est encore mauvais ne fait que le relancer. Le Toolkit attend donc que le fix revienne et **reste** avant chaque tentative, et une tentative retenue ne coûte rien. C'est différent des gardes de précision et de lien ci-dessous — ceux-ci surveillent la qualité mesurée et attendent qu'elle **se rétablisse**, sans compter.
 
 ## 🛟 Relever le plateau pour se dégager
 
@@ -252,7 +249,7 @@ le Toolkit à 3 h du matin ? » est une question à laquelle vous pouvez réelle
 | Protection | Suggestion |
 |---|---|
 | Effacement auto du pare-chocs coincé (E44) | **Activé** — c'est presque toujours une fausse alerte |
-| Redémarrages sur erreur | Laissez les bourrages activés par défaut tels quels ; donnez à chacun un nombre **modeste** (quelques-uns, pas des dizaines) |
+| Redémarrages de défaut | Tout redémarre par défaut maintenant — désactivez les défauts que vous préférez examiner vous-même, et gardez les **Tentatives** globales modestes (une poignée, pas des dizaines) |
 | Résistance des lames | **Activé** |
 | Protection de précision RTK | **Activé**, souple globalement, strict sur les zones proches des routes ou des dénivelés |
 | Protection de liaison RTK | **Activé** si votre tondeuse est déjà passée hors ligne en pleine tonte — puis exemptez les zones mortes précises que vous avez confirmées sur la carte de chaleur de liaison |

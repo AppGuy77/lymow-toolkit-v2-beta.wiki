@@ -85,10 +85,7 @@ e ora aspettano te, a meno che tu non li attivi.
 
 ### Ripristino dopo errore RTK
 
-Si imposta nella scheda **Mappa** accanto alla protezione precisione, non nelle categorie degli errori: un interruttore e un
-numero di tentativi che coprono gli **errori** RTK e di posizionamento del firmware stesso. È una cosa diversa dalle
-protezioni precisione e collegamento qui sotto — quelle osservano la qualità misurata e aspettano che **si ripristini**, senza
-contare nulla.
+Gli **errori** di RTK e posizionamento del firmware sono ora righe ordinarie nell'elenco dei guasti, sotto **RTK e posizionamento**, riavviati a meno che non li escludi — non c'è più un interruttore separato nella scheda Mappa. Ciò che hanno di speciale non cambia: un fix scadente è una **condizione, non un evento**, quindi cancellarne uno mentre il fix è ancora scadente lo fa solo riapparire. Il Toolkit attende perciò che il fix torni e **resti** prima di ogni tentativo, e un tentativo trattenuto non costa nulla. È una cosa diversa dalle guardie di precisione e di collegamento qui sotto — quelle sorvegliano la qualità misurata e aspettano che si **riprenda**, senza contare.
 
 ## 🛟 Alza il piatto per liberarsi
 
@@ -252,7 +249,7 @@ fatto il Toolkit alle 3 di notte?» è una domanda a cui puoi davvero rispondere
 | Protezione | Consigliato |
 |---|---|
 | Cancellazione automatica paraurti bloccato (E44) | **On** — è quasi sempre un falso allarme |
-| Riavvii dopo errore | Lascia gli inceppamenti attivi per impostazione predefinita come sono; dai a ciascuno un numero di tentativi **moderato** (una manciata, non decine) |
+| Riavvii dei guasti | Ora tutto si riavvia per impostazione predefinita — disattiva i guasti che preferisci esaminare tu stesso, e mantieni i **Tentativi** globali modesti (una manciata, non decine) |
 | Resistenza delle lame | **On** |
 | Protezione precisione RTK | **On**, permissiva a livello globale, severa nelle zone vicino a strade o dislivelli |
 | Protezione collegamento RTK | **On** se ti è mai capitato che il robot andasse offline a metà taglio — poi escludi le zone d'ombra specifiche che hai confermato sulla mappa di calore collegamento |

@@ -85,10 +85,7 @@ da v1.46 e agora esperam por si, a menos que os ligue.
 
 ### Recuperação de falhas RTK
 
-Definida no **separador Mapa** ao lado da proteção de precisão, e não nas categorias de falhas: um interruptor e uma
-contagem que cobrem os próprios **erros** de RTK e de posicionamento do firmware. Isso é uma coisa diferente das
-proteções de precisão e da ligação abaixo — essas vigiam a qualidade medida e esperam que ela **recupere**, sem
-contagem nenhuma.
+Os **erros** de RTK e posicionamento do próprio firmware são agora linhas normais na lista de falhas, em **RTK e posicionamento**, reiniciados a menos que os exclua — já não há um interruptor separado no separador Mapa. O que têm de especial não muda: um fix mau é uma **condição, não um evento**, portanto limpar um enquanto o fix ainda está mau apenas o volta a levantar. O Toolkit espera por isso que o fix volte e **fique** antes de cada tentativa, e uma tentativa retida não custa nada. É algo diferente das guardas de precisão e de ligação abaixo — essas vigiam a qualidade medida e esperam que **recupere**, sem contar.
 
 ## 🛟 Levantar a plataforma para desprender
 
@@ -252,7 +249,7 @@ O **📋 Copiar** nesse registo é o que deve anexar a um relatório de erro.
 | Proteção | Sugerido |
 |---|---|
 | Limpeza automática do encravamento do para-choques (E44) | **Ligado** — é quase sempre um falso alarme |
-| Reinícios de falhas | Deixe os encravamentos ligados por predefinição como estão; dê a cada um uma contagem **moderada** (uma mão-cheia, não dezenas) |
+| Reinícios de falha | Agora tudo reinicia por predefinição — desligue as falhas que prefere ver você mesmo, e mantenha as **Tentativas** globais modestas (um punhado, não dezenas) |
 | Resistência das lâminas | **Ligado** |
 | Proteção de precisão RTK | **Ligada**, folgada globalmente, rigorosa em zonas junto a estradas ou desníveis |
 | Proteção da ligação RTK | **Ligada** se alguma vez teve o robô a ficar offline a meio de um corte — depois isente os pontos mortos específicos que confirmou no mapa de calor da ligação |

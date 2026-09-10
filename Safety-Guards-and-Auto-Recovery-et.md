@@ -85,10 +85,7 @@ muud ja nüüd ootavad sind, kui neid sisse ei lülita.
 
 ### RTK rikkest taastumine
 
-Seatakse **Kaardi vahelehel** täpsuse kaitse kõrval, mitte rikete kategooriates: üks lüliti ja üks
-arv, mis katab püsivara enda RTK ja positsioneerimise **vead**. See on eri asi täpsuse ja ühenduse
-kaitsetest allpool — need jälgivad mõõdetud kvaliteeti ja ootavad selle **taastumist**, ilma igasuguse
-loendamiseta.
+Püsivara enda RTK- ja positsioneerimis-**vead** on nüüd tavalised read veanimekirjas jaotises **RTK ja positsioneerimine**, taaskäivitatakse, kui te neid välja ei jäta — Kaardi vahekaardil pole enam eraldi lülitit. See, mis neis eriline on, ei muutu: halb fix on **seisund, mitte sündmus**, nii et ühe kustutamine, kui fix on veel halb, ainult tõstab selle uuesti üles. Seepärast ootab Toolkit enne iga katset, kuni fix naaseb ja **jääb**, ning kinni peetud katse ei maksa midagi. See on midagi muud kui allpool olevad täpsus- ja ühendusvalvurid — need jälgivad mõõdetud kvaliteeti ja ootavad, kuni see **taastub**, loendamata.
 
 ## 🛟 Tõsta lõikepea vabanemiseks
 
@@ -252,7 +249,7 @@ Toolkit kella 3 ajal öösel tegi?“ on küsimus, millele saad järgmisel hommi
 | Kaitse | Soovitus |
 |---|---|
 | Põrkeraua kinnijäämine (E44) automaatne kustutamine | **Sees** — see on peaaegu alati valehäire |
-| Rikete taaskäivitused | Jäta vaikimisi-sees kinnijäämised nii, nagu on; anna igaühele **mõõdukas** arv (mõni üksik, mitte tosinaid) |
+| Vigade taaskäivitused | Kõik taaskäivitub nüüd vaikimisi — lülitage **välja** vead, mida eelistate ise vaadata, ja hoidke globaalsed **Katsed** tagasihoidlikud (peotäis, mitte kümneid) |
 | Tera takistus | **Sees** |
 | RTK täpsuse kaitse | **Sees**, globaalselt lõtv, range teede või languste lähedastel tsoonidel |
 | RTK ühenduse kaitse | **Sees**, kui niiduk on kunagi keset niitmist võrgust ära läinud — seejärel tee erandiks konkreetsed surnud kohad, mille oled ühenduse soojuskaardil kinnitanud |

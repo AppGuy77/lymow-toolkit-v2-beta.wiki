@@ -85,10 +85,7 @@ kita, o dabar laukia jūsų, nebent juos įjungtumėte.
 
 ### RTK gedimų atkūrimas
 
-Nustatoma **Žemėlapio kortelėje** šalia tikslumo apsaugos, o ne gedimų kategorijose: vienas jungiklis ir vienas
-skaičius, apimantys pačios programinės aparatinės įrangos RTK ir pozicionavimo **klaidas**. Tai skiriasi nuo
-tikslumo ir ryšio apsaugų žemiau — tos stebi išmatuotą kokybę ir laukia, kol ji **atsigaus**, be jokio
-skaičiavimo.
+Programinės aparatinės įrangos pačios RTK ir pozicionavimo **klaidos** dabar yra įprastos eilutės klaidų sąraše skiltyje **RTK ir pozicionavimas**, paleidžiamos iš naujo, nebent jas atmesite — Žemėlapio kortelėje nebėra atskiro jungiklio. Kas jose ypatinga, nesikeičia: blogas fix yra **būsena, o ne įvykis**, todėl jo išvalymas, kol fix vis dar blogas, tik jį vėl sukelia. Todėl Toolkit prieš kiekvieną bandymą laukia, kol fix grįš ir **išliks**, o sulaikytas bandymas nieko nekainuoja. Tai kitkas nei tikslumo ir ryšio sargai žemiau — jie stebi išmatuotą kokybę ir laukia, kol ji **atsigaus**, neskaičiuodami.
 
 ## 🛟 Pakelti deką, kad išsilaisvintų
 
@@ -251,7 +248,7 @@ Toolkit darė 3 val. nakties?“ yra klausimas, į kurį kitą rytą iš tikrųj
 | Apsauga | Siūloma |
 |---|---|
 | Buferio užstrigimo (E44) automatinis šalinimas | **Įjungta** — beveik visada tai klaidingas pavojaus signalas |
-| Gedimų paleidimai iš naujo | Palikite numatytai įjungtus užstrigimus kaip yra; kiekvienam skirkite **saikingą** skaičių (kelis, ne tuzinus) |
+| Klaidų paleidimai iš naujo | Dabar viskas pagal numatytuosius nustatymus paleidžiama iš naujo — išjunkite klaidas, kurias verčiau apžiūrėsite patys, ir laikykite globalius **Bandymus** saikingus (sauja, ne dešimtys) |
 | Peilio pasipriešinimas | **Įjungta** |
 | RTK tikslumo apsauga | **Įjungta**, laisvai bendrai, griežtai zonose prie kelių ar nuolydžių |
 | RTK ryšio apsauga | **Įjungta**, jei vejapjovė kada nors dingo iš ryšio pjovimo metu — tada atleiskite konkrečias mirusias zonas, kurias patvirtinote Ryšio žemėlapyje |

@@ -85,10 +85,7 @@ ja nyt ne odottavat sinua, ellet kytke niitä päälle.
 
 ### RTK-vikojen palautuminen
 
-Asetetaan **Kartta-välilehdellä** tarkkuusvahdin vieressä, ei vikaluokissa: yksi kytkin ja yksi
-määrä, jotka kattavat laiteohjelmiston omat RTK- ja paikannus**virheet**. Se on eri asia kuin alla olevat
-tarkkuus- ja yhteysvahdit — ne seuraavat mitattua laatua ja odottavat, että se **palautuu**, ilman mitään
-laskentaa.
+Laiteohjelmiston omat RTK- ja paikannus-**virheet** ovat nyt tavallisia rivejä vikaluettelossa kohdassa **RTK & paikannus**, ja ne käynnistetään uudelleen, ellet sulje niitä pois — Kartta-välilehdellä ei ole enää erillistä kytkintä. Se, mikä niissä on erityistä, ei muutu: huono fix on **tila, ei tapahtuma**, joten sen kuittaaminen fixin ollessa yhä huono vain nostaa sen uudelleen. Siksi Toolkit odottaa, että fix palaa ja **pysyy**, ennen jokaista yritystä, eikä pidätetty yritys maksa mitään. Se on eri asia kuin alla olevat tarkkuus- ja linkkivahdit — ne tarkkailevat mitattua laatua ja odottavat sen **palautumista** laskematta.
 
 ## 🛟 Nosta leikkuuyksikkö irrottautumiseen
 
@@ -250,7 +247,7 @@ Kyseisen lokin **📋 Kopioi** on se, mikä kannattaa liittää virheilmoituksee
 | Vahti | Ehdotus |
 |---|---|
 | Puskurin jumi (E44) automaattinen kuittaus | **Päällä** — se on lähes aina väärä hälytys |
-| Vikojen uudelleenkäynnistykset | Jätä oletuksena päällä olevat jumit ennalleen; anna kullekin **maltillinen** määrä (kourallinen, ei tusinoita) |
+| Vikojen uudelleenkäynnistykset | Kaikki käynnistyy nyt oletuksena uudelleen — kytke **pois** ne viat, jotka katsot mieluummin itse, ja pidä globaalit **Yritykset** maltillisina (kourallinen, ei kymmeniä) |
 | Terän vastus | **Päällä** |
 | RTK-tarkkuusvahti | **Päällä**, löysä yleisesti, tiukka teiden tai pudotusten lähellä olevilla alueilla |
 | RTK-yhteysvahti | **Päällä**, jos leikkuri on koskaan mennyt offline-tilaan kesken leikkuun — sitten vapauta ne tietyt katvealueet, jotka olet vahvistanut Yhteyskartalla |
