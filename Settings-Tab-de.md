@@ -66,9 +66,7 @@ lieber möchtest, dass das Toolkit einen angehaltenen Mäher an Ort und Stelle w
 
 ## 💾 Karten — sichern und wiederherstellen ✅
 
-Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine gespeicherte Karte **wieder her** und **kopiere
-eine Karte zwischen zwei Mähern**, die dieselbe RTK-Basisstation teilen. **Alle auf diesen PC herunterladen** speichert sie
-als `.zip` im Download-Ordner deines Browsers (nur Desktop-Browser).
+Sichere deine aktuelle Karte, **benenne** deine Sicherungen, **stelle** eine gespeicherte Karte **wieder her** und **kopiere eine Karte zwischen zwei Mähern**, die dieselbe RTK-Basisstation teilen. Sicherungen sind Cloud-Wiederherstellungspunkte, du kannst sie also auf denselben Mäher oder einen anderen dir gehörenden Mäher zurückspielen.
 
 👉 **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**
 

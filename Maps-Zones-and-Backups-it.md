@@ -65,7 +65,6 @@ In **[Impostazioni](Settings-Tab-it)** → Mappe:
 | **Dai un nome a un backup** | Scegline uno significativo — «Primavera, prima dell'unione» |
 | **Ripristina** | Rimanda una mappa salvata sul robot |
 | **Copia tra robot** | Sposta una mappa su un secondo robot che condivide la stessa stazione base RTK |
-| **Scarica tutte le mappe su questo PC** | Salva tutto nella cartella Download del browser come `.zip` (solo browser desktop) |
 
 Puoi anche scegliere quale **corridoio** usa un backup al momento del ripristino.
 

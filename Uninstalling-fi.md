@@ -91,6 +91,6 @@ poista `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Varmuuskopioi ensin
 
 Jos on pienikin mahdollisuus, että palaat takaisin, tallentamisen arvoisia ovat **kartan varmuuskopiosi**.
-Tallenna ne kohdassa **[Asetukset](Settings-Tab-fi)** → Kartat toiminnolla **Lataa kaikki karttasi tälle tietokoneelle**
-`.zip`-tiedostona selaimesi Lataukset-kansioon (vain työpöytäselaimet), ennen kuin poistat
-mitään. Katso **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**.
+Kohdassa **[Asetukset](Settings-Tab-fi)** → Kartat käytä toimintoa **Varmuuskopioi nykyinen kartta** tallentaaksesi pilvipalautuspisteen
+jokaisesta kartasta ennen kuin poistat mitään — ne pysyvät tililläsi ja voidaan palauttaa myöhemmin,
+jopa uuteen asennukseen. Katso **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**.

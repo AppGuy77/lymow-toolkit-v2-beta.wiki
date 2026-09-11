@@ -66,8 +66,8 @@ retomar automático terminar. Desligue-a se preferir que o Toolkit ponha um rob�
 ## 💾 Mapas — cópia de segurança e restauro ✅
 
 Faça uma cópia de segurança do mapa atual, **dê nome** às suas cópias, **restaure** um mapa guardado e **copie um mapa
-entre dois robôs** que partilham a mesma base RTK. **Transferir tudo para este PC** guarda-os
-na pasta de Transferências do seu navegador como um `.zip` (apenas navegadores de computador).
+entre dois robôs** que partilham a mesma base RTK. As cópias de segurança são pontos de restauro na nuvem, por isso pode
+restaurá-las no mesmo robô ou noutro que possua.
 
 👉 **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**
 

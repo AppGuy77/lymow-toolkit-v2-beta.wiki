@@ -48,7 +48,6 @@ Skiltyje **[Nustatymai](Settings-Tab-lt)** → Žemėlapiai:
 | **Pavadinti kopiją** | Suteikite prasmingą pavadinimą — „Pavasaris, prieš sujungimą“ |
 | **Atkurti** | Įrašo išsaugotą žemėlapį atgal į vejapjovę |
 | **Kopijuoti tarp vejapjovių** | Perkelia žemėlapį į kitą vejapjovę, naudojančią tą pačią RTK bazę |
-| **Atsisiųsti visus žemėlapius į šį kompiuterį** | Išsaugo viską į naršyklės atsisiuntimų aplanką kaip `.zip` (tik staliniuose kompiuteriuose) |
 
 Taip pat galite pasirinkti, kurį **kanalą** atsarginė kopija naudos atkuriant.
 

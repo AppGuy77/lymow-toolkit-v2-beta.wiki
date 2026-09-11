@@ -65,7 +65,6 @@ I **[Inställningar](Settings-Tab-sv)** → Kartor:
 | **Namnge en säkerhetskopia** | Ge den något meningsfullt — "Vår, före sammanslagning" |
 | **Återställ** | Skjut tillbaka en sparad karta till klipparen |
 | **Kopiera mellan klippare** | Flytta en karta till en andra klippare som delar samma RTK-bas |
-| **Ladda ner alla kartor till den här datorn** | Sparar allt till din webbläsares nedladdningsmapp som en `.zip` (endast webbläsare på dator) |
 
 Du kan också välja vilken **passage** en säkerhetskopia använder vid återställning.
 

@@ -65,7 +65,6 @@ Kohdassa **[Asetukset](Settings-Tab-fi)** → Kartat:
 | **Nimeä varmuuskopio** | Anna sille jotain merkityksellistä — ”Kevät, ennen yhdistämistä” |
 | **Palauta** | Työnnä tallennettu kartta takaisin leikkuriin |
 | **Kopioi leikkurien välillä** | Siirrä kartta toiseen leikkuriin, joka jakaa saman RTK-tukiaseman |
-| **Lataa kaikki kartat tälle tietokoneelle** | Tallentaa kaiken selaimesi Lataukset-kansioon `.zip`-tiedostona (vain työpöytäselaimet) |
 
 Voit myös valita, mitä **käytävää** varmuuskopio käyttää palautettaessa.
 

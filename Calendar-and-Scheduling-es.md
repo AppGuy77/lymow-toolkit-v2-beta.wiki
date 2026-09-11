@@ -86,8 +86,8 @@ de damero — o simplemente usar tus ajustes guardados. Consulta
 
 ### Detalles que se agradecen
 
-- **Rotar el ángulo de corte +30° en cada ejecución**, para que no marque exactamente las mismas franjas cada
-  vez — mejor para el césped y menos desgaste visible.
+- **Girar el ángulo de corte en cada ejecución** en la cantidad que elijas (1–179°, antes eran 30° fijos), para que no
+  marque exactamente las mismas franjas cada vez — mejor para el césped y menos desgaste visible.
 - **Programar en varios mapas** en una sola tarea.
 - **Omitir** una única ejecución, o **Eliminar** toda una serie.
 - Un corte programado en marcha se puede **detener de forma segura** — primero vuelve a la estación cuando eso es

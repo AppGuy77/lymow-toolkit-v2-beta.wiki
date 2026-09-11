@@ -66,8 +66,8 @@ Desactívalo si prefieres que el Toolkit ponga de nuevo en marcha, allí donde e
 ## 💾 Mapas: copia de seguridad y restauración ✅
 
 Haz una copia de seguridad de tu mapa actual, **da nombre** a tus copias, **restaura** un mapa guardado y **copia un mapa
-entre dos robots** que compartan la misma base RTK. **Descargar todos tus mapas a este PC** los guarda
-en la carpeta de Descargas de tu navegador como un `.zip` (solo en navegadores de escritorio).
+entre dos robots** que compartan la misma base RTK. Las copias de seguridad son puntos de restauración en la nube, así que puedes
+restaurarlas en el mismo robot o en otro que tengas.
 
 👉 **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**
 

@@ -65,7 +65,6 @@ V **[Nastaveniach](Settings-Tab-sk)** → Mapy:
 | **Pomenovať zálohu** | Dajte jej niečo zmysluplné — „Jar, pred zlúčením“ |
 | **Obnoviť** | Nahrá uloženú mapu späť do kosačky |
 | **Kopírovať medzi kosačkami** | Presunie mapu do druhej kosačky, ktorá zdieľa tú istú základňu RTK |
-| **Stiahnuť všetky mapy do tohto počítača** | Uloží všetko do priečinka Stiahnuté súbory vášho prehliadača ako `.zip` (iba desktopové prehliadače) |
 
 Pri obnovovaní si tiež môžete vybrať, ktorý **prechod** záloha použije.
 

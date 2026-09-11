@@ -66,8 +66,8 @@ wait is up. Turn it off if you would rather the toolkit got a stopped mower goin
 ## 💾 Maps — back up and restore ✅
 
 Back up your current map, **name** your backups, **restore** a saved map, and **copy a map
-between two mowers** that share the same RTK base. **Download all your maps to this PC** saves
-them to your browser's Downloads folder as a `.zip` (desktop browsers only).
+between two mowers** that share the same RTK base. Backups are cloud restore points, so you can
+restore them to the same mower or another one you own.
 
 👉 **[Maps, Zones and Backups](Maps-Zones-and-Backups)**
 

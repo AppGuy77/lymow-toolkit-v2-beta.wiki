@@ -196,6 +196,27 @@ tonte croisée, et **Couper chaque passe à un angle différent** déploie les p
 à partir de 0°). Cette case n'est indisponible que lorsqu'il n'y a rien à partir de quoi tourner — un angle Optimisé sans
 passe croisée.
 
+## 🔄 Ajuster le décalage de l'angle de coupe — ne jamais tracer deux fois les mêmes bandes 🧰
+
+À côté de **Multi-passes** sur l'onglet Carte se trouve **Ajuster le décalage de l'angle de coupe**. Activez-le et la tondeuse
+**décale légèrement son angle de coupe après chaque tonte terminée**, pour ne jamais tondre deux fois de suite dans la même
+direction — la finition s'uniformise et les ornières sont moins probables.
+
+Cela fonctionne **par zone, exactement comme tous les autres réglages de coupe** : **sélectionnez des zones** sur la carte pour le régler
+uniquement pour ces zones, ou **ne sélectionnez rien** pour définir la **valeur par défaut de toutes les autres zones**. Une zone que vous
+avez personnalisée l'emporte toujours sur la valeur par défaut.
+
+- **Tourner chaque tonte de** — de combien de degrés décaler chaque tonte (**1–179°**). L'angle revient à zéro au-delà de 180°.
+- Une zone réglée sur **Optimisé** tourne à partir de la direction que la tondeuse aurait choisie, si bien que même les zones
+  à angle automatique varient.
+- Les zones en **Damier** et en **Zigzag adaptatif** ne sont pas touchées — ces motifs choisissent eux-mêmes leur
+  direction.
+- **Réinitialiser la rotation** ramène chaque zone concernée à son angle d'origine ; la rotation reprend ensuite à partir de là.
+
+Elle s'exécute **à la place d'**un rattrapage multi-passes, et non en parallèle. La **[programmation](Calendar-and-Scheduling-fr)**
+a la même idée pour les tontes récurrentes : **Faire tourner l'angle de coupe à chaque tonte** vous permet désormais de choisir la rotation
+par tonte (1–179°) au lieu d'un 30° fixe.
+
 ## Recettes pratiques
 
 **« Mon herbe m'a échappé. »**
@@ -203,8 +224,9 @@ Multi-passes, 3 passes, hauteurs décroissantes (p. ex. haute → moyenne → vo
 *Couper chaque passe à un angle différent*, Périmètre = *Dernière passe seulement*.
 
 **« Je veux des bandes qui ne marquent pas la pelouse. »**
-Définissez un angle de coupe fixe, puis dans la **[programmation](Calendar-and-Scheduling-fr)** activez **Faire tourner
-l'angle de coupe de +30° à chaque tonte**.
+Activez **Ajuster le décalage de l'angle de coupe** sur l'onglet Carte et choisissez de combien de degrés décaler chaque tonte ; ou pour les
+tontes programmées, utilisez dans la **[programmation](Calendar-and-Scheduling-fr)** l'option **Faire tourner l'angle de coupe à chaque tonte**
+avec la rotation de votre choix.
 
 **« Une zone est rustique et l'autre est une vitrine. »**
 Sélectionnez la zone rustique → réglez une hauteur de coupe plus élevée, lames en Puissance, espacement plus large → Enregistrer. Ne sélectionnez

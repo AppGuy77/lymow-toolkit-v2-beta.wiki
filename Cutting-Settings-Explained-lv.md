@@ -196,15 +196,37 @@ nopļaut vienu gājienu un doties uz staciju. Jūsu parastais raksts tiek atjaun
 no 0°). Šī rūtiņa nav pieejama tikai tad, kad nav no kā rotēt — Optimizēts leņķis bez
 šķērspļaušanas gājiena.
 
+## 🔄 Pielāgot pļaušanas leņķa nobīdi — nekad neveidojiet vienas un tās pašas joslas divreiz 🧰
+
+Kartes cilnē blakus **Vairāku gājienu pļaušanai** atrodas **Pielāgot pļaušanas leņķa nobīdi**. Ieslēdziet to, un pļāvējs
+**pēc katras pabeigtās pļaušanas nedaudz pagriež savu pļaušanas leņķi**, tāpēc tas nekad nepļauj vienā virzienā
+divreiz pēc kārtas — rezultāts izlīdzinās un sliežu veidošanās kļūst mazāk iespējama.
+
+Tas darbojas **katrai zonai atsevišķi, tieši tāpat kā katrs cits pļaušanas iestatījums**: **atlasiet zonas** kartē, lai to iestatītu
+tikai tām zonām, vai **neatlasiet neko**, lai iestatītu **noklusējumu visām pārējām zonām**. Zona, kuru
+esat pielāgojis, vienmēr uzvar pār noklusējumu.
+
+- **Pagriezt katrā pļaušanā** — par cik grādiem nobīdīt katru pļaušanu (**1–179°**). Leņķis aptinas ap 180°.
+- Zona, kas iestatīta kā **Optimizēta**, griežas no virziena, kuru izvēlētos pļāvējs, tāpēc pat automātiskā leņķa
+  zonas mainās.
+- **Šaha raksta** un **Adaptīvā zigzaga** zonas netiek aiztiktas — šie raksti izvēlas savu
+  virzienu paši.
+- **Atiestatīt pagriezienu** atgriež katru ietekmēto zonu tās sākotnējā leņķī; pēc tam pagrieziens turpinās no turienes.
+
+Tas darbojas Vairāku gājienu pļaušanas (ieaugušai zālei) **vietā**, nevis līdztekus tai. **[Plānotājam](Calendar-and-Scheduling-lv)**
+ir tāda pati doma atkārtotām pļaušanām: **Pagriezt pļaušanas leņķi katrā reizē** tagad ļauj izvēlēties pagriezienu
+katrā reizē (1–179°) fiksētā 30° vietā.
+
 ## Praktiskas receptes
 
 **„Mana zāle man aizbēga.”**
 Vairāku gājienu pļaušana, 3 gājieni, augstumi pakāpeniski lejup (piem., augsts → vidējs → jūsu parastais augstums), atzīmējiet
 *Katru gājienu pļaut citā leņķī*, Perimetrs = *Tikai pēdējais gājiens*.
 
-**„Es gribu joslas, kas neieveido rakstu zālienā.”**
-Iestatiet fiksētu pļaušanas leņķi, pēc tam **[plānotājā](Calendar-and-Scheduling-lv)** ieslēdziet **Pagriezt
-pļaušanas leņķi +30° katrā gājienā**.
+**"Es vēlos joslas, kas nenodilina rakstu zālienā."**
+Kartes cilnē ieslēdziet **Pielāgot pļaušanas leņķa nobīdi** un izvēlieties, par cik grādiem nobīdīt katru pļaušanu; vai
+ieplānotām pļaušanām izmantojiet **[plānotāja](Calendar-and-Scheduling-lv)** iestatījumu **Pagriezt pļaušanas leņķi katrā reizē**
+ar vēlamo pagriezienu.
 
 **„Viena zona ir rupja, un viena ir izstādes gabals.”**
 Atlasiet rupjo zonu → iestatiet augstāku pļaušanas augstumu, Jaudīgs asmeni, platāku joslu attālumu → Saglabāt. Neatlasiet

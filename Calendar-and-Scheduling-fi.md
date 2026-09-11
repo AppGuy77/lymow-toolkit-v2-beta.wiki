@@ -87,8 +87,8 @@ shakkiruutuasetuksiaan — tai se voi vain käyttää tallennettuja asetuksiasi.
 
 ### Kivoja yksityiskohtia
 
-- **Kierrä leikkuukulmaa +30° joka ajolla**, jotta se ei tee täsmälleen samoja raitoja joka
-  kerta — parempi nurmelle ja vähemmän näkyvää kulumista.
+- **Käännä leikkuukulmaa joka ajolla** valitsemallasi määrällä (1–179°, aiemmin kiinteä 30°), jotta se
+  ei aja täsmälleen samoja raitoja joka kerta — parempi nurmikolle ja vähemmän näkyvää kulumista.
 - **Aikatauluta useiden karttojen yli** yhdessä tehtävässä.
 - **Ohita** yksittäinen kerta tai **Poista** koko sarja.
 - Käynnissä olevan ajastetun leikkuun voi **pysäyttää turvallisesti** — se palaa ensin latausasemalle, kun se

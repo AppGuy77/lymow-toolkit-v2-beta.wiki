@@ -88,6 +88,6 @@ távolítsa el a `https://github.com/AppGuy77/lymow-toolkit-v2-beta` címet.
 ## Előzetes biztonsági mentés
 
 Ha bármi esély van rá, hogy visszatér, az érdemes megmenteni a **térképmentéseket**. A
-**[Beállítások](Settings-Tab-hu)** → Térképek részben az **Összes letöltése erre a PC-re** gombbal mentheti őket
-`.zip` fájlként a böngésző Letöltések mappájába (csak asztali böngészőkben), mielőtt bármit törölne.
-Lásd: **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**.
+**[Beállítások](Settings-Tab-hu)** → Térképek részben az **Aktuális térkép mentése** gombbal mentsen minden térképről egy felhő-visszaállítási pontot,
+mielőtt bármit törölne — ezek a fiókján maradnak és később visszaállíthatók,
+akár egy új telepítésbe is. Lásd: **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**.

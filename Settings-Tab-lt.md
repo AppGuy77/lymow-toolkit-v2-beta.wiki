@@ -66,8 +66,8 @@ automatinio tęsimo laukimas. Išjunkite jį, jei norite, kad Toolkit sustojusi�
 ## 💾 Žemėlapiai — atsarginė kopija ir atkūrimas ✅
 
 Padarykite esamo žemėlapio atsarginę kopiją, **pavadinkite** savo kopijas, **atkurkite** išsaugotą žemėlapį ir **nukopijuokite žemėlapį
-tarp dviejų vejapjovių**, kurios naudoja tą pačią RTK bazę. **Atsisiųsti visus jūsų žemėlapius į šį kompiuterį** išsaugo
-juos į jūsų naršyklės atsisiuntimų aplanką kaip `.zip` (tik staliniuose kompiuteriuose).
+tarp dviejų vejapjovių**, kurios naudoja tą pačią RTK bazę. Atsarginės kopijos yra debesies atkūrimo taškai, todėl galite
+jas atkurti į tą pačią vejapjovę arba į kitą, kuri jums priklauso.
 
 👉 **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**
 

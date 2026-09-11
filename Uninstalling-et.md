@@ -90,6 +90,6 @@ eemalda `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Enne varunda
 
 Kui on vähimgi võimalus, et tuled tagasi, tasub alles hoida sinu **kaartide varukoopiad**. Jaotises
-**[Seaded](Settings-Tab-et)** → Kaardid kasuta **Laadi kõik sellesse arvutisse**, et salvestada need
-`.zip`-ina brauseri Downloads-kausta (ainult lauaarvuti brauserid), enne kui midagi kustutad. Vaata
-**[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**.
+**[Seaded](Settings-Tab-et)** → Kaardid kasuta **Varunda praegune kaart**, et salvestada iga kaardi kohta pilve taastepunkt
+enne, kui midagi kustutad — need jäävad sinu kontole ja neid saab hiljem taastada,
+isegi uude paigaldusse. Vaata **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**.

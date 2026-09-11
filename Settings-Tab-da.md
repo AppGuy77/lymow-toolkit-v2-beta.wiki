@@ -66,8 +66,8 @@ ventetid er gået. Slå den fra, hvis du hellere vil have, at Toolkittet får en
 ## 💾 Kort — sikkerhedskopiér og gendan ✅
 
 Sikkerhedskopiér dit aktuelle kort, **navngiv** dine sikkerhedskopier, **gendan** et gemt kort, og **kopiér et kort
-mellem to plæneklippere**, der deler samme RTK-basestation. **Hent alle dine kort til denne pc** gemmer
-dem i din browsers Downloads-mappe som en `.zip` (kun desktop-browsere).
+mellem to plæneklippere**, der deler samme RTK-basestation. Sikkerhedskopier er gendannelsespunkter i skyen, så du kan
+gendanne dem på den samme plæneklipper eller på en anden, du ejer.
 
 👉 **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**
 

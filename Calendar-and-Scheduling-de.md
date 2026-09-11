@@ -87,8 +87,8 @@ Schachbrett-Einstellungen mitbringen — oder einfach deine gespeicherten Einste
 
 ### Feine Extras
 
-- **Den Schnittwinkel bei jedem Durchlauf um +30° drehen**, damit er nicht jedes Mal exakt dieselben Streifen
-  legt — besser für den Rasen und weniger sichtbare Abnutzung.
+- **Den Schnittwinkel bei jedem Durchlauf drehen**, um einen Betrag deiner Wahl (1–179°, vorher fest 30°),
+  damit er nicht jedes Mal exakt dieselben Streifen legt — besser für den Rasen und weniger sichtbare Abnutzung.
 - **Über mehrere Karten planen** in einer einzigen Aufgabe.
 - Einen einzelnen Termin **überspringen** oder eine ganze Serie **löschen**.
 - Ein laufender geplanter Mähvorgang kann **sicher gestoppt** werden — er dockt zuerst an, wenn das das Richtige

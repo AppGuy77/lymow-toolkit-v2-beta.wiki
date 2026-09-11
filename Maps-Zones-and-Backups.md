@@ -65,7 +65,6 @@ In **[Settings](Settings-Tab)** → Maps:
 | **Name a backup** | Give it something meaningful — "Spring, before merge" |
 | **Restore** | Push a saved map back onto the mower |
 | **Copy between mowers** | Move a map to a second mower that shares the same RTK base |
-| **Download all maps to this PC** | Saves everything to your browser's Downloads folder as a `.zip` (desktop browsers only) |
 
 You can also pick which **channel** a backup uses when restoring.
 

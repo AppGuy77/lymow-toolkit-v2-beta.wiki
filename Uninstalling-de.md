@@ -90,7 +90,7 @@ Um auch das Repository nicht mehr zu verfolgen: **Einstellungen → Apps → App
 
 ## Vorher sichern
 
-Falls du irgendwann zurückkommen könntest, lohnt es sich, deine **Kartensicherungen** aufzuheben. Verwende in
-**[Einstellungen](Settings-Tab-de)** → Karten die Funktion **Alle auf diesen PC herunterladen**, um sie als
-`.zip` im Download-Ordner deines Browsers zu speichern (nur Desktop-Browser), bevor du irgendetwas löschst.
-Siehe **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**.
+Falls du irgendwann zurückkommen könntest, lohnt es sich vor allem, deine **Kartensicherungen** aufzuheben. Verwende in
+**[Einstellungen](Settings-Tab-de)** → Karten die Funktion **Aktuelle Karte sichern**, um für jede Karte einen Cloud-Wiederherstellungspunkt
+anzulegen, bevor du irgendetwas löschst — sie bleiben in deinem Konto und lassen sich später wiederherstellen,
+sogar auf einer Neuinstallation. Siehe **[Karten, Zonen und Sicherungen](Maps-Zones-and-Backups-de)**.

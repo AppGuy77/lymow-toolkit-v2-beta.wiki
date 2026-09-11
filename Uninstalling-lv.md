@@ -90,6 +90,6 @@ noņemiet `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Vispirms izveidojiet rezerves kopiju
 
 Ja ir kaut mazākā iespēja, ka atgriezīsieties, saglabāt ir vērts jūsu **kartes rezerves kopijas**. Sadaļā
-**[Iestatījumi](Settings-Tab-lv)** → Kartes izmantojiet **Lejupielādēt visas kartes šajā datorā**, lai saglabātu
-tās kā `.zip` failu jūsu pārlūka lejupielāžu mapē (tikai darbvirsmas pārlūkos), pirms ko dzēšat.
-Skatiet **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**.
+**[Iestatījumi](Settings-Tab-lv)** → Kartes izmantojiet **Dublēt pašreizējo karti**, lai pirms jebkā dzēšanas saglabātu katras kartes
+mākoņa atjaunošanas punktu — tie paliek jūsu kontā un tos var atjaunot vēlāk,
+pat jaunā instalācijā. Skatiet **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**.

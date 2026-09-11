@@ -65,7 +65,6 @@ Dans **[Réglages](Settings-Tab-fr)** → Cartes :
 | **Nommer une sauvegarde** | Donnez-lui un nom parlant — « Printemps, avant fusion » |
 | **Restaurer** | Renvoie une carte enregistrée sur la tondeuse |
 | **Copier d'une tondeuse à l'autre** | Transfère une carte vers une seconde tondeuse qui partage la même base RTK |
-| **Télécharger toutes les cartes sur ce PC** | Enregistre tout dans le dossier Téléchargements de votre navigateur sous forme de `.zip` (navigateurs de bureau uniquement) |
 
 Vous pouvez aussi choisir quel **passage** une sauvegarde utilise lors de la restauration.
 

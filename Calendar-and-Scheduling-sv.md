@@ -86,8 +86,8 @@ schackmönster — eller så använder det bara dina sparade inställningar. Se
 
 ### Trevliga detaljer
 
-- **Rotera klippvinkeln +30° varje körning**, så att den inte lägger exakt samma ränder varje
-  gång — bättre för gräsmattan och mindre synligt slitage.
+- **Rotera klippvinkeln varje körning** med ett värde du väljer (1–179°, var fast 30°),
+  så att den inte lägger exakt samma ränder varje gång — bättre för gräsmattan och mindre synligt slitage.
 - **Schemalägg över flera kartor** i ett och samma uppdrag.
 - **Hoppa över** ett enskilt tillfälle, eller **Ta bort** en hel serie.
 - En pågående schemalagd klippning kan **stoppas på ett säkert sätt** — den dockar först när det är det rätta

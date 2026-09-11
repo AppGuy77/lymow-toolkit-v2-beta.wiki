@@ -91,6 +91,6 @@ remove `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Backing up first
 
 If there's any chance you'll come back, the thing worth saving is your **map backups**. In
-**[Settings](Settings-Tab)** → Maps, use **Download all your maps to this PC** to save them as
-a `.zip` to your browser's Downloads folder (desktop browsers only) before you delete
-anything. See **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.
+**[Settings](Settings-Tab)** → Maps, use **Back up current map** to save a cloud restore point
+for each map before you delete anything — they stay on your account and can be restored later,
+even to a new install. See **[Maps, Zones and Backups](Maps-Zones-and-Backups)**.

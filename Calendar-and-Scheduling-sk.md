@@ -87,8 +87,8 @@ alebo môže jednoducho použiť vaše uložené nastavenia. Pozrite si
 
 ### Príjemné detaily
 
-- **Otočte uhol kosenia o +30° pri každom behu**, aby nevytváral vždy presne tie isté pruhy —
-  lepšie pre trávnik a menej viditeľné opotrebenie.
+- **Otáčať uhol kosenia každý beh** o hodnotu, ktorú si zvolíte (1–179°, predtým pevných 30°), aby
+  nevytváral vždy presne tie isté pruhy — lepšie pre trávnik a menej viditeľné opotrebenie.
 - **Naplánujte kosenie naprieč viacerými mapami** v jednej úlohe.
 - **Preskočte** jeden termín alebo **odstráňte** celú sériu.
 - Bežiace naplánované kosenie možno **bezpečne zastaviť** — najprv sa vráti do stanice, keď je to

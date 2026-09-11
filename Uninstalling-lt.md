@@ -91,6 +91,6 @@ pašalinkite `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Pirmiausia atsarginė kopija
 
 Jei yra bent menkiausia tikimybė, kad sugrįšite, verta išsaugoti jūsų **žemėlapių atsargines kopijas**. Skiltyje
-**[Nustatymai](Settings-Tab-lt)** → Žemėlapiai naudokite **Atsisiųsti viską į šį kompiuterį**, kad prieš ką nors trindami
-išsaugotumėte jas kaip `.zip` į savo naršyklės Downloads aplanką (tik staliniuose kompiuteriuose).
-Žr. **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**.
+**[Nustatymai](Settings-Tab-lt)** → Žemėlapiai naudokite **Padaryti esamo žemėlapio atsarginę kopiją**, kad prieš ką nors trindami išsaugotumėte
+kiekvieno žemėlapio debesies atkūrimo tašką — jie lieka jūsų paskyroje ir vėliau gali būti atkurti,
+net į naują įdiegtį. Žr. **[Žemėlapiai, zonos ir atsarginės kopijos](Maps-Zones-and-Backups-lt)**.

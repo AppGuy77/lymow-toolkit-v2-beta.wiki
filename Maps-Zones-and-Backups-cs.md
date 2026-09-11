@@ -65,7 +65,6 @@ V **[Nastavení](Settings-Tab-cs)** → Mapy:
 | **Pojmenovat zálohu** | Dejte jí smysluplný název — „Jaro, před sloučením“ |
 | **Obnovit** | Nahraje uloženou mapu zpět do sekačky |
 | **Kopírovat mezi sekačkami** | Přenese mapu na druhou sekačku, která sdílí stejnou základnovou stanici RTK |
-| **Stáhnout všechny mapy do tohoto počítače** | Uloží vše do složky Stažené soubory vašeho prohlížeče jako `.zip` (jen prohlížeče na počítači) |
 
 Při obnově můžete také vybrat, který **průchod** záloha použije.
 

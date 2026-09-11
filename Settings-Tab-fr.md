@@ -66,8 +66,8 @@ délai d'attente de la reprise automatique. Désactivez-le si vous préférez qu
 ## 💾 Cartes — sauvegarder et restaurer ✅
 
 Sauvegardez votre carte actuelle, **nommez** vos sauvegardes, **restaurez** une carte enregistrée et **copiez une carte
-d'une tondeuse à une autre** partageant la même base RTK. **Télécharger toutes vos cartes sur ce PC** les enregistre
-dans le dossier Téléchargements de votre navigateur sous forme de `.zip` (navigateurs de bureau uniquement).
+entre deux tondeuses** partageant la même base RTK. Les sauvegardes sont des points de restauration cloud, vous pouvez donc
+les restaurer sur la même tondeuse ou sur une autre vous appartenant.
 
 👉 **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**
 

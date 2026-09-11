@@ -66,8 +66,8 @@ prebíja automatické pokračovanie: kosačka zamieri domov v priebehu niekoľk�
 ## 💾 Mapy — záloha a obnovenie ✅
 
 Zálohujte si aktuálnu mapu, **pomenujte** svoje zálohy, **obnovte** uloženú mapu a **skopírujte mapu
-medzi dvoma kosačkami**, ktoré zdieľajú tú istú základňovú stanicu RTK. **Stiahnuť všetky mapy do tohto PC** ich uloží
-do priečinka Stiahnuté súbory vášho prehliadača ako `.zip` (len desktopové prehliadače).
+medzi dvoma kosačkami**, ktoré zdieľajú tú istú základňovú stanicu RTK. Zálohy sú body obnovy v cloude,
+takže ich môžete obnoviť na tú istú kosačku alebo na inú, ktorú vlastníte.
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-sk)**
 

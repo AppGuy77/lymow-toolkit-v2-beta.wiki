@@ -67,8 +67,8 @@ radši, aby Toolkit rozjel zastavenou sekačku znovu na místě.
 ## 💾 Mapy — zálohování a obnova ✅
 
 Zálohujte svou aktuální mapu, **pojmenujte** své zálohy, **obnovte** uloženou mapu a **zkopírujte
-mapu mezi dvěma sekačkami**, které sdílejí stejnou základnovou stanici RTK. **Stáhnout vše do tohoto
-počítače** je uloží do složky Stažené soubory vašeho prohlížeče jako `.zip` (jen v prohlížečích na počítači).
+mapu mezi dvěma sekačkami**, které sdílejí stejnou základnovou stanici RTK. Zálohy jsou body obnovy
+v cloudu, takže je můžete obnovit na stejnou sekačku nebo na jinou, kterou vlastníte.
 
 👉 **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**
 

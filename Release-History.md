@@ -1,5 +1,22 @@
 # Release History (v2 Beta)
 
+## v2.3.0-beta — 2026-09-11
+
+**Adjust cut angle offset — the mower stops laying the same stripes twice.** Turn it on (next to
+Multi-pass on the Map tab) and after every completed mow the cut angle shifts by an amount you choose
+(1–179°), so the finish evens out over time and ruts are less likely. It works per zone, exactly like
+your other cut settings: select zones on the map to set it for just those zones, or select nothing to
+set the default for every other zone. A zone set to Optimized rotates from the direction the mower
+would pick; Chess Board and Adaptive Zigzag zones are left alone. Reset returns each zone to its
+original angle. It runs instead of a Multi-pass catch-up, not alongside it.
+
+**Scheduled mows can rotate the cut angle by the amount you pick.** The scheduler's "Rotate the cut
+angle each run" was a fixed 30°; it now has a "Rotation per run" slider (1–179°).
+
+**Removed two dead map tools.** "Download all to this PC" is gone (a map saved to a PC cannot be
+restored to a mower — cloud restore points remain the way to back up and restore a map), and so is the
+"Merge zones — Coming soon" placeholder (it needs Bluetooth the Toolkit cannot use).
+
 ## v2.2.4-beta — 2026-09-10
 
 **Every fault now recovers by default, unless you switch it off.** The fault list under Settings → Warnings &

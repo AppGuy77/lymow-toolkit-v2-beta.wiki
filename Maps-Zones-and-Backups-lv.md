@@ -65,7 +65,6 @@ Sadaļā **[Iestatījumi](Settings-Tab-lv)** → Kartes:
 | **Nosaukt rezerves kopiju** | Piešķiriet tai kaut ko jēgpilnu — “Pavasaris, pirms apvienošanas” |
 | **Atjaunot** | Nosūta saglabātu karti atpakaļ pļāvējam |
 | **Kopēt starp pļāvējiem** | Pārvieto karti uz otru pļāvēju, kuram ir tā pati RTK bāze |
-| **Lejupielādēt visas kartes šajā datorā** | Saglabā visu jūsu pārlūkprogrammas mapē Lejupielādes kā `.zip` (tikai datora pārlūkprogrammās) |
 
 Atjaunojot varat arī izvēlēties, kuru **kanālu** rezerves kopija izmanto.
 

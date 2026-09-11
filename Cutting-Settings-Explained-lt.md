@@ -196,15 +196,37 @@ kryžmiškai pjaunate, o **Kiekvieną praėjimą pjauti kitu kampu** išskleidž
 nuo 0°). Tas langelis nepasiekiamas tik tada, kai nėra nuo ko sukti — Optimizuotas kampas be
 kryžminio praėjimo.
 
+## 🔄 Reguliuoti pjovimo kampo poslinkį — niekada neklokite tų pačių juostų du kartus 🧰
+
+Žemėlapio kortelėje šalia **Kelių praėjimų pjovimo** yra **Reguliuoti pjovimo kampo poslinkį**. Įjunkite ją, ir vejapjovė
+**po kiekvieno užbaigto pjovimo šiek tiek pasuka savo pjovimo kampą**, todėl ji niekada nepjauna ta pačia kryptimi
+du kartus iš eilės — rezultatas išsilygina ir provėžos tampa mažiau tikėtinos.
+
+Tai veikia **kiekvienai zonai atskirai, lygiai kaip kiekvienas kitas pjovimo nustatymas**: **pasirinkite zonas** žemėlapyje, kad
+nustatytumėte tik toms zonoms, arba **nieko nepasirinkite**, kad nustatytumėte **numatytąją reikšmę visoms kitoms zonoms**. Zona, kurią
+tinkinote, visada nusveria numatytąją reikšmę.
+
+- **Pasukti kiekvieną pjovimą** — kiek laipsnių paslinkti kiekvieną pjovimą (**1–179°**). Kampas apsisuka ties 180°.
+- Zona, nustatyta kaip **Optimizuota**, sukasi nuo krypties, kurią pasirinktų vejapjovė, todėl net automatinio kampo
+  zonos kinta.
+- **Šachmatų lentos** ir **Adaptyvaus zigzago** zonos paliekamos nepaliestos — šie raštai patys pasirenka savo
+  kryptį.
+- **Atstatyti pasukimą** grąžina kiekvieną paveiktą zoną į jos pradinį kampą; paskui pasukimas tęsiasi nuo ten.
+
+Ji veikia **vietoj** Kelių praėjimų pjovimo (peraugusiai vejai), o ne kartu su juo. **[Planuoklis](Calendar-and-Scheduling-lt)**
+turi tą pačią idėją pasikartojantiems pjovimams: **Pasukti pjovimo kampą kiekvieną kartą** dabar leidžia pasirinkti pasukimą
+kiekvieną kartą (1–179°) vietoj fiksuoto 30°.
+
 ## Praktiniai receptai
 
 **„Veja man išsprūdo iš rankų.“**
 Kelių praėjimų, 3 praėjimai, aukščiai laipsniškai mažėja (pvz., aukštas → vidutinis → jūsų įprastas aukštis), pažymėkite
 *Kiekvieną praėjimą pjauti kitu kampu*, Perimetras = *Tik paskutinis praėjimas*.
 
-**„Noriu juostų, kurios neišmuštų rašto vejoje.“**
-Nustatykite fiksuotą pjovimo kampą, tada **[tvarkaraštyje](Calendar-and-Scheduling-lt)** įjunkite **Sukti
-pjovimo kampą +30° kiekvieną ėjimą**.
+**"Noriu juostų, kurios neįmintų rašto į veją."**
+Žemėlapio kortelėje įjunkite **Reguliuoti pjovimo kampo poslinkį** ir pasirinkite, kiek laipsnių paslinkti kiekvieną pjovimą; arba
+suplanuotiems pjovimams naudokite **[planuoklio](Calendar-and-Scheduling-lt)** nustatymą **Pasukti pjovimo kampą kiekvieną kartą**
+su norimu pasukimu.
 
 **„Viena zona nelygi, o kita – parodomoji.“**
 Pasirinkite nelygią zoną → nustatykite didesnį pjovimo aukštį, Power peilius, platesnį tarpą → Išsaugoti. Nepasirinkite

@@ -91,6 +91,6 @@ fjern `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Tag en sikkerhedskopi først
 
 Er der nogen som helst chance for, at du kommer tilbage, er det dine **sikkerhedskopier af kortet**, der er værd at gemme. I
-**[Indstillinger](Settings-Tab-da)** → Kort skal du bruge **Hent alle dine kort til denne pc** for at gemme dem som
-en `.zip` i din browsers Downloads-mappe (kun computerbrowsere), før du sletter
-noget. Se **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**.
+**[Indstillinger](Settings-Tab-da)** → Kort skal du bruge **Sikkerhedskopiér det aktuelle kort** til at gemme et gendannelsespunkt i skyen
+for hvert kort, før du sletter noget — de bliver på din konto og kan gendannes senere,
+endda på en ny installation. Se **[Kort, zoner og sikkerhedskopier](Maps-Zones-and-Backups-da)**.

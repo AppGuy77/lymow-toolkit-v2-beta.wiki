@@ -91,6 +91,6 @@ verwijder `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Eerst een back-up maken
 
 Als er ook maar een kans is dat je terugkomt, zijn je **kaartback-ups** het bewaren waard. Gebruik in
-**[Instellingen](Settings-Tab-nl)** → Kaarten de knop **Al je kaarten naar deze pc downloaden** om ze als
-`.zip` op te slaan in de downloadmap van je browser (alleen desktopbrowsers) voordat je iets
-wist. Zie **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**.
+**[Instellingen](Settings-Tab-nl)** → Kaarten de knop **Huidige kaart back-uppen** om voor elke kaart een cloudherstelpunt
+op te slaan voordat je iets wist — ze blijven op je account staan en kunnen later worden hersteld,
+zelfs op een nieuwe installatie. Zie **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**.

@@ -86,8 +86,8 @@ de damier — ou simplement utiliser vos réglages enregistrés. Voir
 
 ### Petites attentions
 
-- **Faire tourner l'angle de coupe de +30° à chaque tonte**, pour ne pas tracer exactement les mêmes bandes à chaque
-  fois — meilleur pour la pelouse et usure moins visible.
+- **Faire tourner l'angle de coupe à chaque tonte** d'une valeur que vous choisissez (1–179°, contre un 30° fixe auparavant), pour ne
+  pas tracer exactement les mêmes bandes à chaque fois — meilleur pour la pelouse et usure moins visible.
 - **Programmer sur plusieurs cartes** dans une seule tâche.
 - **Ignorer** une seule occurrence, ou **Supprimer** toute une série.
 - Une tonte programmée en cours peut être **arrêtée en toute sécurité** — elle rentre d'abord à la station quand c'est la bonne

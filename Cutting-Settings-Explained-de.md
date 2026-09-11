@@ -196,6 +196,27 @@ kreuzschneidest, und **Jeden Durchgang in einem anderen Winkel mähen** fächert
 von 0°). Dieses Kästchen ist nur dann nicht verfügbar, wenn es nichts gibt, wovon aus gedreht werden könnte — ein optimierter Winkel ohne
 Kreuzschnitt-Durchgang.
 
+## 🔄 Schnittwinkel-Versatz anpassen — nie zweimal dieselben Streifen legen 🧰
+
+Neben **Mehrfach-Durchgang** im Tab „Karte“ findest du **Schnittwinkel-Versatz anpassen**. Schalte es ein,
+und der Mäher **verschiebt seinen Schnittwinkel nach jedem abgeschlossenen Mähvorgang ein wenig**, sodass er nie
+zweimal hintereinander in dieselbe Richtung mäht — das Ergebnis gleicht sich aus, und Spurrillen sind unwahrscheinlicher.
+
+Es funktioniert **pro Zone, genau wie jede andere Schnitteinstellung**: **Wähle Zonen** auf der Karte, um es
+nur für diese Zonen zu setzen, oder **wähle nichts aus**, um den **Standard für jede andere Zone** zu setzen. Eine Zone,
+die du individuell eingestellt hast, gewinnt immer über den Standard.
+
+- **Jeden Mähvorgang drehen um** — um wie viele Grad jeder Mähvorgang verschoben wird (**1–179°**). Der Winkel springt bei 180° um.
+- Eine auf **Optimiert** gesetzte Zone dreht ausgehend von der Richtung, die der Mäher wählen würde, sodass sich sogar Zonen mit
+  automatischem Winkel verändern.
+- **Schachbrett**- und **Adaptives Zickzack**-Zonen bleiben unberührt — diese Muster wählen ihre eigene
+  Richtung.
+- **Drehung zurücksetzen** setzt jede betroffene Zone auf ihren ursprünglichen Winkel zurück; die Drehung läuft dann von dort weiter.
+
+Es läuft **anstelle** eines Mehrfach-Durchgang-Aufholens, nicht zusätzlich dazu. Der **[Zeitplaner](Calendar-and-Scheduling-de)**
+hat für wiederkehrende Mähvorgänge dieselbe Idee: **Den Schnittwinkel bei jedem Durchlauf drehen** lässt dich jetzt die Drehung
+pro Durchlauf wählen (1–179°) statt fester 30°.
+
 ## Praktische Rezepte
 
 **„Mein Gras ist mir über den Kopf gewachsen.“**
@@ -203,8 +224,9 @@ Mehrfach-Durchgang, 3 Durchgänge, Höhen stufenweise nach unten (z. B. hoch →
 *Jeden Durchgang in einem anderen Winkel mähen*, Rand = *Nur letzter Durchgang*.
 
 **„Ich will Streifen, die kein Muster in den Rasen fahren.“**
-Setze einen festen Schnittwinkel und schalte dann im **[Zeitplaner](Calendar-and-Scheduling-de)** **Schnittwinkel
-bei jedem Durchlauf um +30° drehen** ein.
+Schalte im Tab „Karte“ **Schnittwinkel-Versatz anpassen** ein und wähle, um wie viele Grad jeder Mähvorgang verschoben werden soll;
+oder verwende für geplante Mähvorgänge im **[Zeitplaner](Calendar-and-Scheduling-de)** **Den Schnittwinkel bei jedem Durchlauf drehen**
+mit der gewünschten Drehung.
 
 **„Eine Zone ist grob, die andere ein Vorzeigestück.“**
 Grobe Zone auswählen → höhere Schnitthöhe, Messer auf Power, breiterer Bahnabstand → Speichern. Nichts

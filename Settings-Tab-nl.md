@@ -66,8 +66,8 @@ automatisch hervatten om is. Zet hem uit als je liever hebt dat de Toolkit een g
 ## 💾 Kaarten — back-up & herstel ✅
 
 Maak een back-up van je huidige kaart, geef je back-ups een **naam**, **herstel** een opgeslagen kaart en **kopieer een kaart
-tussen twee maaiers** die hetzelfde RTK-basisstation delen. **Alles naar deze pc downloaden** slaat
-ze als `.zip` op in de downloadmap van je browser (alleen desktopbrowsers).
+tussen twee maaiers** die hetzelfde RTK-basisstation delen. Back-ups zijn cloudherstelpunten, dus je kunt
+ze herstellen op dezelfde maaier of op een andere die je bezit.
 
 👉 **[Kaarten, zones en back-ups](Maps-Zones-and-Backups-nl)**
 

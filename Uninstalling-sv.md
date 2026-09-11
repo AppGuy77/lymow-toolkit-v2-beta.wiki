@@ -79,4 +79,7 @@ För att även sluta följa arkivet: **Inställningar → Appar → Installera a
 
 ## Säkerhetskopiera först
 
-Om det finns minsta chans att du kommer tillbaka är det dina **kartsäkerhetskopior** som är värda att spara. I **[Inställningar](Settings-Tab-sv)** → Kartor använder du **Ladda ner alla dina kartor till den här datorn** för att spara dem som en `.zip` i webbläsarens nedladdningsmapp (endast datorwebbläsare) innan du raderar något. Se **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**.
+Om det finns minsta chans att du kommer tillbaka är det dina **kartsäkerhetskopior** som är värda att spara. I
+**[Inställningar](Settings-Tab-sv)** → Kartor använder du **Säkerhetskopiera aktuell karta** för att spara en återställningspunkt i molnet
+för varje karta innan du raderar något — de stannar på ditt konto och kan återställas senare,
+till och med på en ny installation. Se **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**.

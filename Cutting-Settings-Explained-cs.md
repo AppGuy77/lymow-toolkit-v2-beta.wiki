@@ -195,6 +195,27 @@ jeden průjezd a zadokuje. Váš běžný vzor se po skončení běhu obnoví.
 sekání a **Každý průjezd sekat pod jiným úhlem** rozvějíří průjezdy *z* vašeho úhlu (ne z 0°). Toto
 políčko je nedostupné jen tehdy, když není z čeho otáčet — Optimalizovaný úhel bez křížového průjezdu.
 
+## 🔄 Upravovat posun úhlu sekání — nikdy neklaďte stejné pruhy dvakrát 🧰
+
+Vedle **Vícenásobného sekání** na kartě Mapa je **Upravovat posun úhlu sekání**. Zapněte ho a sekačka
+**po každém dokončeném sekání trochu posune úhel sekání**, takže nikdy neseče dvakrát po sobě stejným
+směrem — výsledek se vyrovná a vyjeté koleje jsou méně pravděpodobné.
+
+Funguje **pro každou zónu, přesně jako každé jiné nastavení sekání**: **vyberte zóny** na mapě,
+chcete-li ho nastavit jen pro tyto zóny, nebo **nevybírejte nic** a nastavte **výchozí hodnotu pro
+všechny ostatní zóny**. Zóna, kterou jste si přizpůsobili, má vždy přednost před výchozím nastavením.
+
+- **Otočit každé sekání o** — o kolik stupňů se každé sekání posune (**1–179°**). Úhel se při 180° překlápí.
+- Zóna nastavená na **Optimalizovaný** se otáčí od směru, který by sekačka zvolila, takže se mění
+  i zóny s automatickým úhlem.
+- Zóny se vzorem **Šachovnice** a **Adaptivní cikcak** zůstávají beze změny — tyto vzory si volí
+  směr samy.
+- **Vynulovat otáčení** vrátí každou dotčenou zónu na její původní úhel; otáčení pak pokračuje odtud.
+
+Spouští se **místo** dohánějícího vícenásobného sekání, ne souběžně s ním.
+**[Plánovač](Calendar-and-Scheduling-cs)** má stejnou myšlenku pro opakovaná sekání: **Otáčet úhel sekání
+každý běh** teď umožňuje zvolit otočení pro každý běh (1–179°) místo pevných 30°.
+
 ## Praktické recepty
 
 **„Tráva mi přerostla.“**
@@ -202,8 +223,9 @@ Vícenásobné sekání, 3 průjezdy, výšky klesající po krocích (např. vy
 výška), zaškrtněte *Každý průjezd sekat pod jiným úhlem*, Obvod = *Pouze poslední průjezd*.
 
 **„Chci pruhy, které do trávníku nevyšlapou vzor.“**
-Nastavte pevný úhel sekání a pak v **[plánovači](Calendar-and-Scheduling-cs)** zapněte **Otáčet úhel
-sekání o +30° při každém běhu**.
+Na kartě Mapa zapněte **Upravovat posun úhlu sekání** a zvolte, o kolik stupňů posunout každé sekání;
+nebo pro naplánovaná sekání použijte v **[plánovači](Calendar-and-Scheduling-cs)** volbu **Otáčet úhel
+sekání každý běh** s otočením, které chcete.
 
 **„Jedna zóna je hrubá a jedna je chlouba.“**
 Vyberte hrubou zónu → nastavte vyšší výšku sekání, nože Power, širší rozestup → Uložit. Nevybírejte

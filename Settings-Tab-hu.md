@@ -67,8 +67,8 @@ Toolkit helyben indítson újra egy leállt fűnyírót.
 ## 💾 Térképek – mentés és visszaállítás ✅
 
 Mentse el az aktuális térképet, **nevezze el** a mentéseit, **állítson vissza** egy elmentett térképet, és **másoljon
-térképet két fűnyíró között**, amelyek ugyanazt az RTK-bázist használják. Az **Összes letöltése erre a PC-re** menti
-őket a böngésző Letöltések mappájába `.zip` fájlként (csak asztali böngészőkben).
+térképet két fűnyíró között**, amelyek ugyanazt az RTK-bázist használják. A mentések felhő-visszaállítási pontok, így
+visszaállíthatja őket ugyanarra a fűnyíróra vagy egy másik, saját fűnyírójára.
 
 👉 **[Térképek, zónák és mentések](Maps-Zones-and-Backups-hu)**
 

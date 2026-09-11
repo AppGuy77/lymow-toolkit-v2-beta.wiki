@@ -86,8 +86,8 @@ settings — or it can just use your saved settings. See
 
 ### Nice touches
 
-- **Rotate the cut angle +30° each run**, so it doesn't lay down the exact same stripes every
-  time — better for the lawn and less obvious wear.
+- **Rotate the cut angle each run** by an amount you choose (1–179°, was a fixed 30°), so it
+  doesn't lay down the exact same stripes every time — better for the lawn and less obvious wear.
 - **Schedule across multiple maps** in a single task.
 - **Skip** a single occurrence, or **Delete** a whole series.
 - A running scheduled mow can be **stopped safely** — it docks first when that's the right

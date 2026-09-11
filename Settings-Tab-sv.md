@@ -66,8 +66,8 @@ automatisk återupptagning: klipparen kör hem inom några sekunder efter ett fe
 ## 💾 Kartor — säkerhetskopiera och återställ ✅
 
 Säkerhetskopiera din nuvarande karta, **namnge** dina säkerhetskopior, **återställ** en sparad karta och **kopiera en karta
-mellan två klippare** som delar samma RTK-basstation. **Ladda ner alla dina kartor till den här datorn** sparar
-dem i webbläsarens nedladdningsmapp som en `.zip` (endast webbläsare på dator).
+mellan två klippare** som delar samma RTK-basstation. Säkerhetskopior är återställningspunkter i molnet, så du kan
+återställa dem på samma klippare eller på en annan som du äger.
 
 👉 **[Kartor, zoner och säkerhetskopior](Maps-Zones-and-Backups-sv)**
 

@@ -196,6 +196,27 @@ krydsklipper, og **Klip hver omgang i en anden vinkel** spreder omgangene ud *fr
 fra 0°). Det felt er kun utilgængeligt, når der ikke er noget at dreje fra — en Optimeret vinkel uden
 nogen krydsklipningsomgang.
 
+## 🔄 Justér klippevinkel-forskydning — læg aldrig de samme striber to gange 🧰
+
+Ved siden af **Klipning med flere omgange** på Kort-fanen finder du **Justér klippevinkel-forskydning**. Slå den til,
+og plæneklipperen **forskyder sin klippevinkel en smule efter hver fuldført klipning**, så den aldrig klipper i samme
+retning to gange i træk — resultatet bliver mere ensartet, og hjulspor er mindre sandsynlige.
+
+Den fungerer **pr. zone, præcis som alle andre klippeindstillinger**: **vælg zoner** på kortet for kun at sætte den
+for de zoner, eller **vælg ingenting** for at sætte **standarden for alle andre zoner**. En zone,
+du har tilpasset, vinder altid over standarden.
+
+- **Drej hver klipning med** — hvor mange grader hver klipning skal forskydes (**1–179°**). Vinklen går rundt ved 180°.
+- En zone, der er sat til **Optimeret**, drejer ud fra den retning, plæneklipperen ville vælge, så selv
+  zoner med automatisk vinkel varierer.
+- **Skakbræt**- og **Adaptiv zigzag**-zoner røres ikke — de mønstre vælger deres egen
+  retning.
+- **Nulstil drejning** sætter hver berørt zone tilbage til dens oprindelige vinkel; drejningen fortsætter så derfra.
+
+Den kører **i stedet for** en indhentning med flere omgange, ikke ved siden af. **[Planlæggeren](Calendar-and-Scheduling-da)**
+har den samme idé for tilbagevendende klipninger: **Drej klippevinklen ved hver kørsel** lader dig nu vælge drejningen
+pr. kørsel (1–179°) i stedet for faste 30°.
+
 ## Praktiske opskrifter
 
 **„Mit græs voksede mig over hovedet.“**
@@ -203,8 +224,9 @@ Flere omgange, 3 omgange, højder, der trappes ned (f.eks. høj → mellem → d
 *Klip hver omgang i en anden vinkel*, Kant = *Kun sidste omgang*.
 
 **„Jeg vil have striber, der ikke sliber et mønster ned i græsplænen.“**
-Sæt en fast klippevinkel, og slå så **Drej
-klippevinklen +30° ved hver kørsel** til i **[planlæggeren](Calendar-and-Scheduling-da)**.
+Slå **Justér klippevinkel-forskydning** til på Kort-fanen, og vælg hvor mange grader hver klipning skal forskydes; eller brug til
+planlagte klipninger **[planlæggerens](Calendar-and-Scheduling-da)** **Drej klippevinklen ved hver kørsel**
+med den drejning, du vil have.
 
 **„Én zone er grov, og én er et udstillingsstykke.“**
 Vælg den grove zone → sæt en højere klippehøjde, Power-kniv, bredere afstand → Gem. Vælg

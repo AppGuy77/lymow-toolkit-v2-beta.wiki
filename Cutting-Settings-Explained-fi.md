@@ -195,15 +195,37 @@ ristileikkaat, ja **Leikkaa jokainen kerta eri kulmassa** viuhkoo kerrat *kulmas
 0°:sta). Tuo valintaruutu ei ole käytettävissä vain silloin, kun mistään ei ole kääntää — Optimoitu kulma ilman
 ristileikkuukertaa.
 
+## 🔄 Säädä leikkuukulman poikkeamaa — älä koskaan aja samoja raitoja kahdesti 🧰
+
+**Monikertaleikkuun** vieressä Kartta-välilehdellä on **Säädä leikkuukulman poikkeamaa**. Ota se käyttöön, niin leikkuri
+**siirtää leikkuukulmaansa hieman jokaisen valmistuneen leikkuun jälkeen**, joten se ei koskaan leikkaa samaan suuntaan
+kahdesti peräkkäin — lopputulos tasoittuu ja urien muodostuminen on epätodennäköisempää.
+
+Se toimii **aluekohtaisesti, aivan kuten jokainen muu leikkuuasetus**: **valitse alueet** kartalta asettaaksesi sen
+vain niille alueille, tai **älä valitse mitään** asettaaksesi **oletuksen kaikille muille alueille**. Mukauttamasi alue
+voittaa aina oletuksen.
+
+- **Käännä joka leikkuulla** — kuinka monta astetta kutakin leikkuuta siirretään (**1–179°**). Kulma kiertyy ympäri 180°:ssa.
+- **Optimoiduksi** asetettu alue kääntyy siitä suunnasta, jonka leikkuri valitsisi, joten jopa automaattista kulmaa käyttävät
+  alueet vaihtelevat.
+- **Shakkiruutu**- ja **Mukautuva siksak** -alueet jätetään rauhaan — nuo kuviot valitsevat oman
+  suuntansa.
+- **Nollaa kääntö** palauttaa kunkin kyseisen alueen sen alkuperäiseen kulmaan; sen jälkeen kääntö jatkuu siitä eteenpäin.
+
+Se toimii Monikertaleikkuun (kiinnikurominen) **sijasta**, ei sen rinnalla. **[Aikatauluttajalla](Calendar-and-Scheduling-fi)**
+on sama idea toistuville leikkuille: **Käännä leikkuukulmaa joka ajolla** antaa nyt valita käännön
+ajoa kohti (1–179°) kiinteän 30°:n sijaan.
+
 ## Käytännön reseptejä
 
 **”Nurmi karkasi käsistäni.”**
 Monikertaleikkuu, 3 kertaa, korkeudet askeltaen alas (esim. korkea → keskitaso → normaali korkeutesi), rastita
 *Leikkaa jokainen kerta eri kulmassa*, Reuna = *Vain viimeinen kerta*.
 
-**”Haluan raidat, jotka eivät kuluta kuviota nurmikkoon.”**
-Aseta kiinteä leikkuukulma ja kytke sitten **[ajastimessa](Calendar-and-Scheduling-fi)** päälle **Kierrä
-leikkuukulmaa +30° joka ajolla**.
+**"Haluan raidat, jotka eivät kuluta kuviota nurmikkoon."**
+Ota Kartta-välilehdellä käyttöön **Säädä leikkuukulman poikkeamaa** ja valitse, kuinka monta astetta kutakin leikkuuta siirretään; tai
+ajastetuissa leikkuissa käytä **[aikatauluttajan](Calendar-and-Scheduling-fi)** **Käännä leikkuukulmaa joka ajolla** -asetusta
+haluamallasi käännöllä.
 
 **”Yksi alue on karkea ja yksi on näyteikkuna.”**
 Valitse karkea alue → aseta korkeampi leikkuukorkeus, Teho-terä, leveämpi väli → Tallenna. Älä valitse

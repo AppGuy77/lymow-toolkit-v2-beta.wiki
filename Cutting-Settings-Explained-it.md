@@ -196,6 +196,27 @@ facendo il taglio incrociato, e **Taglia ogni passata con un angolo diverso** di
 da 0°). Quella casella non è disponibile solo quando non c'è nulla da cui ruotare — un angolo Ottimizzato
 senza passata incrociata.
 
+## 🔄 Regola lo scostamento dell'angolo di taglio — non tracciare mai due volte le stesse strisce 🧰
+
+Accanto a **Multipassata**, nella scheda Mappa, c'è **Regola lo scostamento dell'angolo di taglio**. Attivalo e il robot
+**sposta un po' il suo angolo di taglio dopo ogni taglio completato**, così non taglia mai due volte di fila nella stessa
+direzione — la finitura si uniforma e i solchi sono meno probabili.
+
+Funziona **per zona, esattamente come ogni altra impostazione di taglio**: **seleziona le zone** sulla mappa per impostarlo
+solo per quelle zone, oppure **non selezionare nulla** per impostare il **valore predefinito per ogni altra zona**. Una zona che
+hai personalizzato prevale sempre sul valore predefinito.
+
+- **Ruota ogni taglio di** — di quanti gradi ruotare ogni taglio (**1–179°**). Oltre i 180° l'angolo riparte da zero.
+- Una zona impostata su **Ottimizzato** ruota a partire dalla direzione che il robot sceglierebbe, così anche le zone
+  ad angolo automatico variano.
+- Le zone in **Scacchiera** e **Zigzag adattivo** vengono lasciate stare — quei motivi scelgono da soli la propria
+  direzione.
+- **Ripristina rotazione** riporta ogni zona interessata al suo angolo originale; la rotazione prosegue poi da lì.
+
+Viene eseguito **al posto di** un recupero multipassata, non insieme. La **[programmazione](Calendar-and-Scheduling-it)**
+ha la stessa idea per i tagli ricorrenti: **Ruota l'angolo di taglio a ogni sessione** ora ti permette di scegliere la rotazione
+per sessione (1–179°) invece di un 30° fisso.
+
 ## Ricette pratiche
 
 **«L'erba mi è sfuggita di mano.»**
@@ -203,8 +224,9 @@ Multipassata, 3 passate, altezze a scalare (es. alta → media → la tua altezz
 *Taglia ogni passata con un angolo diverso*, Perimetro = *Solo ultima passata*.
 
 **«Voglio strisce che non lascino un segno permanente sul prato.»**
-Imposta un angolo di taglio fisso, poi nella **[programmazione](Calendar-and-Scheduling-it)** attiva **Ruota
-l'angolo di taglio di +30° a ogni sessione**.
+Attiva **Regola lo scostamento dell'angolo di taglio** nella scheda Mappa e scegli di quanti gradi ruotare ogni taglio; oppure per i
+tagli programmati, usa nella **[programmazione](Calendar-and-Scheduling-it)** l'opzione **Ruota l'angolo di taglio a ogni sessione**
+con la rotazione che vuoi.
 
 **«Una zona è grezza e l'altra è da esposizione.»**
 Seleziona la zona grezza → imposta un'altezza di taglio maggiore, lame Power, distanza più larga → Salva. Seleziona

@@ -67,7 +67,6 @@ Menüüs **[Seaded](Settings-Tab-et)** → Kaardid:
 | **Nimeta varukoopia** | Anna sellele midagi tähenduslikku — „Kevad, enne ühendamist“ |
 | **Taasta** | Lükkab salvestatud kaardi niidukisse tagasi |
 | **Kopeeri niidukite vahel** | Kanna kaart üle teisele niidukile, millel on sama RTK tugijaam |
-| **Laadi kõik kaardid sellesse arvutisse** | Salvestab kõik brauseri allalaadimiste kausta `.zip`-failina (ainult lauaarvuti brauserites) |
 
 Taastamisel saad valida ka selle, millist **koridori** varukoopia kasutab.
 

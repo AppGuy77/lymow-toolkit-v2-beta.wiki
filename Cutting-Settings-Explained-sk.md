@@ -196,6 +196,27 @@ krížového kosenia a **Každý prejazd kosiť pod iným uhlom** rozprestrie pr
 od 0°). Toto políčko je nedostupné iba vtedy, keď nie je od čoho otáčať — Optimalizovaný uhol bez
 krížového prejazdu.
 
+## 🔄 Upravovať posun uhla kosenia — nikdy neklaďte tie isté pruhy dvakrát 🧰
+
+Vedľa **Viacnásobného kosenia** na karte Mapa je **Upravovať posun uhla kosenia**. Zapnite ho a kosačka
+**po každom dokončenom kosení mierne posunie uhol kosenia**, takže nikdy nekosí dvakrát po sebe rovnakým
+smerom — výsledok sa vyrovná a vyjazdené koľaje sú menej pravdepodobné.
+
+Funguje **pre každú zónu, presne ako každé iné nastavenie kosenia**: **vyberte zóny** na mape, ak ho
+chcete nastaviť len pre tie zóny, alebo **nevyberajte nič** a nastavte **predvolenú hodnotu pre všetky
+ostatné zóny**. Zóna, ktorú ste si prispôsobili, má vždy prednosť pred predvoleným nastavením.
+
+- **Otočiť každé kosenie o** — o koľko stupňov sa každé kosenie posunie (**1–179°**). Uhol sa pri 180° preklápa.
+- Zóna nastavená na **Optimalizovaný** sa otáča od smeru, ktorý by kosačka zvolila, takže sa menia
+  aj zóny s automatickým uhlom.
+- Zóny so vzorom **Šachovnica** a **Adaptívny cikcak** zostávajú bezo zmeny — tieto vzory si volia
+  smer samy.
+- **Vynulovať otáčanie** vráti každú dotknutú zónu na jej pôvodný uhol; otáčanie potom pokračuje odtiaľ.
+
+Spúšťa sa **namiesto** dobiehacieho viacnásobného kosenia, nie súbežne s ním.
+**[Plánovač](Calendar-and-Scheduling-sk)** má rovnakú myšlienku pre opakované kosenia: **Otáčať uhol
+kosenia každý beh** teraz umožňuje zvoliť otočenie pre každý beh (1–179°) namiesto pevných 30°.
+
 ## Praktické recepty
 
 **„Tráva sa mi rozrástla.“**
@@ -203,8 +224,9 @@ Viacnásobné kosenie, 3 prejazdy, výšky klesajúce nadol (napr. vysoká → s
 *Každý prejazd kosiť pod iným uhlom*, Obvod = *Iba posledný prejazd*.
 
 **„Chcem pruhy, ktoré do trávnika nevyšliapu vzor.“**
-Nastavte pevný uhol kosenia a potom v **[plánovači](Calendar-and-Scheduling-sk)** zapnite **Otáčať
-uhol kosenia o +30° pri každom behu**.
+Na karte Mapa zapnite **Upravovať posun uhla kosenia** a zvoľte, o koľko stupňov posunúť každé kosenie;
+alebo pri naplánovaných koseniach použite v **[plánovači](Calendar-and-Scheduling-sk)** voľbu **Otáčať uhol
+kosenia každý beh** s otočením, ktoré chcete.
 
 **„Jedna zóna je hrubá a jedna je výkladná skriňa.“**
 Vyberte hrubú zónu → nastavte vyššiu výšku kosenia, nôž Power, širší rozostup → Uložiť. Nevyberte

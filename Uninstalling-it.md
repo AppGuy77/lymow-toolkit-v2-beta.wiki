@@ -91,6 +91,6 @@ rimuovi `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Prima fai un backup
 
 Se c'è anche solo una possibilità che tu torni, la cosa che vale la pena salvare sono i tuoi **backup delle mappe**. In
-**[Impostazioni](Settings-Tab-it)** → Mappe, usa **Scarica tutte le mappe su questo PC** per salvarle come
-`.zip` nella cartella Download del browser (solo browser desktop) prima di eliminare
-qualsiasi cosa. Vedi **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**.
+**[Impostazioni](Settings-Tab-it)** → Mappe, usa **Fai il backup della mappa attuale** per salvare un punto di ripristino nel cloud
+per ogni mappa prima di eliminare qualsiasi cosa — restano sul tuo account e possono essere ripristinati più tardi,
+anche su una nuova installazione. Vedi **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**.

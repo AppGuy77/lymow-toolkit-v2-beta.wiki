@@ -195,15 +195,37 @@ akkor is, amikor keresztnyírást végez, a **Minden menet más szögben** pedig
 0°-tól) legyezi szét. Ez a jelölőnégyzet csak akkor nem érhető el, amikor nincs miből elforgatni – Optimalizált
 szög keresztnyírási menet nélkül.
 
+## 🔄 Nyírási szög eltolásának beállítása — soha ne fektesse le kétszer ugyanazokat a sávokat 🧰
+
+A Térkép lapon a **Többmenetes** mellett található a **Nyírási szög eltolásának beállítása**. Kapcsolja be, és a fűnyíró
+**minden befejezett nyírás után kissé elforgatja a nyírási szögét**, így soha nem nyír kétszer egymás után ugyanabba
+az irányba — a végeredmény egyenletesebb lesz, és kevésbé valószínű a keréknyomok kialakulása.
+
+**Zónánként működik, pontosan úgy, mint minden más nyírási beállítás**: **jelöljön ki zónákat** a térképen, hogy
+csak azokra a zónákra állítsa be, vagy **ne jelöljön ki semmit**, hogy beállítsa az **alapértelmezettet minden más zónára**. Egy Ön által
+testreszabott zóna mindig felülírja az alapértelmezettet.
+
+- **Elforgatás nyírásonként** — hány fokkal tolódjon el minden nyírás (**1–179°**). A szög 180°-nál körbefordul.
+- Az **Optimalizáltra** állított zóna abból az irányból forog, amelyet a fűnyíró választana, így még az automatikus szögű
+  zónák is változnak.
+- A **Sakktábla** és az **Adaptív cikcakk** zónák érintetlenül maradnak — ezek a minták maguk választják meg a saját
+  irányukat.
+- Az **Elforgatás visszaállítása** visszaállítja az egyes érintett zónákat az eredeti szögükre; az elforgatás ezután onnan folytatódik.
+
+A Többmenetes nyírás (felzárkóztató) **helyett** fut, nem amellett. Az **[ütemezőnek](Calendar-and-Scheduling-hu)**
+ugyanez az ötlete van az ismétlődő nyírásokhoz: a **Nyírási szög elforgatása minden futásnál** most lehetővé teszi az elforgatás
+futásonkénti megválasztását (1–179°) a rögzített 30° helyett.
+
 ## Gyakorlati receptek
 
 **„Elszaladt velem a fű.”**
 Többmenetes nyírás, 3 menet, lépcsőzetesen csökkenő magasságokkal (pl. magas → közepes → a szokásos
 magassága), jelölje be a *Minden menet más szögben* lehetőséget, Szegély = *Csak az utolsó menet*.
 
-**„Olyan sávokat szeretnék, amelyek nem koptatnak mintát a gyepbe.”**
-Állítson be rögzített nyírási szöget, majd az **[ütemezőben](Calendar-and-Scheduling-hu)** kapcsolja be a **Nyírási
-szög +30°-os forgatása minden futásnál** lehetőséget.
+**"Olyan sávokat szeretnék, amelyek nem koptatnak mintát a gyepbe."**
+Kapcsolja be a Térkép lapon a **Nyírási szög eltolásának beállítása** funkciót, és válassza ki, hány fokkal tolódjon el minden nyírás; vagy
+ütemezett nyírásokhoz használja az **[ütemező](Calendar-and-Scheduling-hu)** **Nyírási szög elforgatása minden futásnál** beállítását
+a kívánt elforgatással.
 
 **„Az egyik zóna durva, a másik dísztárgy.”**
 Jelölje ki a durva zónát → állítson be nagyobb vágásmagasságot, Erős kést, szélesebb sávtávolságot → Mentés.

@@ -86,8 +86,8 @@ indstillinger — eller den kan bare bruge dine gemte indstillinger. Se
 
 ### Fine detaljer
 
-- **Drej klippevinklen +30° ved hver kørsel**, så den ikke lægger præcis de samme striber hver
-  gang — bedre for plænen og mindre synligt slid.
+- **Drej klippevinklen ved hver kørsel** med en værdi, du vælger (1–179°, var fast 30°),
+  så den ikke lægger præcis de samme striber hver gang — bedre for plænen og mindre synligt slid.
 - **Planlæg på tværs af flere kort** i én enkelt opgave.
 - **Spring** en enkelt forekomst over, eller **Slet** en hel serie.
 - En kørende planlagt klipning kan **stoppes sikkert** — den kører først til ladestationen, når det er det rigtige

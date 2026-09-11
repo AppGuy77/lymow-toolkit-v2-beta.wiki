@@ -196,6 +196,27 @@ fazer corte cruzado, e **Cortar cada passagem com um ângulo diferente** abre as
 de 0°). Essa caixa só fica indisponível quando não há nada a partir do qual rodar — um ângulo Otimizado sem
 passagem de corte cruzado.
 
+## 🔄 Ajustar o desvio do ângulo de corte — nunca traçar duas vezes as mesmas faixas 🧰
+
+Ao lado de **Várias passagens**, no separador Mapa, está **Ajustar o desvio do ângulo de corte**. Ligue-o e o robô
+**desloca ligeiramente o ângulo de corte após cada corte concluído**, para nunca cortar duas vezes seguidas na mesma
+direção — o acabamento fica mais uniforme e há menos probabilidade de sulcos.
+
+Funciona **por zona, exatamente como qualquer outra definição de corte**: **selecione zonas** no mapa para a definir
+apenas nessas zonas, ou **não selecione nada** para definir a **predefinição para todas as outras zonas**. Uma zona que
+tenha personalizado prevalece sempre sobre a predefinição.
+
+- **Rodar cada corte em** — quantos graus rodar cada corte (**1–179°**). O ângulo dá a volta aos 180°.
+- Uma zona definida como **Otimizado** roda a partir da direção que o robô escolheria, por isso até as zonas
+  de ângulo automático variam.
+- As zonas em **Xadrez** e **Ziguezague adaptativo** ficam intactas — esses padrões escolhem a sua própria
+  direção.
+- **Repor rotação** devolve cada zona afetada ao seu ângulo original; a rotação continua depois a partir daí.
+
+É executado **em vez de** uma recuperação de várias passagens, não em conjunto. O **[agendador](Calendar-and-Scheduling-pt)**
+tem a mesma ideia para os cortes recorrentes: **Rodar o ângulo de corte em cada corte** permite-lhe agora escolher a rotação
+por corrida (1–179°) em vez de 30° fixos.
+
 ## Receitas práticas
 
 **«A relva fugiu-me do controlo.»**
@@ -203,8 +224,9 @@ Várias passagens, 3 passagens, alturas a descer por degraus (por exemplo, alta 
 *Cortar cada passagem com um ângulo diferente*, Perímetro = *Apenas na última passagem*.
 
 **«Quero faixas que não desgastem um padrão no relvado.»**
-Defina um ângulo de corte fixo e depois, no **[agendador](Calendar-and-Scheduling-pt)**, ligue **Rodar
-o ângulo de corte +30° a cada corrida**.
+Ligue **Ajustar o desvio do ângulo de corte** no separador Mapa e escolha quantos graus rodar cada corte; ou para os
+cortes agendados, use no **[agendador](Calendar-and-Scheduling-pt)** a opção **Rodar o ângulo de corte em cada corte**
+com a rotação que quiser.
 
 **«Uma zona é rústica e outra é uma zona de exibição.»**
 Selecione a zona rústica → defina uma altura de corte mais alta, lâmina Potente, espaçamento mais largo → Guardar. Não selecione

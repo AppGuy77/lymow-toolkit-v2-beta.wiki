@@ -91,6 +91,6 @@ odeberte `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Nejprve si udělejte zálohu
 
 Pokud je jakákoli šance, že se vrátíte, stojí za uložení vaše **zálohy map**. V
-**[Nastavení](Settings-Tab-cs)** → Mapy použijte **Stáhnout vše do tohoto počítače** a uložte je jako
-`.zip` do složky Stažené soubory ve vašem prohlížeči (pouze prohlížeče na počítači), než cokoli
-smažete. Viz **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**.
+**[Nastavení](Settings-Tab-cs)** → Mapy použijte **Zálohovat aktuální mapu** a uložte pro každou mapu bod
+obnovy v cloudu, než cokoli smažete — zůstávají na vašem účtu a lze je obnovit později, i do nové
+instalace. Viz **[Mapy, zóny a zálohy](Maps-Zones-and-Backups-cs)**.

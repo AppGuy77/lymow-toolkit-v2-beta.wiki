@@ -196,6 +196,27 @@ haciendo corte cruzado, y **Cortar cada pasada con un ángulo distinto** desplie
 desde 0°). Esa casilla solo no está disponible cuando no hay nada desde lo que rotar: un ángulo Optimizado sin
 pasada de corte cruzado.
 
+## 🔄 Ajustar el desplazamiento del ángulo de corte — no marcar nunca dos veces las mismas franjas 🧰
+
+Junto a **Multipasada**, en la pestaña Mapa, está **Ajustar el desplazamiento del ángulo de corte**. Actívalo y el robot
+**desplaza un poco su ángulo de corte después de cada corte completado**, así que nunca corta dos veces seguidas en la misma
+dirección — el acabado se iguala y es menos probable que se marquen rodadas.
+
+Funciona **por zona, exactamente como cualquier otro ajuste de corte**: **selecciona zonas** en el mapa para fijarlo
+solo en esas zonas, o **no selecciones nada** para fijar el **valor por defecto de todas las demás zonas**. Una zona que
+hayas personalizado siempre prevalece sobre el valor por defecto.
+
+- **Girar cada corte en** — cuántos grados girar cada corte (**1–179°**). El ángulo da la vuelta a los 180°.
+- Una zona puesta en **Optimizado** rota a partir de la dirección que el robot elegiría, así que incluso las zonas
+  con ángulo automático varían.
+- Las zonas en **Damero** y **Zigzag adaptativo** se dejan como están — esos patrones eligen su propia
+  dirección.
+- **Restablecer rotación** devuelve cada zona afectada a su ángulo original; la rotación continúa después desde ahí.
+
+Se ejecuta **en lugar de** una multipasada de recuperación, no junto con ella. El **[programador](Calendar-and-Scheduling-es)**
+tiene la misma idea para los cortes recurrentes: **Girar el ángulo de corte en cada ejecución** ahora te deja elegir la rotación
+por ejecución (1–179°) en lugar de un 30° fijo.
+
 ## Recetas prácticas
 
 **«Se me ha ido de las manos el césped.»**
@@ -203,8 +224,9 @@ Multipasada, 3 pasadas, alturas escalonadas hacia abajo (p. ej. alta → media �
 *Cortar cada pasada con un ángulo distinto*, Perímetro = *Solo la última pasada*.
 
 **«Quiero franjas que no marquen un patrón en el césped.»**
-Fija un ángulo de corte fijo y luego, en el **[programador](Calendar-and-Scheduling-es)**, activa **Rotar
-el ángulo de corte +30° en cada ejecución**.
+Activa **Ajustar el desplazamiento del ángulo de corte** en la pestaña Mapa y elige cuántos grados girar cada corte; o para los
+cortes programados, usa en el **[programador](Calendar-and-Scheduling-es)** la opción **Girar el ángulo de corte en cada ejecución**
+con la rotación que quieras.
 
 **«Una zona es basta y otra es una joya.»**
 Selecciona la zona basta → pon una altura de corte mayor, cuchillas a Potencia, separación más ancha → Guardar. No selecciones

@@ -66,8 +66,8 @@ gaidīšana ir beigusies. Izslēdziet to, ja labprātāk vēlaties, lai Toolkit 
 ## 💾 Kartes — dublēšana un atjaunošana ✅
 
 Dublējiet savu pašreizējo karti, **nosauciet** savas rezerves kopijas, **atjaunojiet** saglabātu karti un **kopējiet karti
-starp diviem pļāvējiem**, kuriem ir kopīga RTK bāze. **Lejupielādēt visas kartes šajā datorā** saglabā
-tās jūsu pārlūkprogrammas lejupielāžu mapē kā `.zip` (tikai galddatoru pārlūkprogrammās).
+starp diviem pļāvējiem**, kuriem ir kopīga RTK bāze. Rezerves kopijas ir mākoņa atjaunošanas punkti, tāpēc jūs varat
+tās atjaunot tajā pašā pļāvējā vai citā, kas jums pieder.
 
 👉 **[Kartes, zonas un rezerves kopijas](Maps-Zones-and-Backups-lv)**
 

@@ -65,7 +65,6 @@ In **[Instellingen](Settings-Tab-nl)** → Kaarten:
 | **Een back-up een naam geven** | Geef hem iets betekenisvols — „Voorjaar, vóór samenvoegen” |
 | **Herstellen** | Zet een opgeslagen kaart terug op de maaier |
 | **Kopiëren tussen maaiers** | Zet een kaart over naar een tweede maaier met hetzelfde RTK-basisstation |
-| **Alle kaarten naar deze pc downloaden** | Slaat alles als `.zip` op in de downloadmap van je browser (alleen desktopbrowsers) |
 
 Je kunt bij het herstellen ook kiezen welke **doorgang** een back-up gebruikt.
 

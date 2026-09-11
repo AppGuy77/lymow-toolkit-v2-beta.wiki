@@ -91,6 +91,6 @@ supprimez `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Sauvegarder d'abord
 
 S'il y a la moindre chance que vous reveniez, ce qui vaut la peine d'être conservé, ce sont vos **sauvegardes de cartes**. Dans
-**[Réglages](Settings-Tab-fr)** → Cartes, utilisez **Tout télécharger sur ce PC** pour les enregistrer sous forme de
-`.zip` dans le dossier Téléchargements de votre navigateur (navigateurs de bureau uniquement) avant de supprimer
-quoi que ce soit. Voir **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**.
+**[Réglages](Settings-Tab-fr)** → Cartes, utilisez **Sauvegarder la carte actuelle** pour enregistrer un point de restauration cloud
+pour chaque carte avant de supprimer quoi que ce soit — elles restent sur votre compte et peuvent être restaurées plus tard,
+même sur une nouvelle installation. Voir **[Cartes, zones et sauvegardes](Maps-Zones-and-Backups-fr)**.

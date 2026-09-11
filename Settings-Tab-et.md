@@ -47,7 +47,9 @@ Siin asub ka **🛟 Tõsta lõikepea vabanemiseks** — tera kinnikiilumise, kin
 
 ## 💾 Kaardid — varunda ja taasta ✅
 
-Varunda oma praegune kaart, **nimeta** oma varukoopiad, **taasta** salvestatud kaart ja **kopeeri kaart kahe niiduki vahel**, mis jagavad sama RTK tugijaama. **Laadi kõik oma kaardid sellesse arvutisse** salvestab need sinu brauseri Downloads kausta `.zip`-failina (ainult lauaarvuti brauserites).
+Varunda oma praegune kaart, **nimeta** oma varukoopiad, **taasta** salvestatud kaart ja **kopeeri kaart
+kahe niiduki vahel**, mis jagavad sama RTK tugijaama. Varukoopiad on pilve taastepunktid, seega saad
+need taastada samale niidukile või mõnele teisele, mis sulle kuulub.
 
 👉 **[Kaardid, tsoonid ja varukoopiad](Maps-Zones-and-Backups-et)**
 

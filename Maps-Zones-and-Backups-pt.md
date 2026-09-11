@@ -65,7 +65,6 @@ Em **[Definições](Settings-Tab-pt)** → Mapas:
 | **Dar nome a uma cópia de segurança** | Dê-lhe algo com significado — «Primavera, antes de juntar» |
 | **Restaurar** | Repõe um mapa guardado no robô |
 | **Copiar entre robôs** | Move um mapa para um segundo robô que partilhe a mesma base RTK |
-| **Transferir todos os mapas para este PC** | Guarda tudo na pasta de Transferências do seu navegador como um `.zip` (apenas em navegadores de computador) |
 
 Ao restaurar, também pode escolher que **corredor** uma cópia de segurança usa.
 

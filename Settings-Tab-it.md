@@ -66,8 +66,8 @@ della ripresa automatica. Disattivala se preferisci che sia il Toolkit a rimette
 ## 💾 Mappe — backup e ripristino ✅
 
 Fai il backup della mappa attuale, **dai un nome** ai backup, **ripristina** una mappa salvata e **copia una mappa
-tra due robot** che condividono la stessa base RTK. **Scarica tutto su questo PC** le salva
-nella cartella Download del browser come `.zip` (solo browser desktop).
+tra due robot** che condividono la stessa base RTK. I backup sono punti di ripristino nel cloud, così puoi
+ripristinarli sullo stesso robot o su un altro che possiedi.
 
 👉 **[Mappe, zone e backup](Maps-Zones-and-Backups-it)**
 

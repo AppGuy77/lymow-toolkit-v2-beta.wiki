@@ -91,6 +91,6 @@ remova `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Fazer primeiro uma cópia de segurança
 
 Se houver alguma hipótese de voltar, o que vale a pena guardar são as suas **cópias de segurança dos mapas**. Em
-**[Definições](Settings-Tab-pt)** → Mapas, use **Transferir todos os seus mapas para este PC** para os guardar como
-um `.zip` na pasta Transferências do seu navegador (apenas em navegadores de computador) antes de apagar
-seja o que for. Consulte **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**.
+**[Definições](Settings-Tab-pt)** → Mapas, use **Fazer cópia de segurança do mapa atual** para guardar um ponto de restauro na nuvem
+de cada mapa antes de apagar seja o que for — ficam na sua conta e podem ser restaurados mais tarde,
+mesmo numa instalação nova. Consulte **[Mapas, zonas e cópias de segurança](Maps-Zones-and-Backups-pt)**.

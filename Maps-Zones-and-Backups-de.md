@@ -65,7 +65,6 @@ In **[Einstellungen](Settings-Tab-de)** → Karten:
 | **Sicherung benennen** | Gib ihr einen aussagekräftigen Namen — „Frühling, vor dem Zusammenführen“ |
 | **Wiederherstellen** | Spielt eine gespeicherte Karte zurück auf den Mäher |
 | **Zwischen Mähern kopieren** | Überträgt eine Karte auf einen zweiten Mäher, der dieselbe RTK-Basisstation nutzt |
-| **Alle Karten auf diesen PC herunterladen** | Speichert alles als `.zip` im Downloads-Ordner deines Browsers (nur Desktop-Browser) |
 
 Du kannst beim Wiederherstellen auch auswählen, welchen **Verbindungsweg** eine Sicherung verwendet.
 

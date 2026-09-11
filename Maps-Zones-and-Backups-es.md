@@ -65,7 +65,6 @@ En **[Ajustes](Settings-Tab-es)** → Mapas:
 | **Poner nombre a una copia** | Dale un nombre con sentido — «Primavera, antes de unir» |
 | **Restaurar** | Envía un mapa guardado de vuelta al robot |
 | **Copiar entre robots** | Pasa un mapa a un segundo robot que comparta la misma base RTK |
-| **Descargar todos los mapas a este PC** | Guarda todo en la carpeta Descargas de tu navegador como un `.zip` (solo navegadores de escritorio) |
 
 También puedes elegir qué **pasillo** usa una copia al restaurarla.
 

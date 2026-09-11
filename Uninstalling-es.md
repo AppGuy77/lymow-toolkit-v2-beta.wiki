@@ -91,6 +91,6 @@ elimina `https://github.com/AppGuy77/lymow-toolkit-v2-beta`.
 ## Haz una copia de seguridad primero
 
 Si hay alguna posibilidad de que vuelvas, lo que merece la pena guardar son tus **copias de seguridad del mapa**. En
-**[Ajustes](Settings-Tab-es)** → Mapas, usa **Descargar todos tus mapas a este PC** para guardarlos como
-un `.zip` en la carpeta Descargas de tu navegador (solo navegadores de escritorio) antes de borrar
-nada. Consulta **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**.
+**[Ajustes](Settings-Tab-es)** → Mapas, usa **Hacer copia de seguridad del mapa actual** para guardar un punto de restauración en la nube
+de cada mapa antes de borrar nada — se quedan en tu cuenta y pueden restaurarse más tarde,
+incluso en una instalación nueva. Consulta **[Mapas, zonas y copias de seguridad](Maps-Zones-and-Backups-es)**.

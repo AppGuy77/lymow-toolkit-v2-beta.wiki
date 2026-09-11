@@ -65,7 +65,6 @@ Under **[Indstillinger](Settings-Tab-da)** → Kort:
 | **Navngiv en sikkerhedskopi** | Giv den noget meningsfuldt — "Forår, før fletning" |
 | **Gendan** | Skub et gemt kort tilbage på plæneklipperen |
 | **Kopiér mellem plæneklippere** | Flyt et kort til en anden plæneklipper, der deler samme RTK-base |
-| **Download alle kort til denne pc** | Gemmer alt i din browsers Downloads-mappe som en `.zip` (kun desktopbrowsere) |
 
 Du kan også vælge, hvilken **kanal** en sikkerhedskopi bruger, når du gendanner.
 

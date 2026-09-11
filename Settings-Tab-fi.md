@@ -67,8 +67,8 @@ Toolkit saa pysähtyneen leikkurin taas käyntiin paikan päällä.
 ## 💾 Kartat — varmuuskopioi ja palauta ✅
 
 Varmuuskopioi nykyinen karttasi, **nimeä** varmuuskopiosi, **palauta** tallennettu kartta ja **kopioi kartta
-kahden leikkurin välillä**, jotka jakavat saman RTK-tukiaseman. **Lataa kaikki karttasi tälle tietokoneelle**
-tallentaa ne selaimesi Lataukset-kansioon `.zip`-tiedostona (vain työpöytäselaimet).
+kahden leikkurin välillä**, jotka jakavat saman RTK-tukiaseman. Varmuuskopiot ovat pilvipalautuspisteitä, joten voit
+palauttaa ne samaan leikkuriin tai toiseen omistamaasi leikkuriin.
 
 👉 **[Kartat, alueet ja varmuuskopiot](Maps-Zones-and-Backups-fi)**
 

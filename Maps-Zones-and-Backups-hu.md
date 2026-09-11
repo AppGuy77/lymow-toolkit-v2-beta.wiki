@@ -65,7 +65,6 @@ A **[Beállítások](Settings-Tab-hu)** → Térképek menüpontban:
 | **Mentés elnevezése** | Adjon neki valami beszédeset – „Tavasz, egyesítés előtt” |
 | **Visszaállítás** | Egy mentett térkép visszatöltése a fűnyíróra |
 | **Másolás fűnyírók között** | Térkép áthelyezése egy másik fűnyíróra, amely ugyanazt az RTK-bázist használja |
-| **Az összes térkép letöltése erre a számítógépre** | Mindent a böngésző Letöltések mappájába ment `.zip` formátumban (csak asztali böngészőkben) |
 
 Azt is kiválaszthatja, melyik **átjárót** használja egy mentés a visszaállításkor.
 
