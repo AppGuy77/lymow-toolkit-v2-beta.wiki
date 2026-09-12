@@ -26,7 +26,7 @@ Hver klippers zoner på ét kort, hver klippers omrids i sin **egen farve**, plu
 
 Den flydende bjælke bliver. Det, der ændrer sig, er, hvor en kommando går hen:
 
-- **Start klipning:** vælg zoner på flådekortet — fra enhver klipper — og hver zone sendes til den klipper, den tilhører. Intet valgt = hver klipper klipper alle sine zoner (du bekræfter antallet).
+- **Start klipning:** Klip-knappen er altid i bjælken, selv mens en anden klipper er ude eller på pause, så du kan sende klipperne ud én ad gangen. Vælg zoner på flådekortet — fra enhver klipper — og hver zone sendes til den klipper, den tilhører. Intet valgt = du vælger, hvilke klippere der klipper alle deres zoner. Uanset hvad viser vælgeren kun klippere, der kan starte nu — en, der allerede klipper, er på vej til ladestationen eller har en ufærdig klipning, der skal genoptages, står ikke på listen.
 - **Pause, Genoptag, Dock, Annuller opgave, Ryd fejl:** en vælger åbner med **kun de klippere, handlingen gælder for lige nu** — klippende klippere til Pause, pausede til Genoptag, klippere med fejl til Ryd fejl. Tryk for at vælge, bekræft. En pauset klipper får altid en **Genoptag**-knap, på hver side, også mens en anden klipper klipper.
 - En klipper, der lader med en **ufærdig klipning**, tilbydes **Genoptag**, aldrig Start klipning (Start ville smide resten af klipningen væk). Dock er skjult, mens en klipper docker, lader eller er opladet.
 - **Flerpas** i flådetilstand: vælg zoner, sæt passene, Start — hver klipper kører sit eget flerpas med sine zoner.

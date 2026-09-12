@@ -40,8 +40,7 @@ Klaida arba Nuotolinis, kai robotas yra tos būsenos.
 
 Plaukiojanti juosta lieka. Keičiasi tai, kur nukeliauja komanda:
 
-- **Pradėti pjovimą:** pasirinkite zonas parko žemėlapyje – iš bet kurio roboto – ir kiekviena zona siunčiama ją turinčiam robotui.
-  Nieko nepasirinkus = kiekvienas robotas pjauna visas savo zonas (jūs patvirtinate skaičių).
+- **Pradėti pjovimą:** mygtukas Pjauti visada yra juostoje, net kai kitas robotas yra išvažiavęs arba pristabdytas, todėl robotus galite išsiųsti po vieną. Pasirinkite zonas parko žemėlapyje — iš bet kurio roboto — ir kiekviena zona siunčiama ją turinčiam robotui. Nieko nepasirinkus = jūs pasirenkate, kurie robotai pjauna visas savo zonas. Bet kuriuo atveju parinkiklis siūlo tik robotus, kurie gali pradėti dabar — tas, kuris jau pjauna, važiuoja į stotelę arba turi nebaigtą pjovimą, kurį reikia tęsti, nėra rodomas.
 - **Pristabdyti, Tęsti, Į stotelę, Atšaukti užduotį, Išvalyti klaidą:** atsidaro parinkiklis, kuriame **tik tie robotai, kuriems veiksmas
   šiuo metu tinka** – pjaunantys robotai Pristabdymui, pristabdyti Tęsimui, su klaida Klaidos išvalymui. Bakstelėkite, kad pasirinktumėte,
   patvirtinkite. Pristabdytas robotas visada gauna **Tęsti** mygtuką, kiekviename puslapyje, net kai kitas robotas pjauna.

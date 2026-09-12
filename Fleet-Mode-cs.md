@@ -26,7 +26,7 @@ Zóny každé sekačky na jedné mapě, obrys každé sekačky ve **vlastní bar
 
 Plovoucí lišta zůstává. Mění se to, kam příkaz míří:
 
-- **Spustit sečení:** vyberte zóny na mapě flotily — od kterékoli sekačky — a každá zóna se pošle sekačce, které patří. Nic nevybráno = každá sekačka poseče všechny své zóny (potvrdíte počet).
+- **Spustit sečení:** tlačítko Sekat je vždy v liště, i když je jiná sekačka venku nebo pozastavená, takže můžete sekačky posílat ven jednu po druhé. Vyberte zóny na mapě flotily — od kterékoli sekačky — a každá zóna se pošle sekačce, které patří. Nic nevybráno = vyberete, které sekačky posekají všechny své zóny. Tak či tak nabídne výběr jen sekačky, které mohou právě teď začít — ta, která už seká, míří do stanice nebo má nedokončené sečení k pokračování, se neuvádí.
 - **Pozastavit, Pokračovat, Dok, Zrušit úlohu, Vymazat závadu:** otevře se výběr se **jen těmi sekačkami, na které se akce právě vztahuje** — sekající pro Pozastavit, pozastavené pro Pokračovat, se závadou pro Vymazat závadu. Klepnutím vyberte, potvrďte. Pozastavená sekačka má vždy tlačítko **Pokračovat**, na každé stránce, i když jiná sekačka seče.
 - Nabíjející se sekačce s **nedokončeným sečením** je nabídnuto **Pokračovat**, nikdy Spustit sečení (Spuštění by zbytek sečení zahodilo). Dok je skrytý, dokud sekačka dokuje, nabíjí se nebo je nabitá.
 - **Vícefázové sečení** v režimu flotily: vyberte zóny, nastavte fáze, Spustit — každá sekačka provede vlastní vícefázové sečení se svými zónami.

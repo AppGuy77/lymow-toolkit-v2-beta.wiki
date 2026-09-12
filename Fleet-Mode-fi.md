@@ -26,7 +26,7 @@ Jokaisen leikkurin alueet yhdellä kartalla, jokaisen leikkurin ääriviiva **om
 
 Kelluva palkki säilyy. Se, mikä muuttuu, on minne komento menee:
 
-- **Aloita leikkuu:** valitse alueita laivastokartalta — miltä tahansa leikkurilta — ja jokainen alue lähetetään sille leikkurille, jolle se kuuluu. Ei valintaa = jokainen leikkuri leikkaa kaikki alueensa (vahvistat lukumäärän).
+- **Aloita leikkuu:** Leikkaa-painike on aina palkissa, myös silloin kun toinen leikkuri on ulkona tai tauolla, joten voit lähettää leikkurit ulos yksi kerrallaan. Valitse alueita laivastokartalta — miltä tahansa leikkurilta — ja jokainen alue lähetetään sille leikkurille, jolle se kuuluu. Ei valintaa = valitset, mitkä leikkurit leikkaavat kaikki alueensa. Kummassakin tapauksessa valitsin tarjoaa vain leikkurit, jotka voivat aloittaa nyt — sellainen, joka jo leikkaa, on matkalla latausasemalle tai jolla on kesken jäänyt leikkuu jatkettavana, ei näy luettelossa.
 - **Tauko, Jatka, Telakoi, Peru tehtävä, Tyhjennä vika:** avautuu valitsin, jossa on **vain ne leikkurit, joita toiminto juuri nyt koskee** — leikkaavat Taukoon, tauolla olevat Jatkaan, vikatilassa olevat Tyhjennä vikaan. Napauta valitaksesi, vahvista. Tauolla oleva leikkuri saa aina **Jatka**-painikkeen, jokaisella sivulla, myös toisen leikkurin leikatessa.
 - Latautuvalle leikkurille, jolla on **kesken jäänyt leikkuu**, tarjotaan **Jatka**, ei koskaan Aloita leikkuu (Aloitus heittäisi loput leikkuusta pois). Telakoi on piilossa, kun leikkuri telakoituu, lataa tai on ladattu.
 - **Monivaiheleikkuu** laivastotilassa: valitse alueet, aseta vaiheet, Aloita — jokainen leikkuri ajaa oman monivaiheleikkuunsa omilla alueillaan.

@@ -40,8 +40,11 @@ Fault or Remote when a mower is in that state.
 
 The float bar stays. What changes is where a command goes:
 
-- **Start mow:** pick zones on the fleet map — from any mower — and each zone is sent to the mower that owns it.
-  Nothing picked = every mower mows all its zones (you confirm the count).
+- **Start mow:** the Mow button is always on the bar, even while another mower is out mowing or paused, so you
+  can send mowers out one at a time. Pick zones on the fleet map — from any mower — and each zone is sent to the
+  mower that owns it. Nothing picked = you choose which mowers mow all their zones. Either way the picker offers
+  only mowers that can start right now — one that is already mowing, heading to its dock, or holding an
+  unfinished mow to resume is not listed.
 - **Pause, Resume, Dock, Cancel Task, Clear Fault:** a picker opens listing **only the mowers the action applies
   to right now** — mowing mowers for Pause, paused ones for Resume, faulted ones for Clear Fault. Tap to choose,
   confirm. A paused mower always gets a **Resume** button, on every page, even while another mower is mowing.

@@ -26,7 +26,7 @@ Katras pļaujmašīnas zonas vienā kartē, katras pļaujmašīnas kontūra **sa
 
 Peldošā josla paliek. Mainās tas, kurp nonāk komanda:
 
-- **Sākt pļaušanu:** izvēlieties zonas flotes kartē — no jebkuras pļaujmašīnas — un katra zona tiek nosūtīta pļaujmašīnai, kurai tā pieder. Nekas nav izvēlēts = katra pļaujmašīna pļauj visas savas zonas (jūs apstiprināt skaitu).
+- **Sākt pļaušanu:** poga Pļaut vienmēr ir joslā, pat kamēr cita pļaujmašīna ir ārā vai pauzēta, tāpēc pļaujmašīnas var izsūtīt pa vienai. Izvēlieties zonas flotes kartē — no jebkuras pļaujmašīnas — un katra zona tiek nosūtīta pļaujmašīnai, kurai tā pieder. Nekas nav izvēlēts = jūs izvēlaties, kuras pļaujmašīnas pļauj visas savas zonas. Jebkurā gadījumā atlasītājs piedāvā tikai pļaujmašīnas, kas var sākt tagad — tā, kas jau pļauj, dodas uz staciju vai kurai ir nepabeigta pļaušana, kas jāturpina, netiek uzskaitīta.
 - **Pauze, Turpināt, Doks, Atcelt uzdevumu, Notīrīt kļūmi:** atveras atlasītājs ar **tikai tām pļaujmašīnām, uz kurām darbība attiecas šobrīd** — pļaujošās Pauzei, apturētās Turpināt, ar kļūmi — Notīrīt kļūmi. Pieskarieties, lai izvēlētos, apstipriniet. Apturētai pļaujmašīnai vienmēr ir poga **Turpināt**, katrā lapā, arī tad, kad cita pļaujmašīna pļauj.
 - Uzlādējošai pļaujmašīnai ar **nepabeigtu pļaušanu** tiek piedāvāts **Turpināt**, nekad Sākt pļaušanu (Sākšana izmestu atlikušo pļaušanu). Doks ir paslēpts, kamēr pļaujmašīna dokojas, uzlādējas vai ir uzlādēta.
 - **Vairāku gājienu pļaušana** flotes režīmā: izvēlieties zonas, iestatiet gājienus, Sākt — katra pļaujmašīna veic savu vairāku gājienu pļaušanu ar savām zonām.

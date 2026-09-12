@@ -40,8 +40,7 @@ Errore o Remoto quando un robot è in quello stato.
 
 La barra flottante resta. Ciò che cambia è dove va un comando:
 
-- **Avvia taglio:** scegliete le zone sulla mappa della flotta — di qualsiasi robot — e ogni zona viene inviata al robot che la possiede.
-  Nessuna selezione = ogni robot taglia tutte le sue zone (confermate il conteggio).
+- **Avvia taglio:** il pulsante Taglia è sempre nella barra, anche mentre un altro robot è fuori o in pausa, così potete far uscire i robot uno alla volta. Scegliete le zone sulla mappa della flotta — di qualsiasi robot — e ogni zona viene inviata al robot che la possiede. Nessuna selezione = scegliete voi quali robot tagliano tutte le loro zone. In entrambi i casi il selettore propone solo i robot che possono partire ora — uno che sta già tagliando, in rientro alla base o con un taglio incompiuto da riprendere non viene elencato.
 - **Pausa, Riprendi, Alla base, Annulla attività, Cancella errore:** si apre un selettore che elenca **solo i robot a cui l'azione si applica
   in questo momento** — i robot in taglio per Pausa, quelli in pausa per Riprendi, quelli in errore per Cancella errore. Toccate per scegliere,
   confermate. Un robot in pausa ha sempre un pulsante **Riprendi**, in ogni pagina, anche mentre un altro robot sta tagliando.

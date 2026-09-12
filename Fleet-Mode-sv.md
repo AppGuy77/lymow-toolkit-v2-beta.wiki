@@ -26,7 +26,7 @@ Varje klippares zoner på en karta, varje klippares kontur i sin **egen färg**,
 
 Den flytande listen är kvar. Det som ändras är vart ett kommando går:
 
-- **Starta klippning:** välj zoner på flottkartan — från vilken klippare som helst — och varje zon skickas till klipparen som äger den. Inget valt = varje klippare klipper alla sina zoner (du bekräftar antalet).
+- **Starta klippning:** Klipp-knappen finns alltid i listen, även medan en annan klippare är ute eller pausad, så att du kan skicka ut klipparna en i taget. Välj zoner på flottkartan — från vilken klippare som helst — och varje zon skickas till klipparen som äger den. Inget valt = du väljer vilka klippare som klipper alla sina zoner. Hur som helst visar väljaren bara klippare som kan starta nu — en som redan klipper, är på väg till laddstationen eller har en oavslutad klippning att återuppta listas inte.
 - **Paus, Återuppta, Docka, Avbryt uppgift, Rensa fel:** en väljare öppnas med **bara de klippare som åtgärden gäller just nu** — klippande klippare för Paus, pausade för Återuppta, klippare med fel för Rensa fel. Tryck för att välja, bekräfta. En pausad klippare får alltid en **Återuppta**-knapp, på varje sida, även medan en annan klippare klipper.
 - En klippare som laddar med en **oavslutad klippning** erbjuds **Återuppta**, aldrig Starta klippning (Start skulle kasta bort resten av klippningen). Docka döljs medan en klippare dockar, laddar eller är laddad.
 - **Flerpass** i flottläge: välj zoner, ställ in passen, Starta — varje klippare kör sitt eget flerpass med sina zoner.

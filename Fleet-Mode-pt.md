@@ -40,8 +40,7 @@ Falha ou Remoto quando um robô está nesse estado.
 
 A barra flutuante mantém-se. O que muda é para onde vai um comando:
 
-- **Iniciar corte:** escolha zonas no mapa da frota — de qualquer robô — e cada zona é enviada ao robô que a possui.
-  Nada escolhido = cada robô corta todas as suas zonas (confirma a contagem).
+- **Iniciar corte:** o botão Cortar está sempre na barra, mesmo enquanto outro robô está fora ou em pausa, para que possa enviar os robôs um de cada vez. Escolha zonas no mapa da frota — de qualquer robô — e cada zona é enviada ao robô que a possui. Nada escolhido = escolhe quais robôs cortam todas as suas zonas. De qualquer forma, o seletor só apresenta os robôs que podem começar agora — um que já está a cortar, a dirigir-se para a estação ou com um corte por terminar à espera de ser retomado não aparece na lista.
 - **Pausa, Retomar, Regressar à base, Cancelar tarefa, Limpar falha:** abre-se um seletor que lista **apenas os robôs a que a ação se aplica
   neste momento** — robôs a cortar para Pausa, em pausa para Retomar, com falha para Limpar falha. Toque para escolher,
   confirme. Um robô em pausa tem sempre um botão **Retomar**, em todas as páginas, mesmo enquanto outro robô está a cortar.

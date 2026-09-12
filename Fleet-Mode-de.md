@@ -26,7 +26,7 @@ Die Zonen jedes Mähers auf einer Karte, der Umriss jedes Mähers in seiner **ei
 
 Die Schwebeleiste bleibt. Was sich ändert, ist, wohin ein Befehl geht:
 
-- **Mähen starten:** wählen Sie Zonen auf der Flottenkarte — von jedem beliebigen Mäher — und jede Zone geht an den Mäher, dem sie gehört. Nichts gewählt = jeder Mäher mäht alle seine Zonen (Sie bestätigen die Anzahl).
+- **Mähen starten:** die Mäh-Schaltfläche ist immer in der Leiste, auch während ein anderer Mäher unterwegs ist oder pausiert, sodass Sie die Mäher einzeln losschicken können. Wählen Sie Zonen auf der Flottenkarte — von jedem beliebigen Mäher — und jede Zone geht an den Mäher, dem sie gehört. Nichts gewählt = Sie wählen, welche Mäher alle ihre Zonen mähen. So oder so bietet die Auswahl nur Mäher an, die gerade starten können — einer, der bereits mäht, unterwegs zur Ladestation ist oder eine unfertige Mahd zum Fortsetzen hat, wird nicht aufgeführt.
 - **Pause, Fortsetzen, Andocken, Aufgabe abbrechen, Fehler löschen:** eine Auswahl öffnet sich mit **nur den Mähern, für die die Aktion gerade gilt** — mähende Mäher für Pause, pausierte für Fortsetzen, gestörte für Fehler löschen. Antippen zum Wählen, bestätigen. Ein pausierter Mäher bekommt immer eine **Fortsetzen**-Schaltfläche, auf jeder Seite, auch während ein anderer Mäher mäht.
 - Ein ladender Mäher mit einem **unvollendeten Mähvorgang** bekommt **Fortsetzen** angeboten, nie Mähen starten (Starten würde den Rest des Schnitts verwerfen). Andocken ist ausgeblendet, solange ein Mäher andockt, lädt oder geladen ist.
 - **Mehrfachmähen** im Flottenmodus: Zonen wählen, Durchgänge einstellen, Start — jeder Mäher fährt sein eigenes Mehrfachmähen mit seinen Zonen.

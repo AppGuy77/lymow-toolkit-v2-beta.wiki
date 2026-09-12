@@ -26,7 +26,7 @@ Iga niiduki tsoonid ühel kaardil, iga niiduki kontuur **oma värvis**, lisaks s
 
 Ujuv riba jääb alles. Muutub see, kuhu käsk läheb:
 
-- **Alusta niitmist:** vali pargikaardil tsoone — mis tahes niidukilt — ja iga tsoon saadetakse niidukile, kellele see kuulub. Midagi valimata = iga niiduk niidab kõik oma tsoonid (sina kinnitad arvu).
+- **Alusta niitmist:** Niida-nupp on alati ribal, ka siis, kui teine niiduk on väljas või pausil, nii et saad niidukid ükshaaval välja saata. Vali pargikaardil tsoone — mis tahes niidukilt — ja iga tsoon saadetakse niidukile, kellele see kuulub. Midagi valimata = sina valid, millised niidukid niidavad kõik oma tsoonid. Kummalgi juhul pakub valija ainult niidukeid, mis saavad praegu alustada — see, mis juba niidab, sõidab laadimisjaama või millel on pooleli jäänud niitmine jätkamiseks, ei ole loendis.
 - **Paus, Jätka, Dokk, Tühista ülesanne, Tühjenda viga:** avaneb valija **ainult nende niidukitega, kellele toiming praegu kehtib** — niitvad niidukid Pausi jaoks, pausil olevad Jätka jaoks, veaga niidukid Tühjenda viga jaoks. Puuduta valimiseks, kinnita. Pausil olev niiduk saab alati **Jätka** nupu, igal lehel, isegi kui teine niiduk niidab.
 - Laadivale niidukile **lõpetamata niitmisega** pakutakse **Jätka**, mitte kunagi Alusta niitmist (alustamine viskaks ülejäänud niitmise minema). Dokk on peidetud, kui niiduk dokib, laeb või on laetud.
 - **Mitmekordne niitmine** pargirežiimis: vali tsoonid, määra käigud, Alusta — iga niiduk teeb oma mitmekordse niitmise oma tsoonidega.

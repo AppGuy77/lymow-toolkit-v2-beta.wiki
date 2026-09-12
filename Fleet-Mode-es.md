@@ -26,7 +26,7 @@ Las zonas de cada cortacésped en un solo mapa, el contorno de cada uno en su **
 
 La barra flotante se queda. Lo que cambia es adónde va un comando:
 
-- **Iniciar corte:** elija zonas en el mapa de flota — de cualquier cortacésped — y cada zona se envía al cortacésped al que pertenece. Sin elegir nada = cada cortacésped corta todas sus zonas (usted confirma el número).
+- **Iniciar corte:** el botón Cortar está siempre en la barra, incluso mientras otro cortacésped está fuera o en pausa, para que pueda sacar los cortacéspedes de uno en uno. Elija zonas en el mapa de flota — de cualquier cortacésped — y cada zona se envía al cortacésped al que pertenece. Sin elegir nada = usted elige qué cortacéspedes cortan todas sus zonas. En ambos casos el selector solo ofrece los cortacéspedes que pueden empezar ahora — uno que ya está cortando, yendo a la estación o con un corte sin terminar por reanudar no aparece en la lista.
 - **Pausa, Reanudar, Base, Cancelar tarea, Borrar fallo:** se abre un selector con **solo los cortacéspedes a los que la acción se aplica ahora** — los que cortan para Pausa, los pausados para Reanudar, los con fallo para Borrar fallo. Toque para elegir y confirme. Un cortacésped en pausa siempre tiene un botón **Reanudar**, en cada página, incluso mientras otro corta.
 - A un cortacésped cargando con un **corte sin terminar** se le ofrece **Reanudar**, nunca Iniciar corte (Iniciar tiraría el resto del corte). Base se oculta mientras un cortacésped vuelve, carga o está cargado.
 - **Multipasada** en modo flota: elija zonas, fije las pasadas, Iniciar — cada cortacésped ejecuta su propia multipasada con sus zonas.

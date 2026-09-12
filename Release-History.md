@@ -1,5 +1,15 @@
 # Release History (v2 Beta)
 
+## v2.3.1-beta — 2026-09-12
+
+**Start any ready mower even while another one is mowing.** In Fleet Mode the Mow button is now always on the
+bar: send one mower out and you can still start another that is docked or waiting — on its own zones — right
+away or whenever you like. Before, the moment any mower started mowing the button became Pause and there was no
+way to send the others out. The mower picker only offers mowers that can actually start now; one that is already
+mowing, heading to its dock, or holding an unfinished mow waiting to resume is not listed. As before, pick zones
+on the map first and each goes to the mower that owns it, or pick none and choose which mowers mow all their
+zones.
+
 ## v2.3.0-beta — 2026-09-11
 
 **Adjust cut angle offset — the mower stops laying the same stripes twice.** Turn it on (next to
