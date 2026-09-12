@@ -66,6 +66,7 @@ En række kontakter styrer, hvad der males ovenpå. Hver af dem husker, om du lo
 | **🛰 Præcisionsvarmekort** | Hvor godt GPS/RTK-fixet er hen over din grund |
 | **📡 Forbindelsesvarmekort** | Hvor sund radioforbindelsen mellem RTK-basen og plæneklipperen er på hvert sted |
 | **🌱 Friskhed** | Hver zone farvet efter, hvor lang tid der er gået, siden den sidst blev klippet helt |
+| **📍 Markér ved fejl** | Placerer en markør, hvor en plæneklipper ramte en fejlkode, du valgte — på tværs af hele flåden |
 
 **Præcisionsvarmekort** og **Forbindelsesvarmekort** har deres egen side:
 **[RTK- og forbindelsesvarmekort](RTK-and-Link-Heat-Maps-da)**. **Friskhed** er beskrevet i
@@ -111,6 +112,17 @@ rapporterer kun zoner, efterhånden som den bliver færdig med dem. Klipninger s
 app-startet klipning annulleres undervejs, kan Toolkittet ikke se, hvilken zone den delvise maling hører
 til, så den ryddes, når den næste klipning starter, i stedet for at blive bevaret. Zoner, der bliver færdige, registreres
 korrekt uanset hvad.
+
+### Markér ved fejl i detaljer 🧰
+
+**📍 Markér ved fejl**-knappen placerer en farvet markør, du kan trykke på, **på kortet præcis dér, hvor en plæneklipper ramte en fejl** — så du kan gå direkte til problemstedet på din græsplæne i stedet for at gætte, hvor en fejl opstod.
+
+- Åbn dens **⚙️**, og vælg de **fejl- eller advarselskoder**, du er interesseret i (for eksempel *E44 — Kofanger blokeret*). Listen er det samme fejlkatalog, som plæneklipperen rapporterer, så den afviger aldrig. Tryk på **＋** for at tilføje en kode, **✕** for at fjerne en, og derefter **Gem**.
+- Koderne og markørfarven er **globale — de gælder for hver plæneklipper**. Dette er Flådetilstand: hver plæneklippers fejl vises **live** på det ene fælles kort, og hver markør er **mærket med den plæneklipper**, der udløste den (hold musen over en markør, eller tryk på den, for at se hvilken), så overlappende markører aldrig er tvetydige.
+- Kun fejl, der opstår **efter, at du slår overlejringen til**, markeres — der er ingen tilbagevirkende markering af ældre fejl. Slår du den fra og til igen, starter tællingen forfra.
+- Hvis en plæneklipper **ikke har et aktivt satellitfix** i det øjeblik, fejlen opstår — inaktiv, dokket eller lige da den stoppede — bruger markøren plæneklipperens **sidste kendte position** og markeres som **omtrentlig** (en stiplet kant og et `~` på mærkaten). Den opfinder aldrig en position.
+- Hver markeret fejl skrives også til **Hændelsesloggen** med sin breddegrad og længdegrad, så markørerne **kommer tilbage efter en genindlæsning**.
+- Én **markørfarve** for alle fejl, indstillet i ⚙️ ligesom de andre kortfarver og gemt på tværs af browsere. Tryk på en markør for at se plæneklipperen, koden, tidspunktet og den nøjagtige position.
 
 ### Kortet husker, hvor du slap *(v1.47)*
 

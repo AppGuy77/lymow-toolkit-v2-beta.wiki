@@ -66,6 +66,7 @@ En rad med reglage styr vad som ritas ovanpå. Vart och ett kommer ihåg om du l
 | **🛰 Precisionsvärme** | Hur bra GPS-/RTK-fixen är över hela tomten |
 | **📡 Länkvärme** | Hur frisk radiolänken RTK-bas ↔ klippare är på varje ställe |
 | **🌱 Fräschhet** | Varje zon färgad efter hur länge sedan den senast klipptes helt |
+| **📍 Felmarkering** | Släpper en markör där en klippare stötte på en felkod du valt — i hela flottan |
 
 **Precisionsvärme** och **Länkvärme** har en egen sida:
 **[RTK- och länkvärmekartor](RTK-and-Link-Heat-Maps-sv)**. **Fräschhet** beskrivs i
@@ -111,6 +112,17 @@ rapporterar bara zoner allteftersom den blir klar med dem. Klippningar som start
 app-startad klippning avbryts halvvägs kan Toolkit inte avgöra vilken zon den ofullständiga målningen hör
 till, så den rensas när nästa klippning startar i stället för att behållas. Zoner som blir klara registreras
 korrekt i båda fallen.
+
+### Felmarkering i detalj 🧰
+
+Reglaget **📍 Felmarkering** släpper en färgad, tryckbar **markör på kartan exakt där en klippare stötte på ett fel** — så att du kan gå rakt till problemstället på din gräsmatta i stället för att gissa var ett fel inträffade.
+
+- Öppna dess **⚙️** och välj de **fel- eller varningskoder** du bryr dig om (till exempel *E44 — Stötfångare fastnat*). Listan är samma felkatalog som klipparen rapporterar, så den avviker aldrig. Tryck på **＋** för att lägga till en kod, **✕** för att ta bort en, och sedan **Spara**.
+- Koderna och markörfärgen är **globala — de gäller varje klippare**. Detta är Flottläge: varje klippares fel visas **live** på den enda delade kartan, och varje markör är **märkt med den klippare** som utlöste det (håll muspekaren över en markör, eller tryck på den, för att se vilken), så att överlappande markörer aldrig är tvetydiga.
+- Endast fel som inträffar **efter att du slår på lagret** markeras — det sker ingen retroaktiv markering av äldre fel. Att slå av det och på igen startar om räkningen.
+- Om en klippare **inte har någon aktiv satellitfix** i det ögonblick felet uppstår — inaktiv, dockad eller precis när den stannade — använder markören klipparens **senast kända position** och markeras som **ungefärlig** (en streckad kontur och ett `~` på etiketten). Den hittar aldrig på en position.
+- Varje markerat fel skrivs också till **Händelseloggen** med sin latitud och longitud, så att markörerna **kommer tillbaka efter en omladdning**.
+- En **markörfärg** för alla fel, inställd i ⚙️ som de andra kartfärgerna, och sparad mellan webbläsare. Tryck på en markör för klipparen, koden, tiden och den exakta positionen.
 
 ### Kartan kommer ihåg var du var *(v1.47)*
 

@@ -66,6 +66,7 @@ Una fila di interruttori controlla cosa viene disegnato sopra. Ognuno ricorda se
 | **🛰 Mappa di calore precisione** | Quanto è buona la posizione GPS/RTK sulla tua proprietà |
 | **📡 Mappa di calore collegamento** | Quanto è sano il collegamento radio stazione base RTK ↔ robot in ogni punto |
 | **🌱 Freschezza** | Ogni zona colorata in base a quanto tempo è passato dall'ultimo taglio completo |
+| **📍 Marcatura su errore** | Colloca un marcatore nel punto in cui un robot ha incontrato un codice di guasto da lei scelto — nell'intera flotta |
 
 **Mappa di calore precisione** e **Mappa di calore collegamento** hanno una pagina tutta loro:
 **[Mappe di calore RTK e collegamento](RTK-and-Link-Heat-Maps-it)**. La **Freschezza** è spiegata in
@@ -111,6 +112,17 @@ solo le zone man mano che le finisce. I tagli avviati dal Toolkit non ne risento
 taglio avviato dall'app viene annullato a metà, il Toolkit non può sapere a quale zona appartiene quella colorazione
 parziale, quindi viene cancellata all'avvio del taglio successivo invece di essere conservata. Le zone che vengono finite sono registrate
 correttamente in entrambi i casi.
+
+### Marcatura su errore in dettaglio 🧰
+
+L'interruttore **📍 Marcatura su errore** colloca un **marcatore colorato e toccabile sulla mappa nel punto esatto in cui un robot ha incontrato un guasto** — così può recarsi direttamente nel punto problematico del suo prato invece di indovinare dove si è verificato un errore.
+
+- Apra il suo **⚙️** e scelga i **codici di errore o di avviso** che le interessano (per esempio *E44 — Paraurti bloccato*). L'elenco è lo stesso catalogo di guasti che il robot segnala, quindi non diverge mai. Prema **＋** per aggiungere un codice, **✕** per rimuoverne uno, poi **Salva**.
+- I codici e il colore del marcatore sono **globali — si applicano a ogni robot**. Questa è la Modalità flotta: i guasti di ogni robot compaiono **in tempo reale** sull'unica mappa condivisa, e ogni marcatore è **etichettato con il robot** che lo ha generato (passi il puntatore su un marcatore, o lo tocchi, per vedere quale sia), così i marcatori sovrapposti non sono mai ambigui.
+- Vengono marcati solo i guasti che si verificano **dopo aver attivato l'overlay** — non c'è marcatura retroattiva dei guasti più vecchi. Disattivarlo e riattivarlo azzera il conteggio.
+- Se un robot **non ha una posizione satellitare attiva** nel momento in cui si verifica il guasto — inattivo, alla base o proprio mentre si è fermato —, il marcatore usa l'**ultima posizione nota** di quel robot ed è contrassegnato come **approssimativo** (un contorno tratteggiato e una `~` sull'etichetta). Non inventa mai una posizione.
+- Ogni guasto marcato viene anche registrato nel **Registro eventi** con la sua latitudine e longitudine, così i marcatori **ricompaiono dopo un ricaricamento**.
+- Un unico **colore del marcatore** per tutti i guasti, impostato nel ⚙️ come gli altri colori della mappa, e salvato tra i browser. Tocchi un marcatore per vedere il robot, il codice, l'ora e la posizione esatta.
 
 ### La mappa ricorda dove l'hai lasciata *(v1.47)*
 

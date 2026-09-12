@@ -66,6 +66,7 @@ Riadok prepínačov ovláda, čo sa vykreslí navrch. Každý si pamätá, či s
 | **🛰 Teplotná mapa presnosti** | Aký dobrý je fix GPS/RTK na jednotlivých miestach pozemku |
 | **📡 Teplotná mapa spojenia** | Aké zdravé je rádiové spojenie základňa RTK ↔ kosačka na každom mieste |
 | **🌱 Čerstvosť** | Každá zóna zafarbená podľa toho, ako dávno bola naposledy úplne pokosená |
+| **📍 Označiť pri chybe** | Umiestni značku tam, kde kosačka narazila na vami zvolený kód poruchy — v rámci celej flotily |
 
 **Teplotná mapa presnosti** a **Teplotná mapa spojenia** majú vlastnú stránku:
 **[Teplotné mapy RTK a spojenia](RTK-and-Link-Heat-Maps-sk)**. **Čerstvosť** je opísaná v časti
@@ -113,6 +114,17 @@ zóny hlási len tak, ako ich dokončuje. Kosenia spustené z Toolkitu to neovpl
 kosenie spustené z aplikácie zruší v polovici, Toolkit nedokáže určiť, ku ktorej zóne čiastočný
 náter patrí, takže sa pri spustení ďalšieho kosenia vymaže, namiesto toho, aby sa zachoval. Zóny,
 ktoré sa dokončia, sa tak či tak zaznamenajú správne.
+
+### Označiť pri chybe podrobne 🧰
+
+Prepínač **📍 Označiť pri chybe** umiestni farebnú, ťuknuteľnú **značku na mapu presne na miesto, kde kosačka narazila na poruchu** — môžete tak ísť rovno na problémové miesto na trávniku namiesto hádania, kde k chybe došlo.
+
+- Otvorte jeho **⚙️** a vyberte **kódy chýb alebo upozornení**, ktoré vás zaujímajú (napríklad *E44 — Nárazník zaseknutý*). Zoznam je ten istý katalóg porúch, ktorý kosačka hlási, takže sa nikdy neodchýli. Stlačením **＋** pridáte kód, **✕** ho odstránite, potom **Uložiť**.
+- Kódy a farba značky sú **globálne — platia pre každú kosačku**. Toto je Režim flotily: poruchy každej kosačky sa zobrazujú **naživo** na jednej zdieľanej mape a každá značka je **označená kosačkou**, ktorá ju vyvolala (prejdite kurzorom nad značku alebo na ňu ťuknite, aby ste videli, ktorá to je), takže prekrývajúce sa značky nie sú nikdy nejednoznačné.
+- Označujú sa iba poruchy, ktoré nastanú **po zapnutí prekrytia** — staršie poruchy sa spätne nedopĺňajú. Vypnutie a opätovné zapnutie spustí počítanie odznova.
+- Ak kosačka v okamihu vzniku poruchy **nemá aktívny satelitný fix** — je nečinná, v doku alebo práve keď sa zastavila —, značka použije **poslednú známu polohu** danej kosačky a je označená ako **približná** (prerušovaný obrys a `~` na štítku). Nikdy si polohu nevymýšľa.
+- Každá označená porucha sa zapíše aj do **Denníka udalostí** s jej zemepisnou šírkou a dĺžkou, takže sa značky **po opätovnom načítaní znovu zobrazia**.
+- Jedna **farba značky** pre všetky poruchy, nastavená v ⚙️ ako ostatné farby mapy, a uložená naprieč prehliadačmi. Ťuknite na značku a zobrazí sa kosačka, kód, čas a presná poloha.
 
 ### Mapa si pamätá, kde ste ju nechali *(v1.47)*
 

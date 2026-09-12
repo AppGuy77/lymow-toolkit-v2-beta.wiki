@@ -66,6 +66,7 @@ Slēdžu rinda vada, kas tiek uzzīmēts virsū. Katrs atceras, vai atstājāt t
 | **🛰 Precizitātes karte** | Cik laba ir GPS/RTK pozīcija visā jūsu īpašumā |
 | **📡 Savienojuma karte** | Cik veselīgs ir RTK bāzes ↔ pļāvēja radiosavienojums katrā vietā |
 | **🌱 Svaigums** | Katra zona iekrāsota pēc tā, cik sen tā pēdējo reizi pilnībā nopļauta |
+| **📍 Kļūdas atzīmēšana** | Novieto marķieri tur, kur pļāvējs sastapa jūsu izvēlēto kļūmes kodu — visā flotē |
 
 **Precizitātes karte** un **Savienojuma karte** ir aprakstītas savā lapā:
 **[RTK un savienojuma karstuma kartes](RTK-and-Link-Heat-Maps-lv)**. **Svaigums** ir aprakstīts
@@ -111,6 +112,17 @@ ziņo zonas, kad tās pabeidz. Pļaušanu, kas sākta no Toolkit, tas neietekmē
 lietotnē sākta pļaušana tiek atcelta pusceļā, Toolkit nevar pateikt, kurai zonai šis daļējais krāsojums pieder,
 tāpēc tas tiek notīrīts, kad sākas nākamā pļaušana, nevis saglabāts. Zonas, kas tiek pabeigtas, tiek ierakstītas
 pareizi jebkurā gadījumā.
+
+### Kļūdas atzīmēšana sīkāk 🧰
+
+Slēdzis **📍 Kļūdas atzīmēšana** novieto krāsainu, pieskaramu **marķieri kartē tieši tajā vietā, kur pļāvējs sastapa kļūmi** — tā jūs varat doties tieši uz problēmvietu savā zālienā, nevis minēt, kur radās kļūda.
+
+- Atveriet tā **⚙️** un izvēlieties **kļūdu vai brīdinājumu kodus**, kas jūs interesē (piemēram, *E44 — Buferis iesprūdis*). Saraksts ir tas pats kļūmju katalogs, ko ziņo pļāvējs, tāpēc tas nekad nenovirzās. Nospiediet **＋**, lai pievienotu kodu, **✕**, lai kādu noņemtu, pēc tam **Saglabāt**.
+- Kodi un marķiera krāsa ir **globāli — tie attiecas uz katru pļāvēju**. Tas ir Flotes režīms: katra pļāvēja kļūmes parādās **tiešraidē** vienā koplietotā kartē, un katrs marķieris ir **apzīmēts ar pļāvēju**, kas to izraisīja (novietojiet kursoru virs marķiera vai pieskarieties tam, lai redzētu, kurš), tāpēc pārklājušies marķieri nekad nav neviennozīmīgi.
+- Tiek atzīmētas tikai tās kļūmes, kas rodas **pēc tam, kad ieslēdzat pārklājumu** — vecākas kļūmes ar atpakaļejošu datumu netiek atzīmētas. Tā izslēgšana un atkārtota ieslēgšana sāk skaitīšanu no jauna.
+- Ja pļāvējam kļūmes rašanās brīdī **nav aktīvas satelītu pozīcijas** — dīkstāvē, dokā vai tieši tad, kad tas apstājās —, marķieris izmanto šī pļāvēja **pēdējo zināmo pozīciju** un tiek atzīmēts kā **aptuvens** (punktēta kontūra un `~` uz etiķetes). Tas nekad neizdomā pozīciju.
+- Katra atzīmētā kļūme tiek arī ierakstīta **Notikumu žurnālā** ar tās platumu un garumu, tāpēc marķieri **atgriežas pēc atkārtotas ielādes**.
+- Viena **marķiera krāsa** visām kļūmēm, iestatīta ⚙️ tāpat kā pārējās kartes krāsas, un saglabāta dažādās pārlūkprogrammās. Pieskarieties marķierim, lai redzētu pļāvēju, kodu, laiku un precīzu pozīciju.
 
 ### Karte atceras, kur to atstājāt *(v1.47)*
 

@@ -75,6 +75,7 @@ A row of toggles controls what's painted on top. Each one remembers whether you 
 | **🛰 Precision heat** | How good the GPS/RTK fix is across your property |
 | **📡 Link heat** | How healthy the RTK base ↔ mower radio link is at each spot |
 | **🌱 Freshness** | Each zone colored by how long since it was last fully mowed |
+| **📍 Plot on Error** | Drops a marker where a mower hit a fault code you chose — across the whole fleet |
 
 **Precision heat** and **Link heat** get their own page:
 **[RTK and Link Heat Maps](RTK-and-Link-Heat-Maps)**. **Freshness** is covered in
@@ -120,6 +121,28 @@ reports zones as it finishes them. Mows started from the Toolkit are unaffected.
 app-started mow is cancelled part-way, the Toolkit cannot tell which zone that partial paint belongs
 to, so it is cleared when the next mow starts rather than kept. Zones that finish are recorded
 correctly either way.
+
+### Plot on Error in detail 🧰
+
+The **📍 Plot on Error** toggle drops a colored, tappable **marker on the map at the exact spot a mower
+hit a fault** — so you can walk straight to the trouble spot on your lawn instead of guessing where an
+error happened.
+
+- Open its **⚙️** and pick the **error or warning codes** you care about (for example *E44 — Bumper
+  jammed*). The list is the same fault catalog the mower reports, so it never drifts. Press **＋** to add
+  a code, **✕** to remove one, then **Save**.
+- The codes and the marker color are **global — they apply to every mower**. This is Fleet Mode: each
+  mower's faults appear on the one shared map, **live**, and every pin is **labeled with the mower** that
+  raised it (hover a pin, or tap it, to see which one) so overlapping pins are never ambiguous.
+- Only faults that happen **after you turn the overlay on** are plotted — there is no back-plotting of
+  older faults. Turning it off then on again starts the clock over.
+- If a mower has **no live satellite fix** at the moment the fault fires — idle, docked, or right as it
+  stopped — the pin uses that mower's **last known position** and is marked **approximate** (a dashed
+  outline and a `~` on the label). It never invents a position.
+- Every plotted fault is also written to the **Event log** with its latitude and longitude, so the
+  markers **come back after a reload**.
+- One **marker color** for all faults, set in the ⚙️ like the other map colors, and saved across
+  browsers. Tap a marker for the mower, the code, the time, and the exact position.
 
 ### The map remembers where you left it *(v1.47)*
 

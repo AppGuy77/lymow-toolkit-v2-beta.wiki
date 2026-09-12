@@ -66,6 +66,7 @@ Una fila de interruptores controla lo que se pinta encima. Cada uno recuerda si 
 | **🛰 Mapa de calor de precisión** | Cómo de buena es la posición GPS/RTK en cada punto de tu finca |
 | **📡 Mapa de calor del enlace** | Cómo de sano está el enlace de radio entre la base RTK y el robot en cada punto |
 | **🌱 Frescura** | Cada zona coloreada según el tiempo transcurrido desde su último corte completo |
+| **📍 Marcar en error** | Coloca un marcador allí donde un robot encontró un código de fallo que usted eligió — en toda la flota |
 
 El **Mapa de calor de precisión** y el **Mapa de calor del enlace** tienen su propia página:
 **[Mapas de calor de RTK y del enlace](RTK-and-Link-Heat-Maps-es)**. La **Frescura** se explica en
@@ -111,6 +112,17 @@ informa de las zonas a medida que las termina. Los cortes iniciados desde el Too
 corte iniciado desde la aplicación se cancela a medias, el Toolkit no puede saber a qué zona pertenece esa pintura parcial,
 así que se borra cuando empieza el siguiente corte en lugar de conservarse. Las zonas que se terminan se registran
 correctamente en cualquier caso.
+
+### Marcar en error en detalle 🧰
+
+El interruptor **📍 Marcar en error** coloca un **marcador de color, tocable, en el mapa en el punto exacto donde un robot encontró un fallo** — así puede ir directamente al punto problemático de su césped en lugar de adivinar dónde se produjo un error.
+
+- Abra su **⚙️** y elija los **códigos de error o de aviso** que le interesen (por ejemplo *E44 — Parachoques bloqueado*). La lista es el mismo catálogo de fallos que informa el robot, por lo que nunca se desvía. Pulse **＋** para añadir un código, **✕** para quitar uno y, a continuación, **Guardar**.
+- Los códigos y el color del marcador son **globales: se aplican a todos los robots**. Esto es el Modo flota: los fallos de cada robot aparecen **en directo** en el único mapa compartido, y cada marcador está **etiquetado con el robot** que lo generó (pase el cursor por encima de un marcador, o tóquelo, para ver cuál es), de modo que los marcadores superpuestos nunca resultan ambiguos.
+- Solo se marcan los fallos que ocurren **después de activar la capa** — no hay marcado retroactivo de fallos anteriores. Desactivarla y volver a activarla reinicia el recuento.
+- Si un robot **no tiene una posición por satélite activa** en el momento en que se produce el fallo — en reposo, en la estación o justo cuando se detuvo —, el marcador usa la **última posición conocida** de ese robot y se señala como **aproximado** (un contorno discontinuo y una `~` en la etiqueta). Nunca inventa una posición.
+- Cada fallo marcado también se registra en el **Registro de eventos** con su latitud y longitud, de modo que los marcadores **reaparecen tras una recarga**.
+- Un único **color de marcador** para todos los fallos, configurado en el ⚙️ como los demás colores del mapa, y guardado entre navegadores. Toque un marcador para ver el robot, el código, la hora y la posición exacta.
 
 ### El mapa recuerda dónde lo dejaste *(v1.47)*
 

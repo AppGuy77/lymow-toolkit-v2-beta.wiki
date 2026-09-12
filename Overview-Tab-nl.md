@@ -66,6 +66,7 @@ Een rij schakelaars bepaalt wat erbovenop wordt getekend. Elke schakelaar onthou
 | **🛰 Nauwkeurigheidskaart** | Hoe goed de GPS/RTK-fix is over je hele terrein |
 | **📡 Verbindingskaart** | Hoe gezond de radioverbinding tussen RTK-basisstation en maaier op elke plek is |
 | **🌱 Versheid** | Elke zone gekleurd naar hoe lang geleden hij voor het laatst volledig is gemaaid |
+| **📍 Markeren bij fout** | Plaatst een markering waar een maaier op een door u gekozen foutcode stuitte — over de hele vloot |
 
 **Nauwkeurigheidskaart** en **Verbindingskaart** hebben hun eigen pagina:
 **[RTK- en verbindingskaarten](RTK-and-Link-Heat-Maps-nl)**. **Versheid** wordt uitgelegd in
@@ -111,6 +112,17 @@ meldt zones pas als hij ze afrondt. Maaibeurten die vanuit de Toolkit zijn gesta
 vanuit de app gestarte maaibeurt halverwege wordt geannuleerd, kan de Toolkit niet zien bij welke zone die gedeeltelijke kleuring
 hoort, dus wordt die gewist zodra de volgende maaibeurt begint, in plaats van bewaard. Zones die wel worden afgerond, worden
 in beide gevallen correct vastgelegd.
+
+### Markeren bij fout in detail 🧰
+
+De schakelaar **📍 Markeren bij fout** plaatst een gekleurde, aantikbare **markering op de kaart op exact de plek waar een maaier op een fout stuitte** — zo loopt u rechtstreeks naar de probleemplek op uw gazon in plaats van te raden waar een fout optrad.
+
+- Open de bijbehorende **⚙️** en kies de **fout- of waarschuwingscodes** die u interesseren (bijvoorbeeld *E44 — Bumper geblokkeerd*). De lijst is dezelfde foutcatalogus die de maaier meldt, dus hij wijkt nooit af. Druk op **＋** om een code toe te voegen, op **✕** om er een te verwijderen en daarna op **Opslaan**.
+- De codes en de markeringskleur zijn **globaal — ze gelden voor elke maaier**. Dit is de Vlootmodus: de fouten van elke maaier verschijnen **live** op de ene gedeelde kaart, en elke markering is **gelabeld met de maaier** die haar veroorzaakte (beweeg de muis over een markering, of tik erop, om te zien welke), zodat overlappende markeringen nooit dubbelzinnig zijn.
+- Alleen fouten die optreden **nadat u de overlay inschakelt** worden gemarkeerd — er is geen terugwerkende markering van oudere fouten. Uitschakelen en weer inschakelen laat de teller opnieuw beginnen.
+- Als een maaier op het moment dat de fout optreedt **geen actieve satellietfix heeft** — inactief, aan het dock of net op het moment dat hij stopte —, gebruikt de markering de **laatst bekende positie** van die maaier en wordt zij als **bij benadering** aangeduid (een stippellijn en een `~` op het label). Zij verzint nooit een positie.
+- Elke gemarkeerde fout wordt ook naar het **Gebeurtenislogboek** geschreven met de breedte- en lengtegraad, zodat de markeringen **na een herlaadbeurt terugkomen**.
+- Eén **markeringskleur** voor alle fouten, ingesteld in de ⚙️ net als de andere kaartkleuren, en opgeslagen over browsers heen. Tik op een markering voor de maaier, de code, de tijd en de exacte positie.
 
 ### De kaart onthoudt waar je gebleven was *(v1.47)*
 

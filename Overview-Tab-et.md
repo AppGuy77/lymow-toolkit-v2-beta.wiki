@@ -51,6 +51,7 @@ Lülitite rida juhib seda, mis peale joonistatakse. Iga lüliti mäletab, kas j�
 | **🛰 Täpsuse soojuskaart** | Kui hea on GPS/RTK fikseering üle kogu su krundi |
 | **📡 Ühenduse soojuskaart** | Kui terve on RTK tugijaama ↔ niiduki raadioühendus igas kohas |
 | **🌱 Värskus** | Iga tsoon värvitud selle järgi, kui kaua on möödas viimasest täielikust niitmisest |
+| **📍 Märgistus vea korral** | Asetab markeri kohta, kus niiduk sattus teie valitud veakoodile — kogu pargi ulatuses |
 
 **Täpsuse soojuskaardil** ja **Ühenduse soojuskaardil** on oma lehekülg:
 **[RTK ja ühenduse soojuskaardid](RTK-and-Link-Heat-Maps-et)**. **Värskust** käsitleb
@@ -73,6 +74,17 @@ See on see, mis näitab sulle **vahelejäänud ribasid ja kattumist**.
 - Hoitakse **iga niiduki kohta** ja jääb püsima üle kaardi liigutamise, suurendamise, taasühendamiste, rakenduse taaskäivituste ja niidukite vahetamise.
 
 **Ametlikust Lymow rakendusest alustatud niitmised.** Kui niitmine alustatakse ametlikust rakendusest — või selle sees seatud ajakavast — ei ütle niiduk Toolkitile kunagi, milliseid tsoone see niitmine katab; ta teatab tsoonidest ainult siis, kui need lõpetab. Toolkitist alustatud niitmisi see ei mõjuta. Praktikas: kui rakendusest alustatud niitmine tühistatakse poole peal, ei oska Toolkit öelda, millisesse tsooni see osaline värv kuulub, seega tühjendatakse see järgmise niitmise alguses, mitte ei säilitata. Lõpetatud tsoonid salvestatakse mõlemal juhul õigesti.
+
+### Märgistus vea korral üksikasjalikult 🧰
+
+Lüliti **📍 Märgistus vea korral** asetab värvilise, puudutatava **markeri kaardile täpselt sinna, kus niiduk sattus veale** — nii saate minna otse murul asuvasse probleemkohta, selle asemel et arvata, kus viga tekkis.
+
+- Avage selle **⚙️** ja valige **vea- või hoiatuskoodid**, mis teid huvitavad (näiteks *E44 — Põrkeraud kinni*). Loend on sama veakataloog, mida niiduk teatab, seega ei kaldu see kunagi kõrvale. Vajutage koodi lisamiseks **＋**, eemaldamiseks **✕** ja seejärel **Salvesta**.
+- Koodid ja markeri värv on **globaalsed — need kehtivad iga niiduki kohta**. See on Pargirežiim: iga niiduki vead ilmuvad **reaalajas** ühele jagatud kaardile ja iga marker on **märgistatud niidukiga**, mis selle esile kutsus (viige kursor markeri kohale või puudutage seda, et näha, milline), nii et kattuvad markerid ei ole kunagi mitmetähenduslikud.
+- Märgistatakse ainult vead, mis tekivad **pärast kihi sisselülitamist** — vanemaid vigu tagantjärele ei kanta. Selle väljalülitamine ja uuesti sisselülitamine alustab loendust otsast.
+- Kui niidukil **puudub vea tekkimise hetkel aktiivne satelliitfikseering** — ootel, dokis või just siis, kui see peatus —, kasutab marker selle niiduki **viimast teadaolevat asukohta** ja on märgitud **ligikaudseks** (katkendjoonega ääris ja `~` sildil). See ei mõtle asukohta kunagi välja.
+- Iga märgistatud viga kirjutatakse ka **Sündmuste logisse** koos laius- ja pikkuskraadiga, nii et markerid **ilmuvad pärast uuesti laadimist taas**.
+- Üks **markeri värv** kõigi vigade jaoks, seatud ⚙️-menüüs nagu teised kaardivärvid, ja salvestatud eri brauserites. Puudutage markerit, et näha niidukit, koodi, kellaaega ja täpset asukohta.
 
 ### Kaart jätab meelde, kuhu selle jätsid *(v1.47)*
 

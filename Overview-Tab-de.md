@@ -66,6 +66,7 @@ Eine Reihe von Schaltern steuert, was darüber gezeichnet wird. Jeder merkt sich
 | **🛰 Präzisions-Heatmap** | Wie gut der GPS/RTK-Fix über dein Grundstück hinweg ist |
 | **📡 Verbindungs-Heatmap** | Wie gesund die Funkverbindung RTK-Basisstation ↔ Mäher an jeder Stelle ist |
 | **🌱 Zonenfrische** | Jede Zone eingefärbt danach, wie lange sie zuletzt vollständig gemäht wurde |
+| **📍 Bei Fehler markieren** | Setzt eine Markierung an der Stelle, an der ein Mäher auf einen von Ihnen gewählten Fehlercode gestoßen ist — über die gesamte Flotte hinweg |
 
 **Präzisions-Heatmap** und **Verbindungs-Heatmap** haben ihre eigene Seite:
 **[RTK- und Verbindungs-Heatmaps](RTK-and-Link-Heat-Maps-de)**. Die **Zonenfrische** wird in
@@ -111,6 +112,17 @@ Mähvorgang abdecken wird; er meldet Zonen nur, sobald er sie abgeschlossen hat.
 sind nicht betroffen. In der Praxis: Wird ein aus der App gestartener Mähvorgang unterwegs abgebrochen, kann das
 Toolkit nicht erkennen, zu welcher Zone diese Teilfärbung gehört, also wird sie beim Start des nächsten Mähvorgangs
 gelöscht statt behalten. Abgeschlossene Zonen werden in beiden Fällen korrekt erfasst.
+
+### Bei Fehler markieren im Detail 🧰
+
+Der Umschalter **📍 Bei Fehler markieren** setzt eine farbige, antippbare **Markierung auf die Karte an genau der Stelle, an der ein Mäher auf einen Fehler gestoßen ist** — so gehen Sie direkt zur Problemstelle auf Ihrem Rasen, statt zu raten, wo ein Fehler aufgetreten ist.
+
+- Öffnen Sie das zugehörige **⚙️** und wählen Sie die **Fehler- oder Warncodes**, die Sie interessieren (zum Beispiel *E44 — Stoßstange klemmt*). Die Liste ist derselbe Fehlerkatalog, den der Mäher meldet, sie weicht also nie ab. Drücken Sie **＋**, um einen Code hinzuzufügen, **✕**, um einen zu entfernen, und dann **Speichern**.
+- Die Codes und die Markierungsfarbe sind **global — sie gelten für jeden Mäher**. Das ist der Flottenmodus: Die Fehler jedes Mähers erscheinen **live** auf der einen gemeinsamen Karte, und jede Markierung ist **mit dem Mäher beschriftet**, der sie ausgelöst hat (fahren Sie mit dem Zeiger über eine Markierung oder tippen Sie sie an, um zu sehen, welcher es war), sodass überlappende Markierungen nie mehrdeutig sind.
+- Nur Fehler, die **auftreten, nachdem Sie das Overlay eingeschaltet haben**, werden markiert — ältere Fehler werden nicht nachträglich eingetragen. Schalten Sie es aus und wieder ein, beginnt die Zählung von vorn.
+- Hat ein Mäher in dem Moment, in dem der Fehler auftritt, **keinen aktiven Satelliten-Fix** — bereit, angedockt oder genau beim Anhalten —, verwendet die Markierung die **letzte bekannte Position** dieses Mähers und wird als **ungefähr** gekennzeichnet (gestrichelter Umriss und ein `~` an der Beschriftung). Sie erfindet niemals eine Position.
+- Jeder markierte Fehler wird zudem mit Breiten- und Längengrad in das **Ereignisprotokoll** geschrieben, sodass die Markierungen **nach einem Neuladen wieder erscheinen**.
+- Eine **Markierungsfarbe** für alle Fehler, im ⚙️ eingestellt wie die anderen Kartenfarben und browserübergreifend gespeichert. Tippen Sie auf eine Markierung, um Mäher, Code, Uhrzeit und die genaue Position zu sehen.
 
 ### Die Karte merkt sich, wo du warst *(v1.47)*
 

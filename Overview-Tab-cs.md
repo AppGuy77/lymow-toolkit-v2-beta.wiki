@@ -66,6 +66,7 @@ potvrdit, zobrazí se název samotný, a ne slovo, za kterým si nelze stát.
 | **🛰 Teplotní mapa přesnosti** | Jak dobrý je fix GPS/RTK po celém vašem pozemku |
 | **📡 Teplotní mapa spojení** | Jak zdravý je rádiový spoj mezi základnou RTK ↔ sekačkou v jednotlivých místech |
 | **🌱 Čerstvost** | Každá zóna obarvená podle toho, jak dlouho je od jejího posledního úplného posekání |
+| **📍 Označit při chybě** | Umístí značku tam, kde sekačka narazila na vámi zvolený kód závady — v rámci celé flotily |
 
 **Teplotní mapa přesnosti** a **Teplotní mapa spojení** mají vlastní stránku:
 **[Teplotní mapy RTK a spojení](RTK-and-Link-Heat-Maps-cs)**. **Čerstvost** je popsána v
@@ -111,6 +112,17 @@ zóny až tak, jak je dokončuje. Sekání spuštěná z Toolkitu to nijak neovl
 sekání spuštěné z aplikace zruší v půlce, Toolkit nedokáže poznat, ke které zóně to částečné
 vybarvení patří, takže se při spuštění dalšího sekání smaže, místo aby se uchovalo. Zóny, které se
 dokončí, se v obou případech zaznamenají správně.
+
+### Označit při chybě podrobně 🧰
+
+Přepínač **📍 Označit při chybě** umístí barevnou, klepnutelnou **značku na mapu přesně na místo, kde sekačka narazila na závadu** — můžete tak jít rovnou k problémovému místu na trávníku, místo abyste hádali, kde k chybě došlo.
+
+- Otevřete jeho **⚙️** a vyberte **kódy chyb nebo varování**, které vás zajímají (například *E44 — Nárazník zablokován*). Seznam je stejný katalog závad, který sekačka hlásí, takže se nikdy nerozejde. Stisknutím **＋** přidáte kód, **✕** jej odeberete, poté **Uložit**.
+- Kódy a barva značky jsou **globální — platí pro každou sekačku**. To je Režim flotily: závady každé sekačky se objevují **živě** na jedné sdílené mapě a každá značka je **označena sekačkou**, která ji vyvolala (najeďte na značku nebo na ni klepněte, abyste viděli, o kterou jde), takže překrývající se značky nejsou nikdy nejednoznačné.
+- Označují se pouze závady, které nastanou **poté, co překryv zapnete** — starší závady se zpětně nedoplňují. Vypnutí a opětovné zapnutí spustí odpočet znovu.
+- Pokud sekačka v okamžiku výskytu závady **nemá aktivní satelitní fix** — je nečinná, v doku nebo právě když se zastavila —, značka použije **poslední známou polohu** dané sekačky a je označena jako **přibližná** (přerušovaný obrys a `~` na popisku). Nikdy si polohu nevymýšlí.
+- Každá označená závada se také zapíše do **Protokolu událostí** s její zeměpisnou šířkou a délkou, takže se značky **po opětovném načtení znovu objeví**.
+- Jedna **barva značky** pro všechny závady, nastavená v ⚙️ stejně jako ostatní barvy mapy a uložená napříč prohlížeči. Klepnutím na značku zobrazíte sekačku, kód, čas a přesnou polohu.
 
 ### Mapa si pamatuje, kde jste ji nechali *(v1.47)*
 

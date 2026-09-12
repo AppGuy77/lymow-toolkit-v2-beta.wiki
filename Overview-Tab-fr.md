@@ -66,6 +66,7 @@ Une rangée d'interrupteurs contrôle ce qui est peint par-dessus. Chacun se sou
 | **🛰 Carte de chaleur de précision** | La qualité de la position GPS/RTK sur l'ensemble de votre propriété |
 | **📡 Carte de chaleur de liaison** | La santé de la liaison radio base RTK ↔ tondeuse à chaque endroit |
 | **🌱 Fraîcheur** | Chaque zone colorée selon le temps écoulé depuis sa dernière tonte complète |
+| **📍 Marquage sur erreur** | Dépose un repère à l'endroit où une tondeuse a rencontré un code de défaut que vous avez choisi — sur l'ensemble de la flotte |
 
 **Carte de chaleur de précision** et **Carte de chaleur de liaison** ont leur propre page :
 **[Cartes de chaleur RTK et de liaison](RTK-and-Link-Heat-Maps-fr)**. **Fraîcheur** est traitée dans
@@ -111,6 +112,17 @@ signale les zones qu'à mesure qu'elle les termine. Les tontes lancées depuis l
 tonte lancée depuis l'application est annulée en cours de route, le Toolkit ne peut pas savoir à quelle zone appartient cette peinture partielle,
 elle est donc effacée au démarrage de la tonte suivante plutôt que conservée. Les zones terminées sont enregistrées
 correctement dans les deux cas.
+
+### Le Marquage sur erreur en détail 🧰
+
+Le bouton **📍 Marquage sur erreur** dépose un **repère coloré et cliquable sur la carte, à l'endroit exact où une tondeuse a rencontré un défaut** — vous pouvez ainsi vous rendre directement à l'endroit problématique de votre pelouse au lieu de deviner où une erreur s'est produite.
+
+- Ouvrez son **⚙️** et choisissez les **codes d'erreur ou d'avertissement** qui vous intéressent (par exemple *E44 — Pare-chocs coincé*). La liste correspond au même catalogue de défauts que la tondeuse signale, elle ne dévie donc jamais. Appuyez sur **＋** pour ajouter un code, sur **✕** pour en retirer un, puis sur **Enregistrer**.
+- Les codes et la couleur du repère sont **globaux — ils s'appliquent à chaque tondeuse**. C'est le Mode flotte : les défauts de chaque tondeuse apparaissent **en direct** sur la carte partagée unique, et chaque repère est **étiqueté avec la tondeuse** qui l'a déclenché (survolez un repère ou touchez-le pour voir laquelle) afin que des repères superposés ne soient jamais ambigus.
+- Seuls les défauts survenus **après l'activation du calque** sont marqués — il n'y a pas de report rétroactif des défauts plus anciens. Le désactiver puis le réactiver remet le compteur à zéro.
+- Si une tondeuse n'a **pas de position satellite active** au moment où le défaut survient — en veille, à la station ou juste au moment où elle s'est arrêtée —, le repère utilise la **dernière position connue** de cette tondeuse et est signalé comme **approximatif** (un contour en pointillés et un `~` sur l'étiquette). Il n'invente jamais de position.
+- Chaque défaut marqué est aussi consigné dans le **Journal des événements** avec sa latitude et sa longitude, de sorte que les repères **réapparaissent après un rechargement**.
+- Une seule **couleur de repère** pour tous les défauts, réglée dans le ⚙️ comme les autres couleurs de la carte, et enregistrée d'un navigateur à l'autre. Touchez un repère pour connaître la tondeuse, le code, l'heure et la position exacte.
 
 ### La carte se souvient d'où vous l'avez laissée *(v1.47)*
 

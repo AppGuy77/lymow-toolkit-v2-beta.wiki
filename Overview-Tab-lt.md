@@ -66,6 +66,7 @@ Perjungiklių eilutė valdo, kas piešiama ant viršaus. Kiekvienas įsimena, ar
 | **🛰 Tikslumo žemėlapis** | Kiek geras GPS/RTK tikslumas visame jūsų sklype |
 | **📡 Ryšio žemėlapis** | Kiek sveikas RTK bazės ↔ vejapjovės radijo ryšys kiekvienoje vietoje |
 | **🌱 Šviežumas** | Kiekviena zona nuspalvinta pagal tai, kiek laiko praėjo nuo paskutinio visiško nupjovimo |
+| **📍 Klaidos žymėjimas** | Uždeda žymeklį ten, kur vejapjovė aptiko jūsų pasirinktą gedimo kodą — visame parke |
 
 **Tikslumo žemėlapis** ir **Ryšio žemėlapis** turi savo puslapį:
 **[RTK ir ryšio žemėlapiai](RTK-and-Link-Heat-Maps-lt)**. **Šviežumas** aprašytas
@@ -111,6 +112,17 @@ tik praneša zonas, kai jas baigia. Pjovimams, pradėtiems iš Toolkit, tai netu
 iš programėlės pradėtas pjovimas atšaukiamas pusiaukelėje, Toolkit negali pasakyti, kuriai zonai priklauso tie daliniai
 dažai, todėl jie išvalomi prasidėjus kitam pjovimui, o ne paliekami. Baigtos zonos abiem atvejais
 užrašomos teisingai.
+
+### Klaidos žymėjimas išsamiai 🧰
+
+Jungiklis **📍 Klaidos žymėjimas** uždeda spalvotą, paliečiamą **žymeklį žemėlapyje tiksliai toje vietoje, kur vejapjovė aptiko gedimą** — taip galite nueiti tiesiai į problemišką vietą savo vejoje, užuot spėlioję, kur įvyko klaida.
+
+- Atidarykite jo **⚙️** ir pasirinkite **klaidų ar įspėjimų kodus**, kurie jums rūpi (pavyzdžiui, *E44 — Buferis užstrigo*). Sąrašas yra tas pats gedimų katalogas, kurį praneša vejapjovė, todėl jis niekada nenukrypsta. Paspauskite **＋**, kad pridėtumėte kodą, **✕**, kad pašalintumėte, tada **Išsaugoti**.
+- Kodai ir žymeklio spalva yra **visuotiniai — jie taikomi kiekvienai vejapjovei**. Tai Parko režimas: kiekvienos vejapjovės gedimai rodomi **tiesiogiai** viename bendrame žemėlapyje, o kiekvienas žymeklis yra **pažymėtas vejapjove**, kuri jį sukėlė (užveskite pelės žymeklį ant žymeklio arba jį palieskite, kad pamatytumėte, kuri), todėl persidengiantys žymekliai niekada nėra dviprasmiški.
+- Žymimi tik gedimai, įvykę **po to, kai įjungiate sluoksnį** — senesni gedimai atgaline data nežymimi. Jį išjungus ir vėl įjungus, skaičiavimas pradedamas iš naujo.
+- Jei vejapjovė gedimo atsiradimo metu **neturi aktyvios palydovinės pozicijos** — laukia, yra doke arba kaip tik jai sustojus —, žymeklis naudoja tos vejapjovės **paskutinę žinomą padėtį** ir pažymimas kaip **apytikslis** (brūkšninis kontūras ir `~` etiketėje). Jis niekada nesugalvoja padėties.
+- Kiekvienas pažymėtas gedimas taip pat įrašomas į **Įvykių žurnalą** su savo platuma ir ilguma, todėl žymekliai **grįžta po pakartotinio įkėlimo**.
+- Viena **žymeklio spalva** visiems gedimams, nustatoma ⚙️ kaip ir kitos žemėlapio spalvos, ir išsaugoma įvairiose naršyklėse. Palieskite žymeklį, kad pamatytumėte vejapjovę, kodą, laiką ir tikslią padėtį.
 
 ### Žemėlapis įsimena, kur jį palikote *(v1.47)*
 

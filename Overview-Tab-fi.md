@@ -67,6 +67,7 @@ Rivi kytkimiä säätää, mitä piirretään päälle. Kukin muistaa, jätitkö
 | **🛰 Tarkkuuskartta** | Kuinka hyvä GPS-/RTK-paikannus on eri puolilla tonttiasi |
 | **📡 Yhteyskartta** | Kuinka terve RTK-tukiaseman ↔ leikkurin radioyhteys on kussakin kohdassa |
 | **🌱 Tuoreus** | Jokainen alue väritettynä sen mukaan, kuinka kauan sitten se on täysin leikattu |
+| **📍 Virhemerkintä** | Pudottaa merkin kohtaan, jossa leikkuri kohtasi valitsemanne vikakoodin — koko laivaston laajuudelta |
 
 **Tarkkuuskartta** ja **Yhteyskartta** saavat oman sivunsa:
 **[RTK- ja yhteyskartat](RTK-and-Link-Heat-Maps-fi)**. **Tuoreus** käsitellään sivulla
@@ -114,6 +115,17 @@ kattaa; se ilmoittaa alueet vasta saatuaan ne valmiiksi. Toolkitista aloitetut l
 Käytännössä: jos sovelluksesta aloitettu leikkuu peruutetaan kesken, Toolkit ei osaa sanoa, mille alueelle tuo
 osittainen maalaus kuuluu, joten se tyhjennetään seuraavan leikkuun alkaessa eikä säilytetä. Valmistuvat alueet
 tallennetaan oikein kummassakin tapauksessa.
+
+### Virhemerkintä yksityiskohtaisesti 🧰
+
+**📍 Virhemerkintä**-kytkin pudottaa värillisen, napautettavan **merkin kartalle täsmälleen siihen kohtaan, jossa leikkuri kohtasi vian** — näin voitte kävellä suoraan nurmikkonne ongelmakohtaan sen sijaan, että arvailisitte, missä virhe tapahtui.
+
+- Avatkaa sen **⚙️** ja valitkaa **virhe- tai varoituskoodit**, jotka teitä kiinnostavat (esimerkiksi *E44 — Puskuri jumissa*). Luettelo on sama vikaluettelo, jonka leikkuri raportoi, joten se ei koskaan poikkea. Painakaa **＋** lisätäksenne koodin, **✕** poistaaksenne sen ja sitten **Tallenna**.
+- Koodit ja merkin väri ovat **yleisiä — ne koskevat jokaista leikkuria**. Tämä on Laivastotila: jokaisen leikkurin viat näkyvät **reaaliajassa** yhdellä yhteisellä kartalla, ja jokainen merkki on **merkitty sen leikkurin nimellä**, joka sen aiheutti (viekää osoitin merkin päälle tai napauttakaa sitä nähdäksenne, mikä se on), joten päällekkäiset merkit eivät ole koskaan monitulkintaisia.
+- Vain viat, jotka tapahtuvat **sen jälkeen, kun kytkette päällyksen päälle**, merkitään — vanhempia vikoja ei merkitä takautuvasti. Sen sammuttaminen ja uudelleen kytkeminen aloittaa laskennan alusta.
+- Jos leikkurilla **ei ole aktiivista satelliittipaikannusta** vian tapahtumahetkellä — valmiustilassa, telakassa tai juuri kun se pysähtyi —, merkki käyttää kyseisen leikkurin **viimeisintä tunnettua sijaintia** ja merkitään **likimääräiseksi** (katkoviivareunus ja `~` nimiössä). Se ei koskaan keksi sijaintia.
+- Jokainen merkitty vika kirjataan myös **Tapahtumalokiin** leveys- ja pituusasteineen, joten merkit **palaavat uudelleenlatauksen jälkeen**.
+- Yksi **merkin väri** kaikille vioille, asetettu ⚙️-valikossa kuten muutkin kartan värit, ja tallennettu eri selainten välillä. Napauttakaa merkkiä nähdäksenne leikkurin, koodin, ajan ja tarkan sijainnin.
 
 ### Kartta muistaa, mihin sen jätit *(v1.47)*
 

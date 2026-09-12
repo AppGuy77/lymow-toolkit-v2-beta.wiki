@@ -1,5 +1,18 @@
 # Release History (v2 Beta)
 
+## v2.4.0-beta — 2026-09-12
+
+**Plot on Error — see exactly where a mower hit a fault.** Turn on the new **📍 Plot on Error** overlay on
+the Map tab, pick the error or warning codes you care about in its ⚙️, and whenever a mower hits one of those
+codes a colored, tappable marker drops on the map at the spot it happened — labeled with the mower — so you
+can walk straight to the trouble spot on your lawn. It covers your whole fleet at once: the codes and marker
+color you pick apply to every mower, and each mower's faults appear on the one shared map, live. Markers show
+only for faults after you switch it on. If a mower has no live satellite fix at that moment (idle, docked, or
+right as it stopped) it uses that mower's last known position and marks the pin approximate. Every plotted
+fault is also written to the Event log with its latitude and longitude. The map's overlay switches (Mowed,
+Precision heat, Link heat, Freshness, and now Plot on Error) now sit together on one row under the map
+controls.
+
 ## v2.3.1-beta — 2026-09-12
 
 **Start any ready mower even while another one is mowing.** In Fleet Mode the Mow button is now always on the

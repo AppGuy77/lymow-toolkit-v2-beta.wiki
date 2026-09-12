@@ -51,6 +51,7 @@ Egy sor kapcsoló szabályozza, mi kerül rá a tetejére. Mindegyik megjegyzi, 
 | **🛰 Pontossági hőtérkép** | Milyen jó a GPS/RTK-fix a telek egészén |
 | **📡 Kapcsolati hőtérkép** | Mennyire egészséges az RTK-bázis ↔ fűnyíró rádiókapcsolat az egyes pontokon |
 | **🌱 Frissesség** | Minden zóna aszerint színezve, mennyi ideje volt utoljára teljesen lenyírva |
+| **📍 Jelölés hibánál** | Jelölőt helyez oda, ahol egy fűnyíró az Ön által kiválasztott hibakódba ütközött — az egész flottán belül |
 
 A **Pontossági hőtérkép** és a **Kapcsolati hőtérkép** külön oldalt kap: **[RTK- és kapcsolati hőtérképek](RTK-and-Link-Heat-Maps-hu)**. A **Frissesség** a **[Naptár és ütemezés](Calendar-and-Scheduling-hu)** oldalon szerepel.
 
@@ -71,6 +72,17 @@ Ez az, amelyik megmutatja a **kihagyott sávokat és az átfedést**.
 - **Fűnyírónként** megőrizve, és túléli a nézet mozgatását, nagyítását, az újracsatlakozásokat, az alkalmazás újraindítását és a fűnyírók közötti váltást.
 
 **A hivatalos Lymow-alkalmazásból indított nyírások.** Amikor egy nyírás a hivatalos alkalmazásból indul – vagy egy abban beállított ütemezésből –, a fűnyíró soha nem közli a Toolkittel, mely zónákat fedi le az a nyírás; csak akkor jelenti a zónákat, ahogy befejezi őket. A Toolkitből indított nyírásokat ez nem érinti. A gyakorlatban: ha egy alkalmazásból indított nyírást menet közben megszakítanak, a Toolkit nem tudja megállapítani, melyik zónához tartozik az a részleges festés, ezért a következő nyírás indításakor törlődik, nem pedig megmarad. A befejezett zónák mindkét esetben helyesen rögzülnek.
+
+### A Jelölés hibánál részletesen 🧰
+
+A **📍 Jelölés hibánál** kapcsoló egy színes, megérinthető **jelölőt helyez a térképre pontosan arra a helyre, ahol egy fűnyíró hibába ütközött** — így egyenesen a gyep problémás pontjához mehet, ahelyett hogy találgatná, hol történt a hiba.
+
+- Nyissa meg a **⚙️** menüjét, és válassza ki az Önt érdeklő **hiba- vagy figyelmeztetéskódokat** (például *E44 — Lökhárító beszorult*). A lista ugyanaz a hibakatalógus, amelyet a fűnyíró jelent, így soha nem tér el. A **＋** gombbal kódot ad hozzá, a **✕** gombbal eltávolít egyet, majd **Mentés**.
+- A kódok és a jelölő színe **globálisak — minden fűnyíróra vonatkoznak**. Ez a Flottamód: az egyes fűnyírók hibái **élőben** jelennek meg az egyetlen közös térképen, és minden jelölő **fel van címkézve azzal a fűnyíróval**, amelyik kiváltotta (vigye a mutatót egy jelölő fölé, vagy érintse meg, hogy lássa, melyik az), így az egymást átfedő jelölők soha nem többértelműek.
+- Csak azok a hibák kerülnek megjelölésre, amelyek **a réteg bekapcsolása után** történnek — a régebbi hibák visszamenőleg nem kerülnek felvitelre. Ha kikapcsolja, majd újra bekapcsolja, a számlálás elölről kezdődik.
+- Ha egy fűnyírónak a hiba bekövetkeztekor **nincs élő műholdas fixe** — tétlen, dokkolva, vagy éppen amikor megállt —, a jelölő az adott fűnyíró **utolsó ismert pozícióját** használja, és **hozzávetőlegesként** van megjelölve (szaggatott körvonal és egy `~` a címkén). Soha nem talál ki pozíciót.
+- Minden megjelölt hiba az **Eseménynaplóba** is bekerül a szélességi és hosszúsági fokával együtt, így a jelölők **újratöltés után visszatérnek**.
+- Egyetlen **jelölőszín** minden hibához, a ⚙️ menüben beállítva, mint a többi térképszín, és böngészők között elmentve. Érintsen meg egy jelölőt a fűnyíró, a kód, az időpont és a pontos pozíció megtekintéséhez.
 
 ### A térkép megjegyzi, hol hagyta *(v1.47)*
 

@@ -66,6 +66,7 @@ Uma fila de interruptores controla o que é pintado por cima. Cada um lembra-se 
 | **🛰 Calor de precisão** | Quão boa é a posição de GPS/RTK em toda a sua propriedade |
 | **📡 Calor da ligação** | Quão saudável é a ligação de rádio entre a estação base RTK ↔ robô em cada ponto |
 | **🌱 Frescura** | Cada zona colorida consoante há quanto tempo foi totalmente cortada pela última vez |
+| **📍 Marcação no erro** | Coloca um marcador onde um robô encontrou um código de falha que você escolheu — em toda a frota |
 
 **Calor de precisão** e **Calor da ligação** têm a sua própria página:
 **[Mapas de calor de RTK e da ligação](RTK-and-Link-Heat-Maps-pt)**. A **Frescura** é abordada em
@@ -114,6 +115,17 @@ partir do Toolkit não são afetados. Na prática: se um corte iniciado pela apl
 meio, o Toolkit não consegue saber a que zona pertence essa pintura parcial, por isso é limpa quando
 o corte seguinte começa em vez de ser mantida. As zonas que terminam são registadas corretamente em
 qualquer dos casos.
+
+### Marcação no erro em detalhe 🧰
+
+O interruptor **📍 Marcação no erro** coloca um **marcador colorido e tocável no mapa no ponto exato onde um robô encontrou uma falha** — assim pode dirigir-se diretamente ao ponto problemático do seu relvado em vez de adivinhar onde ocorreu um erro.
+
+- Abra o seu **⚙️** e escolha os **códigos de erro ou de aviso** que lhe interessam (por exemplo *E44 — Para-choques encravado*). A lista é o mesmo catálogo de falhas que o robô comunica, por isso nunca se desvia. Prima **＋** para adicionar um código, **✕** para remover um e, depois, **Guardar**.
+- Os códigos e a cor do marcador são **globais — aplicam-se a cada robô**. Isto é o Modo frota: as falhas de cada robô aparecem **em direto** no único mapa partilhado, e cada marcador está **identificado com o robô** que a originou (passe o cursor sobre um marcador, ou toque-lhe, para ver qual é), de modo que marcadores sobrepostos nunca são ambíguos.
+- Só são marcadas as falhas que ocorrem **depois de ativar a sobreposição** — não há marcação retroativa de falhas mais antigas. Desativá-la e voltar a ativá-la reinicia a contagem.
+- Se um robô **não tiver uma posição de satélite ativa** no momento em que a falha ocorre — inativo, na base ou mesmo quando parou —, o marcador usa a **última posição conhecida** desse robô e é assinalado como **aproximado** (um contorno tracejado e um `~` no rótulo). Nunca inventa uma posição.
+- Cada falha marcada é também registada no **Registo de eventos** com a sua latitude e longitude, para que os marcadores **reapareçam após um recarregamento**.
+- Uma única **cor de marcador** para todas as falhas, definida no ⚙️ como as restantes cores do mapa, e guardada entre navegadores. Toque num marcador para ver o robô, o código, a hora e a posição exata.
 
 ### O mapa lembra-se de onde o deixou *(v1.47)*
 
