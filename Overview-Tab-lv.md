@@ -43,7 +43,7 @@ Jūsu īstās RTK zonas, uzzīmētas virs satelīta vai ielu attēliem.
 - **📷 Kameras ikona** (augšējā labajā stūrī) atver tiešraides skatu, neatstājot karti. Kamera vairs nav tikai skatīšanai: **Turpināt / Pauze**, **Uz staciju** (kas kļūmes gadījumā kļūst par **⚠ Notīrīt kļūmi**) un **Atcelt uzdevumu** atrodas tieši uz attēla, tāpēc jūs varat rīkoties pēc tā, ko redzat — notīrīt kļūmi, nosūtīt uz staciju, atcelt — neaizverot kameru. Baneris pasaka, ja pļāvējs ir apstājies kļūmes dēļ. Slēdzis **Turēt kameru ieslēgtu** (uznirstošajā logā un tā pilnekrāna režīmā) uztur tiešraides skatu darbībā, kad noklikšķināt citā logā vai minimizējat, tā vietā, lai apstātos datu taupīšanas dēļ — tas ietekmē tikai šo kameru, nekad tālvadību, un 4G tīklā tas turpina izmantot mobilos datus, kamēr logs ir paslēpts.
 - **🎯 Centrēt uz pļāvēju** (tieši zem kameras ikonas) pārvieto karti uz pļāvēju un pietuvina
   tam — noderīgi, kad esat aizvirzījuši skatu, apskatot visu īpašumu, vai esat pietuvinājuši zonu
-  un neatrodat mašīnu. Tas pārvieto tikai karti: pļāvējs netiek aiztikts, un jūsu pārklājumi un
+  un neatrodat mašīnu. Flotes režīmā, kad vienā kartē ir vairāki pļāvēji, tas atver izvēli, lai jūs izvēlētos, uz kuru pļāvēju centrēt; pļāvējs, kas vēl nav ziņojis par tiešraides pozīciju, tiek rādīts, bet pelēkots. Tas pārvieto tikai karti: pļāvējs netiek aiztikts, un jūsu pārklājumi un
   attēlu izlīdzinājums paliek, kā bija. Tas tikai **pietuvina**, tāpēc, uzsitot to, kad jau esat
   tuvu, tas atkārtoti centrē, neatvelkot jūs atpakaļ, un pēc tam neseko līdzi pastāvīgi.
 

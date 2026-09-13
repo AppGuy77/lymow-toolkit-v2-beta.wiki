@@ -43,7 +43,7 @@ Tus zonas RTK reales, dibujadas sobre imágenes de satélite o de callejero.
 - **📷 Icono de cámara** (arriba a la derecha) abre la vista en directo sin salir del mapa. La cámara ya no es solo de visualización: **Reanudar / Pausar**, **Estación** (que se convierte en **⚠ Borrar error** cuando hay un error) y **Cancelar tarea** están justo sobre la imagen, así que puedes actuar sobre lo que ves — borrar un error, enviar a la estación, cancelar — sin cerrar la cámara. Un banner te avisa si el robot se ha detenido por un error. Un interruptor **Mantener la cámara encendida** (en la ventana emergente y en su pantalla completa) mantiene la vista en directo funcionando cuando haces clic en otra ventana o la minimizas, en lugar de detenerse para ahorrar datos — solo afecta a esta cámara, nunca al control remoto, y en 4G sigue usando datos móviles mientras la ventana está oculta.
 - **🎯 Centrar en el robot** (justo debajo del icono de cámara) lleva el mapa hasta el robot y hace zoom
   sobre él — para cuando te has desplazado mirando toda la finca, o estás ampliando una zona
-  y no encuentras la máquina. Solo mueve el mapa: el robot no se toca, y tus capas y la
+  y no encuentras la máquina. En el modo flota, con varios robots en el mismo mapa, abre un selector para que elijas en qué robot centrar; un robot que aún no ha informado de una posición en vivo se muestra, pero en gris. Solo mueve el mapa: el robot no se toca, y tus capas y la
   alineación de imágenes se quedan como estaban. Solo **acerca** el zoom, así que tocarlo cuando ya estás
   cerca vuelve a centrar sin alejarte de golpe, y después no sigue al robot.
 

@@ -43,7 +43,7 @@ Oikeat RTK-alueesi piirrettyinä satelliitti- tai katukartan päälle.
 - **📷 Kamerakuvake** (oikeassa yläkulmassa) avaa livenäkymän poistumatta kartalta. Kamera ei ole enää pelkkä katselunäkymä: **Jatka / Keskeytä**, **Latausasemalle** (josta tulee **⚠ Kuittaa vika** vian sattuessa) ja **Peruuta tehtävä** ovat suoraan kuvassa, joten voit toimia näkemäsi perusteella — kuitata vian, lähettää latausasemalle, peruuttaa — sulkematta kameraa. Banneri kertoo, jos leikkuri on pysähtynyt vikaan. **Pidä kamera päällä** -kytkin (ponnahdusikkunassa ja sen koko näytön tilassa) pitää livenäkymän käynnissä, kun siirryt toiseen ikkunaan tai pienennät ikkunan, sen sijaan että se pysähtyisi säästääkseen dataa — se vaikuttaa vain tähän kameraan, ei koskaan kauko-ohjaukseen, ja 4G:llä se jatkaa mobiilidatan käyttöä ikkunan ollessa piilossa.
 - **🎯 Keskitä leikkuriin** (heti kamerakuvakkeen alla) siirtää kartan leikkurin kohdalle ja zoomaa
   siihen — kun olet vierittänyt sivuun katsomaan koko tonttia tai olet zoomannut alueeseen etkä löydä
-  konetta. Se liikuttaa vain karttaa: leikkuriin ei kosketa, ja päällykset sekä kuvan kohdistus pysyvät
+  konetta. Laivastotilassa, kun samalla kartalla on useita leikkureita, se avaa valitsimen, jotta valitset, mihin leikkuriin keskitetään; leikkuri, joka ei ole vielä ilmoittanut live-sijaintia, näytetään mutta himmennettynä. Se liikuttaa vain karttaa: leikkuriin ei kosketa, ja päällykset sekä kuvan kohdistus pysyvät
   ennallaan. Se zoomaa vain **lähemmäs**, joten napautus lähellä ollessasi keskittää uudelleen
   nykäisemättä sinua kauemmas, eikä se jatka seuraamista jälkeenpäin.
 

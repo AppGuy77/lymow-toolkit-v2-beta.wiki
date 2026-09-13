@@ -52,7 +52,9 @@ Your real RTK zones, drawn over satellite or street imagery.
   camera, never remote control, and on 4G it keeps using cellular data while the window is hidden.
 - **🎯 Center on the mower** (just below the camera icon) jumps the map to the mower and zooms in
   on it — for when you've panned off looking at the whole property, or you're zoomed into a zone
-  and can't find the machine. It only moves the map: the mower isn't touched, and your overlays and
+  and can't find the machine. In Fleet Mode, with several mowers on the one map, it opens a picker
+  so you choose which mower to center on; a mower that hasn't reported a live position yet is shown
+  but greyed out. It only moves the map: the mower isn't touched, and your overlays and
   imagery alignment stay as they were. It zooms **in** only, so tapping it while you're already
   close re-centers without yanking you back out, and it doesn't keep following afterward.
 

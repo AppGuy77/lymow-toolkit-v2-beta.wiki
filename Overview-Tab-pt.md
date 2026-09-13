@@ -43,7 +43,7 @@ As suas zonas RTK reais, desenhadas sobre imagens de satélite ou de mapa de rua
 - **📷 Ícone da câmara** (canto superior direito) abre a vista em direto sem sair do mapa. A câmara já não é apenas para visualização: **Retomar / Pausa**, **Estação** (que passa a **⚠ Limpar erro** quando há um erro) e **Cancelar tarefa** ficam mesmo sobre a imagem, para que possa agir sobre o que vê — limpar um erro, enviar para a estação, cancelar — sem fechar a câmara. Um aviso indica-lhe se o robô parou devido a um erro. Um interruptor **Manter a câmara ligada** (na janela emergente e no seu ecrã inteiro) mantém a vista em direto a funcionar quando clica noutra janela ou a minimiza, em vez de parar para poupar dados — afeta apenas esta câmara, nunca o controlo remoto, e em 4G continua a usar dados móveis enquanto a janela está oculta.
 - **🎯 Centrar no robô** (mesmo por baixo do ícone da câmara) salta com o mapa para o robô e amplia
   sobre ele — para quando se deslocou para ver toda a propriedade, ou está ampliado numa zona e não
-  encontra a máquina. Só move o mapa: o robô não é tocado, e as suas sobreposições e o alinhamento das
+  encontra a máquina. No modo frota, com vários robôs no mesmo mapa, abre um seletor para escolher em que robô centrar; um robô que ainda não comunicou uma posição em direto aparece, mas a cinzento. Só move o mapa: o robô não é tocado, e as suas sobreposições e o alinhamento das
   imagens ficam como estavam. Só amplia **para dentro**, por isso tocar quando já está perto volta a
   centrar sem o puxar para trás, e não continua a seguir depois disso.
 

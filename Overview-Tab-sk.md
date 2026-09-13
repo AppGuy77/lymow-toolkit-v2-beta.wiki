@@ -43,7 +43,7 @@ Vaše skutočné zóny RTK vykreslené nad satelitnými alebo uličnými snímka
 - **📷 Ikona kamery** (vpravo hore) otvorí živé zobrazenie bez toho, aby ste opustili mapu. Kamera už nie je len na sledovanie: priamo na obraze sú **Pokračovať / Pozastaviť**, **Do stanice** (ktoré sa pri chybe zmení na **⚠ Vymazať chybu**) a **Zrušiť úlohu**, takže môžete konať podľa toho, čo vidíte — vymazať chybu, poslať do stanice, zrušiť — bez zatvorenia kamery. Banner vám oznámi, ak sa kosačka zastavila pre chybu. Prepínač **Ponechať kameru zapnutú** (v okne aj v jeho celoobrazovkovom režime) udrží živé zobrazenie v chode, keď kliknete do iného okna alebo ho minimalizujete, namiesto toho, aby sa kvôli úspore dát zastavilo — týka sa len tejto kamery, nikdy diaľkového ovládania, a na 4G naďalej používa mobilné dáta, kým je okno skryté.
 - **🎯 Vycentrovať na kosačku** (hneď pod ikonou kamery) presunie mapu na kosačku a priblíži sa
   k nej — pre prípad, keď ste odišli pohľadom na celý pozemok, alebo ste priblížení v zóne
-  a nemôžete stroj nájsť. Posúva len mapu: kosačky sa to nedotkne a vaše prekrytia aj zarovnanie
+  a nemôžete stroj nájsť. V režime flotily, keď je na jednej mape niekoľko kosačiek, otvorí výber, aby ste vybrali, na ktorú kosačku vycentrovať; kosačka, ktorá zatiaľ nenahlásila živú polohu, sa zobrazí, ale sivo. Posúva len mapu: kosačky sa to nedotkne a vaše prekrytia aj zarovnanie
   snímok zostanú tak, ako boli. Iba **približuje**, takže ťuknutie, keď ste už blízko, len znova
   vycentruje bez toho, aby vás vytrhlo naspäť, a potom nič ďalej nesleduje.
 

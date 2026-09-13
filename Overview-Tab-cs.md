@@ -43,7 +43,7 @@ Vaše skutečné RTK zóny, vykreslené nad satelitními nebo uličními snímky
 - **📷 Ikona kamery** (vpravo nahoře) otevře živé zobrazení, aniž byste opustili mapu. Kamera už není jen ke sledování: přímo na obraze jsou **Pokračovat / Pozastavit**, **Do stanice** (které se při poruše změní na **⚠ Vymazat poruchu**) a **Zrušit úlohu**, takže můžete jednat podle toho, co vidíte — vymazat poruchu, poslat do stanice, zrušit — aniž byste kameru zavírali. Banner vám oznámí, pokud se sekačka zastavila kvůli poruše. Přepínač **Ponechat kameru zapnutou** (v okně i v jeho celoobrazovkovém režimu) udrží živé zobrazení v chodu, když kliknete do jiného okna nebo okno minimalizujete, místo aby se kvůli úspoře dat zastavilo — týká se jen této kamery, nikdy dálkového ovládání, a na 4G nadále používá mobilní data, dokud je okno skryté.
 - **🎯 Vycentrovat na sekačku** (hned pod ikonou kamery) přesune mapu na sekačku a přiblíží se
   k ní — pro případy, kdy jste odjeli pohledem přes celý pozemek nebo jste přiblížení v zóně
-  a stroj nemůžete najít. Pohne to jen mapou: sekačky se to nedotkne a vaše překryvy a
+  a stroj nemůžete najít. V režimu flotily, když je na jedné mapě několik sekaček, otevře výběr, abyste vybrali, na kterou sekačku vycentrovat; sekačka, která zatím nenahlásila živou polohu, se zobrazí, ale zašedle. Pohne to jen mapou: sekačky se to nedotkne a vaše překryvy a
   zarovnání snímků zůstanou tak, jak byly. Přibližuje pouze **dovnitř**, takže když na to klepnete, když už jste
   blízko, jen se znovu vycentruje, aniž by vás to vytrhlo zpět ven, a poté nepokračuje ve sledování.
 

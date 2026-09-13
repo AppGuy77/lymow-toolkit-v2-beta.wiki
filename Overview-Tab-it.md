@@ -43,7 +43,7 @@ Le tue zone RTK reali, disegnate sopra le immagini satellitari o la mappa strada
 - **📷 Icona telecamera** (in alto a destra) apre la vista dal vivo senza uscire dalla mappa. La telecamera non è più solo di visualizzazione: **Riprendi / Pausa**, **Alla base** (che diventa **⚠ Cancella errore** in caso di errore) e **Annulla attività** si trovano proprio sull'immagine, così puoi agire su ciò che vedi — cancellare un errore, mandare alla base, annullare — senza chiudere la telecamera. Un banner ti avvisa se il robot si è fermato per un errore. Un interruttore **Tieni la telecamera accesa** (nella finestra pop-up e nella sua schermata a schermo intero) mantiene attiva la vista dal vivo quando fai clic su un'altra finestra o la riduci a icona, invece di fermarsi per risparmiare dati — riguarda solo questa telecamera, mai il controllo remoto, e con il 4G continua a usare dati cellulari mentre la finestra è nascosta.
 - **🎯 Centra sul robot** (subito sotto l'icona della telecamera) porta la mappa sul robot e ingrandisce
   su di lui — per quando ti sei spostato a guardare tutta la proprietà, o sei dentro una zona
-  e non trovi la macchina. Muove solo la mappa: il robot non viene toccato, e i tuoi overlay e
+  e non trovi la macchina. In modalità flotta, con più robot sulla stessa mappa, apre un elenco per farti scegliere su quale robot centrare; un robot che non ha ancora comunicato una posizione in tempo reale viene mostrato ma in grigio. Muove solo la mappa: il robot non viene toccato, e i tuoi overlay e
   l'allineamento delle immagini restano com'erano. Ingrandisce **soltanto**, quindi toccarlo quando sei già
   vicino ricentra senza riportarti indietro, e dopo non continua a seguirlo.
 

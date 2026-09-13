@@ -43,7 +43,7 @@ Dine rigtige RTK-zoner, tegnet oven på satellit- eller vejkortbilleder.
 - **📷 Kameraikon** (øverst til højre) åbner livevisningen uden at forlade kortet. Kameraet er ikke længere kun til visning: **Genoptag / Pause**, **Ladestation** (som bliver til **⚠ Ryd fejl** ved en fejl) og **Annuller opgave** sidder direkte på billedet, så du kan handle på det, du ser — rydde en fejl, sende til ladestationen, annullere — uden at lukke kameraet. En banner fortæller dig, om plæneklipperen er stoppet på en fejl. En **Hold kameraet tændt**-kontakt (i pop op-vinduet og dets fuldskærm) holder livevisningen kørende, når du klikker over i et andet vindue eller minimerer, i stedet for at stoppe for at spare data — den påvirker kun dette kamera, aldrig fjernstyring, og på 4G bliver den ved med at bruge mobildata, mens vinduet er skjult.
 - **🎯 Centrer på plæneklipperen** (lige under kameraikonet) flytter kortet hen til plæneklipperen og zoomer ind
   på den — til når du har panoreret væk for at se hele grunden, eller du er zoomet ind på en zone
-  og ikke kan finde maskinen. Det flytter kun kortet: plæneklipperen røres ikke, og dine overlejringer og
+  og ikke kan finde maskinen. I flådetilstand, med flere plæneklippere på det ene kort, åbner den en vælger, så du vælger, hvilken plæneklipper der skal centreres på; en plæneklipper, der endnu ikke har meldt en live-position, vises, men er nedtonet. Det flytter kun kortet: plæneklipperen røres ikke, og dine overlejringer og
   justeringen af luftfotoet bliver, som de var. Det zoomer kun **ind**, så et tryk, mens du allerede er
   tæt på, centrerer igen uden at rykke dig ud igen, og det bliver ikke ved med at følge efter bagefter.
 

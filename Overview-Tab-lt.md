@@ -43,7 +43,7 @@ Jūsų tikros RTK zonos, nupieštos ant palydovinių arba gatvių vaizdų.
 - **📷 Kameros piktograma** (viršuje dešinėje) atveria tiesioginį vaizdą neišeinant iš žemėlapio. Kamera nebėra skirta tik stebėti: **Tęsti / Pristabdyti**, **Į stotelę** (kuris gedimo atveju tampa **⚠ Pašalinti gedimą**) ir **Atšaukti užduotį** yra tiesiai ant vaizdo, todėl galite veikti pagal tai, ką matote — pašalinti gedimą, siųsti į stotelę, atšaukti — neuždarydami kameros. Juosta praneša, jei vejapjovė sustojo dėl gedimo. Jungiklis **Palikti kamerą įjungtą** (iššokančiame lange ir jo viso ekrano režime) palaiko tiesioginį vaizdą veikiantį, kai perjungiate į kitą langą arba sumažinate, užuot sustabdžius, kad būtų taupomi duomenys — tai veikia tik šią kamerą, niekada nuotolinį valdymą, o per 4G ir toliau naudoja mobiliojo ryšio duomenis, kai langas paslėptas.
 - **🎯 Centruoti ties vejapjove** (tik po kameros piktograma) perkelia žemėlapį prie vejapjovės ir priartina
   ją — kai nustūmėte vaizdą apžiūrinėdami visą sklypą arba kai priartinote zoną
-  ir nerandate mašinos. Jis tik perkelia žemėlapį: vejapjovė nepaliečiama, o jūsų sluoksniai ir
+  ir nerandate mašinos. Parko režime, kai viename žemėlapyje yra kelios vejapjovės, jis atveria sąrašą, kad pasirinktumėte, ties kuria vejapjove centruoti; vejapjovė, kuri dar nepranešė tiesioginės padėties, rodoma, bet pilka. Jis tik perkelia žemėlapį: vejapjovė nepaliečiama, o jūsų sluoksniai ir
   vaizdo sulygiavimas lieka tokie, kokie buvo. Jis tik **priartina**, todėl paspaudus jį, kai jau esate
   arti, tik iš naujo centruojama, neatitraukiant jūsų atgal, ir po to nesekama toliau.
 

@@ -43,7 +43,7 @@ Je echte RTK-zones, getekend over een satellietfoto of stratenkaart.
 - **📷 Camerapictogram** (rechtsboven) opent de liveweergave zonder de kaart te verlaten. De camera is niet meer alleen om te kijken: **Hervatten / Pauzeren**, **Laadstation** (wordt bij een storing **⚠ Storing wissen**) en **Taak annuleren** staan direct op het beeld, zodat je kunt reageren op wat je ziet — een storing wissen, naar het laadstation sturen, annuleren — zonder de camera te sluiten. Een banner vertelt je of de maaier op een storing is gestopt. Een schakelaar **Camera aan laten** (in de pop-up en het volledige scherm) houdt de liveweergave draaiende wanneer je naar een ander venster klikt of minimaliseert, in plaats van te stoppen om data te besparen — hij werkt alleen op deze camera, nooit op de afstandsbediening, en bij 4G blijft hij mobiele data gebruiken terwijl het venster verborgen is.
 - **🎯 Centreren op de maaier** (net onder het camera-icoon) springt met de kaart naar de maaier en zoomt erop
   in — voor als je bent weggeschoven om het hele terrein te bekijken, of als je op een zone hebt ingezoomd
-  en de machine niet meer kunt vinden. Het verplaatst alleen de kaart: de maaier wordt niet aangeraakt en je overlays en
+  en de machine niet meer kunt vinden. In de Vlootmodus, met meerdere maaiers op één kaart, opent het een keuzelijst zodat je kiest op welke maaier je wilt centreren; een maaier die nog geen live-positie heeft doorgegeven wordt getoond, maar grijs. Het verplaatst alleen de kaart: de maaier wordt niet aangeraakt en je overlays en
   de uitlijning van de foto blijven zoals ze waren. Het zoomt alleen **in**, dus als je er al dichtbij zit, centreert
   een tik alleen opnieuw zonder je weer naar buiten te trekken, en het blijft daarna niet meevolgen.
 
