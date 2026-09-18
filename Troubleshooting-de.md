@@ -95,10 +95,13 @@ In neun von zehn Fällen ist es die **falsche Region**. Nutze **Abmelden** in de
 erneut an, mit **USA**, **Europa**, **Sydney** oder **Hongkong** — je nachdem, wo dein Lymow-Konto angelegt
 wurde.
 
-**„Mit Google anmelden“ wird nicht abgeschlossen.**
+**„Mit Google anmelden“ oder „Mit Apple anmelden“ wird nicht abgeschlossen.**
 - Du schaust vom **Handy oder einem anderen Computer** aus? Der Anmelde-Browser läuft auf dem
   **Toolkit-Computer**, der Passwort-Manager deines Handys kann also nichts ausfüllen — tippe das Passwort
   einmal ein.
+- **Apple vom Handy oder einem anderen Computer:** nimm die E-Mail-Adresse und das Passwort deines
+  Apple-Accounts plus den 6-stelligen Code. Apples Option **Mit iPhone anmelden** wird nur angeboten, wenn du
+  dich am Toolkit-Computer selbst anmeldest.
 - Dass sich das Anmeldefenster **von selbst schließt**, ist normal. Geh zurück zum Toolkit-Tab; meist bist du
   schon angemeldet.
 - Auf einem **Linux-Server ohne Bildschirm** nutzt die Anmeldung ein Chromium auf dem Gerät. Konnte es nicht

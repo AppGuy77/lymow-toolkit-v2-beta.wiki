@@ -74,8 +74,9 @@ Quasi sicuramente stai usando il file compose sbagliato. Linux/NAS/Pi usano `doc
 **Il mio robot non compare nell'elenco.**
 Nove volte su dieci è la **regione sbagliata**. Usa **Esci** nell'intestazione, poi accedi di nuovo scegliendo **US**, **Europa**, **Sydney** o **Hong Kong** — quella in cui è stato creato il tuo account Lymow.
 
-**L'accesso con Google non si completa.**
+**L'accesso con Google o Apple non si completa.**
 - Stai guardando da un **telefono o da un altro computer**? Il browser di accesso gira sul **computer del Toolkit**, quindi il gestore di password del telefono non può compilare i campi — digita la password una volta.
+- **Apple da un telefono o da un altro computer:** usa l'email e la password del tuo account Apple più il codice a 6 cifre. L'opzione **Accedi con iPhone** di Apple viene proposta solo quando l'accesso avviene sul computer del Toolkit stesso.
 - La finestra di accesso che **si chiude da sola** è normale. Torna alla scheda del Toolkit; di solito sei già dentro.
 - Su un **server Linux senza monitor** l'accesso usa un Chromium sulla macchina. Se non è stato possibile installarlo, usa **email/password** — non ha bisogno di nulla di tutto questo.
 - Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.

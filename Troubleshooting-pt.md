@@ -94,9 +94,12 @@ Nove em cada dez vezes é a **região errada**. Use **Terminar sessão** no cabe
 de novo escolhendo **US**, **Europe**, **Sydney** ou **Hong Kong** — a região em que a sua conta Lymow
 foi criada.
 
-**Iniciar sessão com o Google não termina.**
+**Iniciar sessão com o Google ou a Apple não termina.**
 - Está a ver a partir de um **telemóvel ou de outro computador**? O navegador de início de sessão corre no **computador
   do Toolkit**, por isso o gestor de palavras-passe do seu telemóvel não consegue preencher automaticamente — escreva a palavra-passe uma vez.
+- **Apple a partir de um telemóvel ou de outro computador:** use o e-mail e a palavra-passe da sua Conta Apple mais o
+  código de 6 dígitos. A opção **Iniciar sessão com o iPhone** da Apple só é oferecida quando inicia sessão no
+  próprio computador do Toolkit.
 - A janela de início de sessão **fechar-se sozinha** é normal. Volte ao separador do Toolkit; normalmente
   já tem a sessão iniciada.
 - Num **servidor Linux sem ecrã**, o início de sessão usa um Chromium instalado na própria máquina. Se não foi possível instalá-lo,

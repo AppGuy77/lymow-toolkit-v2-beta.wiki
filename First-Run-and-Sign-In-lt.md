@@ -6,7 +6,7 @@ Yra **du atskiri prisijungimai**, ir jų supainiojimas yra dažniausias pirmojo 
 
 1. **Valdymo skydelio slaptažodis** — jį sugalvojate per pirmąjį paleidimą. Jis apsaugo paties Toolkit
    tinklalapį, nes tas puslapis pasiekiamas iš jūsų tinklo.
-2. **Jūsų Lymow paskyra** — tas pats el. paštas ir slaptažodis (arba Google paskyra), kuriuos naudojate
+2. **Jūsų Lymow paskyra** — tas pats el. paštas ir slaptažodis (arba Google ar Apple paskyra), kuriuos naudojate
    oficialioje Lymow programėlėje. Būtent tai leidžia Toolkit matyti ir valdyti jūsų vejapjovę.
 
 ## 1 žingsnis — atidarykite valdymo skydelį
@@ -74,6 +74,20 @@ priklauso nuo to, kur esate:
     telefone. Turėkite savo Google slaptažodį po ranka, kad įvestumėte jį vieną kartą.
   - Visa kita užbaigiama savaime — nieko kopijuoti ar įklijuoti nereikia.
 
+### Prisijungti su Apple *(v2.5)*
+
+Skirta toms Lymow programėlės paskyroms, kurios yra Apple paskyros. Veikia visur, kur veikia Google prisijungimas — Windows,
+macOS, Linux, Docker ir Home Assistant priede — ir užbaigiamas taip pat:
+
+- **Prie kompiuterio, kuriame veikia Toolkit** — Apple prisijungimo puslapis atsidaro jūsų pačių naršyklėje. Įveskite
+  savo Apple paskyros el. pašto adresą ir slaptažodį, tada 6 skaitmenų kodą, kurį Apple parodo jūsų iPhone, iPad ar
+  Mac. Čia taip pat siūloma pačios Apple parinktis **Prisijungti su iPhone**.
+- **Žiūrint iš telefono ar kito kompiuterio** — prisijungimo puslapis veikia **Toolkit
+  kompiuteryje** ir transliuojamas į valdymo skydelį. Prisijunkite su savo Apple paskyros el. pašto adresu ir slaptažodžiu
+  bei 6 skaitmenų kodu; **parinktis Prisijungti su iPhone ten nesiūloma**, nes jai reikia, kad
+  naršyklė būtų įrenginyje šalia jūsų iPhone, o šis toks nėra. Telefono slaptažodžių tvarkyklė taip pat
+  automatiškai neužpildys laukų — turėkite slaptažodį po ranka, kad įvestumėte jį vieną kartą.
+
 ### Likti prisijungus *(v1.49)*
 
 Jūsų Lymow prisijungimo galiojimo trukmę nustato pats Lymow debesis — maždaug mėnesį — ir niekas
@@ -91,8 +105,8 @@ patvirtinti ir pasako, kas jį ten saugo:
   SD kortelė, nukopijuotas aplankas ar atsarginė kopija kitoje mašinoje nieko neatveria.
 
 Pagal numatytuosius nustatymus tai išjungta. Kitą kartą prisijungdami nuimkite žymėjimą arba naudokite **Atsijungti**, kad išsaugotas
-slaptažodis būtų pašalintas. **Google paskyros to naudoti negali** — nėra slaptažodžio, kurį būtų galima išsaugoti, todėl Google
-klausia iš naujo maždaug kartą per mėnesį.
+slaptažodis būtų pašalintas. **Google ir Apple paskyros to naudoti negali** — nėra slaptažodžio, kurį būtų galima išsaugoti, todėl Google ir
+Apple klausia iš naujo maždaug kartą per mėnesį.
 
 Ką gali perskaityti bet kas, turintis visišką prieigą prie to kompiuterio, tą jis gali perskaityti, kol programa veikia; tai
 galioja bet kuriai programai, kuri prisijungia pati, įskaitant oficialią Lymow programėlę. Tai apsaugo nuo to, kad jūsų failų kopija

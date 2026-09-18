@@ -6,7 +6,7 @@ Er zijn **twee aparte logins**, en die door elkaar halen is de meest voorkomende
 
 1. **Een dashboardwachtwoord** — dit verzin je zelf bij de eerste start. Het beschermt de eigen
    webpagina van de Toolkit, omdat die pagina vanaf je netwerk bereikbaar is.
-2. **Je Lymow-account** — hetzelfde e-mailadres en wachtwoord (of Google-account) dat je in de
+2. **Je Lymow-account** — hetzelfde e-mailadres en wachtwoord (of Google- of Apple-account) dat je in de
    officiële Lymow-app gebruikt. Hiermee kan de Toolkit je maaier zien en besturen.
 
 ## Stap 1 — Open het dashboard
@@ -74,6 +74,21 @@ hangt af van waar je zit:
     telefoon draait. Houd je Google-wachtwoord bij de hand om het één keer in te typen.
   - Al het andere rondt zichzelf af — niets om te kopiëren of te plakken.
 
+### Log in met Apple *(v2.5)*
+
+Voor Lymow-app-accounts die een Apple Account zijn. Het werkt overal waar inloggen met Google werkt — Windows,
+macOS, Linux, Docker en de Home Assistant-add-on — en wordt op dezelfde manier afgerond:
+
+- **Aan de computer waarop de Toolkit draait** — de inlogpagina van Apple opent in je eigen browser. Vul
+  het e-mailadres en wachtwoord van je Apple Account in en daarna de 6-cijferige code die Apple op je
+  iPhone, iPad of Mac toont. Apples eigen optie **Log in met iPhone** is hier ook beschikbaar.
+- **Vanaf je telefoon of een andere computer** — de inlogpagina draait **op de computer van de
+  Toolkit** en wordt naar het dashboard gestreamd. Log in met het e-mailadres en wachtwoord van je
+  Apple Account en de 6-cijferige code; **Log in met iPhone wordt daar niet aangeboden**, want die
+  optie vereist dat de browser het apparaat naast je iPhone is, en dat is deze niet. De
+  wachtwoordmanager van je telefoon vult ook niets automatisch in — houd het wachtwoord bij de hand om
+  het één keer in te typen.
+
 ### Ingelogd blijven *(v1.49)*
 
 Je Lymow-login heeft een levensduur die door de cloud van Lymow zelf wordt bepaald — ongeveer een maand — en niets in de
@@ -91,8 +106,8 @@ eerst om je bevestiging en vertelt je wat het daar beschermt:
   SD-kaart, een gekopieerde map of een back-up opent niets op een andere machine.
 
 Het staat standaard uit. Haal het vinkje weg bij je volgende keer inloggen, of gebruik **Uitloggen**, om het opgeslagen
-wachtwoord te verwijderen. **Google-accounts kunnen het niet gebruiken** — er is geen wachtwoord om op te slaan, dus Google vraagt
-ongeveer eens per maand opnieuw.
+wachtwoord te verwijderen. **Google- en Apple-accounts kunnen het niet gebruiken** — er is geen wachtwoord om op te slaan, dus Google
+en Apple vragen ongeveer eens per maand opnieuw.
 
 Wat iemand met volledige toegang tot die computer kan lezen, kan diegene lezen terwijl het draait; dat
 geldt voor elke app die zichzelf inlogt, inclusief de officiële Lymow-app. Wat dit tegenhoudt, is dat een kopie

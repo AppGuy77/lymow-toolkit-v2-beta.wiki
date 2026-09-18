@@ -6,7 +6,7 @@ Il existe **deux identifiants distincts**, et les confondre est la source de con
 
 1. **Un mot de passe du tableau de bord** — vous l'inventez au premier lancement. Il protège la page
    web du Toolkit lui-même, car cette page est accessible depuis votre réseau.
-2. **Votre compte Lymow** — le même e-mail et mot de passe (ou compte Google) que vous utilisez dans
+2. **Votre compte Lymow** — le même e-mail et mot de passe (ou compte Google ou Apple) que vous utilisez dans
    l'application Lymow officielle. C'est ce qui permet au Toolkit de voir et de piloter votre tondeuse.
 
 ## Étape 1 — Ouvrir le tableau de bord
@@ -74,6 +74,20 @@ dépend de l'endroit où vous vous trouvez :
     téléphone. Ayez votre mot de passe Google sous la main pour le saisir une fois.
   - Tout le reste se termine tout seul — rien à copier ni à coller.
 
+### Se connecter avec Apple *(v2.5)*
+
+Pour les comptes de l'application Lymow qui sont des comptes Apple. Cela fonctionne partout où la connexion Google
+fonctionne — Windows, macOS, Linux, Docker et le module complémentaire Home Assistant — et se termine de la même façon :
+
+- **Sur l'ordinateur qui exécute le Toolkit** — la page de connexion d'Apple s'ouvre dans votre propre navigateur.
+  Saisissez l'e-mail et le mot de passe de votre compte Apple, puis le code à 6 chiffres qu'Apple affiche sur votre
+  iPhone, iPad ou Mac. L'option **Se connecter avec iPhone** d'Apple est elle aussi disponible ici.
+- **Depuis votre téléphone ou un autre ordinateur** — la page de connexion s'exécute **sur l'ordinateur du
+  Toolkit** et est diffusée dans le tableau de bord. Connectez-vous avec l'e-mail et le mot de passe de votre compte
+  Apple et le code à 6 chiffres ; **Se connecter avec iPhone n'y est pas proposé**, car cette option exige que le
+  navigateur soit l'appareil placé à côté de votre iPhone, ce qui n'est pas le cas ici. Le gestionnaire de mots de
+  passe de votre téléphone ne remplira rien non plus — ayez le mot de passe sous la main pour le saisir une fois.
+
 ### Rester connecté *(v1.49)*
 
 Votre connexion Lymow a une durée de vie fixée par le cloud de Lymow lui-même — environ un mois — et rien dans le
@@ -91,8 +105,8 @@ donc d'abord confirmation et vous indique ce qui le protège à cet endroit :
   copiée, un dossier copié ou une sauvegarde n'ouvre rien sur une autre machine.
 
 C'est désactivé par défaut. Décochez la case à votre prochaine connexion, ou utilisez **Se déconnecter**, pour supprimer le mot de passe
-enregistré. **Les comptes Google ne peuvent pas l'utiliser** — il n'y a pas de mot de passe à enregistrer, Google redemande donc
-environ une fois par mois.
+enregistré. **Les comptes Google et Apple ne peuvent pas l'utiliser** — il n'y a pas de mot de passe à enregistrer, Google et Apple
+redemandent donc environ une fois par mois.
 
 Tout ce qu'une personne ayant un accès complet à cet ordinateur peut lire, elle peut le lire pendant qu'il fonctionne ; c'est
 vrai de toute application qui se connecte d'elle-même, y compris l'application Lymow officielle. Ce que cela empêche, c'est qu'une copie

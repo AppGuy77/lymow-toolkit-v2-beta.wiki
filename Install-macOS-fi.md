@@ -72,15 +72,15 @@ Toolkit on pois päältä, mikään ei valvo leikkuria — ei hälytyksiä, ei a
 Käynnistä se uudelleen työpöydän **Lymow Toolkit** -sovelluksesta. Myös Macin uudelleenkäynnistys käynnistää sen
 uudelleen; sammuttaminen ei poista sitä käytöstä.
 
-## Kirjautuminen Googlella
+## Kirjautuminen Googlella tai Applella
 
-Sähköposti- ja salasanakirjautuminen toimii sellaisenaan. **”Kirjaudu Googlella”** tarvitsee selaimen ottamaan vastaan
-Googlen vastauksen, ja `install.sh` hoitaa sen puolestasi:
+Sähköposti- ja salasanakirjautuminen toimii sellaisenaan. **”Kirjaudu Googlella”** ja **”Kirjaudu sisään Applella”** tarvitsevat selaimen
+ottamaan vastaan kirjautumisen vastauksen, ja `install.sh` hoitaa sen puolestasi:
 
 - Se rakentaa pienen apusovelluksen — **”Lymow Sign-In.app”**, joka luodaan suoraan Macillesi asennuksen
   aikana — ja se ottaa vastauksen vastaan. Ensimmäisellä kerralla selaimesi pyytää lupaa avata
   **”Lymow Sign-In”**: salli se ja rastita **Salli aina**, jotta se ei kysy enää uudelleen.
-  `install.sh` tulostaa `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` tulostaa `[2b] macOS — Google/Apple sign-in handler registered`.
 - Ohjauspaneelin avaaminen **puhelimesta tai toisesta tietokoneesta** toimii myös: Toolkit
   huomaa, ettet ole itse Macilla, ja näyttää kirjautumisselaimen suoraan
   ohjauspaneelin sisällä.

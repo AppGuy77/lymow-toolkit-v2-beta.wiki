@@ -6,7 +6,7 @@ Ir **divas atsevišķas pieteikšanās**, un to sajaukšana ir biežākais pirm�
 
 1. **Informācijas paneļa parole** — to izdomājat pirmajā palaišanā. Tā aizsargā paša Toolkit
    tīmekļa lapu, jo lapa ir sasniedzama no jūsu tīkla.
-2. **Jūsu Lymow konts** — tas pats e-pasts un parole (vai Google konts), ko lietojat
+2. **Jūsu Lymow konts** — tas pats e-pasts un parole (vai Google vai Apple konts), ko lietojat
    oficiālajā Lymow lietotnē. Tas ļauj Toolkit redzēt un vadīt jūsu pļāvēju.
 
 ## 1. solis — atveriet informācijas paneli
@@ -74,6 +74,20 @@ atkarīgs no tā, kur jūs atrodaties:
     tālrunī. Sagatavojiet savu Google paroli, lai to vienreiz ierakstītu.
   - Viss pārējais pabeidzas pats — nekas nav jākopē vai jāielīmē.
 
+### Pierakstīties ar Apple *(v2.5)*
+
+Paredzēts tiem Lymow lietotnes kontiem, kas ir Apple konti. Tā strādā visur, kur strādā Google pierakstīšanās — uz Windows,
+macOS, Linux, Docker un Home Assistant papildinājumā — un noslēdzas tieši tāpat:
+
+- **Pie datora, kurā darbojas Toolkit** — Apple pierakstīšanās lapa atveras jūsu pašu pārlūkprogrammā. Ievadiet
+  sava Apple konta e-pasta adresi un paroli, pēc tam 6 ciparu kodu, ko Apple parāda jūsu iPhone, iPad vai
+  Mac ierīcē. Šeit ir pieejama arī pašas Apple opcija **Pierakstīties ar iPhone**.
+- **Skatoties no tālruņa vai cita datora** — pierakstīšanās lapa darbojas **Toolkit
+  datorā** un tiek straumēta informācijas panelī. Pierakstieties ar sava Apple konta e-pasta adresi un paroli
+  un 6 ciparu kodu; **opcija Pierakstīties ar iPhone tur netiek piedāvāta**, jo tai ir vajadzīgs, lai
+  pārlūkprogramma būtu ierīcē blakus jūsu iPhone, bet šī tāda nav. Arī jūsu tālruņa paroļu pārvaldnieks
+  automātiski neaizpildīs — sagatavojiet paroli, lai to vienreiz ierakstītu.
+
 ### Palikt pierakstītam *(v1.49)*
 
 Jūsu Lymow pierakstīšanās derīguma termiņu nosaka pats Lymow mākonis — aptuveni mēnesi — un nekas
@@ -91,8 +105,8 @@ apstiprinājumu un pasaka, kas to tur aizsargā:
   SD karte, nokopēta mape vai rezerves kopija citā ierīcē neko neatver.
 
 Pēc noklusējuma tas ir izslēgts. Noņemiet atzīmi nākamajā pierakstīšanās reizē vai lietojiet **Izrakstīties**, lai dzēstu saglabāto
-paroli. **Google konti to nevar lietot** — nav paroles, ko saglabāt, tāpēc Google jautā atkal
-aptuveni reizi mēnesī.
+paroli. **Google un Apple konti to nevar lietot** — nav paroles, ko saglabāt, tāpēc Google un
+Apple jautā atkal aptuveni reizi mēnesī.
 
 To, ko var izlasīt jebkurš ar pilnu piekļuvi šim datoram, viņš var izlasīt, kamēr tas darbojas; tas
 attiecas uz jebkuru lietotni, kas pati pierakstās, ieskaitot oficiālo Lymow lietotni. Tas, ko šī aizsardzība novērš, ir jūsu failu

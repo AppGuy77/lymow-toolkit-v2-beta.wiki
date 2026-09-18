@@ -51,11 +51,12 @@ previous version's image on every update. Supported architectures: `amd64`, `aar
 
 Click **Start**, then **Open Web UI**, and sign in with your Lymow account.
 
-**"Sign in with Google"** works here with no extra setup — it opens an on-box browser right
-inside the dashboard (the app bundles Chromium for this), you sign in to Google there, and
-it finishes on its own. No copy/paste. Then see **[First Run and Sign-In](First-Run-and-Sign-In)**.
+**"Sign in with Google"** and **"Sign in with Apple"** work here with no extra setup — they open an
+on-box browser right inside the dashboard (the app bundles Chromium for this), you sign in to Google
+or Apple there, and it finishes on its own. No copy/paste. For Apple, use your Apple Account email and
+password plus the 6-digit code. Then see **[First Run and Sign-In](First-Run-and-Sign-In)**.
 
-> **On a low-powered Home Assistant system** (an older Raspberry Pi, a small VM), the Google sign-in
+> **On a low-powered Home Assistant system** (an older Raspberry Pi, a small VM), the Google or Apple sign-in
 > can be **slow or difficult** — it runs a real browser on the box, and limited memory or a slow disk
 > can make it struggle. A computer, a Mac, or a faster machine handles it easily. If Google sign-in
 > won't come up on a small box, **sign in with your email and password** instead — it needs none of

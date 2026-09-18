@@ -94,9 +94,12 @@ Nueve de cada diez veces es la **región equivocada**. Usa **Cerrar sesión** en
 sesión eligiendo **Estados Unidos**, **Europa**, **Sídney** o **Hong Kong** — la que corresponda a donde se creó tu cuenta
 de Lymow.
 
-**Iniciar sesión con Google no termina.**
+**Iniciar sesión con Google o con Apple no termina.**
 - ¿Lo estás viendo desde un **móvil u otro ordenador**? El navegador de inicio de sesión se ejecuta en el **ordenador
   del toolkit**, así que el gestor de contraseñas de tu móvil no puede rellenarlo — escribe la contraseña una vez.
+- **Apple desde un móvil u otro ordenador:** usa el correo y la contraseña de tu cuenta de Apple más el
+  código de 6 dígitos. La opción **Iniciar sesión con iPhone** de Apple solo se ofrece cuando inicias sesión en el
+  propio ordenador del toolkit.
 - Que la ventana de inicio de sesión **se cierre sola** es normal. Vuelve a la pestaña del toolkit; normalmente
   ya tienes la sesión iniciada.
 - En un **servidor Linux sin pantalla**, el inicio de sesión usa un Chromium en la propia máquina. Si no se pudo instalar,

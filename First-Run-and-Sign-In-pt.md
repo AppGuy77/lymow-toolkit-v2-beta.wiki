@@ -6,7 +6,7 @@ Existem **dois inícios de sessão distintos**, e confundi-los é a dúvida mais
 
 1. **Uma palavra-passe do painel** — é você que a inventa no primeiro arranque. Protege a própria
    página web do Toolkit, porque a página fica acessível a partir da sua rede.
-2. **A sua conta Lymow** — o mesmo e-mail e palavra-passe (ou conta Google) que usa na
+2. **A sua conta Lymow** — o mesmo e-mail e palavra-passe (ou conta Google ou Apple) que usa na
    aplicação oficial Lymow. É isto que permite ao Toolkit ver e controlar o seu robô.
 
 ## Passo 1 — Abrir o painel
@@ -74,6 +74,20 @@ depende de onde você está:
     telemóvel. Tenha a palavra-passe do Google à mão para a escrever uma vez.
   - Tudo o resto termina sozinho — nada para copiar ou colar.
 
+### Iniciar sessão com a Apple *(v2.5)*
+
+Para as contas da aplicação Lymow que são Contas Apple. Funciona em todo o lado onde o início de sessão com o Google funciona — Windows,
+macOS, Linux, Docker e o add-on do Home Assistant — e termina da mesma forma:
+
+- **No computador que executa o Toolkit** — a página de início de sessão da Apple abre no seu próprio navegador. Introduza
+  o e-mail e a palavra-passe da sua Conta Apple e, depois, o código de 6 dígitos que a Apple mostra no seu iPhone, iPad ou
+  Mac. A opção **Iniciar sessão com o iPhone** da própria Apple também está disponível aqui.
+- **A ver a partir do telemóvel ou de outro computador** — a página de início de sessão corre **no computador
+  do Toolkit** e é transmitida para o painel. Inicie sessão com o e-mail e a palavra-passe da sua Conta Apple
+  e o código de 6 dígitos; **Iniciar sessão com o iPhone não é oferecido aí**, porque essa opção exige que o
+  navegador seja o dispositivo ao lado do seu iPhone, e este não é. O gestor de palavras-passe do seu telemóvel
+  também não vai preencher automaticamente — tenha a palavra-passe à mão para a escrever uma vez.
+
 ### Manter sessão iniciada *(v1.49)*
 
 O seu início de sessão Lymow tem uma validade definida pela própria nuvem da Lymow — cerca de um mês — e nada no
@@ -90,8 +104,8 @@ primeiro confirmação e explica o que a protege aí:
   SD copiado, uma pasta copiada ou uma cópia de segurança não abrem nada noutra máquina.
 
 Está desativado por predefinição. Desmarque-o na próxima vez que iniciar sessão, ou use **Terminar sessão**, para remover a
-palavra-passe guardada. **As contas Google não podem usar isto** — não há palavra-passe para guardar, por isso o Google volta a pedir
-cerca de uma vez por mês.
+palavra-passe guardada. **As contas Google e Apple não podem usar isto** — não há palavra-passe para guardar, por isso o Google e
+a Apple voltam a pedir cerca de uma vez por mês.
 
 O que alguém com acesso total a esse computador consegue ler, consegue lê-lo enquanto ele está a funcionar; isso
 é verdade para qualquer aplicação que inicia sessão sozinha, incluindo a aplicação oficial Lymow. O que isto impede é que uma cópia

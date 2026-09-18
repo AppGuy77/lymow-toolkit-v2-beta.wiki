@@ -6,7 +6,7 @@ Kirjautumisia on **kaksi erillistä**, ja niiden sekoittaminen on yleisin ensimm
 
 1. **Ohjauspaneelin salasana** — keksit tämän ensimmäisellä käynnistyksellä. Se suojaa Toolkitin omaa
    verkkosivua, koska sivu on tavoitettavissa verkostasi.
-2. **Lymow-tilisi** — sama sähköposti ja salasana (tai Google-tili), joita käytät
+2. **Lymow-tilisi** — sama sähköposti ja salasana (tai Google- tai Apple-tili), joita käytät
    virallisessa Lymow-sovelluksessa. Sen avulla Toolkit näkee ja ohjaa leikkuriasi.
 
 ## Vaihe 1 — Avaa ohjauspaneeli
@@ -74,6 +74,20 @@ riippuu siitä, missä istut:
     puhelimessasi. Pidä Google-salasanasi valmiina kirjoitettavaksi kerran.
   - Kaikki muu valmistuu itsestään — mitään ei tarvitse kopioida tai liittää.
 
+### Kirjaudu sisään Applella *(v2.5)*
+
+Lymow-sovelluksen tileille, jotka ovat Apple-tilejä. Se toimii kaikkialla, missä Google-kirjautuminenkin — Windowsissa,
+macOS:ssä, Linuxissa, Dockerissa ja Home Assistant -lisäosassa — ja valmistuu samalla tavalla:
+
+- **Toolkitia ajavalla tietokoneella** — Applen kirjautumissivu avautuu omassa selaimessasi. Anna
+  Apple-tilisi sähköposti ja salasana ja sen jälkeen 6-numeroinen koodi, jonka Apple näyttää iPhonessasi,
+  iPadissasi tai Macissasi. Myös Applen oma **Kirjaudu sisään iPhonella** -vaihtoehto on täällä käytettävissä.
+- **Katsottaessa puhelimesta tai toisesta tietokoneesta** — kirjautumissivu toimii **Toolkit-
+  tietokoneella** ja se suoratoistetaan ohjauspaneeliin. Kirjaudu Apple-tilisi sähköpostilla ja salasanalla
+  sekä 6-numeroisella koodilla; **”Kirjaudu sisään iPhonella” ei ole siellä tarjolla**, koska se vaihtoehto
+  edellyttää, että selain on se laite, joka on iPhonesi vieressä — eikä tämä ole. Myöskään puhelimesi
+  salasanojen hallinta ei täytä kenttiä automaattisesti — pidä salasana valmiina kirjoitettavaksi kerran.
+
 ### Pysy kirjautuneena *(v1.49)*
 
 Lymow-kirjautumisellasi on Lymow'n oman pilven asettama voimassaoloaika — noin kuukausi — eikä mikään
@@ -91,7 +105,7 @@ sinua ensin vahvistamaan ja kertoo, mikä suojaa sitä siellä:
   SD-kortti, kopioitu kansio tai varmuuskopio ei avaa mitään toisella koneella.
 
 Se on oletuksena pois päältä. Poista rasti seuraavalla kirjautumiskerralla tai käytä **Kirjaudu ulos** -painiketta poistaaksesi tallennetun
-salasanan. **Google-tilit eivät voi käyttää sitä** — tallennettavaa salasanaa ei ole, joten Google kysyy uudelleen
+salasanan. **Google- ja Apple-tilit eivät voi käyttää sitä** — tallennettavaa salasanaa ei ole, joten Google ja Apple kysyvät uudelleen
 noin kerran kuukaudessa.
 
 Kaiken, mitä täydet oikeudet tietokoneeseen omaava voi lukea, hän voi lukea sen ollessa käynnissä; se

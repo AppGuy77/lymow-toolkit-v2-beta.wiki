@@ -6,7 +6,7 @@ On **kaks eraldi sisselogimist** ja nende segiajamine on esimese käivituse kõi
 
 1. **Töölaua parool** — selle mõtled sa esimesel käivitusel ise välja. See kaitseb Toolkiti enda
    veebilehte, sest see leht on sinu võrgust kättesaadav.
-2. **Sinu Lymow konto** — sama e-post ja parool (või Google'i konto), mida kasutad
+2. **Sinu Lymow konto** — sama e-post ja parool (või Google'i või Apple'i konto), mida kasutad
    ametlikus Lymow rakenduses. See on see, mis lubab Toolkitil sinu niidukit näha ja juhtida.
 
 ## 1. samm — ava töölaud
@@ -74,6 +74,20 @@ viiakse, sõltub sellest, kus sa istud:
     telefonis. Hoia oma Google'i parool valmis, et see üks kord sisestada.
   - Kõik muu lõpeb iseenesest — midagi pole vaja kopeerida ega kleepida.
 
+### Logi sisse Apple'iga *(v2.5)*
+
+Lymow rakenduse kontodele, mis on Apple'i kontod. See töötab kõikjal, kus töötab Google'iga sisselogimine — Windowsis,
+macOS-is, Linuxis, Dockeris ja Home Assistanti lisandmoodulis — ja viiakse lõpule samamoodi:
+
+- **Arvuti juures, kus Toolkit töötab** — Apple'i sisselogimisleht avaneb sinu enda brauseris. Sisesta
+  oma Apple'i konto e-post ja parool, seejärel 6-kohaline kood, mille Apple näitab sinu iPhone'is, iPadis või
+  Macis. Ka Apple'i enda valik **Logi sisse iPhone'iga** on siin saadaval.
+- **Vaadates telefonist või teisest arvutist** — sisselogimisleht töötab **Toolkiti
+  arvutis** ja voogedastatakse töölauale. Logi sisse oma Apple'i konto e-posti ja parooliga
+  ning 6-kohalise koodiga; **valikut Logi sisse iPhone'iga seal ei pakuta**, sest see valik eeldab, et
+  brauser on seade sinu iPhone'i kõrval, ja see ei ole. Ka sinu telefoni paroolihaldur
+  välju automaatselt ei täida — hoia parool valmis, et see üks kord sisestada.
+
 ### Jää sisselogituks *(v1.49)*
 
 Sinu Lymow sisselogimisel on Lymow enda pilve määratud eluiga — umbes kuu — ja miski
@@ -91,8 +105,8 @@ sinu kinnitust ja ütleb, mis seda seal kaitseb:
   SD-kaart, kopeeritud kaust või varukoopia ei ava teises masinas midagi.
 
 Vaikimisi on see väljas. Salvestatud parooli eemaldamiseks eemalda märge järgmisel sisselogimisel või kasuta
-nuppu **Logi välja**. **Google'i kontod ei saa seda kasutada** — parooli, mida salvestada, ei ole, nii et Google küsib uuesti
-umbes kord kuus.
+nuppu **Logi välja**. **Google'i ja Apple'i kontod ei saa seda kasutada** — parooli, mida salvestada, ei ole, nii et Google ja
+Apple küsivad uuesti umbes kord kuus.
 
 Kõike, mida keegi täieliku juurdepääsuga sellele arvutile lugeda saab, saab ta lugeda ka selle töötamise ajal; see
 kehtib iga rakenduse kohta, mis end ise sisse logib, sealhulgas ametliku Lymow rakenduse kohta. See kaitse takistab sinu

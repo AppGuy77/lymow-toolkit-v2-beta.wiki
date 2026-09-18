@@ -73,15 +73,15 @@ keine Sicherheits-Autopause.
 Starte es wieder über die App **Lymow Toolkit** auf deinem Schreibtisch. Ein Neustart des Macs startet es
 ebenfalls wieder; Herunterfahren deaktiviert es nicht.
 
-## Anmelden mit Google
+## Anmelden mit Google oder Apple
 
-Die Anmeldung mit E-Mail und Passwort funktioniert einfach so. **„Mit Google anmelden“** braucht einen
-Browser, der die Antwort von Google entgegennimmt, und `install.sh` richtet das für dich ein:
+Die Anmeldung mit E-Mail und Passwort funktioniert einfach so. **„Mit Google anmelden“** und **„Mit Apple anmelden“**
+brauchen einen Browser, der die Antwort der Anmeldung entgegennimmt, und `install.sh` richtet das für dich ein:
 
 - Es baut eine kleine Hilfs-App — **„Lymow Sign-In.app“**, direkt bei der Installation auf deinem Mac
   erzeugt —, die die Antwort auffängt. Beim ersten Mal fragt dein Browser um Erlaubnis, **„Lymow Sign-In“**
   zu öffnen: erlaube es und setze den Haken bei **Immer erlauben**, damit er nie wieder fragt.
-  `install.sh` gibt `[2b] macOS — Google sign-in handler registered` aus.
+  `install.sh` gibt `[2b] macOS — Google/Apple sign-in handler registered` aus.
 - Das Dashboard **vom Handy oder einem anderen Computer** zu öffnen funktioniert auch: Das Toolkit merkt,
   dass du nicht am Mac selbst sitzt, und zeigt den Anmelde-Browser stattdessen direkt im Dashboard an.
 

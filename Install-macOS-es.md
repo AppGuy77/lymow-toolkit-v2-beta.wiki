@@ -72,15 +72,15 @@ Toolkit está apagado nadie vigila el robot — sin alertas, sin reanudación au
 Vuelve a iniciarlo desde la aplicación **Lymow Toolkit** de tu Escritorio. Reiniciar el Mac también lo vuelve
 a iniciar; apagarlo no lo desactiva.
 
-## Iniciar sesión con Google
+## Iniciar sesión con Google o con Apple
 
-El inicio de sesión con correo y contraseña simplemente funciona. **«Iniciar sesión con Google»** necesita un navegador que recoja
-la respuesta de Google, e `install.sh` lo prepara por ti:
+El inicio de sesión con correo y contraseña simplemente funciona. **«Iniciar sesión con Google»** e **«Iniciar sesión con Apple»**
+necesitan un navegador que recoja la respuesta del inicio de sesión, e `install.sh` lo prepara por ti:
 
 - Crea una pequeña aplicación auxiliar — **«Lymow Sign-In.app»**, generada en tu propio Mac durante la
   instalación — que recoge la respuesta. La primera vez, tu navegador pide permiso para abrir
   **«Lymow Sign-In»**: permítelo y marca **Permitir siempre** para que no vuelva a preguntar.
-  `install.sh` muestra `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` muestra `[2b] macOS — Google/Apple sign-in handler registered`.
 - Abrir el panel **desde tu móvil u otro ordenador** también funciona: el toolkit
   se da cuenta de que no estás en el propio Mac y muestra el navegador de inicio de sesión dentro del
   propio panel.

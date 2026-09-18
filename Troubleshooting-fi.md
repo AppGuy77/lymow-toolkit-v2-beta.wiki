@@ -94,9 +94,12 @@ Yhdeksän kertaa kymmenestä syy on **väärä alue**. Käytä yläpalkin **Kirj
 uudelleen valiten **US**, **Eurooppa**, **Sydney** tai **Hongkong** — se, jolle Lymow-tilisi
 luotiin.
 
-**Kirjaudu Googlella ei valmistu.**
+**Kirjaudu Googlella tai Applella ei valmistu.**
 - Katsotko **puhelimesta tai toisesta tietokoneesta**? Kirjautumisselain toimii **Toolkit-
   tietokoneella**, joten puhelimesi salasanojen hallinta ei voi täyttää kenttiä — kirjoita salasana kerran.
+- **Apple puhelimesta tai toisesta tietokoneesta:** käytä Apple-tilisi sähköpostia ja salasanaa sekä
+  6-numeroista koodia. Applen **Kirjaudu sisään iPhonella** -vaihtoehto on tarjolla vain, kun kirjaudut
+  itse Toolkit-tietokoneella.
 - Kirjautumisikkunan **sulkeutuminen itsestään** on normaalia. Palaa Toolkitin välilehdelle; olet
   yleensä jo kirjautunut sisään.
 - **Näytöttömällä Linux-palvelimella** kirjautuminen käyttää koneen omaa Chromiumia. Jos sitä ei voitu asentaa,

@@ -72,15 +72,15 @@ Toolkit está desligado nada está a vigiar o robô — sem alertas, sem retoma 
 Volte a iniciá-lo a partir da aplicação **Lymow Toolkit** na sua Secretária. Reiniciar o Mac também o inicia
 de novo; encerrá-lo não o desativa.
 
-## Iniciar sessão com o Google
+## Iniciar sessão com o Google ou a Apple
 
-O início de sessão com e-mail e palavra-passe simplesmente funciona. **«Iniciar sessão com o Google»** precisa de um navegador para apanhar
-a resposta do Google, e o `install.sh` configura isso por si:
+O início de sessão com e-mail e palavra-passe simplesmente funciona. **«Iniciar sessão com o Google»** e **«Iniciar sessão com a Apple»** precisam de um
+navegador para apanhar a resposta do início de sessão, e o `install.sh` configura isso por si:
 
 - Cria uma pequena aplicação auxiliar — **"Lymow Sign-In.app"**, criada no seu próprio Mac durante a
   instalação — que apanha a resposta. Da primeira vez, o seu navegador pede autorização para abrir
   **"Lymow Sign-In"**: permita e marque **Permitir sempre** para que nunca mais pergunte.
-  O `install.sh` imprime `[2b] macOS — Google sign-in handler registered`.
+  O `install.sh` imprime `[2b] macOS — Google/Apple sign-in handler registered`.
 - Abrir o painel **a partir do telemóvel ou de outro computador** também funciona: o toolkit
   repara que não está no próprio Mac e mostra o navegador de início de sessão diretamente dentro do
   painel.

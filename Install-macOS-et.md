@@ -70,15 +70,15 @@ Toolkit on väljas, ei jälgi niidukit miski — ei ole teavitusi, automaatset j
 Käivita see uuesti töölaual olevast rakendusest **Lymow Toolkit**. Ka Maci taaskäivitamine käivitab selle
 uuesti; väljalülitamine ei keela seda.
 
-## Google'iga sisselogimine
+## Google'i või Apple'iga sisselogimine
 
-E-posti ja parooliga sisselogimine lihtsalt töötab. **"Logi sisse Google'iga"** vajab brauserit, mis püüab
-kinni Google'i vastuse, ja `install.sh` seadistab selle sinu eest:
+E-posti ja parooliga sisselogimine lihtsalt töötab. **"Logi sisse Google'iga"** ja **"Logi sisse Apple'iga"** vajavad brauserit, mis
+püüab kinni sisselogimise vastuse, ja `install.sh` seadistab selle sinu eest:
 
 - See ehitab väikese abirakenduse — **"Lymow Sign-In.app"**, mis luuakse paigalduse ajal otse sinu
   Macis — mis püüab vastuse kinni. Esimesel korral küsib brauser luba avada
   **"Lymow Sign-In"**: luba see ja märgi **Always allow**, et ta enam kunagi ei küsiks.
-  `install.sh` trükib `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` trükib `[2b] macOS — Google/Apple sign-in handler registered`.
 - Töölaua avamine **telefonist või teisest arvutist** töötab samuti: Toolkit
   märkab, et sa ei ole Macis endas, ja näitab sisselogimisbrauserit hoopis otse
   töölaua sees.

@@ -6,7 +6,7 @@ There are **two separate logins**, and mixing them up is the most common first-r
 
 1. **A dashboard password** — you invent this on first launch. It protects the toolkit's own
    web page, because the page is reachable from your network.
-2. **Your Lymow account** — the same email and password (or Google account) you use in the
+2. **Your Lymow account** — the same email and password (or Google or Apple account) you use in the
    official Lymow app. This is what lets the toolkit see and control your mower.
 
 ## Step 1 — Open the dashboard
@@ -74,6 +74,20 @@ depends on where you're sitting:
     phone. Have your Google password ready to type once.
   - Everything else finishes on its own — nothing to copy or paste.
 
+### Sign in with Apple *(v2.5)*
+
+For Lymow app accounts that are Apple Accounts. It works everywhere Google sign-in works — Windows,
+macOS, Linux, Docker and the Home Assistant add-on — and completes the same way:
+
+- **At the computer that runs the toolkit** — Apple's sign-in page opens in your own browser. Enter
+  your Apple Account email and password, then the 6-digit code Apple shows on your iPhone, iPad or
+  Mac. Apple's own **Sign in with iPhone** option is available here too.
+- **Viewing from your phone or another computer** — the sign-in page runs **on the toolkit
+  computer** and is streamed into the dashboard. Sign in with your Apple Account email and password
+  and the 6-digit code; **Sign in with iPhone is not offered there**, because that option needs the
+  browser to be the device next to your iPhone, and this one is not. Your phone's password manager
+  won't autofill either — have the password ready to type once.
+
 ### Stay signed in *(v1.49)*
 
 Your Lymow sign-in has a lifetime set by Lymow's own cloud — about a month — and nothing in the
@@ -91,8 +105,8 @@ you to confirm first and tells you what protects it there:
   SD card, a copied folder or a backup opens nothing on another machine.
 
 It is off by default. Untick it the next time you sign in, or use **Log out**, to remove the saved
-password. **Google accounts cannot use it** — there is no password to save, so Google asks again
-about once a month.
+password. **Google and Apple accounts cannot use it** — there is no password to save, so Google and
+Apple ask again about once a month.
 
 Whatever anyone with full access to that computer can read, they can read while it is running; that
 is true of any app that signs itself in, including the official Lymow app. What this stops is a copy

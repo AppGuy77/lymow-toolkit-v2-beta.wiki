@@ -75,8 +75,9 @@ Du använder nästan säkert fel compose-fil. Linux/NAS/Pi använder `docker-com
 **Min klippare dyker inte upp i listan.**
 Nio gånger av tio är det **fel region**. Använd **Logga ut** i sidhuvudet, och logga sedan in igen med **US**, **Europa**, **Sydney** eller **Hong Kong** — den som ditt Lymow-konto skapades i.
 
-**Logga in med Google slutförs inte.**
+**Logga in med Google eller Apple slutförs inte.**
 - Tittar du från en **telefon eller en annan dator**? Inloggningswebbläsaren körs på **Toolkit-datorn**, så telefonens lösenordshanterare kan inte fylla i automatiskt — skriv in lösenordet en gång.
+- **Apple från en telefon eller en annan dator:** använd e-postadressen och lösenordet till ditt Apple-konto plus den 6-siffriga koden. Apples alternativ **Logga in med iPhone** erbjuds bara när du loggar in vid själva Toolkit-datorn.
 - Att inloggningsfönstret **stängs av sig självt** är normalt. Gå tillbaka till Toolkit-fliken; du är vanligtvis redan inloggad.
 - På en **huvudlös Linux-server** använder inloggningen en Chromium på maskinen. Om den inte kunde installeras, använd **e-post/lösenord** i stället — det behöver inget av det här.
 - Se **[Första start och inloggning](First-Run-and-Sign-In-sv)**.

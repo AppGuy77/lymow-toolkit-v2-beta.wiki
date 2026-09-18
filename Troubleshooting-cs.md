@@ -94,9 +94,12 @@ V devíti případech z deseti jde o **špatnou oblast**. Použijte **Odhlásit 
 znovu s volbou **USA**, **Evropa**, **Sydney** nebo **Hongkong** — podle toho, kde byl váš účet Lymow
 vytvořen.
 
-**Přihlášení přes Google se nedokončí.**
+**Přihlášení přes Google nebo Apple se nedokončí.**
 - Prohlížíte z **telefonu nebo jiného počítače**? Přihlašovací prohlížeč běží na **počítači s
   Toolkitem**, takže správce hesel ve vašem telefonu nemůže nic doplnit — napište heslo jednou ručně.
+- **Apple z telefonu nebo jiného počítače:** použijte e-mail a heslo ke svému účtu Apple a šestimístný
+  kód. Možnost Applu **Přihlásit se přes iPhone** se nabízí jen tehdy, když se přihlašujete přímo
+  na počítači s Toolkitem.
 - Přihlašovací okno, které se **samo zavře**, je normální. Vraťte se na kartu Toolkitu; obvykle
   už jste přihlášeni.
 - Na **linuxovém serveru bez grafického prostředí** používá přihlášení Chromium přímo na stroji. Pokud ho nebylo možné nainstalovat,

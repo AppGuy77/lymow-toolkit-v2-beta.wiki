@@ -74,8 +74,9 @@ Du bruger næsten helt sikkert den forkerte compose-fil. Linux/NAS/Pi bruger `do
 **Min plæneklipper dukker ikke op på listen.**
 Ni ud af ti gange er det den **forkerte region**. Brug **Log ud** i toppen, og log derefter ind igen med **US**, **Europa**, **Sydney** eller **Hongkong** — alt efter hvilken din Lymow-konto blev oprettet i.
 
-**Log ind med Google bliver ikke færdig.**
+**Log ind med Google eller Apple bliver ikke færdig.**
 - Kigger du fra en **telefon eller en anden computer**? Login-browseren kører på **Toolkit-computeren**, så din telefons adgangskodeadministrator kan ikke udfylde automatisk — skriv adgangskoden én gang.
+- **Apple fra en telefon eller en anden computer:** brug e-mailadressen og adgangskoden til din Apple-konto plus den 6-cifrede kode. Apples mulighed **Log ind med iPhone** tilbydes kun, når du logger ind ved selve Toolkit-computeren.
 - At login-vinduet **lukker af sig selv**, er normalt. Gå tilbage til Toolkit-fanen; du er som regel allerede logget ind.
 - På en **Linux-server uden skærm** bruger login en Chromium på maskinen. Kunne den ikke installeres, så brug **e-mail/adgangskode** i stedet — det kræver intet af dette.
 - Se **[Første start og login](First-Run-and-Sign-In-da)**.

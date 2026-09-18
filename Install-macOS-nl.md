@@ -72,15 +72,15 @@ Toolkit uit staat houdt niets de maaier in de gaten — geen meldingen, geen aut
 Start hem opnieuw via de app **Lymow Toolkit** op je bureaublad. De Mac opnieuw opstarten start hem ook
 weer; afsluiten schakelt hem niet uit.
 
-## Inloggen met Google
+## Inloggen met Google of Apple
 
-Inloggen met e-mailadres en wachtwoord werkt gewoon. **"Inloggen met Google"** heeft een browser nodig om het
-antwoord van Google op te vangen, en `install.sh` regelt dat voor je:
+Inloggen met e-mailadres en wachtwoord werkt gewoon. **"Inloggen met Google"** en **"Log in met Apple"** hebben een
+browser nodig om het antwoord van het inloggen op te vangen, en `install.sh` regelt dat voor je:
 
 - Het bouwt een kleine helper-app — **"Lymow Sign-In.app"**, tijdens de installatie direct op je Mac
   aangemaakt — die het antwoord opvangt. De eerste keer vraagt je browser toestemming om
   **"Lymow Sign-In"** te openen: sta het toe en vink **Altijd toestaan** aan, dan vraagt hij het nooit meer.
-  `install.sh` drukt `[2b] macOS — Google sign-in handler registered` af.
+  `install.sh` drukt `[2b] macOS — Google/Apple sign-in handler registered` af.
 - Het dashboard openen **vanaf je telefoon of een andere computer** werkt ook: de Toolkit
   merkt dat je niet op de Mac zelf zit en toont de inlogbrowser dan gewoon binnen het
   dashboard.

@@ -5,7 +5,7 @@
 Det finns **två separata inloggningar**, och att blanda ihop dem är den vanligaste förvirringen vid första starten:
 
 1. **Ett lösenord för instrumentpanelen** — det hittar du på själv vid första starten. Det skyddar Toolkits egen webbsida, eftersom sidan är nåbar från ditt nätverk.
-2. **Ditt Lymow-konto** — samma e-postadress och lösenord (eller Google-konto) som du använder i den officiella Lymow-appen. Det är det som låter Toolkit se och styra din klippare.
+2. **Ditt Lymow-konto** — samma e-postadress och lösenord (eller Google- eller Apple-konto) som du använder i den officiella Lymow-appen. Det är det som låter Toolkit se och styra din klippare.
 
 ## Steg 1 — Öppna instrumentpanelen
 
@@ -56,6 +56,13 @@ Stöds på Windows, macOS, Linux, Docker och Home Assistant-tillägget. Hur det 
   - Telefonens **lösenordshanterare fyller inte i automatiskt**, eftersom webbläsaren inte finns på din telefon. Ha ditt Google-lösenord redo att skriva in en gång.
   - Allt annat slutförs av sig självt — inget att kopiera eller klistra in.
 
+### Logga in med Apple *(v2.5)*
+
+För Lymow-appkonton som är Apple-konton. Det fungerar överallt där Google-inloggning fungerar — Windows, macOS, Linux, Docker och Home Assistant-tillägget — och slutförs på samma sätt:
+
+- **Vid datorn som kör Toolkit** — Apples inloggningssida öppnas i din egen webbläsare. Ange e-postadressen och lösenordet till ditt Apple-konto och sedan den 6-siffriga koden som Apple visar på din iPhone, iPad eller Mac. Apples eget alternativ **Logga in med iPhone** finns också här.
+- **Från din telefon eller en annan dator** — inloggningssidan körs **på Toolkit-datorn** och strömmas in i instrumentpanelen. Logga in med e-postadressen och lösenordet till ditt Apple-konto och den 6-siffriga koden; **”Logga in med iPhone” erbjuds inte där**, eftersom det alternativet kräver att webbläsaren är enheten bredvid din iPhone, vilket den här inte är. Telefonens lösenordshanterare fyller inte heller i automatiskt — ha lösenordet redo att skriva in en gång.
+
 ### Förbli inloggad *(v1.49)*
 
 Din Lymow-inloggning har en livslängd som bestäms av Lymows eget moln — ungefär en månad — och inget i Toolkit kan förlänga den. När den går ut säger Toolkit **”Din session har gått ut, logga in igen.”** och visar den här skärmen igen, med din e-postadress och region redan ifyllda. Din klippare, dess karta, dina zoner och varje inställning rörs inte, och din sparade länk för åtkomst hemifrån fortsätter fungera, så du kan logga in var du än är.
@@ -65,7 +72,7 @@ För att slippa det helt bockar du i **Förbli inloggad** innan du loggar in. To
 - **Windows och macOS** överlämnar det till operativsystemets eget skydd.
 - **Allt annat, inklusive varje Raspberry Pi**, knyter det till den maskinens hårdvara — ett kopierat SD-kort, en kopierad mapp eller en säkerhetskopia öppnar ingenting på en annan maskin.
 
-Det är av som standard. Avmarkera det nästa gång du loggar in, eller använd **Logga ut**, för att ta bort det sparade lösenordet. **Google-konton kan inte använda det** — det finns inget lösenord att spara, så Google frågar igen ungefär en gång i månaden.
+Det är av som standard. Avmarkera det nästa gång du loggar in, eller använd **Logga ut**, för att ta bort det sparade lösenordet. **Google- och Apple-konton kan inte använda det** — det finns inget lösenord att spara, så Google och Apple frågar igen ungefär en gång i månaden.
 
 Det som någon med full åtkomst till den datorn kan läsa, kan de läsa medan det körs; det gäller alla appar som loggar in sig själva, inklusive den officiella Lymow-appen. Det som det här förhindrar är att en kopia av dina filer är användbar någon annanstans.
 

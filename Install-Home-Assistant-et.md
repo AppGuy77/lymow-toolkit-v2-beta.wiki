@@ -51,11 +51,12 @@ tõmmise. Toetatud arhitektuurid: `amd64`, `aarch64`, `armv7`.
 
 Klõpsa **Käivita**, seejärel **Ava veebiliides** ja logi sisse oma Lymow kontoga.
 
-**„Logi sisse Google'iga“** töötab siin ilma lisaseadistuseta — see avab otse töölaual
-samas masinas töötava brauseri (rakendus sisaldab selleks Chromiumi), sa logid seal Google'i sisse
-ja ülejäänu lõpeb iseenesest. Ei mingit kopeerimist ega kleepimist. Edasi vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
+**„Logi sisse Google'iga“** ja **„Logi sisse Apple'iga“** töötavad siin ilma lisaseadistuseta — need avavad otse töölaual
+samas masinas töötava brauseri (rakendus sisaldab selleks Chromiumi), sa logid seal Google'i või Apple'i sisse
+ja ülejäänu lõpeb iseenesest. Ei mingit kopeerimist ega kleepimist. Apple'i puhul kasuta oma Apple'i konto e-posti ja
+parooli ning 6-kohalist koodi. Edasi vaata **[Esimene käivitus ja sisselogimine](First-Run-and-Sign-In-et)**.
 
-> **Nõrga jõudlusega Home Assistanti süsteemis** (vanem Raspberry Pi, väike virtuaalmasin) võib Google'i sisselogimine
+> **Nõrga jõudlusega Home Assistanti süsteemis** (vanem Raspberry Pi, väike virtuaalmasin) võib Google'i või Apple'i sisselogimine
 > olla **aeglane või vaevaline** — see käivitab masinas päris brauseri ning vähene mälu või aeglane ketas
 > võivad selle kohmakaks muuta. Arvuti, Mac või kiirem masin saab sellega kergesti hakkama. Kui Google'i sisselogimine
 > väikeses masinas ei avane, **logi hoopis sisse e-posti ja parooliga** — see ei vaja seda

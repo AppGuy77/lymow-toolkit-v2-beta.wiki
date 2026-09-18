@@ -72,15 +72,15 @@ Toolkit is off nothing is watching the mower — no alerts, no auto-resume, no s
 Start it again from the **Lymow Toolkit** app on your Desktop. Rebooting the Mac also starts it
 again; shutting down does not disable it.
 
-## Signing in with Google
+## Signing in with Google or Apple
 
-Email and password sign-in just works. **"Sign in with Google"** needs a browser to catch
-Google's reply, and `install.sh` sets that up for you:
+Email and password sign-in just works. **"Sign in with Google"** and **"Sign in with Apple"** need a
+browser to catch the sign-in reply, and `install.sh` sets that up for you:
 
 - It builds a small helper app — **"Lymow Sign-In.app"**, created right on your Mac during
   install — that catches the response. The first time, your browser asks permission to open
   **"Lymow Sign-In"**: allow it, and tick **Always allow** so it never asks again.
-  `install.sh` prints `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` prints `[2b] macOS — Google/Apple sign-in handler registered`.
 - Opening the dashboard **from your phone or another computer** works too: the toolkit
   notices you're not on the Mac itself and shows the sign-in browser right inside the
   dashboard instead.

@@ -94,9 +94,12 @@ macOS/Windows Docker Desktop kasutab faili `docker-compose.desktop.yml`. Vaata
 sisse, valides **US**, **Euroopa**, **Sydney** või **Hong Kong** — olenevalt sellest, kus sinu Lymow konto
 loodi.
 
-**Logi sisse Google'iga ei jõua lõpuni.**
+**Logi sisse Google'iga või Apple'iga ei jõua lõpuni.**
 - Vaatad **telefonist või teisest arvutist**? Sisselogimise brauser töötab **Toolkiti
   arvutis**, seega sinu telefoni paroolihaldur ei saa seda automaatselt täita — sisesta parool ühe korra käsitsi.
+- **Apple telefonist või teisest arvutist:** kasuta oma Apple'i konto e-posti ja parooli ning
+  6-kohalist koodi. Apple'i valikut **Logi sisse iPhone'iga** pakutakse ainult siis, kui logid sisse
+  Toolkiti arvuti juures endas.
 - Sisselogimisakna **iseeneslik sulgumine** on normaalne. Mine tagasi Toolkiti vahekaardile; tavaliselt
   oled juba sisse logitud.
 - **Monitorita Linuxi serveris** kasutab sisselogimine masinas olevat Chromiumi. Kui seda ei õnnestunud paigaldada,

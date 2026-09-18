@@ -52,11 +52,13 @@ Home Assistant supprime l'image de la version précédente à chaque mise à jou
 
 Cliquez sur **Démarrer**, puis sur **Ouvrir l'interface web**, et connectez-vous avec votre compte Lymow.
 
-**« Se connecter avec Google »** fonctionne ici sans aucune configuration supplémentaire — cela ouvre un navigateur embarqué
-directement dans le tableau de bord (l'application intègre Chromium pour cela), vous vous connectez à Google là, et
-cela se termine tout seul. Rien à copier ni coller. Voyez ensuite **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
+**« Se connecter avec Google »** et **« Se connecter avec Apple »** fonctionnent ici sans aucune configuration
+supplémentaire — elles ouvrent un navigateur embarqué directement dans le tableau de bord (l'application intègre
+Chromium pour cela), vous vous connectez à Google ou à Apple là, et cela se termine tout seul. Rien à copier ni coller.
+Pour Apple, utilisez l'e-mail et le mot de passe de votre compte Apple ainsi que le code à 6 chiffres.
+Voyez ensuite **[Premier démarrage et connexion](First-Run-and-Sign-In-fr)**.
 
-> **Sur un système Home Assistant peu puissant** (un Raspberry Pi ancien, une petite VM), la connexion Google
+> **Sur un système Home Assistant peu puissant** (un Raspberry Pi ancien, une petite VM), la connexion Google ou Apple
 > peut être **lente ou difficile** — elle fait tourner un vrai navigateur sur la machine, et une mémoire limitée ou un disque lent
 > peuvent la mettre en difficulté. Un ordinateur, un Mac ou une machine plus rapide s'en sort sans peine. Si la connexion Google
 > n'apparaît pas sur une petite machine, **connectez-vous plutôt avec votre e-mail et votre mot de passe** — cela n'a besoin d'aucun

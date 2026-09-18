@@ -6,7 +6,7 @@ Es gibt **zwei getrennte Anmeldungen**, und sie zu verwechseln ist die häufigst
 
 1. **Ein Dashboard-Passwort** — das denkst du dir beim ersten Start aus. Es schützt die eigene Webseite des
    Toolkits, weil die Seite aus deinem Netzwerk erreichbar ist.
-2. **Dein Lymow-Konto** — dieselbe E-Mail-Adresse und dasselbe Passwort (oder Google-Konto) wie in der
+2. **Dein Lymow-Konto** — dieselbe E-Mail-Adresse und dasselbe Passwort (oder Google- oder Apple-Konto) wie in der
    offiziellen Lymow-App. Damit kann das Toolkit deinen Mäher sehen und steuern.
 
 ## Schritt 1 — Das Dashboard öffnen
@@ -74,6 +74,20 @@ hängt davon ab, wo du sitzt:
     Halte dein Google-Passwort bereit, um es einmal einzutippen.
   - Alles andere läuft von allein durch — nichts zu kopieren oder einzufügen.
 
+### Mit Apple anmelden *(v2.5)*
+
+Für Lymow-App-Konten, die Apple-Accounts sind. Es funktioniert überall dort, wo die Google-Anmeldung funktioniert — Windows,
+macOS, Linux, Docker und das Home-Assistant-Add-on — und wird auf dieselbe Weise abgeschlossen:
+
+- **Am Computer, auf dem das Toolkit läuft** — die Anmeldeseite von Apple öffnet sich in deinem eigenen Browser.
+  Gib die E-Mail-Adresse und das Passwort deines Apple-Accounts ein, dann den 6-stelligen Code, den Apple auf
+  deinem iPhone, iPad oder Mac anzeigt. Apples eigene Option **Mit iPhone anmelden** steht hier ebenfalls zur Verfügung.
+- **Vom Handy oder einem anderen Computer aus** — die Anmeldeseite läuft **auf dem Toolkit-Computer** und
+  wird ins Dashboard gestreamt. Melde dich mit der E-Mail-Adresse und dem Passwort deines Apple-Accounts und dem
+  6-stelligen Code an; **Mit iPhone anmelden wird dort nicht angeboten**, denn diese Option setzt voraus, dass der
+  Browser das Gerät neben deinem iPhone ist, und das ist er hier nicht. Der Passwort-Manager deines Handys
+  füllt ebenfalls nichts aus — halte das Passwort bereit, um es einmal einzutippen.
+
 ### Angemeldet bleiben *(v1.49)*
 
 Deine Lymow-Anmeldung hat eine Lebensdauer, die Lymows eigene Cloud festlegt — etwa einen Monat —, und nichts
@@ -91,8 +105,8 @@ deshalb bittet es dich zuerst um Bestätigung und sagt dir, was es dort schützt
   SD-Karte, ein kopierter Ordner oder eine Sicherung öffnet auf einem anderen Rechner nichts.
 
 Standardmäßig ist es aus. Entferne den Haken bei der nächsten Anmeldung oder nutze **Abmelden**, um das
-gespeicherte Passwort zu entfernen. **Google-Konten können es nicht nutzen** — es gibt kein Passwort zu
-speichern, deshalb fragt Google etwa einmal im Monat erneut.
+gespeicherte Passwort zu entfernen. **Google- und Apple-Konten können es nicht nutzen** — es gibt kein Passwort zu
+speichern, deshalb fragen Google und Apple etwa einmal im Monat erneut.
 
 Was jemand mit vollem Zugriff auf diesen Computer lesen kann, kann er lesen, solange es läuft; das gilt für jede
 App, die sich selbst anmeldet, die offizielle Lymow-App eingeschlossen. Was das verhindert, ist, dass eine Kopie

@@ -6,7 +6,7 @@ Existují **dvě samostatná přihlášení** a jejich záměna je nejčastějš
 
 1. **Heslo k dashboardu** — to si vymyslíte při prvním spuštění. Chrání vlastní webovou stránku
    Toolkitu, protože je dostupná z vaší sítě.
-2. **Váš účet Lymow** — stejný e-mail a heslo (nebo účet Google), jaké používáte v
+2. **Váš účet Lymow** — stejný e-mail a heslo (nebo účet Google či Apple), jaké používáte v
    oficiální aplikaci Lymow. Díky němu Toolkit vidí a ovládá vaši sekačku.
 
 ## Krok 1 — Otevřete dashboard
@@ -74,6 +74,20 @@ záleží na tom, kde právě sedíte:
     telefonu. Mějte heslo ke Googlu připravené k jednorázovému napsání.
   - Vše ostatní se dokončí samo — nic se nekopíruje ani nevkládá.
 
+### Přihlásit se přes Apple *(v2.5)*
+
+Pro účty aplikace Lymow, které jsou účty Apple. Funguje všude tam, kde funguje přihlášení přes Google — na Windows,
+macOS, Linuxu, v Dockeru i v doplňku pro Home Assistant — a dokončí se stejným způsobem:
+
+- **U počítače, na kterém Toolkit běží** — přihlašovací stránka Applu se otevře ve vašem vlastním prohlížeči. Zadejte
+  e-mail a heslo ke svému účtu Apple a pak šestimístný kód, který Apple zobrazí na vašem iPhonu, iPadu
+  nebo Macu. K dispozici je tu i vlastní možnost Applu **Přihlásit se přes iPhone**.
+- **Při prohlížení z telefonu nebo jiného počítače** — přihlašovací stránka běží **na počítači s
+  Toolkitem** a přenáší se do dashboardu. Přihlaste se e-mailem a heslem ke svému účtu Apple a šestimístným
+  kódem; **„Přihlásit se přes iPhone“ se tam nenabízí**, protože tato možnost vyžaduje, aby prohlížeč byl
+  zařízením vedle vašeho iPhonu, a tento jím není. Správce hesel ve vašem telefonu také nic nedoplní —
+  mějte heslo připravené k jednorázovému napsání.
+
 ### Zůstat přihlášen *(v1.49)*
 
 Vaše přihlášení k Lymow má životnost danou vlastním cloudem Lymow — zhruba měsíc — a nic v
@@ -91,8 +105,8 @@ požádá o potvrzení a řekne vám, co ho tam chrání:
   SD karta, zkopírovaná složka ani záloha na jiném stroji nic neotevřou.
 
 Ve výchozím stavu je to vypnuté. Uložené heslo odstraníte tak, že to při příštím přihlášení odškrtnete, nebo
-použijete **Odhlásit se**. **Účty Google to nemohou použít** — není žádné heslo k uložení, takže se Google
-zeptá znovu zhruba jednou za měsíc.
+použijete **Odhlásit se**. **Účty Google a Apple to nemohou použít** — není žádné heslo k uložení, takže se Google
+a Apple ptají znovu zhruba jednou za měsíc.
 
 Cokoli, co si může přečíst kdokoli s plným přístupem k tomu počítači, si může přečíst, dokud Toolkit běží; to
 platí o každé aplikaci, která se přihlašuje sama, včetně oficiální aplikace Lymow. Čemu to brání, je aby byla kopie

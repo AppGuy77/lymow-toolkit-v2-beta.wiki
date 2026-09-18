@@ -6,7 +6,7 @@ Existujú **dve samostatné prihlásenia** a ich zámena je najčastejšou zmät
 
 1. **Heslo panela** — vymyslíte si ho pri prvom spustení. Chráni vlastnú webovú stránku
    Toolkitu, pretože táto stránka je dostupná z vašej siete.
-2. **Váš účet Lymow** — ten istý e-mail a heslo (alebo účet Google), ktoré používate
+2. **Váš účet Lymow** — ten istý e-mail a heslo (alebo účet Google či Apple), ktoré používate
    v oficiálnej aplikácii Lymow. Vďaka nemu Toolkit vidí a ovláda vašu kosačku.
 
 ## Krok 1 — Otvorte panel
@@ -74,6 +74,20 @@ závisí od toho, kde práve sedíte:
     telefóne. Majte heslo Google pripravené na jedno zadanie.
   - Všetko ostatné sa dokončí samo — nič netreba kopírovať ani vkladať.
 
+### Prihlásiť sa cez Apple *(v2.5)*
+
+Pre účty aplikácie Lymow, ktoré sú Apple účtami. Funguje všade tam, kde funguje prihlásenie cez Google — na Windows,
+macOS, Linuxe, v Dockeri a v doplnku Home Assistant — a dokončí sa rovnako:
+
+- **Pri počítači, na ktorom beží Toolkit** — prihlasovacia stránka Apple sa otvorí vo vašom vlastnom prehliadači. Zadajte
+  e-mail a heslo k svojmu Apple účtu a potom 6-miestny kód, ktorý Apple zobrazí na vašom iPhone, iPade
+  alebo Macu. K dispozícii je tu aj vlastná možnosť Apple **Prihlásiť sa cez iPhone**.
+- **Pri prezeraní z telefónu alebo iného počítača** — prihlasovacia stránka beží **na počítači
+  s Toolkitom** a prenáša sa do panela. Prihláste sa e-mailom a heslom k svojmu Apple účtu a 6-miestnym
+  kódom; **„Prihlásiť sa cez iPhone“ sa tam neponúka**, pretože táto možnosť vyžaduje, aby prehliadač bol
+  zariadením vedľa vášho iPhonu, a tento ním nie je. Ani správca hesiel vo vašom telefóne nič nevyplní —
+  majte heslo pripravené na jedno zadanie.
+
 ### Zostať prihlásený *(v1.49)*
 
 Vaše prihlásenie do Lymow má životnosť určenú samotným cloudom Lymow — približne mesiac — a nič
@@ -91,7 +105,7 @@ o potvrdenie a povie vám, čo ho tam chráni:
   karta SD, skopírovaný priečinok ani záloha na inom počítači nič neotvoria.
 
 V predvolenom stave je vypnuté. Pri najbližšom prihlásení ho odškrtnite alebo použite **Odhlásiť sa**, aby sa uložené
-heslo odstránilo. **Účty Google ho nemôžu použiť** — nie je čo uložiť, takže Google sa pýta znova
+heslo odstránilo. **Účty Google a Apple ho nemôžu použiť** — nie je čo uložiť, takže Google a Apple sa pýtajú znova
 približne raz za mesiac.
 
 Čokoľvek dokáže prečítať človek s plným prístupom k danému počítaču, prečíta aj počas jeho behu; to

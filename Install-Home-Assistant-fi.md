@@ -51,11 +51,12 @@ levykuvan jokaisen päivityksen yhteydessä. Tuetut arkkitehtuurit: `amd64`, `aa
 
 Napsauta **Käynnistä**, sitten **Avaa Web-käyttöliittymä**, ja kirjaudu sisään Lymow-tililläsi.
 
-**”Kirjaudu Googlella”** toimii täällä ilman lisäasetuksia — se avaa koneen oman selaimen suoraan
-ohjauspaneelin sisällä (sovellus sisältää Chromiumin tätä varten), kirjaudut siellä Googleen, ja
-se valmistuu itsestään. Ei kopiointia/liittämistä. Katso sitten **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
+**”Kirjaudu Googlella”** ja **”Kirjaudu sisään Applella”** toimivat täällä ilman lisäasetuksia — ne avaavat koneen oman selaimen suoraan
+ohjauspaneelin sisällä (sovellus sisältää Chromiumin tätä varten), kirjaudut siellä Googleen tai Appleen, ja
+se valmistuu itsestään. Ei kopiointia/liittämistä. Applella käytät Apple-tilisi sähköpostia ja salasanaa sekä
+6-numeroista koodia. Katso sitten **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-In-fi)**.
 
-> **Vähätehoisessa Home Assistant -järjestelmässä** (vanhempi Raspberry Pi, pieni virtuaalikone) Google-kirjautuminen
+> **Vähätehoisessa Home Assistant -järjestelmässä** (vanhempi Raspberry Pi, pieni virtuaalikone) Google- tai Apple-kirjautuminen
 > voi olla **hidas tai hankala** — se ajaa oikeaa selainta koneella, ja rajallinen muisti tai hidas levy
 > voivat saada sen takkuamaan. Tietokone, Mac tai nopeampi kone hoitaa sen helposti. Jos Google-kirjautuminen
 > ei tule esiin pienellä koneella, **kirjaudu sen sijaan sähköpostilla ja salasanalla** — se ei tarvitse mitään

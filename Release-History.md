@@ -1,5 +1,15 @@
 # Release History (v2 Beta)
 
+## v2.5.0-beta — 2026-09-18
+
+**Sign in with Apple.** The sign-in screen has a new **Sign in with Apple** button next to Sign in with
+Google, for everyone whose Lymow app account is an Apple Account. It works everywhere Google sign-in works —
+Windows, macOS, Linux, Docker and the Home Assistant add-on, and from a phone or another computer — and
+finishes on its own. Apple asks for your Apple Account email and password, then the 6-digit code it shows on
+your iPhone, iPad or Mac; at the computer that runs the toolkit Apple's own **Sign in with iPhone** option is
+offered too. Like Google accounts, Apple accounts ask again about once a month. Pressing **✕ Cancel sign-in**
+on the in-dashboard sign-in window should now close it for good instead of it reopening a moment later.
+
 ## v2.4.0-beta — 2026-09-12
 
 **Plot on Error — see exactly where a mower hit a fault.** Turn on the new **📍 Plot on Error** overlay on

@@ -94,9 +94,12 @@ Neuf fois sur dix, c'est la **mauvaise région**. Utilisez **Se déconnecter** d
 en choisissant **US**, **Europe**, **Sydney** ou **Hong Kong** — selon la région dans laquelle votre compte Lymow
 a été créé.
 
-**Se connecter avec Google n'aboutit pas.**
+**Se connecter avec Google ou Apple n'aboutit pas.**
 - Vous consultez depuis un **téléphone ou un autre ordinateur** ? Le navigateur de connexion s'exécute sur l'**ordinateur
   du Toolkit**, donc le gestionnaire de mots de passe de votre téléphone ne peut pas remplir le formulaire — saisissez le mot de passe une fois.
+- **Apple depuis un téléphone ou un autre ordinateur :** utilisez l'e-mail et le mot de passe de votre compte
+  Apple ainsi que le code à 6 chiffres. L'option **Se connecter avec iPhone** d'Apple n'est proposée que lorsque
+  vous vous connectez sur l'ordinateur du Toolkit lui-même.
 - Que la fenêtre de connexion **se ferme toute seule** est normal. Revenez à l'onglet du Toolkit ; vous êtes
   généralement déjà connecté.
 - Sur un **serveur Linux sans écran**, la connexion utilise un Chromium installé sur la machine. S'il n'a pas pu être installé,

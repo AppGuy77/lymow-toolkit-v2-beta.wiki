@@ -51,11 +51,12 @@ předchozí verze. Podporované architektury: `amd64`, `aarch64`, `armv7`.
 
 Klikněte na **Start**, poté na **Open Web UI** a přihlaste se svým účtem Lymow.
 
-**„Přihlásit se přes Google“** zde funguje bez dalšího nastavování — otevře prohlížeč přímo na zařízení
-uvnitř panelu (aplikace k tomu obsahuje Chromium), přihlásíte se v něm ke Googlu
-a dokončí se sám. Žádné kopírování a vkládání. Poté viz **[První spuštění a přihlášení](First-Run-and-Sign-In-cs)**.
+**„Přihlásit se přes Google“** a **„Přihlásit se přes Apple“** zde fungují bez dalšího nastavování — otevřou prohlížeč přímo na zařízení
+uvnitř panelu (aplikace k tomu obsahuje Chromium), přihlásíte se v něm ke Googlu nebo Applu
+a dokončí se to samo. Žádné kopírování a vkládání. U Applu použijte e-mail a heslo ke svému účtu Apple
+a šestimístný kód. Poté viz **[První spuštění a přihlášení](First-Run-and-Sign-In-cs)**.
 
-> **Na málo výkonném systému s Home Assistantem** (starší Raspberry Pi, malý virtuální stroj) může být přihlášení přes Google
+> **Na málo výkonném systému s Home Assistantem** (starší Raspberry Pi, malý virtuální stroj) může být přihlášení přes Google nebo Apple
 > **pomalé nebo obtížné** — na zařízení běží skutečný prohlížeč a omezená paměť nebo pomalý disk
 > mu mohou dělat potíže. Počítač, Mac nebo rychlejší stroj to zvládne snadno. Pokud se přihlášení přes Google
 > na malém zařízení nezobrazí, **přihlaste se místo toho e-mailem a heslem** — to žádný

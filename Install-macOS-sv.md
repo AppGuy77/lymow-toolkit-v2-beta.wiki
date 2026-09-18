@@ -48,11 +48,11 @@ Använd knappen **Stäng av** i Toolkit, bredvid Logga ut. Den frågar först, e
 
 Starta det igen från appen **Lymow Toolkit** på skrivbordet. En omstart av Macen startar det också igen; att stänga av inaktiverar det inte.
 
-## Logga in med Google
+## Logga in med Google eller Apple
 
-Inloggning med e-post och lösenord fungerar direkt. **”Logga in med Google”** behöver en webbläsare som fångar upp Googles svar, och `install.sh` ordnar det åt dig:
+Inloggning med e-post och lösenord fungerar direkt. **”Logga in med Google”** och **”Logga in med Apple”** behöver en webbläsare som fångar upp inloggningssvaret, och `install.sh` ordnar det åt dig:
 
-- Det bygger en liten hjälpapp — **”Lymow Sign-In.app”**, skapad direkt på din Mac under installationen — som fångar upp svaret. Första gången frågar webbläsaren om lov att öppna **”Lymow Sign-In”**: tillåt det, och bocka i **Tillåt alltid** så att den aldrig frågar igen. `install.sh` skriver ut `[2b] macOS — Google sign-in handler registered`.
+- Det bygger en liten hjälpapp — **”Lymow Sign-In.app”**, skapad direkt på din Mac under installationen — som fångar upp svaret. Första gången frågar webbläsaren om lov att öppna **”Lymow Sign-In”**: tillåt det, och bocka i **Tillåt alltid** så att den aldrig frågar igen. `install.sh` skriver ut `[2b] macOS — Google/Apple sign-in handler registered`.
 - Att öppna instrumentpanelen **från din telefon eller en annan dator** fungerar också: Toolkit märker att du inte sitter vid själva Macen och visar i stället inloggningswebbläsaren direkt inne i instrumentpanelen.
 
 Mer information: **[Första start och inloggning](First-Run-and-Sign-In-sv)**.

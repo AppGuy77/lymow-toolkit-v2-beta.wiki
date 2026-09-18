@@ -51,11 +51,12 @@ update de image van de vorige versie. Ondersteunde architecturen: `amd64`, `aarc
 
 Klik op **Starten**, daarna op **Web-UI openen**, en log in met je Lymow-account.
 
-**"Inloggen met Google"** werkt hier zonder extra instellingen — het opent een browser op het apparaat zelf,
-binnen het dashboard (de app bevat daarvoor Chromium), je logt daar in bij Google, en
-het rondt zichzelf af. Geen kopiëren/plakken. Zie daarna **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
+**"Inloggen met Google"** en **"Log in met Apple"** werken hier zonder extra instellingen — ze openen een
+browser op het apparaat zelf, binnen het dashboard (de app bevat daarvoor Chromium), je logt daar in bij
+Google of Apple, en het rondt zichzelf af. Geen kopiëren/plakken. Gebruik voor Apple het e-mailadres en
+wachtwoord van je Apple Account plus de 6-cijferige code. Zie daarna **[Eerste keer starten en inloggen](First-Run-and-Sign-In-nl)**.
 
-> **Op een Home Assistant-systeem met weinig rekenkracht** (een oudere Raspberry Pi, een kleine VM) kan het inloggen met Google
+> **Op een Home Assistant-systeem met weinig rekenkracht** (een oudere Raspberry Pi, een kleine VM) kan het inloggen met Google of Apple
 > **traag of lastig** zijn — het draait een echte browser op het apparaat, en weinig geheugen of een trage schijf
 > kan het laten haperen. Een computer, een Mac of een snellere machine heeft er geen moeite mee. Komt het inloggen met Google
 > op een klein systeem niet op, **log dan in met je e-mailadres en wachtwoord** — daar is die

@@ -94,9 +94,12 @@ Devyniais atvejais iš dešimties kaltas **neteisingas regionas**. Antraštėje 
 iš naujo pasirinkę **US**, **Europa**, **Sidnėjus** arba **Honkongas** — tą, kuriame buvo sukurta jūsų Lymow
 paskyra.
 
-**Prisijungimas su „Google“ neužsibaigia.**
+**Prisijungimas su „Google“ arba Apple neužsibaigia.**
 - Žiūrite iš **telefono ar kito kompiuterio**? Prisijungimo naršyklė veikia **Toolkit
   kompiuteryje**, todėl jūsų telefono slaptažodžių tvarkyklė negali automatiškai užpildyti laukų — įveskite slaptažodį vieną kartą.
+- **Apple iš telefono ar kito kompiuterio:** naudokite savo Apple paskyros el. pašto adresą ir slaptažodį bei
+  6 skaitmenų kodą. Apple parinktis **Prisijungti su iPhone** siūloma tik tada, kai prisijungiate
+  pačiame Toolkit kompiuteryje.
 - Tai, kad prisijungimo langas **užsidaro pats**, yra normalu. Grįžkite į Toolkit kortelę; dažniausiai
   jau būnate prisijungę.
 - **Linux serveryje be ekrano** prisijungimui naudojamas vietinis Chromium. Jei jo nepavyko įdiegti,

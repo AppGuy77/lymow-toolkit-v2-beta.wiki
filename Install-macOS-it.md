@@ -48,11 +48,11 @@ Usa il pulsante **Spegni** nel Toolkit, accanto a Esci. Chiede conferma, perché
 
 Riavvialo dall'app **Lymow Toolkit** sulla Scrivania. Anche riavviare il Mac lo fa ripartire; spegnerlo non lo disattiva.
 
-## Accedere con Google
+## Accedere con Google o Apple
 
-L'accesso con email e password funziona e basta. **«Accedi con Google»** ha bisogno di un browser che intercetti la risposta di Google, e `install.sh` lo configura per te:
+L'accesso con email e password funziona e basta. **«Accedi con Google»** e **«Accedi con Apple»** hanno bisogno di un browser che intercetti la risposta dell'accesso, e `install.sh` lo configura per te:
 
-- Crea una piccola app di supporto — **«Lymow Sign-In.app»**, generata direttamente sul tuo Mac durante l'installazione — che intercetta la risposta. La prima volta il browser chiede il permesso di aprire **«Lymow Sign-In»**: consentilo e spunta **Consenti sempre** così non lo chiederà più. `install.sh` stampa `[2b] macOS — Google sign-in handler registered`.
+- Crea una piccola app di supporto — **«Lymow Sign-In.app»**, generata direttamente sul tuo Mac durante l'installazione — che intercetta la risposta. La prima volta il browser chiede il permesso di aprire **«Lymow Sign-In»**: consentilo e spunta **Consenti sempre** così non lo chiederà più. `install.sh` stampa `[2b] macOS — Google/Apple sign-in handler registered`.
 - Anche aprire la dashboard **dal telefono o da un altro computer** funziona: il Toolkit si accorge che non sei sul Mac stesso e mostra il browser di accesso direttamente dentro la dashboard.
 
 Più dettagli: **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.

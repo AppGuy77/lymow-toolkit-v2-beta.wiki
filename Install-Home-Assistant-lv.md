@@ -51,11 +51,12 @@ iepriekšējās versijas attēlu. Atbalstītās arhitektūras: `amd64`, `aarch64
 
 Spiediet **Start**, pēc tam **Open Web UI** un pierakstieties ar savu Lymow kontu.
 
-**„Pierakstīties ar Google”** šeit strādā bez papildu iestatīšanas — tas atver iebūvētu pārlūkprogrammu tieši
-informācijas panelī (lietotne šim nolūkam ietver Chromium), jūs tur pierakstāties Google, un
-tas pabeidzas pats. Nekas nav jākopē/jāielīmē. Pēc tam skatiet **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
+**„Pierakstīties ar Google”** un **„Pierakstīties ar Apple”** šeit strādā bez papildu iestatīšanas — tās atver iebūvētu
+pārlūkprogrammu tieši informācijas panelī (lietotne šim nolūkam ietver Chromium), jūs tur pierakstāties Google
+vai Apple, un tas pabeidzas pats. Nekas nav jākopē/jāielīmē. Apple gadījumā izmantojiet sava Apple konta e-pasta adresi un
+paroli, kā arī 6 ciparu kodu. Pēc tam skatiet **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-lv)**.
 
-> **Uz vājas jaudas Home Assistant sistēmas** (vecāks Raspberry Pi, maza virtuālā mašīna) Google pierakstīšanās
+> **Uz vājas jaudas Home Assistant sistēmas** (vecāks Raspberry Pi, maza virtuālā mašīna) Google vai Apple pierakstīšanās
 > var būt **lēna vai apgrūtināta** — tā darbina īstu pārlūkprogrammu uz ierīces, un ierobežota atmiņa vai lēns disks
 > var to bremzēt. Dators, Mac vai ātrāka ierīce ar to tiek galā viegli. Ja Google pierakstīšanās
 > uz mazas ierīces neparādās, tā vietā **pierakstieties ar e-pastu un paroli** — tai nav vajadzīga

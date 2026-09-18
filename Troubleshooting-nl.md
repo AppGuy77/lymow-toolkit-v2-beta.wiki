@@ -94,9 +94,12 @@ Negen van de tien keer is het de **verkeerde regio**. Gebruik **Uitloggen** in d
 opnieuw in met **US**, **Europe**, **Sydney** of **Hong Kong** — de regio waarin je Lymow-account
 is aangemaakt.
 
-**Inloggen met Google komt niet tot een einde.**
+**Inloggen met Google of Apple komt niet tot een einde.**
 - Kijk je vanaf een **telefoon of een andere computer**? De inlogbrowser draait op de **computer met
   de Toolkit**, dus de wachtwoordmanager van je telefoon kan niet automatisch invullen — typ het wachtwoord één keer.
+- **Apple vanaf een telefoon of een andere computer:** gebruik het e-mailadres en wachtwoord van je
+  Apple Account plus de 6-cijferige code. Apples optie **Log in met iPhone** wordt alleen aangeboden
+  als je inlogt op de computer met de Toolkit zelf.
 - Dat het inlogvenster **vanzelf sluit** is normaal. Ga terug naar het tabblad van de Toolkit; meestal ben
   je al ingelogd.
 - Op een **headless Linux-server** gebruikt het inloggen een Chromium op de machine zelf. Als die niet geïnstalleerd kon worden,

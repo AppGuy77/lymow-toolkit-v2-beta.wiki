@@ -51,11 +51,12 @@ bei jedem Update das Image der vorherigen Version. Unterstützte Architekturen: 
 
 Klicke auf **Starten**, dann auf **Benutzeroberfläche öffnen**, und melde dich mit deinem Lymow-Konto an.
 
-**„Mit Google anmelden“** funktioniert hier ohne weitere Einrichtung — es öffnet einen Browser auf diesem
-Gerät direkt im Dashboard (die App bringt dafür Chromium mit), du meldest dich dort bei Google an, und es
-läuft von allein durch. Kein Kopieren/Einfügen. Dann weiter mit **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
+**„Mit Google anmelden“** und **„Mit Apple anmelden“** funktionieren hier ohne weitere Einrichtung — sie öffnen
+einen Browser auf diesem Gerät direkt im Dashboard (die App bringt dafür Chromium mit), du meldest dich dort bei
+Google oder Apple an, und es läuft von allein durch. Kein Kopieren/Einfügen. Nimm für Apple die E-Mail-Adresse und
+das Passwort deines Apple-Accounts plus den 6-stelligen Code. Dann weiter mit **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
-> **Auf einem leistungsschwachen Home-Assistant-System** (ein älterer Raspberry Pi, eine kleine VM) kann die
+> **Auf einem leistungsschwachen Home-Assistant-System** (ein älterer Raspberry Pi, eine kleine VM) kann die Apple- oder die
 > Google-Anmeldung **langsam oder mühsam** sein — sie lässt einen echten Browser auf dem Gerät laufen, und wenig
 > Arbeitsspeicher oder ein langsamer Datenträger können ihm zu schaffen machen. Ein Computer, ein Mac oder ein
 > schnellerer Rechner erledigt das mühelos. Wenn die Google-Anmeldung auf einem kleinen Gerät nicht erscheint,

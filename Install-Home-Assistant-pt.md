@@ -51,11 +51,12 @@ remove a imagem da versão anterior em cada atualização. Arquiteturas suportad
 
 Clique em **Start**, depois em **Open Web UI**, e inicie sessão com a sua conta Lymow.
 
-**«Iniciar sessão com o Google»** funciona aqui sem configuração extra — abre um navegador na própria máquina, diretamente
-dentro do painel (a aplicação inclui o Chromium para isso), inicia sessão no Google aí, e
-termina por si só. Sem copiar/colar. Depois consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
+**«Iniciar sessão com o Google»** e **«Iniciar sessão com a Apple»** funcionam aqui sem configuração extra — abrem um navegador na própria
+máquina, diretamente dentro do painel (a aplicação inclui o Chromium para isso), inicia sessão no Google ou na Apple aí, e
+termina por si só. Sem copiar/colar. Para a Apple, use o e-mail e a palavra-passe da sua Conta Apple mais o código de
+6 dígitos. Depois consulte **[Primeira execução e início de sessão](First-Run-and-Sign-In-pt)**.
 
-> **Num sistema Home Assistant de baixa potência** (um Raspberry Pi mais antigo, uma VM pequena), o início de sessão com o Google
+> **Num sistema Home Assistant de baixa potência** (um Raspberry Pi mais antigo, uma VM pequena), o início de sessão com o Google ou a Apple
 > pode ser **lento ou difícil** — executa um navegador real na máquina, e memória limitada ou um disco lento
 > podem fazê-lo penar. Um computador, um Mac ou uma máquina mais rápida lida com isso facilmente. Se o início de sessão com o Google
 > não aparecer numa máquina pequena, **inicie sessão com o seu e-mail e palavra-passe** — não precisa de nada

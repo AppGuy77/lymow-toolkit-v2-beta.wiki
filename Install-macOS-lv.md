@@ -72,15 +72,15 @@ Toolkit ir izslēgts, neviens neuzrauga pļāvēju — nav brīdinājumu, nav au
 Palaidiet to atkal no lietotnes **Lymow Toolkit** darbvirsmā. Mac pārstartēšana arī to palaiž
 no jauna; izslēgšana to neatspējo.
 
-## Pierakstīšanās ar Google
+## Pierakstīšanās ar Google vai Apple
 
-Pierakstīšanās ar e-pastu un paroli vienkārši strādā. **„Pierakstīties ar Google”** vajadzīga pārlūkprogramma, kas uztver
-Google atbildi, un `install.sh` to iestata jūsu vietā:
+Pierakstīšanās ar e-pastu un paroli vienkārši strādā. Opcijām **„Pierakstīties ar Google”** un **„Pierakstīties ar Apple”** ir vajadzīga
+pārlūkprogramma, kas uztver pierakstīšanās atbildi, un `install.sh` to iestata jūsu vietā:
 
 - Tas izveido mazu palīglietotni — **„Lymow Sign-In.app”**, kas tiek radīta tieši jūsu Mac datorā instalēšanas
   laikā — un tā uztver atbildi. Pirmajā reizē pārlūkprogramma prasa atļauju atvērt
   **„Lymow Sign-In”**: atļaujiet un atzīmējiet **Always allow**, lai tā vairs nejautātu.
-  `install.sh` izdrukā `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` izdrukā `[2b] macOS — Google/Apple sign-in handler registered`.
 - Informācijas paneļa atvēršana **no tālruņa vai cita datora** arī strādā: Toolkit
   pamana, ka neesat pašā Mac datorā, un tā vietā parāda pierakstīšanās pārlūkprogrammu tieši
   panelī.

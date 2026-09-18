@@ -94,9 +94,12 @@ Nine times out of ten it's the **wrong region**. Use **Log out** in the header, 
 again choosing **US**, **Europe**, **Sydney**, or **Hong Kong** — whichever your Lymow account
 was created in.
 
-**Sign in with Google doesn't finish.**
+**Sign in with Google or Apple doesn't finish.**
 - Viewing from a **phone or another computer**? The sign-in browser runs on the **toolkit
   computer**, so your phone's password manager can't autofill — type the password once.
+- **Apple from a phone or another computer:** use your Apple Account email and password plus the
+  6-digit code. Apple's **Sign in with iPhone** option is only offered when you sign in at the
+  toolkit computer itself.
 - The sign-in window **closing by itself** is normal. Go back to the toolkit tab; you're
   usually already signed in.
 - On a **headless Linux server**, sign-in uses an on-box Chromium. If it couldn't be installed,

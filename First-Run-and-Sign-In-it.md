@@ -5,7 +5,7 @@
 Ci sono **due accessi separati**, e confonderli è l'equivoco più comune al primo avvio:
 
 1. **Una password della dashboard** — la inventi tu al primo avvio. Protegge la pagina web del Toolkit stesso, perché la pagina è raggiungibile dalla tua rete.
-2. **Il tuo account Lymow** — la stessa email e password (o lo stesso account Google) che usi nell'app ufficiale Lymow. È ciò che permette al Toolkit di vedere e controllare il tuo robot.
+2. **Il tuo account Lymow** — la stessa email e password (o lo stesso account Google o Apple) che usi nell'app ufficiale Lymow. È ciò che permette al Toolkit di vedere e controllare il tuo robot.
 
 ## Passo 1 — Apri la dashboard
 
@@ -56,6 +56,13 @@ Supportato su Windows, macOS, Linux, Docker e sull'add-on per Home Assistant. Co
   - Il **gestore di password del telefono non compilerà i campi**, perché il browser non è sul tuo telefono. Tieni pronta la password di Google da digitare una volta.
   - Tutto il resto si completa da solo — niente da copiare o incollare.
 
+### Accedi con Apple *(v2.5)*
+
+Per gli account dell'app Lymow che sono account Apple. Funziona ovunque funzioni l'accesso con Google — Windows, macOS, Linux, Docker e l'add-on per Home Assistant — e si completa allo stesso modo:
+
+- **Al computer su cui gira il Toolkit** — la pagina di accesso di Apple si apre nel tuo browser. Inserisci l'email e la password del tuo account Apple, poi il codice a 6 cifre che Apple mostra su iPhone, iPad o Mac. Anche l'opzione **Accedi con iPhone** di Apple è disponibile qui.
+- **Dal telefono o da un altro computer** — la pagina di accesso gira **sul computer del Toolkit** e viene trasmessa dentro la dashboard. Accedi con l'email e la password del tuo account Apple e il codice a 6 cifre; **Accedi con iPhone non è disponibile lì**, perché quell'opzione richiede che il browser sia il dispositivo accanto al tuo iPhone, e questo non lo è. Nemmeno il gestore di password del telefono compilerà i campi — tieni pronta la password da digitare una volta.
+
 ### Resta connesso *(v1.49)*
 
 Il tuo accesso Lymow ha una durata stabilita dal cloud di Lymow — circa un mese — e nulla nel Toolkit può prolungarla. Quando scade, il Toolkit dice **«Il tuo token è scaduto, accedi di nuovo.»** e mostra di nuovo questa schermata, con email e regione già compilate. Il tuo robot, la sua mappa, le tue zone e ogni impostazione restano intatti, e il collegamento da fuori casa salvato continua a funzionare, quindi puoi accedere da dovunque tu sia.
@@ -65,7 +72,7 @@ Per evitarlo del tutto, spunta **Resta connesso** prima di accedere. Da quel mom
 - **Windows e macOS** la affidano alla protezione del sistema operativo stesso.
 - **Tutto il resto, compreso ogni Raspberry Pi**, la lega all'hardware di quella macchina — una scheda SD copiata, una cartella copiata o un backup non aprono nulla su un'altra macchina.
 
-È disattivato per impostazione predefinita. Togli la spunta al prossimo accesso, oppure usa **Esci**, per rimuovere la password salvata. **Gli account Google non possono usarlo** — non c'è una password da salvare, quindi Google la richiede circa una volta al mese.
+È disattivato per impostazione predefinita. Togli la spunta al prossimo accesso, oppure usa **Esci**, per rimuovere la password salvata. **Gli account Google e Apple non possono usarlo** — non c'è una password da salvare, quindi Google e Apple la richiedono circa una volta al mese.
 
 Chiunque abbia accesso completo a quel computer può leggere, mentre è in esecuzione, tutto ciò che è leggibile; vale per qualsiasi app che accede da sola, compresa l'app ufficiale Lymow. Ciò che questo impedisce è che una copia dei tuoi file sia utile da qualche altra parte.
 

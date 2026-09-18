@@ -71,15 +71,15 @@ je Toolkit vypnutý, kosačku nič nesleduje — žiadne upozornenia, žiadne au
 Znova ho spustíte z aplikácie **Lymow Toolkit** na ploche. Reštart Macu ho tiež spustí znova;
 vypnutie ho nedeaktivuje.
 
-## Prihlásenie cez Google
+## Prihlásenie cez Google alebo Apple
 
-Prihlásenie e-mailom a heslom funguje bez ďalších krokov. **„Prihlásiť sa cez Google“** potrebuje
-prehliadač, ktorý zachytí odpoveď od Googlu, a `install.sh` vám to nastaví:
+Prihlásenie e-mailom a heslom funguje bez ďalších krokov. **„Prihlásiť sa cez Google“** a **„Prihlásiť sa cez Apple“** potrebujú
+prehliadač, ktorý zachytí odpoveď prihlásenia, a `install.sh` vám to nastaví:
 
 - Vytvorí malú pomocnú aplikáciu — **„Lymow Sign-In.app“**, vytvorenú priamo na vašom Macu počas
   inštalácie — ktorá odpoveď zachytí. Pri prvom použití sa prehliadač opýta na povolenie otvoriť
   **„Lymow Sign-In“**: povoľte to a zaškrtnite **Vždy povoliť**, aby sa už nikdy nepýtal.
-  `install.sh` vypíše `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` vypíše `[2b] macOS — Google/Apple sign-in handler registered`.
 - Otvorenie panela **z telefónu alebo iného počítača** funguje tiež: Toolkit si všimne, že
   nie ste priamo na Macu, a namiesto toho zobrazí prihlasovací prehliadač priamo v paneli.
 

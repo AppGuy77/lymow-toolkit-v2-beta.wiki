@@ -45,9 +45,9 @@ avbildning vid varje uppdatering. Arkitekturer som stöds: `amd64`, `aarch64`, `
 
 Klicka på **Starta**, sedan **Öppna webbgränssnitt**, och logga in med ditt Lymow-konto.
 
-**”Logga in med Google”** fungerar här utan extra inställningar — den öppnar en webbläsare på maskinen direkt inne i instrumentpanelen (appen har Chromium inbyggt för detta), du loggar in på Google där, och det slutförs av sig självt. Inget kopierande/klistrande. Se sedan **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
+**”Logga in med Google”** och **”Logga in med Apple”** fungerar här utan extra inställningar — de öppnar en webbläsare på maskinen direkt inne i instrumentpanelen (appen har Chromium inbyggt för detta), du loggar in på Google eller Apple där, och det slutförs av sig självt. Inget kopierande/klistrande. För Apple använder du e-postadressen och lösenordet till ditt Apple-konto plus den 6-siffriga koden. Se sedan **[Första start och inloggning](First-Run-and-Sign-In-sv)**.
 
-> **På ett svagt Home Assistant-system** (en äldre Raspberry Pi, en liten virtuell maskin) kan Google-inloggningen
+> **På ett svagt Home Assistant-system** (en äldre Raspberry Pi, en liten virtuell maskin) kan Google- eller Apple-inloggningen
 > vara **långsam eller krånglig** — den kör en riktig webbläsare på maskinen, och begränsat minne eller en långsam disk
 > kan göra att den får kämpa. En dator, en Mac eller en snabbare maskin klarar det lätt. Om Google-inloggningen
 > inte vill komma upp på en liten maskin, **logga in med e-post och lösenord** i stället — det behöver inget av

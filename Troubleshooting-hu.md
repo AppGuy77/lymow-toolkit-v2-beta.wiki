@@ -92,9 +92,12 @@ macOS/Windows Docker Desktop a `docker-compose.desktop.yml` fájlt. Lásd:
 Tízből kilencszer **rossz a régió**. Használja a fejléc **Kijelentkezés** gombját, majd jelentkezzen be újra az
 **USA**, **Európa**, **Sydney** vagy **Hongkong** régiót választva – amelyikben a Lymow-fiók létrejött.
 
-**A Google-bejelentkezés nem fejeződik be.**
+**A Google- vagy Apple-bejelentkezés nem fejeződik be.**
 - **Telefonról vagy másik számítógépről** nézi? A bejelentkezési böngésző a **Toolkit gépén** fut, ezért a
   telefon jelszókezelője nem tudja automatikusan kitölteni – írja be a jelszót egyszer.
+- **Apple telefonról vagy másik számítógépről:** az Apple-fiók e-mail-címét és jelszavát, valamint a 6 jegyű
+  kódot használja. Az Apple **Bejelentkezés iPhone-nal** lehetősége csak akkor jelenik meg, ha magán a Toolkit
+  számítógépén jelentkezik be.
 - A bejelentkezési ablak **magától bezárul** – ez normális. Térjen vissza a Toolkit lapjára; általában már be
   van jelentkezve.
 - **Fej nélküli Linux-szerveren** a bejelentkezés egy gépen futó Chromiumot használ. Ha nem lehetett telepíteni,

@@ -5,7 +5,7 @@
 Der er **to forskellige logins**, og at blande dem sammen er den mest almindelige forvirring ved første start:
 
 1. **En adgangskode til dashboardet** — den finder du selv på ved første start. Den beskytter Toolkittets egen webside, fordi siden kan nås fra dit netværk.
-2. **Din Lymow-konto** — samme e-mail og adgangskode (eller Google-konto), som du bruger i den officielle Lymow-app. Det er den, der lader Toolkittet se og styre din plæneklipper.
+2. **Din Lymow-konto** — samme e-mail og adgangskode (eller Google- eller Apple-konto), som du bruger i den officielle Lymow-app. Det er den, der lader Toolkittet se og styre din plæneklipper.
 
 ## Trin 1 — Åbn dashboardet
 
@@ -56,6 +56,13 @@ Understøttes på Windows, macOS, Linux, Docker og Home Assistant-add-on'et. Hvo
   - Din telefons **adgangskodeadministrator udfylder ikke automatisk**, fordi browseren ikke er på din telefon. Hav din Google-adgangskode klar til at skrive én gang.
   - Alt andet fuldføres af sig selv — intet at kopiere eller indsætte.
 
+### Log ind med Apple *(v2.5)*
+
+Til Lymow-app-konti, der er Apple-konti. Det virker alle de steder, hvor login med Google virker — Windows, macOS, Linux, Docker og Home Assistant-add-on'et — og fuldføres på samme måde:
+
+- **Ved den computer, der kører Toolkittet** — Apples login-side åbner i din egen browser. Indtast e-mailadressen og adgangskoden til din Apple-konto og derefter den 6-cifrede kode, Apple viser på din iPhone, iPad eller Mac. Apples egen mulighed **Log ind med iPhone** er også tilgængelig her.
+- **Når du kigger fra din telefon eller en anden computer** — login-siden kører **på Toolkit-computeren** og streames ind i dashboardet. Log ind med e-mailadressen og adgangskoden til din Apple-konto og den 6-cifrede kode; **Log ind med iPhone tilbydes ikke dér**, fordi den mulighed kræver, at browseren er den enhed, der står ved siden af din iPhone, og det er denne ikke. Din telefons adgangskodeadministrator udfylder heller ikke automatisk — hav adgangskoden klar til at skrive én gang.
+
 ### Forbliv logget ind *(v1.49)*
 
 Dit Lymow-login har en levetid, der er sat af Lymows egen sky — cirka en måned — og intet i Toolkittet kan forlænge den. Når den udløber, siger Toolkittet **„Dit token er udløbet, log venligst ind igen.“** og viser denne skærm igen med din e-mail og region allerede udfyldt. Din plæneklipper, dens kort, dine zoner og alle indstillinger er urørte, og dit gemte link til adgang hjemmefra virker stadig, så du kan logge ind, hvor du end er.
@@ -65,7 +72,7 @@ Vil du undgå, at det overhovedet sker, så sæt flueben ved **Forbliv logget in
 - **Windows og macOS** overlader den til styresystemets egen beskyttelse.
 - **Alt andet, inklusive alle Raspberry Pi'er**, binder den til maskinens egen hardware — et kopieret SD-kort, en kopieret mappe eller en sikkerhedskopi åbner intet på en anden maskine.
 
-Det er slået fra som standard. Fjern fluebenet, næste gang du logger ind, eller brug **Log ud** for at fjerne den gemte adgangskode. **Google-konti kan ikke bruge det** — der er ingen adgangskode at gemme, så Google spørger igen cirka en gang om måneden.
+Det er slået fra som standard. Fjern fluebenet, næste gang du logger ind, eller brug **Log ud** for at fjerne den gemte adgangskode. **Google- og Apple-konti kan ikke bruge det** — der er ingen adgangskode at gemme, så Google og Apple spørger igen cirka en gang om måneden.
 
 Alt, hvad en person med fuld adgang til den computer kan læse, kan de læse, mens den kører; det gælder for enhver app, der selv logger ind, inklusive den officielle Lymow-app. Det, dette forhindrer, er, at en kopi af dine filer kan bruges et andet sted.
 

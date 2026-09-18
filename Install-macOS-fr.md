@@ -70,15 +70,15 @@ automatique de sécurité.
 Relancez-le depuis l'application **Lymow Toolkit** sur votre Bureau. Redémarrer le Mac le relance aussi ;
 l'éteindre ne le désactive pas.
 
-## Se connecter avec Google
+## Se connecter avec Google ou Apple
 
-La connexion par e-mail et mot de passe fonctionne sans rien faire. **« Se connecter avec Google »** a besoin
-d'un navigateur pour capter la réponse de Google, et `install.sh` s'en charge pour vous :
+La connexion par e-mail et mot de passe fonctionne sans rien faire. **« Se connecter avec Google »** et
+**« Se connecter avec Apple »** ont besoin d'un navigateur pour capter la réponse de connexion, et `install.sh` s'en charge pour vous :
 
 - Il construit une petite application auxiliaire — **« Lymow Sign-In.app »**, créée directement sur votre Mac
   pendant l'installation — qui capte la réponse. La première fois, votre navigateur demande la permission d'ouvrir
   **« Lymow Sign-In »** : autorisez-la, et cochez **Toujours autoriser** pour qu'il ne redemande plus jamais.
-  `install.sh` affiche `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` affiche `[2b] macOS — Google/Apple sign-in handler registered`.
 - Ouvrir le tableau de bord **depuis votre téléphone ou un autre ordinateur** fonctionne aussi : le toolkit
   remarque que vous n'êtes pas sur le Mac lui-même et affiche le navigateur de connexion directement dans le
   tableau de bord.

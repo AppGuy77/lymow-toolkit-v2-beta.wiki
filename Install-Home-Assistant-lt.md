@@ -51,11 +51,12 @@ ankstesnės versijos atvaizdą. Palaikomos architektūros: `amd64`, `aarch64`, `
 
 Spustelėkite **Start**, tada **Open Web UI** ir prisijunkite su savo Lymow paskyra.
 
-**„Prisijungti su „Google““** čia veikia be jokių papildomų nustatymų — tiesiai valdymo skydelyje atsidaro
-vietinė naršyklė (tam programoje yra Chromium), joje prisijungiate prie Google, ir
-viskas užbaigiama savaime. Nieko kopijuoti nereikia. Tada žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
+**„Prisijungti su „Google““** ir **„Prisijungti su Apple“** čia veikia be jokių papildomų nustatymų — tiesiai valdymo skydelyje
+atsidaro vietinė naršyklė (tam programoje yra Chromium), joje prisijungiate prie Google arba Apple, ir
+viskas užbaigiama savaime. Nieko kopijuoti nereikia. Jungdamiesi su Apple naudokite savo Apple paskyros el. pašto adresą ir
+slaptažodį bei 6 skaitmenų kodą. Tada žr. **[Pirmasis paleidimas ir prisijungimas](First-Run-and-Sign-In-lt)**.
 
-> **Silpnoje Home Assistant sistemoje** (senesniame Raspberry Pi, mažoje virtualioje mašinoje) Google prisijungimas
+> **Silpnoje Home Assistant sistemoje** (senesniame Raspberry Pi, mažoje virtualioje mašinoje) Google arba Apple prisijungimas
 > gali būti **lėtas ar sudėtingas** — įrenginyje paleidžiama tikra naršyklė, o ribota atmintis ar lėtas diskas
 > gali ją stabdyti. Kompiuteris, Mac ar greitesnė mašina su tuo susidoroja lengvai. Jei Google prisijungimas
 > mažame įrenginyje neatsidaro, **prisijunkite el. paštu ir slaptažodžiu** — tam nereikia jokios

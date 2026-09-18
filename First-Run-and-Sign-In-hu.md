@@ -6,7 +6,7 @@
 
 1. **Irányítópult-jelszó** – ezt az első indításkor találja ki. A Toolkit saját weboldalát védi, mert az oldal
    elérhető a hálózatról.
-2. **A Lymow-fiók** – ugyanaz az e-mail-cím és jelszó (vagy Google-fiók), amelyet a hivatalos
+2. **A Lymow-fiók** – ugyanaz az e-mail-cím és jelszó (vagy Google- vagy Apple-fiók), amelyet a hivatalos
    Lymow-alkalmazásban használ. Ettől látja és vezérli a Toolkit a fűnyírót.
 
 ## 1. lépés – Az irányítópult megnyitása
@@ -73,6 +73,20 @@ az attól függ, hol ül éppen:
     Google-jelszó, hogy egyszer be lehessen írni.
   - Minden más magától befejeződik – nincs mit másolni vagy beilleszteni.
 
+### Bejelentkezés Apple-lel *(v2.5)*
+
+Azokhoz a Lymow-fiókokhoz, amelyek Apple-fiókok. Mindenhol működik, ahol a Google-bejelentkezés is – Windowson,
+macOS-en, Linuxon, Dockerben és a Home Assistant-bővítményben –, és ugyanúgy fejeződik be:
+
+- **A Toolkitet futtató számítógépnél** – az Apple bejelentkezési oldala a saját böngészőben nyílik meg. Adja meg az
+  Apple-fiók e-mail-címét és jelszavát, majd azt a 6 jegyű kódot, amelyet az Apple az iPhone-on, iPaden vagy
+  Macen mutat. Az Apple saját **Bejelentkezés iPhone-nal** lehetősége is elérhető itt.
+- **Telefonról vagy másik számítógépről nézve** – a bejelentkezési oldal **a Toolkit gépén** fut, és az
+  irányítópultra közvetítődik. Jelentkezzen be az Apple-fiók e-mail-címével és jelszavával, valamint a 6 jegyű
+  kóddal; **a „Bejelentkezés iPhone-nal” ott nem érhető el**, mert ahhoz a böngészőnek kell az iPhone melletti
+  eszköznek lennie, ez pedig nem az. A telefon jelszókezelője sem tölti ki automatikusan – legyen kéznél a
+  jelszó, hogy egyszer be lehessen írni.
+
 ### Maradjon bejelentkezve *(v1.49)*
 
 A Lymow-bejelentkezés élettartamát a Lymow saját felhője szabja meg – körülbelül egy hónap –, és a Toolkitben
@@ -90,8 +104,8 @@ megerősítést kér, és elmondja, mi védi ott:
   SD-kártya, egy lemásolt mappa vagy egy mentés másik gépen semmit nem nyit meg.
 
 Alapból ki van kapcsolva. A mentett jelszó eltávolításához a következő bejelentkezéskor vegye ki a jelölést,
-vagy használja a **Kijelentkezés** gombot. **Google-fiókkal nem használható** – nincs menthető jelszó, ezért a
-Google körülbelül havonta újra kérdez.
+vagy használja a **Kijelentkezés** gombot. **Google- és Apple-fiókkal nem használható** – nincs menthető jelszó, ezért a
+Google és az Apple körülbelül havonta újra kérdez.
 
 Amit bárki, akinek teljes hozzáférése van ahhoz a számítógéphez, el tud olvasni, azt futás közben el is
 olvashatja; ez minden magától bejelentkező alkalmazásra igaz, a hivatalos Lymow-alkalmazást is beleértve. Amit ez

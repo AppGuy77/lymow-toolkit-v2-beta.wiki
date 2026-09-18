@@ -94,9 +94,12 @@ Deviņos gadījumos no desmit vainīgs ir **nepareizs reģions**. Lietojiet **Iz
 vēlreiz, izvēloties **ASV**, **Eiropa**, **Sidneja** vai **Honkonga** — atkarībā no tā, kurā tika izveidots jūsu Lymow
 konts.
 
-**Pierakstīšanās ar Google nepabeidzas.**
+**Pierakstīšanās ar Google vai Apple nepabeidzas.**
 - Skatāties no **tālruņa vai cita datora**? Pierakstīšanās pārlūkprogramma darbojas **Toolkit
   datorā**, tāpēc jūsu tālruņa paroļu pārvaldnieks nevar automātiski aizpildīt — ierakstiet paroli vienreiz.
+- **Apple no tālruņa vai cita datora:** izmantojiet sava Apple konta e-pasta adresi un paroli, kā arī
+  6 ciparu kodu. Apple opcija **Pierakstīties ar iPhone** tiek piedāvāta tikai tad, ja pierakstāties
+  pašā Toolkit datorā.
 - Tas, ka pierakstīšanās logs **aizveras pats**, ir normāli. Atgriezieties Toolkit cilnē; parasti
   jūs jau esat pierakstījies.
 - Uz **Linux servera bez ekrāna** pierakstīšanās izmanto iebūvētu Chromium. Ja to nevarēja instalēt,

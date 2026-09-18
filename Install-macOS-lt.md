@@ -72,15 +72,15 @@ Toolkit išjungtas, niekas nestebi vejapjovės — nėra įspėjimų, automatini
 Vėl paleiskite iš programos **Lymow Toolkit** darbalaukyje. Perkrovus „Mac“ jis taip pat pasileidžia
 iš naujo; išjungimas jo neišjungia visam laikui.
 
-## Prisijungimas su „Google“
+## Prisijungimas su „Google“ arba Apple
 
-Prisijungimas el. paštu ir slaptažodžiu tiesiog veikia. **„Prisijungti su „Google“»** reikia naršyklės, kuri priimtų
-„Google“ atsakymą, ir `install.sh` tai sutvarko už jus:
+Prisijungimas el. paštu ir slaptažodžiu tiesiog veikia. Parinktims **„Prisijungti su „Google““** ir **„Prisijungti su Apple“** reikia
+naršyklės, kuri priimtų prisijungimo atsakymą, ir `install.sh` tai sutvarko už jus:
 
 - Ji sukuria nedidelę pagalbinę programą — **„Lymow Sign-In.app“**, sukuriamą tiesiog jūsų „Mac“ diegimo
   metu — kuri priima atsakymą. Pirmą kartą naršyklė paprašo leidimo atidaryti
   **„Lymow Sign-In“**: leiskite ir pažymėkite **Always allow**, kad daugiau niekada neklaustų.
-  `install.sh` išspausdina `[2b] macOS — Google sign-in handler registered`.
+  `install.sh` išspausdina `[2b] macOS — Google/Apple sign-in handler registered`.
 - Valdymo skydelio atidarymas **iš telefono ar kito kompiuterio** taip pat veikia: Toolkit
   pastebi, kad esate ne pačiame „Mac“, ir vietoj to rodo prisijungimo naršyklę tiesiog
   valdymo skydelyje.

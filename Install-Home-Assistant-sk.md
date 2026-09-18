@@ -51,11 +51,12 @@ predchádzajúcej verzie. Podporované architektúry: `amd64`, `aarch64`, `armv7
 
 Kliknite na **Spustiť**, potom na **Otvoriť webové rozhranie** a prihláste sa svojím účtom Lymow.
 
-**„Prihlásiť sa cez Google“** tu funguje bez ďalšieho nastavovania — otvorí prehliadač bežiaci priamo na zariadení
-vnútri panela (aplikácia na to obsahuje Chromium), tam sa prihlásite do Google a
-dokončí sa to samo. Žiadne kopírovanie a vkladanie. Potom pozrite **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
+**„Prihlásiť sa cez Google“** a **„Prihlásiť sa cez Apple“** tu fungujú bez ďalšieho nastavovania — otvoria prehliadač bežiaci priamo na zariadení
+vnútri panela (aplikácia na to obsahuje Chromium), tam sa prihlásite do Google alebo Apple a
+dokončí sa to samo. Žiadne kopírovanie a vkladanie. Pri Apple použite e-mail a heslo k svojmu Apple účtu
+a 6-miestny kód. Potom pozrite **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
-> **Na slabšom systéme s Home Assistant** (staršie Raspberry Pi, malý virtuálny stroj) môže byť prihlásenie cez Google
+> **Na slabšom systéme s Home Assistant** (staršie Raspberry Pi, malý virtuálny stroj) môže byť prihlásenie cez Google alebo Apple
 > **pomalé alebo problematické** — na zariadení beží skutočný prehliadač a málo pamäte alebo pomalý disk
 > mu môžu robiť problémy. Počítač, Mac alebo rýchlejší stroj to zvládne bez problémov. Ak sa prihlásenie cez Google
 > na malom zariadení nezobrazí, **prihláste sa radšej e-mailom a heslom** — to nepotrebuje nič z

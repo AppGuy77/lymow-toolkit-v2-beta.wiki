@@ -70,15 +70,15 @@ automatikus szünet.
 Újraindítani az Íróasztalon lévő **Lymow Toolkit** alkalmazással lehet. A Mac újraindítása is elindítja;
 a leállítás nem tiltja le.
 
-## Bejelentkezés Google-fiókkal
+## Bejelentkezés Google- vagy Apple-fiókkal
 
-Az e-mail-címes és jelszavas bejelentkezés egyszerűen működik. A **„Bejelentkezés Google-fiókkal”** funkciónak
-böngészőre van szüksége, amely elkapja a Google válaszát, és ezt az `install.sh` beállítja:
+Az e-mail-címes és jelszavas bejelentkezés egyszerűen működik. A **„Bejelentkezés Google-fiókkal”** és a **„Bejelentkezés Apple-lel”**
+funkcióhoz böngésző kell, amely elkapja a bejelentkezési választ, és ezt az `install.sh` beállítja:
 
 - Készít egy kis segédalkalmazást – **„Lymow Sign-In.app”**, közvetlenül a Macen, telepítés közben –, amely
   elkapja a választ. Első alkalommal a böngésző engedélyt kér a **„Lymow Sign-In”** megnyitásához: engedélyezze,
   és jelölje be a **Mindig engedélyezés** lehetőséget, hogy soha többé ne kérdezzen.
-  Az `install.sh` ezt írja ki: `[2b] macOS — Google sign-in handler registered`.
+  Az `install.sh` ezt írja ki: `[2b] macOS — Google/Apple sign-in handler registered`.
 - Az irányítópult **telefonról vagy másik számítógépről** történő megnyitása is működik: a Toolkit észreveszi,
   hogy nem magán a Macen van, és a bejelentkezési böngészőt közvetlenül az irányítópulton belül jeleníti meg.
 

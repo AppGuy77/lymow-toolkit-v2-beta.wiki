@@ -50,12 +50,13 @@ verzió képfájlját. Támogatott architektúrák: `amd64`, `aarch64`, `armv7`.
 
 Kattintson a **Start**, majd az **Open Web UI** gombra, és jelentkezzen be a Lymow-fiókkal.
 
-A **„Bejelentkezés Google-fiókkal”** itt minden további beállítás nélkül működik – egy gépen futó böngészőt
-nyit meg közvetlenül az irányítópulton belül (az alkalmazás ehhez tartalmazza a Chromiumot), ott jelentkezik be
-a Google-fiókba, és magától befejeződik. Nincs másolás/beillesztés. Ezután lásd:
+A **„Bejelentkezés Google-fiókkal”** és a **„Bejelentkezés Apple-lel”** itt minden további beállítás nélkül működik – egy gépen futó
+böngészőt nyit meg közvetlenül az irányítópulton belül (az alkalmazás ehhez tartalmazza a Chromiumot), ott jelentkezik be
+a Google- vagy Apple-fiókba, és magától befejeződik. Nincs másolás/beillesztés. Apple esetén az Apple-fiók e-mail-címét
+és jelszavát, valamint a 6 jegyű kódot használja. Ezután lásd:
 **[Első indítás és bejelentkezés](First-Run-and-Sign-In-hu)**.
 
-> **Gyenge teljesítményű Home Assistant-rendszeren** (régebbi Raspberry Pi, kis virtuális gép) a Google-bejelentkezés
+> **Gyenge teljesítményű Home Assistant-rendszeren** (régebbi Raspberry Pi, kis virtuális gép) a Google- vagy Apple-bejelentkezés
 > **lassú vagy nehézkes** lehet – valódi böngészőt futtat a gépen, és a kevés memória vagy a lassú lemez
 > megnehezítheti a dolgát. Egy számítógép, egy Mac vagy egy gyorsabb gép könnyedén kezeli. Ha a Google-bejelentkezés
 > nem jön elő egy kis gépen, **jelentkezzen be inkább e-mail-címmel és jelszóval** – ahhoz semmi nem kell

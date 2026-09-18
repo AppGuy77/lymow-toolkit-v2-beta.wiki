@@ -48,11 +48,11 @@ Brug knappen **Luk ned** i Toolkittet, ved siden af Log ud. Den spørger først,
 
 Start det igen fra appen **Lymow Toolkit** på dit skrivebord. Genstart af Mac'en starter det også igen; at lukke ned deaktiverer det ikke.
 
-## Log ind med Google
+## Log ind med Google eller Apple
 
-Login med e-mail og adgangskode virker bare. **„Log ind med Google“** kræver en browser til at fange Googles svar, og det sætter `install.sh` op for dig:
+Login med e-mail og adgangskode virker bare. **„Log ind med Google“** og **„Log ind med Apple“** kræver en browser til at fange svaret fra login, og det sætter `install.sh` op for dig:
 
-- Det bygger en lille hjælpeapp — **„Lymow Sign-In.app“**, oprettet direkte på din Mac under installationen — som fanger svaret. Første gang beder din browser om lov til at åbne **„Lymow Sign-In“**: tillad det, og sæt flueben ved **Tillad altid**, så den aldrig spørger igen. `install.sh` udskriver `[2b] macOS — Google sign-in handler registered`.
+- Det bygger en lille hjælpeapp — **„Lymow Sign-In.app“**, oprettet direkte på din Mac under installationen — som fanger svaret. Første gang beder din browser om lov til at åbne **„Lymow Sign-In“**: tillad det, og sæt flueben ved **Tillad altid**, så den aldrig spørger igen. `install.sh` udskriver `[2b] macOS — Google/Apple sign-in handler registered`.
 - Det virker også at åbne dashboardet **fra din telefon eller en anden computer**: Toolkittet opdager, at du ikke sidder ved selve Mac'en, og viser i stedet login-browseren direkte inde i dashboardet.
 
 Flere detaljer: **[Første start og login](First-Run-and-Sign-In-da)**.

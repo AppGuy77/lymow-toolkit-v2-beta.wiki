@@ -6,7 +6,7 @@ Hay **dos inicios de sesión distintos**, y confundirlos es la duda más común 
 
 1. **Una contraseña del panel** — te la inventas en el primer arranque. Protege la propia página web del
    toolkit, porque esa página es accesible desde tu red.
-2. **Tu cuenta de Lymow** — el mismo correo y contraseña (o cuenta de Google) que usas en la
+2. **Tu cuenta de Lymow** — el mismo correo y contraseña (o cuenta de Google o de Apple) que usas en la
    aplicación oficial de Lymow. Es lo que permite al toolkit ver y controlar tu robot.
 
 ## Paso 1 — Abrir el panel
@@ -74,6 +74,20 @@ depende de dónde estés sentado:
     móvil. Ten tu contraseña de Google a mano para escribirla una vez.
   - Todo lo demás termina por sí solo — nada que copiar ni pegar.
 
+### Iniciar sesión con Apple *(v2.5)*
+
+Para las cuentas de la aplicación Lymow que son cuentas de Apple. Funciona en todos los sitios donde funciona el inicio
+de sesión con Google — Windows, macOS, Linux, Docker y el complemento de Home Assistant — y se completa de la misma manera:
+
+- **En el ordenador que ejecuta el toolkit** — la página de inicio de sesión de Apple se abre en tu propio navegador.
+  Introduce el correo y la contraseña de tu cuenta de Apple y, después, el código de 6 dígitos que Apple muestra en tu
+  iPhone, iPad o Mac. La propia opción **Iniciar sesión con iPhone** de Apple también está disponible aquí.
+- **Viéndolo desde tu móvil u otro ordenador** — la página de inicio de sesión se ejecuta **en el ordenador
+  del toolkit** y se retransmite dentro del panel. Inicia sesión con el correo y la contraseña de tu cuenta de Apple
+  y el código de 6 dígitos; **ahí no se ofrece Iniciar sesión con iPhone**, porque esa opción necesita que el
+  navegador sea el dispositivo que está junto a tu iPhone, y este no lo es. El gestor de contraseñas de tu móvil
+  tampoco rellenará nada — ten la contraseña a mano para escribirla una vez.
+
 ### Mantener la sesión iniciada *(v1.49)*
 
 Tu inicio de sesión en Lymow tiene una duración fijada por la propia nube de Lymow — alrededor de un mes — y nada en el
@@ -91,8 +105,8 @@ confirmación primero y te dice qué la protege ahí:
   copiada, una carpeta copiada o una copia de seguridad no abren nada en otra máquina.
 
 Está desactivado de forma predeterminada. Desmárcalo la próxima vez que inicies sesión, o usa **Cerrar sesión**, para eliminar la
-contraseña guardada. **Las cuentas de Google no pueden usarlo** — no hay ninguna contraseña que guardar, así que Google vuelve a preguntar
-más o menos una vez al mes.
+contraseña guardada. **Las cuentas de Google y de Apple no pueden usarlo** — no hay ninguna contraseña que guardar, así que Google y
+Apple vuelven a preguntar más o menos una vez al mes.
 
 Todo lo que pueda leer alguien con acceso total a ese ordenador, lo puede leer mientras está en ejecución; eso
 es cierto para cualquier aplicación que inicia sesión por sí sola, incluida la aplicación oficial de Lymow. Lo que esto evita es que una copia

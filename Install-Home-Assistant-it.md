@@ -44,9 +44,9 @@ l'immagine della versione precedente a ogni aggiornamento. Architetture supporta
 
 Fai clic su **Avvia**, poi su **Apri interfaccia web**, e accedi con il tuo account Lymow.
 
-**«Accedi con Google»** funziona qui senza configurazioni extra — apre un browser sulla macchina direttamente dentro la dashboard (l'app include Chromium proprio per questo), lì accedi a Google e si completa da solo. Niente copia/incolla. Poi vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
+**«Accedi con Google»** e **«Accedi con Apple»** funzionano qui senza configurazioni extra — aprono un browser sulla macchina direttamente dentro la dashboard (l'app include Chromium proprio per questo), lì accedi a Google o ad Apple e si completa da solo. Niente copia/incolla. Per Apple usa l'email e la password del tuo account Apple più il codice a 6 cifre. Poi vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it)**.
 
-> **Su un sistema Home Assistant poco potente** (un Raspberry Pi datato, una piccola VM), l'accesso con Google
+> **Su un sistema Home Assistant poco potente** (un Raspberry Pi datato, una piccola VM), l'accesso con Google o Apple
 > può essere **lento o difficoltoso** — esegue un vero browser sulla macchina, e poca memoria o un disco lento
 > possono metterlo in difficoltà. Un computer, un Mac o una macchina più veloce lo gestiscono senza problemi. Se l'accesso con Google
 > non compare su una macchina piccola, **accedi con email e password** — non ha bisogno di
