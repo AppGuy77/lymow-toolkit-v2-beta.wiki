@@ -6,7 +6,7 @@
 and Apple sign-ins to the same account as separate identities, and the link service issued each its own
 mower-xxxx address. v2.5.2-beta could switch a Toolkit to the duplicate address of a second identity. The link
 service now recognizes the account by its verified email and always returns the account's original address;
-the Toolkit refuses any other change, and one that was switched returns to the original on its next start.
+the Toolkit refuses any other change, and one that was switched returns to the original on its next start. One limit: Apple's Hide My Email hides the email, so a brand-new install signed in that way receives its own address; sign in the first time with the method you used before, and any method works from then on.
 
 ## v2.5.2-beta — 2026-09-18
 
