@@ -1,5 +1,17 @@
 # Release History (v2 Beta)
 
+## v2.5.4-beta — 2026-09-18
+
+**"Address in use by another Toolkit" with only one Toolkit is fixed.** After an update, the away link opened by
+the previous version could stay running on the computer and keep your mower-xxxx address, so the new version was
+refused its own address and blamed a second Toolkit that did not exist, while the address itself kept working. The
+Toolkit now closes its away link before it restarts for an update, takes the address back from any leftover copy
+on the same computer, and the relay hands an address to a newer connection from the same Toolkit. The mark beside
+the Away access switch says **Address in use by another Toolkit on this account** only when a second Toolkit
+actually answered at your address; a leftover of the previous version shows **Taking the address back from an old
+copy of this Toolkit** for a few seconds, and a relay that does not know this Toolkit's key yet shows **The relay
+refused this address — re-registering**.
+
 ## v2.5.3-beta — 2026-09-18
 
 **Your away address can no longer change with how you sign in.** Lymow's cloud treats email+password, Google

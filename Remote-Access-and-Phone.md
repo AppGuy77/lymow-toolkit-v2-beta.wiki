@@ -61,9 +61,13 @@ home, or over your VPN.
 **What the mark beside the switch means.** ✅ the away link is up. ⌛ **Starting** — it is connecting. A red
 ❌ comes with a short reason: **Key rejected by the relay — re-registering** heals itself within about 30
 seconds. **Address in use by another Toolkit on this account** means a second toolkit signed in to the same
-Lymow account — for example a Home Assistant add-on and a PC — already holds your address; only one can at a
-time, and this one checks again every 30 seconds and takes over when the other goes away. **Relay
-unreachable** means this computer cannot reach the relay server right now. **Service not running** means
+Lymow account — for example a Home Assistant add-on and a PC — answered at your address; only one can hold
+it at a time, and this one checks again every 30 seconds and takes over when the other goes away. **Taking
+the address back from an old copy of this Toolkit** means a tunnel left behind by the previous version on
+this computer still held the address and the new version is reclaiming it, which takes a few seconds. **The
+relay refused this address — re-registering** means nobody is behind the address and the relay does not yet
+know this Toolkit's key for it; it re-registers by itself. **Relay unreachable** means this computer cannot
+reach the relay server right now. **Service not running** means
 away access is off, or its helper is not running on this computer.
 
 **It's remembered.** The setting survives restarts, reboots and updates. If you turn it off, it stays
