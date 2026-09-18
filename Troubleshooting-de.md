@@ -238,6 +238,16 @@ unter **[Fernzugriff und dein Handy](Remote-Access-and-Phone-de)**.
 
 ---
 
+## 🔁 Die Markierung bei „Unterwegs-Zugriff“ wechselt ständig zwischen „Startet“ und „Dienst läuft nicht“
+
+Die Markierung neben dem Schalter **Unterwegs-Zugriff** wechselt alle paar Sekunden zwischen ⌛ Startet und ❌ Dienst läuft nicht — und trotzdem öffnet sich die mower-xxxx-Adresse auf deinem Handy.
+
+Vor **v2.5.1-beta** hielt das Relay nur einen Schlüssel pro Lymow-Konto. Waren zwei Toolkits mit demselben Konto angemeldet — ein Home-Assistant-Add-on und ein PC, oder ein neuer PC, während der alte noch lief —, warf jedes das andere etwa alle 30 Sekunden vom Relay, und deine Adresse funktionierte weiter von dem Toolkit, das sie gerade hielt. Das flackernde Toolkit war das abgewiesene.
+
+**Aktualisiere auf v2.5.1-beta oder neuer.** Beide Toolkits bleiben jetzt registriert, und die Markierung sagt, was wirklich passiert: **Schlüssel vom Relay abgelehnt — wird neu registriert** heilt sich innerhalb von etwa 30 Sekunden von selbst; **Adresse wird von einem anderen Toolkit dieses Kontos benutzt** heißt, dass das andere Toolkit deine Adresse hält (es kann immer nur eines, und dieses prüft alle 30 Sekunden erneut); **Relay nicht erreichbar** heißt, dass dieser Computer den Relay-Server gerade nicht erreicht. Wolltest du nur ein Toolkit betreiben, melde das nicht mehr benötigte ab oder deinstalliere es. Alle Details unter **[Fernzugriff & Handy](Remote-Access-and-Phone-de)**.
+
+---
+
 ## 🗓️ Ein geplanter Mähvorgang ist nicht gelaufen
 
 In der Reihenfolge der Wahrscheinlichkeit:

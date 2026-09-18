@@ -57,6 +57,8 @@ přepínač zašedlý, abyste si omylem nepřerušili vlastní spojení. Udělej
 
 **Zapnout ho zpět jde odkudkoli** — vzdálený odkaz se sám vrátí během několika sekund.
 
+**Co znamená značka vedle přepínače.** ✅ vzdálený odkaz běží. ⌛ **Spouští se** — připojuje se. Červený ❌ přichází s krátkým důvodem: **Relay odmítl klíč — registruje se znovu** se během asi 30 sekund napraví sám. **Adresu používá jiný Toolkit na tomto účtu** znamená, že druhý Toolkit přihlášený ke stejnému účtu Lymow — například doplněk Home Assistant a PC — už vaši adresu drží; držet ji může vždy jen jeden a tento to zkouší znovu každých 30 sekund a převezme ji, jakmile ten druhý zmizí. **Relay není dostupný** znamená, že se tento počítač teď nemůže k relay serveru dostat. **Služba neběží** znamená, že je přístup mimo domov vypnutý nebo na tomto počítači neběží jeho pomocník.
+
 **Pamatuje se.** Nastavení přežije restarty, reboot i aktualizace. Když ho vypnete, zůstane vypnuté,
 dokud ho zase nezapnete.
 

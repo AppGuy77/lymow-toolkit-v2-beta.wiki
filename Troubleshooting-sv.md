@@ -164,6 +164,16 @@ Två andra saker värda att kontrollera: du måste vara **inloggad på ditt Lymo
 
 ---
 
+## 🔁 Markeringen vid Bortaåtkomst växlar hela tiden mellan Startar och Tjänsten körs inte
+
+Markeringen bredvid brytaren **Bortaåtkomst** växlar med några sekunders mellanrum mellan ⌛ Startar och ❌ Tjänsten körs inte — och ändå öppnas mower-xxxx-adressen fortfarande på din telefon.
+
+Före **v2.5.1-beta** sparade reläet bara en nyckel per Lymow-konto. Med två Toolkit inloggade på samma konto — ett Home Assistant-tillägg och en pc, eller en ny pc medan den gamla fortfarande kör — kastade varje av dem det andra av reläet ungefär var 30:e sekund, och din adress fortsatte fungera från det som höll den i det ögonblicket. Det blinkande Toolkit var det som nekades.
+
+**Uppdatera till v2.5.1-beta eller nyare.** Båda Toolkit förblir nu registrerade, och markeringen säger vad som faktiskt händer: **Nyckeln avvisad av reläet — registrerar om** läker sig självt inom ungefär 30 sekunder; **Adressen används av ett annat Toolkit på det här kontot** betyder att det andra Toolkit håller din adress (bara ett kan åt gången, och det här kontrollerar igen var 30:e sekund); **Reläet kan inte nås** betyder att den här datorn inte når reläservern just nu. Om du bara tänkte köra ett Toolkit, logga ut från — eller avinstallera — det du inte längre använder. Alla detaljer i **[Fjärråtkomst och telefon](Remote-Access-and-Phone-sv)**.
+
+---
+
 ## 🗓️ En schemalagd klippning kördes inte
 
 I sannolikhetsordning:

@@ -230,6 +230,16 @@ Két további ellenőrizendő dolog: a hivatkozás létrehozásához **be kell j
 
 ---
 
+## 🔁 Az Otthonon kívüli hozzáférés jele folyton az Indítás és A szolgáltatás nem fut között váltakozik
+
+Az **Otthonon kívüli hozzáférés** kapcsoló melletti jel néhány másodpercenként az ⌛ Indítás és a ❌ A szolgáltatás nem fut között váltakozik — a mower-xxxx cím mégis megnyílik a telefonján.
+
+A **v2.5.1-beta** előtt a relé Lymow-fiókonként csak egy kulcsot tárolt. Ha két Toolkit volt bejelentkezve ugyanabba a fiókba — egy Home Assistant-bővítmény és egy PC, vagy egy új PC, miközben a régi még futott —, mindegyik körülbelül 30 másodpercenként ledobta a másikat a reléről, és a címe abból a Toolkitből működött tovább, amelyik abban a pillanatban birtokolta. A villogó Toolkit az elutasított volt.
+
+**Frissítsen v2.5.1-beta-re vagy újabbra.** Most mindkét Toolkit regisztrálva marad, és a jel megmondja, mi történik valójában: „**A relé elutasította a kulcsot — újraregisztrálás**” körülbelül 30 másodpercen belül magától rendbe jön; „**A címet e fiók egy másik Toolkitje használja**” azt jelenti, hogy a másik Toolkit birtokolja a címét (egyszerre csak egy teheti, és ez 30 másodpercenként újra ellenőrzi); „**A relé nem érhető el**” azt jelenti, hogy ez a számítógép most nem éri el a relészervert. Ha csak egy Toolkitet szeretett volna futtatni, jelentkezzen ki abból, amelyet már nem használ — vagy távolítsa el. Minden részlet a **[Távoli hozzáférés és telefon](Remote-Access-and-Phone-hu)** oldalon.
+
+---
+
 ## 🗓️ Nem futott le egy ütemezett nyírás
 
 Valószínűségi sorrendben:

@@ -58,6 +58,8 @@ casa o por tu VPN.
 
 **Volver a activarlo funciona desde cualquier sitio** — el enlace para fuera de casa vuelve solo en unos segundos.
 
+**Qué significa la marca junto al interruptor.** ✅ el enlace exterior funciona. ⌛ **Iniciando**: se está conectando. Una ❌ roja viene con un motivo breve: **Clave rechazada por el relay — volviendo a registrar** se cura sola en unos 30 segundos. **Dirección en uso por otro Toolkit de esta cuenta** significa que un segundo toolkit con sesión en la misma cuenta Lymow (por ejemplo un add-on de Home Assistant y un PC) ya tiene tu dirección; solo puede tenerla uno a la vez, y este vuelve a comprobar cada 30 segundos y toma el relevo cuando el otro desaparece. **Relay inaccesible** significa que este ordenador no llega ahora al servidor relay. **El servicio no está en marcha** significa que el acceso fuera de casa está desactivado o su ayudante no se ejecuta en este ordenador.
+
 **Se recuerda.** El ajuste sobrevive a reinicios del programa, del equipo y a actualizaciones. Si lo desactivas, se queda
 desactivado hasta que lo vuelvas a activar.
 

@@ -58,6 +58,8 @@ namų arba per VPN.
 
 **Įjungti atgal galima iš bet kur** — išorinė nuoroda pati sugrįžta per kelias sekundes.
 
+**Ką reiškia žymė šalia jungiklio.** ✅ išorinė nuoroda veikia. ⌛ **Pradedama** — jungiamasi. Raudonas ❌ ateina su trumpa priežastimi: „**Relė atmetė raktą — registruojama iš naujo**“ per maždaug 30 sekundžių susitvarko pati. „**Adresą naudoja kitas šios paskyros Toolkit**“ reiškia, kad antras Toolkit, prisijungęs prie tos pačios Lymow paskyros — pavyzdžiui, Home Assistant priedas ir kompiuteris — jau laiko jūsų adresą; vienu metu jį laikyti gali tik vienas, o šis tikrina iš naujo kas 30 sekundžių ir perima, kai kitas dingsta. „**Relė nepasiekiama**“ reiškia, kad šis kompiuteris šiuo metu nepasiekia relės serverio. „**Paslauga neveikia**“ reiškia, kad išorinė prieiga išjungta arba jos pagalbinė programa šiame kompiuteryje neveikia.
+
 **Tai įsimenama.** Nustatymas išlieka po perkrovimų, paleidimų iš naujo ir atnaujinimų. Jei jį išjungsite, jis lieka
 išjungtas, kol vėl neįjungsite.
 

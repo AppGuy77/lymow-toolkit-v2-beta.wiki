@@ -232,6 +232,16 @@ enlace, y el interruptor **Acceso fuera de casa** (junto al botón QR) debe esta
 
 ---
 
+## 🔁 La marca de Acceso fuera de casa alterna sin parar entre Iniciando y El servicio no está en marcha
+
+La marca junto al interruptor **Acceso fuera de casa** alterna cada pocos segundos entre ⌛ Iniciando y ❌ El servicio no está en marcha, y sin embargo la dirección mower-xxxx sigue abriéndose en tu móvil.
+
+Antes de la **v2.5.1-beta** el relay guardaba una sola clave por cuenta Lymow. Con dos toolkits con sesión en la misma cuenta (un add-on de Home Assistant y un PC, o un PC nuevo mientras el viejo sigue en marcha) cada uno echaba al otro del relay más o menos cada 30 segundos, y tu dirección seguía funcionando desde el que la tuviera en ese momento. El toolkit que parpadeaba era el rechazado.
+
+**Actualiza a la v2.5.1-beta o más reciente.** Ahora los dos toolkits siguen registrados y la marca dice lo que pasa de verdad: **Clave rechazada por el relay — volviendo a registrar** se cura sola en unos 30 segundos; **Dirección en uso por otro Toolkit de esta cuenta** significa que el otro toolkit tiene tu dirección (solo puede tenerla uno a la vez, y este vuelve a comprobar cada 30 segundos); **Relay inaccesible** significa que este ordenador no llega ahora al servidor relay. Si solo querías tener un toolkit, cierra sesión en el que ya no uses, o desinstálalo. Todo el detalle en **[Acceso remoto y móvil](Remote-Access-and-Phone-es)**.
+
+---
+
 ## 🗓️ Un corte programado no se ha ejecutado
 
 Por orden de probabilidad:

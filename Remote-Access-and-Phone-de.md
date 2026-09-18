@@ -59,6 +59,8 @@ aus oder über dein VPN.
 
 **Wieder einschalten geht von überall** — der Link für unterwegs kommt innerhalb weniger Sekunden von selbst zurück.
 
+**Was die Markierung neben dem Schalter bedeutet.** ✅ der Unterwegs-Link steht. ⌛ **Startet** — er verbindet sich gerade. Ein rotes ❌ kommt mit einem kurzen Grund: **Schlüssel vom Relay abgelehnt — wird neu registriert** heilt sich innerhalb von etwa 30 Sekunden von selbst. **Adresse wird von einem anderen Toolkit dieses Kontos benutzt** heißt, dass ein zweites Toolkit, das mit demselben Lymow-Konto angemeldet ist — zum Beispiel ein Home-Assistant-Add-on und ein PC —, deine Adresse bereits hält; es kann immer nur eines, und dieses prüft alle 30 Sekunden erneut und übernimmt, sobald das andere verschwindet. **Relay nicht erreichbar** heißt, dass dieser Computer den Relay-Server gerade nicht erreicht. **Dienst läuft nicht** heißt, dass der Unterwegs-Zugriff aus ist oder sein Helfer auf diesem Computer nicht läuft.
+
 **Es wird gemerkt.** Die Einstellung übersteht Neustarts, Reboots und Updates. Wenn du ihn ausschaltest, bleibt er
 aus, bis du ihn wieder einschaltest.
 

@@ -58,6 +58,8 @@ eller via din VPN.
 
 **At slå den til igen virker overalt fra** — linket væk hjemmefra kommer tilbage af sig selv inden for få sekunder.
 
+**Hvad mærket ved siden af kontakten betyder.** ✅ fjernlinket er oppe. ⌛ **Starter** — det er ved at forbinde. Et rødt ❌ kommer med en kort grund: **Nøgle afvist af relæet — registrerer igen** heler sig selv inden for cirka 30 sekunder. **Adressen bruges af et andet Toolkit på denne konto** betyder, at et andet Toolkit logget ind på samme Lymow-konto — for eksempel et Home Assistant-add-on og en pc — allerede holder din adresse; kun ét kan ad gangen, og dette tjekker igen hvert 30. sekund og tager over, når det andet forsvinder. **Relæet kan ikke nås** betyder, at denne computer ikke kan nå relæserveren lige nu. **Tjenesten kører ikke** betyder, at adgang udefra er slået fra, eller at dens hjælper ikke kører på denne computer.
+
 **Det huskes.** Indstillingen overlever genstarter, genopstart og opdateringer. Slår du den fra, forbliver den
 slået fra, indtil du slår den til igen.
 

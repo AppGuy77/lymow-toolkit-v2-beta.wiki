@@ -58,6 +58,8 @@ de casa ou através da sua VPN.
 
 **Voltar a ligar funciona a partir de qualquer lugar** — a ligação remota regressa sozinha em poucos segundos.
 
+**O que significa a marca ao lado do interruptor.** ✅ a ligação remota está ativa. ⌛ **A iniciar** — está a ligar. Uma ❌ vermelha vem com um motivo curto: **Chave recusada pelo relay — a registar de novo** resolve-se sozinho em cerca de 30 segundos. **Endereço em uso por outro Toolkit desta conta** significa que um segundo toolkit com sessão na mesma conta Lymow — por exemplo um add-on do Home Assistant e um PC — já detém o seu endereço; só um pode tê-lo de cada vez, e este volta a verificar a cada 30 segundos e assume quando o outro desaparece. **Relay inacessível** significa que este computador não consegue chegar ao servidor relay neste momento. **Serviço parado** significa que o acesso fora de casa está desligado ou o seu auxiliar não está a correr neste computador.
+
 **Fica memorizado.** A definição sobrevive a reinícios, rearranques e atualizações. Se o desligar, mantém-se
 desligado até o voltar a ligar.
 

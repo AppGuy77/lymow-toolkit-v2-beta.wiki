@@ -231,6 +231,16 @@ luoda, ja **Etäkäyttö**-kytkimen (QR-painikkeen vieressä) on oltava pääll�
 
 ---
 
+## 🔁 Etäkäytön merkki vaihtelee jatkuvasti Käynnistyy- ja Palvelu ei ole käynnissä -tilojen välillä
+
+**Etäkäyttö**-kytkimen vieressä oleva merkki vaihtelee muutaman sekunnin välein ⌛ Käynnistyy ja ❌ Palvelu ei ole käynnissä välillä — ja silti mower-xxxx-osoite aukeaa yhä puhelimessasi.
+
+Ennen versiota **v2.5.1-beta** välityspalvelin säilytti vain yhden avaimen Lymow-tiliä kohti. Kun kaksi Toolkitia oli kirjautuneena samalle tilille — Home Assistant -lisäosa ja PC, tai uusi PC vanhan yhä käydessä — kumpikin pudotti toisen välityspalvelimelta noin 30 sekunnin välein, ja osoitteesi toimi edelleen siitä Toolkitista, joka piti sitä sillä hetkellä. Vilkkuva Toolkit oli se, joka hylättiin.
+
+**Päivitä versioon v2.5.1-beta tai uudempaan.** Molemmat Toolkitit pysyvät nyt rekisteröityinä, ja merkki kertoo, mitä oikeasti tapahtuu: **Välityspalvelin hylkäsi avaimen — rekisteröidään uudelleen** korjaantuu itsestään noin 30 sekunnissa; **Osoite on toisen Toolkitin käytössä tällä tilillä** tarkoittaa, että toinen Toolkit pitää osoitettasi (vain yksi voi kerrallaan, ja tämä tarkistaa uudelleen 30 sekunnin välein); **Välityspalvelin ei tavoitettavissa** tarkoittaa, että tämä tietokone ei juuri nyt tavoita välityspalvelinta. Jos tarkoitit käyttää vain yhtä Toolkitia, kirjaudu ulos siitä, jota et enää käytä — tai poista se. Kaikki yksityiskohdat sivulla **[Etäkäyttö ja puhelin](Remote-Access-and-Phone-fi)**.
+
+---
+
 ## 🗓️ Aikataulutettu leikkuu ei käynnistynyt
 
 Todennäköisyysjärjestyksessä:

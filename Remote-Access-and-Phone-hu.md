@@ -57,6 +57,8 @@ keresztül.
 
 **A visszakapcsolás bárhonnan működik** — a távoli hivatkozás néhány másodpercen belül magától visszatér.
 
+**Mit jelent a kapcsoló melletti jel.** ✅ a távoli link él. ⌛ **Indítás** — csatlakozik. A piros ❌ rövid okkal érkezik: „**A relé elutasította a kulcsot — újraregisztrálás**” körülbelül 30 másodpercen belül magától rendbe jön. „**A címet e fiók egy másik Toolkitje használja**” azt jelenti, hogy egy ugyanabba a Lymow-fiókba bejelentkezett második Toolkit — például egy Home Assistant-bővítmény és egy PC — már birtokolja a címét; egyszerre csak egy teheti, és ez 30 másodpercenként újra ellenőrzi, majd átveszi, amint a másik eltűnik. „**A relé nem érhető el**” azt jelenti, hogy ez a számítógép most nem éri el a relészervert. „**A szolgáltatás nem fut**” azt jelenti, hogy az otthonon kívüli hozzáférés ki van kapcsolva, vagy a segédprogramja nem fut ezen a számítógépen.
+
 **Megjegyzi.** A beállítás túléli az újraindításokat, az újratöltéseket és a frissítéseket. Ha kikapcsolja,
 kikapcsolva marad, amíg vissza nem kapcsolja.
 

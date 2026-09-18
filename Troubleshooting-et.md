@@ -230,6 +230,16 @@ ja lüliti **Juurdepääs eemalt** (QR-nupu kõrval) peab olema sees. Täpsemalt
 
 ---
 
+## 🔁 Eemal-juurdepääsu märk vaheldub pidevalt olekute Käivitub ja Teenus ei tööta vahel
+
+Lüliti **Eemal-juurdepääs** kõrval olev märk vaheldub iga paari sekundi tagant ⌛ Käivitub ja ❌ Teenus ei tööta vahel — ja ometi avaneb mower-xxxx aadress sinu telefonis endiselt.
+
+Enne versiooni **v2.5.1-beta** hoidis relee ühe Lymow konto kohta vaid ühte võtit. Kui samasse kontosse oli sisse logitud kaks Toolkitit — Home Assistanti lisandmoodul ja PC, või uus PC, kui vana veel töötas —, viskas kumbki teise umbes iga 30 sekundi tagant releelt maha, ja sinu aadress töötas edasi sellest Toolkitist, mis seda just hoidis. Vilkuv Toolkit oli see, mida tagasi lükati.
+
+**Uuenda versioonile v2.5.1-beta või uuemale.** Mõlemad Toolkitid jäävad nüüd registreerituks ja märk ütleb, mis tegelikult toimub: **Relee lükkas võtme tagasi — registreeritakse uuesti** paraneb ise umbes 30 sekundiga; **Aadressi kasutab selle konto teine Toolkit** tähendab, et teine Toolkit hoiab sinu aadressi (korraga saab seda hoida vaid üks, ja see siin kontrollib iga 30 sekundi järel uuesti); **Relee pole kättesaadav** tähendab, et see arvuti ei saa praegu releeserveriga ühendust. Kui sa tahtsid kasutada vaid ühte Toolkitit, logi sellest, mida sa enam ei kasuta, välja — või eemalda see. Kõik üksikasjad lehel **[Kaugjuurdepääs ja telefon](Remote-Access-and-Phone-et)**.
+
+---
+
 ## 🗓️ Ajastatud niitmine ei käivitunud
 
 Tõenäosuse järjekorras:

@@ -164,6 +164,16 @@ Altre due cose da controllare: devi essere **connesso al tuo account Lymow** per
 
 ---
 
+## 🔁 Il segno di Accesso da fuori casa continua ad alternare tra Avvio e Servizio non in esecuzione
+
+Il segno accanto all’interruttore **Accesso da fuori casa** alterna ogni pochi secondi tra ⌛ Avvio e ❌ Servizio non in esecuzione, eppure l’indirizzo mower-xxxx si apre ancora sul telefono.
+
+Prima della **v2.5.1-beta** il relay teneva una sola chiave per account Lymow. Con due toolkit collegati allo stesso account — un add-on di Home Assistant e un PC, o un PC nuovo mentre il vecchio è ancora in esecuzione — ognuno buttava fuori l’altro dal relay circa ogni 30 secondi, e il tuo indirizzo continuava a funzionare da quello che lo teneva in quel momento. Il toolkit che lampeggiava era quello rifiutato.
+
+**Aggiorna alla v2.5.1-beta o più recente.** Ora entrambi i toolkit restano registrati e il segno dice cosa succede davvero: **Chiave rifiutata dal relay — nuova registrazione** si sistema da sola entro circa 30 secondi; **Indirizzo in uso da un altro Toolkit di questo account** significa che l’altro toolkit tiene il tuo indirizzo (può averlo uno solo alla volta, e questo ricontrolla ogni 30 secondi); **Relay non raggiungibile** significa che questo computer al momento non raggiunge il server relay. Se volevi usare un solo toolkit, esci da quello che non usi più, oppure disinstallalo. Tutti i dettagli in **[Accesso remoto e telefono](Remote-Access-and-Phone-it)**.
+
+---
+
 ## 🗓️ Un taglio programmato non è partito
 
 In ordine di probabilità:

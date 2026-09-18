@@ -232,6 +232,16 @@ créé, et l'interrupteur **Accès à distance** (à côté du bouton QR) doit �
 
 ---
 
+## 🔁 Le repère Accès à distance alterne sans cesse entre Démarrage et Service arrêté
+
+Le repère à côté de l'interrupteur **Accès à distance** alterne toutes les quelques secondes entre ⌛ Démarrage et ❌ Service arrêté — et pourtant l'adresse mower-xxxx s'ouvre toujours sur votre téléphone.
+
+Avant la **v2.5.1-beta**, le relais ne gardait qu'une clé par compte Lymow. Avec deux toolkits connectés au même compte — un add-on Home Assistant et un PC, ou un nouveau PC pendant que l'ancien tourne encore — chacun éjectait l'autre du relais environ toutes les 30 secondes, et votre adresse continuait de fonctionner depuis celui qui la détenait à cet instant. Le toolkit qui clignotait était celui qui se faisait refuser.
+
+**Mettez à jour vers la v2.5.1-beta ou plus récente.** Les deux toolkits restent désormais enregistrés, et le repère dit ce qui se passe réellement : **Clé refusée par le relais — nouvel enregistrement** se répare seul en 30 secondes environ ; **Adresse utilisée par un autre Toolkit de ce compte** signifie que l'autre toolkit détient votre adresse (un seul peut l'avoir à la fois, et celui-ci réessaie toutes les 30 secondes) ; **Relais injoignable** signifie que cet ordinateur ne parvient pas à joindre le serveur relais pour l'instant. Si vous ne vouliez faire tourner qu'un seul toolkit, déconnectez — ou désinstallez — celui que vous n'utilisez plus. Tous les détails dans **[Accès à distance et téléphone](Remote-Access-and-Phone-fr)**.
+
+---
+
 ## 🗓️ Une tonte programmée ne s'est pas lancée
 
 Par ordre de probabilité :

@@ -231,6 +231,25 @@ created, and the **Away access** switch (next to the QR button) must be on. Full
 
 ---
 
+## 🔁 The Away access mark flickers between Starting and Service not running
+
+The mark beside the **Away access** switch alternates between ⌛ Starting and ❌ Service not running every
+few seconds, yet the mower-xxxx address still opens on your phone.
+
+Before **v2.5.1-beta** the relay kept only one key per Lymow account. With two toolkits signed in to the same
+account — a Home Assistant add-on and a PC, or a new PC while the old one still runs — each one threw the
+other off the relay about every 30 seconds, and your address kept working from whichever held it at that
+moment. The flickering toolkit was the one being refused.
+
+**Update to v2.5.1-beta or newer.** Both toolkits now stay registered, and the mark says what is actually
+happening: **Key rejected by the relay — re-registering** heals itself within about 30 seconds; **Address in
+use by another Toolkit on this account** means the other toolkit holds your address (only one can at a
+time, and this one checks again every 30 seconds); **Relay unreachable** means this computer cannot reach the
+relay server right now. If you only meant to run one toolkit, sign out of — or uninstall — the one you no
+longer use. Full detail in **[Remote Access & Phone](Remote-Access-and-Phone)**.
+
+---
+
 ## 🗓️ A scheduled mow didn't run
 
 In order of likelihood:

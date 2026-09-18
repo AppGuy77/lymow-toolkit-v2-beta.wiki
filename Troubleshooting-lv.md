@@ -232,6 +232,16 @@ un slēdzim **Attālā piekļuve** (blakus QR pogai) jābūt ieslēgtam. Pilnas 
 
 ---
 
+## 🔁 Attālās piekļuves zīme nepārtraukti mainās starp „Sāk“ un „Pakalpojums nedarbojas“
+
+Zīme pie slēdža **Attālā piekļuve** ik pa pāris sekundēm mainās starp ⌛ Sāk un ❌ Pakalpojums nedarbojas — un tomēr mower-xxxx adrese jūsu tālrunī joprojām atveras.
+
+Pirms **v2.5.1-beta** relejs glabāja tikai vienu atslēgu uz Lymow kontu. Ja vienā kontā bija pierakstījušies divi Toolkit — Home Assistant papildinājums un dators, vai jauns dators, kamēr vecais vēl darbojas —, katrs apmēram katras 30 sekundes izmeta otru no releja, un jūsu adrese turpināja darboties no tā, kurš tajā brīdī to turēja. Mirgojošais Toolkit bija tas, kuru noraidīja.
+
+**Atjauniniet uz v2.5.1-beta vai jaunāku.** Tagad abi Toolkit paliek reģistrēti, un zīme pasaka, kas patiesībā notiek: „**Relejs noraidīja atslēgu — reģistrē atkal**“ apmēram 30 sekunžu laikā sakārtojas pats; „**Adresi izmanto cits šī konta Toolkit**“ nozīmē, ka jūsu adresi tur otrs Toolkit (vienlaikus to var turēt tikai viens, un šis pārbauda atkal katras 30 sekundes); „**Relejs nav sasniedzams**“ nozīmē, ka šis dators šobrīd nevar sasniegt releja serveri. Ja gribējāt darbināt tikai vienu Toolkit, izrakstieties no tā, kuru vairs nelietojat, vai atinstalējiet to. Visa informācija: **[Attālā piekļuve un tālrunis](Remote-Access-and-Phone-lv)**.
+
+---
+
 ## 🗓️ Plānotā pļaušana nenotika
 
 Iespējamības secībā:

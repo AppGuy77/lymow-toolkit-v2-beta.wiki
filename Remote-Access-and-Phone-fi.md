@@ -57,6 +57,8 @@ harmaana, jottet vahingossa katkaise omaa yhteyttäsi. Tee se kotona tai VPN:n k
 
 **Takaisin päälle kytkeminen onnistuu mistä tahansa** — etälinkki palaa itsestään muutamassa sekunnissa.
 
+**Mitä kytkimen vieressä oleva merkki tarkoittaa.** ✅ etälinkki on pystyssä. ⌛ **Käynnistyy** — se muodostaa yhteyttä. Punainen ❌ tulee lyhyen syyn kanssa: **Välityspalvelin hylkäsi avaimen — rekisteröidään uudelleen** korjaantuu itsestään noin 30 sekunnissa. **Osoite on toisen Toolkitin käytössä tällä tilillä** tarkoittaa, että toinen samalle Lymow-tilille kirjautunut Toolkit — esimerkiksi Home Assistant -lisäosa ja PC — pitää osoitettasi jo; vain yksi voi kerrallaan, ja tämä tarkistaa uudelleen 30 sekunnin välein ja ottaa vuoron, kun toinen katoaa. **Välityspalvelin ei tavoitettavissa** tarkoittaa, että tämä tietokone ei juuri nyt tavoita välityspalvelinta. **Palvelu ei ole käynnissä** tarkoittaa, että etäkäyttö on pois tai sen apuohjelma ei ole käynnissä tällä tietokoneella.
+
 **Se muistetaan.** Asetus säilyy uudelleenkäynnistysten ja päivitysten yli. Jos kytket sen pois, se pysyy
 poissa, kunnes kytket sen takaisin päälle.
 

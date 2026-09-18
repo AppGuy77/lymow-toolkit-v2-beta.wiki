@@ -1,5 +1,15 @@
 # Release History (v2 Beta)
 
+## v2.5.1-beta — 2026-09-18
+
+**The Away access mark stops flickering.** The mark beside the **Away access** switch should no longer
+alternate between ⌛ Starting and ❌ Service not running every few seconds. The relay kept only one key per
+Lymow account, so two toolkits signed in to the same account — for example a Home Assistant add-on and a
+PC — threw each other off every 30 seconds while the mower-xxxx address kept working from whichever held it.
+The relay now keeps every device's key, and the mark names the real cause: **Key rejected by the relay —
+re-registering**, **Address in use by another Toolkit on this account** or **Relay unreachable**. Hover the
+**?** beside the switch for the full list.
+
 ## v2.5.0-beta — 2026-09-18
 
 **Sign in with Apple.** The sign-in screen has a new **Sign in with Apple** button next to Sign in with

@@ -233,6 +233,16 @@ jungiklis **Prieiga iš išorės** (šalia QR mygtuko) turi būti įjungtas. Iš
 
 ---
 
+## 🔁 Išorinės prieigos žymė nuolat šokinėja tarp „Pradedama“ ir „Paslauga neveikia“
+
+Žymė šalia jungiklio **Išorinė prieiga** kas kelias sekundes šokinėja tarp ⌛ Pradedama ir ❌ Paslauga neveikia — o mower-xxxx adresas jūsų telefone vis tiek atsidaro.
+
+Iki **v2.5.1-beta** relė saugojo tik vieną raktą vienai Lymow paskyrai. Kai prie tos pačios paskyros buvo prisijungę du Toolkit — Home Assistant priedas ir kompiuteris, arba naujas kompiuteris, kol senasis dar veikia — kiekvienas maždaug kas 30 sekundžių išmesdavo kitą iš relės, o jūsų adresas toliau veikė iš to, kuris tuo metu jį laikė. Mirksintis Toolkit buvo tas, kurį atmesdavo.
+
+**Atnaujinkite į v2.5.1-beta arba naujesnę.** Dabar abu Toolkit lieka užregistruoti, o žymė pasako, kas iš tikrųjų vyksta: „**Relė atmetė raktą — registruojama iš naujo**“ per maždaug 30 sekundžių susitvarko pati; „**Adresą naudoja kitas šios paskyros Toolkit**“ reiškia, kad jūsų adresą laiko kitas Toolkit (vienu metu jį laikyti gali tik vienas, o šis tikrina iš naujo kas 30 sekundžių); „**Relė nepasiekiama**“ reiškia, kad šis kompiuteris šiuo metu nepasiekia relės serverio. Jei norėjote naudoti tik vieną Toolkit, atsijunkite nuo to, kurio nebenaudojate, arba jį pašalinkite. Visa informacija: **[Nuotolinė prieiga ir telefonas](Remote-Access-and-Phone-lt)**.
+
+---
+
 ## 🗓️ Suplanuotas pjovimas neįvyko
 
 Pagal tikimybę:

@@ -58,6 +58,8 @@ casa, oppure tramite la tua VPN.
 
 **Riattivarlo funziona da ovunque** — il collegamento da fuori casa torna da solo entro pochi secondi.
 
+**Cosa significa il segno accanto all’interruttore.** ✅ il collegamento da fuori casa è attivo. ⌛ **Avvio**: si sta collegando. Una ❌ rossa arriva con un motivo breve: **Chiave rifiutata dal relay — nuova registrazione** si sistema da sola entro circa 30 secondi. **Indirizzo in uso da un altro Toolkit di questo account** significa che un secondo toolkit collegato allo stesso account Lymow, per esempio un add-on di Home Assistant e un PC, tiene già il tuo indirizzo; può averlo uno solo alla volta, e questo ricontrolla ogni 30 secondi e subentra quando l’altro sparisce. **Relay non raggiungibile** significa che questo computer al momento non raggiunge il server relay. **Servizio non in esecuzione** significa che l’accesso da fuori casa è disattivato o il suo aiutante non è in esecuzione su questo computer.
+
 **Viene ricordato.** L'impostazione sopravvive a riavvii del programma, del computer e agli aggiornamenti. Se lo spegni, resta
 spento finché non lo riattivi.
 

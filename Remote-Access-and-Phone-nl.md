@@ -58,6 +58,8 @@ huis, of via je VPN.
 
 **Weer aanzetten werkt overal** — de link voor buitenshuis komt binnen een paar seconden vanzelf terug.
 
+**Wat het teken naast de schakelaar betekent.** ✅ de link voor onderweg werkt. ⌛ **Starten** — hij maakt verbinding. Een rood ❌ komt met een korte reden: **Sleutel geweigerd door de relay — opnieuw registreren** herstelt zichzelf binnen ongeveer 30 seconden. **Adres in gebruik door een andere Toolkit op dit account** betekent dat een tweede toolkit die met hetzelfde Lymow-account is ingelogd — bijvoorbeeld een Home Assistant-add-on en een pc — je adres al vasthoudt; er kan er maar één tegelijk, en deze probeert het elke 30 seconden opnieuw en neemt het over zodra de andere verdwijnt. **Relay niet bereikbaar** betekent dat deze computer de relayserver nu niet kan bereiken. **Service draait niet** betekent dat toegang onderweg uit staat, of dat de helper ervan niet draait op deze computer.
+
 **Het wordt onthouden.** De instelling overleeft herstarts, reboots en updates. Zet je hem uit, dan blijft hij
 uit tot je hem weer aanzet.
 

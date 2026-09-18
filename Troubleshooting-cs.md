@@ -230,6 +230,16 @@ a přepínač **Vzdálený přístup** (vedle tlačítka QR) musí být zapnutý
 
 ---
 
+## 🔁 Značka u Přístupu mimo domov neustále přeskakuje mezi Spouští se a Služba neběží
+
+Značka vedle přepínače **Přístup mimo domov** každých pár sekund přeskakuje mezi ⌛ Spouští se a ❌ Služba neběží — a přesto se adresa mower-xxxx na vašem telefonu stále otevře.
+
+Před verzí **v2.5.1-beta** si relay uchovával jen jeden klíč na účet Lymow. Se dvěma Toolkity přihlášenými ke stejnému účtu — doplněk Home Assistant a PC, nebo nové PC, zatímco to staré ještě běží — vyhazoval každý z nich ten druhý z relay přibližně každých 30 sekund a vaše adresa dál fungovala z toho, který ji v tu chvíli držel. Blikající Toolkit byl ten odmítnutý.
+
+**Aktualizujte na v2.5.1-beta nebo novější.** Oba Toolkity teď zůstávají zaregistrované a značka říká, co se skutečně děje: **Relay odmítl klíč — registruje se znovu** se během asi 30 sekund napraví sám; **Adresu používá jiný Toolkit na tomto účtu** znamená, že vaši adresu drží ten druhý Toolkit (držet ji může vždy jen jeden a tento to zkouší znovu každých 30 sekund); **Relay není dostupný** znamená, že se tento počítač teď nemůže k relay serveru dostat. Pokud jste chtěli provozovat jen jeden Toolkit, odhlaste se z toho, který už nepoužíváte — nebo ho odinstalujte. Podrobnosti v **[Vzdálený přístup a telefon](Remote-Access-and-Phone-cs)**.
+
+---
+
 ## 🗓️ Plánované sekání neproběhlo
 
 V pořadí podle pravděpodobnosti:

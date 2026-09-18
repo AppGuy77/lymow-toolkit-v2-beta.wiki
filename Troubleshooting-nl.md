@@ -232,6 +232,16 @@ aanmaken, en de schakelaar **Toegang onderweg** (naast de QR-knop) moet aan staa
 
 ---
 
+## 🔁 Het teken bij Toegang onderweg wisselt steeds tussen Starten en Service draait niet
+
+Het teken naast de schakelaar **Toegang onderweg** wisselt om de paar seconden tussen ⌛ Starten en ❌ Service draait niet — en toch opent het mower-xxxx-adres gewoon op je telefoon.
+
+Vóór **v2.5.1-beta** bewaarde de relay maar één sleutel per Lymow-account. Met twee toolkits ingelogd op hetzelfde account — een Home Assistant-add-on en een pc, of een nieuwe pc terwijl de oude nog draait — gooide elk de ander ongeveer elke 30 seconden van de relay, en je adres bleef werken vanaf de toolkit die het op dat moment vasthield. De flikkerende toolkit was de geweigerde.
+
+**Update naar v2.5.1-beta of nieuwer.** Beide toolkits blijven nu geregistreerd, en het teken zegt wat er echt gebeurt: **Sleutel geweigerd door de relay — opnieuw registreren** herstelt zichzelf binnen ongeveer 30 seconden; **Adres in gebruik door een andere Toolkit op dit account** betekent dat de andere toolkit je adres vasthoudt (er kan er maar één tegelijk, en deze probeert het elke 30 seconden opnieuw); **Relay niet bereikbaar** betekent dat deze computer de relayserver nu niet kan bereiken. Wilde je maar één toolkit draaien, log dan uit bij — of verwijder — de toolkit die je niet meer gebruikt. Alle details in **[Toegang op afstand & telefoon](Remote-Access-and-Phone-nl)**.
+
+---
+
 ## 🗓️ Een geplande maaibeurt is niet uitgevoerd
 
 In volgorde van waarschijnlijkheid:

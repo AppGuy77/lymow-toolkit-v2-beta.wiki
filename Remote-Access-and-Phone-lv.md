@@ -57,6 +57,8 @@ savu VPN.
 
 **Ieslēgšana atpakaļ darbojas no jebkuras vietas** — ārpusmājas saite atgriežas pati dažu sekunžu laikā.
 
+**Ko nozīmē zīme pie slēdža.** ✅ attālā saite darbojas. ⌛ **Sāk** — tā veido savienojumu. Sarkans ❌ nāk ar īsu iemeslu: „**Relejs noraidīja atslēgu — reģistrē atkal**“ apmēram 30 sekunžu laikā sakārtojas pats. „**Adresi izmanto cits šī konta Toolkit**“ nozīmē, ka otrs Toolkit, kas pierakstījies tajā pašā Lymow kontā — piemēram, Home Assistant papildinājums un dators —, jau tur jūsu adresi; vienlaikus to var turēt tikai viens, un šis pārbauda atkal katras 30 sekundes un pārņem, kad otrs pazūd. „**Relejs nav sasniedzams**“ nozīmē, ka šis dators šobrīd nevar sasniegt releja serveri. „**Pakalpojums nedarbojas**“ nozīmē, ka attālā piekļuve ir izslēgta vai tās palīgprogramma šajā datorā nedarbojas.
+
 **Tas tiek atcerēts.** Iestatījums pārdzīvo restartēšanu, pārstartēšanu un atjauninājumus. Ja to izslēdzat,
 tas paliek izslēgts, līdz to ieslēdzat atpakaļ.
 

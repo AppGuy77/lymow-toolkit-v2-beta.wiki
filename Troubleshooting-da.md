@@ -163,6 +163,16 @@ To andre ting, der er værd at tjekke: du skal være **logget ind på din Lymow-
 
 ---
 
+## 🔁 Mærket ved Adgang udefra skifter hele tiden mellem Starter og Tjenesten kører ikke
+
+Mærket ved siden af kontakten **Adgang udefra** skifter med få sekunders mellemrum mellem ⌛ Starter og ❌ Tjenesten kører ikke — og alligevel åbner mower-xxxx-adressen stadig på din telefon.
+
+Før **v2.5.1-beta** gemte relæet kun én nøgle pr. Lymow-konto. Med to Toolkits logget ind på samme konto — et Home Assistant-add-on og en pc, eller en ny pc mens den gamle stadig kører — smed hver af dem den anden af relæet cirka hvert 30. sekund, og din adresse blev ved med at virke fra det, der holdt den i det øjeblik. Det blinkende Toolkit var det, der blev afvist.
+
+**Opdatér til v2.5.1-beta eller nyere.** Begge Toolkits forbliver nu registrerede, og mærket siger, hvad der faktisk sker: **Nøgle afvist af relæet — registrerer igen** heler sig selv inden for cirka 30 sekunder; **Adressen bruges af et andet Toolkit på denne konto** betyder, at det andet Toolkit holder din adresse (kun ét kan ad gangen, og dette tjekker igen hvert 30. sekund); **Relæet kan ikke nås** betyder, at denne computer ikke kan nå relæserveren lige nu. Ville du kun køre ét Toolkit, så log ud af — eller afinstallér — det, du ikke længere bruger. Alle detaljer i **[Fjernadgang og telefon](Remote-Access-and-Phone-da)**.
+
+---
+
 ## 🗓️ En planlagt klipning kørte ikke
 
 I rækkefølge efter sandsynlighed:

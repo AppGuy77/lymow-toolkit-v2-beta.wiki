@@ -58,6 +58,8 @@ eller över ditt VPN.
 
 **Att slå på den igen fungerar var som helst** — bortalänken kommer tillbaka av sig själv inom några sekunder.
 
+**Vad markeringen bredvid brytaren betyder.** ✅ bortalänken är uppe. ⌛ **Startar** — den ansluter. Ett rött ❌ kommer med en kort orsak: **Nyckeln avvisad av reläet — registrerar om** läker sig självt inom ungefär 30 sekunder. **Adressen används av ett annat Toolkit på det här kontot** betyder att ett andra Toolkit inloggat på samma Lymow-konto — till exempel ett Home Assistant-tillägg och en pc — redan håller din adress; bara ett kan åt gången, och det här kontrollerar igen var 30:e sekund och tar över när det andra försvinner. **Reläet kan inte nås** betyder att den här datorn inte når reläservern just nu. **Tjänsten körs inte** betyder att bortaåtkomsten är av, eller att dess hjälpprogram inte körs på den här datorn.
+
 **Den kommer ihåg.** Inställningen överlever omstarter, uppstarter och uppdateringar. Om du stänger av den, förblir den
 av tills du slår på den igen.
 

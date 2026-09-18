@@ -58,6 +58,8 @@ chez vous, ou via votre VPN.
 
 **Le réactiver fonctionne de n'importe où** — le lien d'accès à distance revient de lui-même en quelques secondes.
 
+**Ce que signifie le repère à côté de l'interrupteur.** ✅ le lien distant est actif. ⌛ **Démarrage** — il se connecte. Une ❌ rouge s'accompagne d'une courte raison : **Clé refusée par le relais — nouvel enregistrement** se répare seul en 30 secondes environ. **Adresse utilisée par un autre Toolkit de ce compte** signifie qu'un second toolkit connecté au même compte Lymow — par exemple un add-on Home Assistant et un PC — détient déjà votre adresse ; un seul peut l'avoir à la fois, et celui-ci réessaie toutes les 30 secondes et prend le relais dès que l'autre disparaît. **Relais injoignable** signifie que cet ordinateur ne parvient pas à joindre le serveur relais pour l'instant. **Service arrêté** signifie que l'accès à distance est désactivé, ou que son assistant ne tourne pas sur cet ordinateur.
+
 **C'est mémorisé.** Le réglage survit aux redémarrages du Toolkit, de la machine et aux mises à jour. Si vous le désactivez, il reste
 désactivé jusqu'à ce que vous le réactiviez.
 
