@@ -1,5 +1,13 @@
 # Release History (v2 Beta)
 
+## v2.5.3-beta — 2026-09-18
+
+**Your away address can no longer change with how you sign in.** Lymow's cloud treats email+password, Google
+and Apple sign-ins to the same account as separate identities, and the link service issued each its own
+mower-xxxx address. v2.5.2-beta could switch a Toolkit to the duplicate address of a second identity. The link
+service now recognizes the account by its verified email and always returns the account's original address;
+the Toolkit refuses any other change, and one that was switched returns to the original on its next start.
+
 ## v2.5.2-beta — 2026-09-18
 
 **Away access heals a dropped key on its own.** The relay now lets a key hold only the address it is
