@@ -1,5 +1,17 @@
 # Release History (v2 Beta)
 
+## v2.5.2-beta — 2026-09-18
+
+**Away access heals a dropped key on its own.** The relay now lets a key hold only the address it is
+registered for, so a Toolkit whose own key has dropped off its address is refused with the same message as a
+genuine second device: **Address in use by another Toolkit on this account**. The Toolkit now registers its
+key again at once on that refusal, and then at most every 15 minutes while it lasts, so the away link should
+come back by itself within seconds. A real second device is unaffected.
+
+**The camera grid should no longer get stuck after a location change.** When the grid was closed and
+reopened for a new location, it could come back ignoring rotation, with its cameras silently stopped and its
+own Close button doing nothing.
+
 ## v2.5.1-beta — 2026-09-18
 
 **The Away access mark stops flickering.** The mark beside the **Away access** switch should no longer
