@@ -91,19 +91,30 @@ je na vině oblast. Viz **[První spuštění a přihlášení](First-Run-and-Si
 
 ## 🌙 Jízda v noci se světly 🧰
 
-Nastavte čas **Od/Do**. Světla se rozsvítí automaticky — **ale jen když sekačka v tomto okně
-skutečně seká nebo jede** — a jinak zhasnou. Takže nebude sedět na stanici a svítit celou noc.
+Je to vlastní **Headlight Mode** (režim světlometů) sekačky — stejné nastavení jako v aplikaci Lymow — nastavovaný odsud.
+Toolkit zapíše okno **do sekačky**, ověří, že ho sekačka převzala, a sekačka ho pak dodržuje
+sama — ať je Toolkit otevřený, nebo ne. *(v2.6-beta)*
 
-**Jízda zpět do stanice se počítá jako jízda** (od v1.46.1). Světlo zůstane rozsvícené po celou
-cestu domů, ať trvá jakkoli dlouho, protože právě tehdy ho sekačka potřebuje nejvíc — na stanici se
-navádí podle QR kódu na ní, a ve tmě její kamera bez rozsvíceného světla kód nepřečte. Zhasne,
-jakmile sekačka dorazí.
+Zvolte **Režim**:
 
-Tyto časy jsou ve vašem **časovém pásmu** Toolkitu, které má svou vlastní sekci níže. (Před
-v1.45.0 se pásmo nastavovalo zde, a proto se tak těžko hledalo.)
+- **Pevné časy** — časy Od a Do, které nastavíte.
+- **Západ až východ slunce** — počítá se každý den z vlastní polohy sekačky (počátek její mapy nebo
+  poslední GPS fix), protože sekačka nemá senzor denního světla. **Rezerva** přidává minuty tmy na
+  obou stranách: okno se otevře tolik minut před západem slunce a zavře tolik minut po východu
+  slunce (20–30 pokryje soumrak i svítání). Panel ukazuje dnešní vypočítaný západ slunce, východ slunce a okno.
 
-**Ruční** klepnutí na světlo v **[kartě Ovládání](Remote-Tab-cs)** má na 15 minut přednost před tímto
-plánem, takže vám automatika hned nezruší to, co jste právě udělali.
+V obou případech se světla rozsvítí **jen tehdy, když sekačka uvnitř okna skutečně seká nebo jede** —
+nikdy když čeká, nabíjí se nebo stojí v nabíjecí stanici. **Jízda zpět do stanice se počítá jako
+jízda**: sekačka si svítí po celou cestu domů, protože právě tehdy potřebuje vidět QR kód na
+stanici, a světlo zhasne, jakmile dorazí.
+
+Sekačka si okno drží v čase UTC; Toolkit ho v den zápisu převádí z vašeho **časového pásma** v Toolkitu
+(další sekce) a znovu ho zapíše, když ho změní letní čas. Řádek
+**Uloženo v sekačce** pod plánem ukazuje, co sekačka skutečně drží, ve vašem čase, a
+uvede, když zápis nebyl potvrzen. Vypnutí plánu vymaže jen okno, které zapsal Toolkit;
+okno nastavené v aplikaci Lymow zůstane beze změny.
+
+**Ruční** klepnutí na světlo ho přepne hned, na kameře nebo v **[Přehledu](Overview-Tab-cs)**.
 
 ## 🕐 Časové pásmo 🧰
 

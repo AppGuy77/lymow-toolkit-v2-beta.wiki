@@ -161,10 +161,16 @@ kai stumiate vairalazdę. Tai nėra pjovimo greitis — jis nustatomas kiekviena
 Taip pat yra oficialioje programėlėje, todėl tai tikri vejapjovės nustatymai:
 
 - **4G / mobilusis atsarginis ryšys** — įjunkite arba išjunkite vejapjovės mobilųjį ryšį.
-- **LED naktinė šviesa** — įjunkite arba išjunkite šviesas. Jungiklis visada atspindi tai, ką praneša **pati
-  vejapjovė**, ir kiekviena komanda patvirtinama su vejapjove prieš jungikliui nusistovint —
-  todėl jis neužsidegs ir tyliai vėl neišsijungs.
+- **Šviesa** — apvalus 💡 mygtukas kameroje įjungia arba išjungia šviesas. Jis rodo tai, ką praneša
+  **pati vejapjovė**: jūsų paspaudimas laikomas galiojančiu, kol vėlesnis pačios vejapjovės pranešimas jį patvirtina, o jei
+  vejapjovė komandą atmeta, Toolkit siunčia ją iš naujo, iki trijų kartų, ir tik tada parodo vejapjovės
+  būseną bei pažymi tai įvykių žurnale. Greiti paspaudimai baigiasi ten, kur paliko paskutinis jūsų paspaudimas, o mygtukas
+  pulsuoja, kol komanda keliauja. Brūkšniuotas mygtukas reiškia, kad vejapjovė dar nepranešė savo šviesos
+  būsenos ir jos to klausiama. **Kol vejapjovė kraunasi stotelėje, ji pati laiko savo šviesą išjungtą**, todėl
+  paspaudimas tada atsako „Įkrovimo metu šviesos lieka išjungtos“, užuot siuntęs komandą; būsenoje „Laukia“, pjaunant
+  ir nuotolinio valdymo metu šviesa veikia. Vejapjovė pati įsijungia šviesą kiekvieną kartą grįždama į
+  stotelę; Toolkit niekada jos neišjungia — vejapjovei jos reikia, kad matytų stotelę. *(v2.6-beta)*
 
-Apie šviesas pagal laikmatį žr. **Naktį važiuoti su šviesomis** puslapyje **[Nustatymai](Settings-Tab-lt)**. Rankinis
-bakstelėjimas nusveria tvarkaraštį tol, kol tvarkaraštis kitą kartą pakeis būseną (pavyzdžiui, kitas
-pjovimas įžengs į naktinį laiką) — automatika niekada neatšaukia to, ką ką tik padarėte.
+Tas pats mygtukas yra šalia vejapjovės būsenos **[Apžvalgoje](Overview-Tab-lt)**. Apie šviesas
+pagal laikmatį žr. **Naktį važiuoti su šviesomis** puslapyje **[Nustatymai](Settings-Tab-lt)** — tas tvarkaraštis
+saugomas pačioje vejapjovėje.

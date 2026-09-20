@@ -118,6 +118,16 @@ Tam, kde video nevyplní celú obrazovku, sedia prepínače mapy v čiernom pruh
 Aj v oficiálnej aplikácii, takže toto sú skutočné nastavenia kosačky:
 
 - **Záložné spojenie 4G / mobilná sieť** — zapnite alebo vypnite mobilné spojenie kosačky.
-- **LED nočné svetlo** — zapnite alebo vypnite svetlá. Prepínač vždy odráža to, čo hlási **samotná kosačka**, a každý príkaz sa pred ustálením prepínača potvrdí s kosačkou — takže sa nestane, že zabliká a potom sa potichu vráti späť.
+- **Svetlo** — okrúhle tlačidlo 💡 na kamere zapína alebo vypína svetlá. Zobrazuje to, čo hlási
+  **samotná kosačka**: vaše ťuknutie sa drží, kým ho nepotvrdí neskoršie vlastné hlásenie kosačky, a ak
+  kosačka príkaz zahodí, Toolkit ho odošle znova, až trikrát, a až potom zobrazí stav kosačky
+  a oznámi to v denníku udalostí. Rýchle ťuknutia skončia tam, kde ich nechalo vaše posledné ťuknutie, a tlačidlo
+  pulzuje, kým je príkaz na ceste. Čiarkované tlačidlo znamená, že kosačka ešte nenahlásila stav svetla
+  a Toolkit sa jej naň pýta. **Kým sa kosačka nabíja v stanici, svoje svetlo si sama drží vypnuté**, takže
+  ťuknutie vtedy odpovie „Svetlá zostávajú počas nabíjania vypnuté“ namiesto odoslania príkazu; v stave Čaká sa, počas
+  kosenia a pri diaľkovom ovládaní svetlo funguje. Kosačka si pri každej ceste späť do stanice svieti
+  sama; Toolkit to nikdy nevypína — kosačka to potrebuje, aby stanicu videla. *(v2.6-beta)*
 
-Svetlá na časovači nájdete v položke **V noci jazdiť so svetlami** v časti **[Nastavenia](Settings-Tab-sk)**. Ručné klepnutie má prednosť pred plánom až do najbližšej zmeny stavu plánu (napríklad ďalšie kosenie vstupujúce do nočného okna) — automatizácia nikdy nevráti to, čo ste práve urobili.
+To isté tlačidlo je vedľa stavu kosačky na karte **[Prehľad](Overview-Tab-sk)**. Svetlá na časovači
+nájdete v položke **Jazda v noci so svetlami** v časti **[Nastavenia](Settings-Tab-sk)** — tento plán je
+uložený v samotnej kosačke.

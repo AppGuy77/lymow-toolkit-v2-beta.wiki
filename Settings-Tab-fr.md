@@ -90,20 +90,30 @@ région en est presque toujours la cause. Voir **[Premier démarrage et connexio
 
 ## 🌙 Rouler de nuit avec les feux 🧰
 
-Définissez une plage **De/À**. Les feux s'allument automatiquement — **mais uniquement pendant que la tondeuse
-tond ou roule réellement** dans cette plage — et s'éteignent sinon. Elle ne restera donc pas sur la
-station avec les feux allumés toute la nuit.
+C'est le **mode Phares** propre à la tondeuse (le même réglage que dans l'application Lymow), réglé d'ici.
+Le Toolkit écrit la plage **sur la tondeuse**, vérifie que la tondeuse l'a bien prise, et la tondeuse
+l'applique ensuite d'elle-même — Toolkit ouvert ou non. *(v2.6-beta)*
 
-**Le retour vers la station compte comme un déplacement** (à partir de la v1.46.1). Le feu reste allumé pendant tout le
-trajet de retour, quelle que soit sa durée, car c'est le moment où la tondeuse en a le plus besoin — elle s'aligne sur
-la station grâce au code QR qui s'y trouve, et dans le noir sa caméra ne peut pas lire le code feu éteint.
-Il s'éteint une fois la tondeuse arrivée.
+Choisissez un **Mode** :
 
-Ces heures sont exprimées dans le **fuseau horaire** de votre Toolkit, qui a sa propre section ci-dessous. (Avant la v1.45.0,
-le fuseau se réglait ici, ce qui le rendait si difficile à trouver.)
+- **Heures fixes** — les heures De et À que vous réglez.
+- **Du coucher au lever du soleil** — calculée chaque jour à partir de la position de la tondeuse elle-même (l'origine de sa carte ou
+  sa dernière position GPS), car la tondeuse n'a pas de capteur de lumière du jour. **Marge** ajoute des minutes d'obscurité de
+  chaque côté : la plage s'ouvre autant de minutes avant le coucher du soleil et se ferme autant de minutes après le
+  lever du soleil (20–30 couvre le crépuscule et l'aube). Le panneau affiche le coucher, le lever du soleil et la plage calculés pour aujourd'hui.
 
-Un appui **manuel** sur le feu dans l'**[onglet Télécommande](Remote-Tab-fr)** l'emporte sur cette programmation pendant
-15 minutes, pour que l'automatisation ne puisse pas défaire aussitôt ce que vous venez de faire.
+Dans les deux cas, les feux ne s'allument **que pendant que la tondeuse tond ou roule réellement** dans la
+plage — jamais pendant qu'elle attend, charge ou reste sur la station. **Le retour vers la station compte comme un
+déplacement** : la tondeuse s'éclaire d'elle-même pendant tout le trajet de retour, car c'est le moment où elle a besoin de voir
+le code QR de la station, et l'éclairage s'éteint une fois arrivée.
+
+La tondeuse garde sa plage en heure UTC ; le Toolkit la convertit depuis le **fuseau horaire** de votre Toolkit
+(section suivante) le jour où il l'écrit, et la réécrit quand l'heure d'été ou d'hiver la change. La ligne
+**Stockée sur la tondeuse** sous la programmation affiche ce que la tondeuse détient réellement, dans votre heure, et
+indique quand une écriture n'a pas été confirmée. Désactiver la programmation n'efface qu'une plage écrite par le
+Toolkit ; une plage que vous avez réglée dans l'application Lymow n'est pas touchée.
+
+Un appui **manuel** sur l'éclairage l'allume ou l'éteint immédiatement, sur la caméra ou dans l'**[Aperçu](Overview-Tab-fr)**.
 
 ## 🕐 Fuseau horaire 🧰
 

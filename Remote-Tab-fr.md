@@ -161,10 +161,16 @@ vous poussez le joystick. Ce n'est pas la vitesse de tonte — celle-ci se règl
 Aussi dans l'application officielle, ce sont donc de vrais réglages de la tondeuse :
 
 - **Liaison de secours 4G / cellulaire** — active ou désactive la liaison cellulaire de la tondeuse.
-- **LED / éclairage de nuit** — allume ou éteint les feux. L'interrupteur reflète toujours ce que la **tondeuse
-  elle-même** signale, et chaque commande est confirmée avec la tondeuse avant que l'interrupteur ne se fixe —
-  il ne va donc pas s'allumer puis revenir discrètement en arrière.
+- **Éclairage** — le bouton rond 💡 sur la caméra allume ou éteint les feux. Il affiche ce que la
+  **tondeuse elle-même** signale : votre appui est maintenu jusqu'à ce que le rapport suivant de la tondeuse le
+  confirme, et si la tondeuse perd la commande, le Toolkit la renvoie, jusqu'à trois fois, avant d'afficher l'état
+  de la tondeuse et de le signaler dans le journal des événements. Des appuis rapides se terminent là où votre dernier appui
+  l'a laissé, et le bouton pulse pendant qu'une commande est en route. Un bouton en pointillés signifie que la tondeuse n'a pas
+  encore signalé son éclairage et qu'on le lui demande. **Pendant que la tondeuse charge sur la station, elle garde son propre éclairage éteint** ;
+  un appui répond alors « Les feux restent éteints pendant la charge » au lieu d'envoyer la commande ; En attente, en
+  tonte et en télécommande, l'éclairage fonctionne. La tondeuse s'éclaire d'elle-même à chaque retour vers la
+  station ; le Toolkit ne l'éteint jamais — la tondeuse en a besoin pour voir la station. *(v2.6-beta)*
 
-Pour des feux sur minuterie, voir **Rouler de nuit avec les feux** dans **[Réglages](Settings-Tab-fr)**. Une
-touche manuelle l'emporte sur la programmation jusqu'au prochain changement d'état de celle-ci (par exemple, la prochaine
-tonte entrant dans la plage de nuit) — l'automatisation ne défait jamais ce que vous venez de faire.
+Le même bouton se trouve à côté de l'état de la tondeuse dans l'**[Aperçu](Overview-Tab-fr)**. Pour des feux
+programmés, voir **Rouler de nuit avec les feux** dans les **[Réglages](Settings-Tab-fr)** — cette programmation est
+stockée sur la tondeuse elle-même.

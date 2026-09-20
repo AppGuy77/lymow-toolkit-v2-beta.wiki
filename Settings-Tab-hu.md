@@ -91,20 +91,30 @@ Lásd: **[Első futtatás és bejelentkezés](First-Run-and-Sign-In-hu)**.
 
 ## 🌙 Vezetés éjszaka lámpákkal 🧰
 
-Állítson be egy **Ettől/Eddig** időt. A lámpák automatikusan bekapcsolnak – **de csak amíg a fűnyíró
-ténylegesen nyír vagy vezet** ebben az időablakban –, és egyébként kikapcsolnak. Így nem ül a
-töltőállomáson egész éjjel égő lámpákkal.
+Ez a fűnyíró saját **Fényszóró mód** beállítása (ugyanaz, mint a Lymow-alkalmazásban), innen beállítva.
+A Toolkit kiírja az időszakot **a fűnyíróra**, ellenőrzi, hogy a fűnyíró átvette, és a fűnyíró ezután
+magától futtatja – akár nyitva van a Toolkit, akár nem. *(v2.6-beta)*
 
-**A töltőállomásra való visszavezetés vezetésnek számít** (a v1.46.1-től). A lámpa a teljes hazaút alatt
-bekapcsolva marad, bármeddig is tart, mert a fűnyírónak ekkor van rá a legnagyobb szüksége – a rajta lévő
-QR-kód segítségével áll be a töltőállomásra, sötétben pedig a kamerája lámpa nélkül nem tudja leolvasni a kódot.
-A fűnyíró megérkezésekor kikapcsol.
+Válassza ki a **Mód** beállítást:
 
-Ezek az idők a Toolkit **időzónája** szerint értendők, amelynek saját szakasza van lejjebb. (A v1.45.0 előtt a
-zónát itt lehetett beállítani, ezért volt olyan nehéz megtalálni.)
+- **Rögzített időpontok** – az Ön által megadott Kezdet és Vég.
+- **Napnyugtától napkeltéig** – naponta kiszámítva a fűnyíró saját pozíciójából (a térkép origója vagy
+  az utolsó GPS-fix), mert a fűnyírónak nincs fényérzékelője. A **Ráhagyás** percnyi extra sötétséget ad
+  mindkét oldalon: az időszak ennyi perccel napnyugta előtt nyílik, és ennyi perccel napkelte után
+  zárul (20–30 lefedi a szürkületet és a hajnalt). A panel mutatja a mai kiszámított napnyugtát, napkeltét és időszakot.
 
-A lámpa **kézi** megkoppintása a **[Távirányító lapon](Remote-Tab-hu)** 15 percre felülírja ezt az ütemezést, így
-az automatizmus nem tudja azonnal visszavonni, amit épp most tett.
+A fények mindkét esetben **csak akkor kapcsolnak be, amíg a fűnyíró ténylegesen nyír vagy halad** az
+időszakon belül – soha nem várakozás, töltés vagy a töltőállomáson állás közben. **A töltőállomásra való
+visszavezetés vezetésnek számít**: a fűnyíró a teljes hazaút alatt magától világít, mert ekkor kell látnia
+a töltőállomás QR-kódját, és a lámpa a megérkezéskor kikapcsol.
+
+A fűnyíró az időszakot UTC szerint tárolja; a Toolkit a kiírás napján az Ön Toolkit-**időzónájából**
+(következő szakasz) számítja át, és újraírja, amikor a nyári időszámítás megváltoztatja. Az ütemezés alatti
+**A fűnyírón tárolva** sor azt mutatja, amit a fűnyíró ténylegesen tárol, az Ön idejében, és
+jelzi, ha egy kiírás nem lett megerősítve. Az ütemezés kikapcsolása csak a Toolkit által kiírt időszakot
+törli; a Lymow-alkalmazásban beállított időszak érintetlen marad.
+
+A lámpa **kézi** megkoppintása azonnal kapcsolja, a kamerán vagy az **[Áttekintés](Overview-Tab-hu)** lapon.
 
 ## 🕐 Időzóna 🧰
 

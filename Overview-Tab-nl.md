@@ -18,6 +18,12 @@ Een compacte balk bovenaan, die ook over de camera op volledig scherm en over de
 - **Accu**-meter en percentage.
 - **Status**-woord — Aan het maaien, Gepauzeerd, Terug naar laadstation, Aan het opladen, Fout, enzovoort.
 - **Wi-Fi**- en **4G**-iconen — welke verbinding de maaier op dat moment echt gebruikt.
+
+De statuskaarten onder de kaart tonen dezelfde dingen volledig. Op de **Status**-kaart zit de
+ronde 💡-lampknop, dezelfde als op de camera (verlicht = aan, donker = uit, gestreept = de maaier
+heeft zijn lamp nog niet gemeld); tik erop om de lamp om te schakelen, en zie het **[tabblad Afstandsbediening](Remote-Tab-nl)**
+voor hoe de Toolkit dit bij de maaier bevestigt. **WiFi / 4G** is één kaart: eerst de WiFi-regel,
+daaronder de 4G-regel.
 - **Voortgang %** van de huidige maaibeurt.
 - **📡 verbindingssnelheid** — de live bits per seconde op de RTK-radioverbinding.
 

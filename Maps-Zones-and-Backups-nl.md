@@ -49,8 +49,11 @@ kaarten maaien. De Toolkit werkt daaromheen:
 Achter de schermen groepeert de Toolkit de zones per kaart en zet ze in volgorde: naar het laadstation (een veilig punt
 dat alle kaarten gemeen hebben), de actieve kaart wisselen, die groep maaien, en door naar de volgende.
 
-> **Vereiste:** beide kaarten moeten **hetzelfde laadstation en RTK-basisstation** gebruiken, anders passen ze
-> in de echte wereld niet op elkaar.
+> **Vereiste:** beide kaarten moeten **hetzelfde laadstation** gebruiken. Ze mogen **verschillende RTK-basisstations** gebruiken
+> *(v2.6-beta)*: elke opgeslagen kaart legt vast met welk basisstation hij is gemaakt, en wanneer de run overschakelt naar een kaart
+> die met een ander basisstation is gemaakt, koppelt de Toolkit de maaier aan dat basisstation, wacht tot de maaier het bevestigt
+> en wacht daarna op de RTK-verbinding voordat er gemaaid wordt. Weigert de maaier de koppeling, dan stopt de run en
+> zegt hij waarom. Een groot terrein met meerdere basisstations kan in één run worden gemaaid.
 
 Omdat de Toolkit dit aanstuurt, moet de Toolkit de hele maaibeurt blijven draaien. Er is
 een knop **Afbreken** als je halverwege moet stoppen.
@@ -63,7 +66,7 @@ In **[Instellingen](Settings-Tab-nl)** → Kaarten:
 |---|---|
 | **Huidige kaart back-uppen** | Slaat een kopie van de huidige kaart van de maaier op |
 | **Een back-up een naam geven** | Geef hem iets betekenisvols — „Voorjaar, vóór samenvoegen” |
-| **Herstellen** | Zet een opgeslagen kaart terug op de maaier |
+| **Herstellen** | Zet een opgeslagen kaart terug op de maaier — en koppelt het RTK-basisstation waarmee hij is gemaakt, als dat verschilt van het basisstation dat nu gekoppeld is |
 | **Kopiëren tussen maaiers** | Zet een kaart over naar een tweede maaier met hetzelfde RTK-basisstation |
 
 Je kunt bij het herstellen ook kiezen welke **doorgang** een back-up gebruikt.
@@ -82,6 +85,12 @@ Je kunt bij het herstellen ook kiezen welke **doorgang** een back-up gebruikt.
 Herstellen vervangt de huidige kaart van de maaier. De maaier hoort **inactief en op het laadstation** te staan als je
 het doet. Laat de Toolkit na een herstel de kaart opnieuw inlezen — je ziet de zones opnieuw getekend worden — voordat
 je een maaibeurt start.
+
+Elke back-up in de lijst toont het **RTK-basisstation** waarmee hij is gemaakt en of dat het basisstation is waaraan de
+maaier nu gekoppeld is *(v2.6-beta)*. Het herstellen van een kaart die met een ander basisstation is gemaakt, koppelt dat
+basisstation automatisch, met hetzelfde commando dat de Lymow-app verstuurt wanneer je een basisstation koppelt; de Toolkit
+wacht tot de maaier het bevestigt en meldt je het resultaat. Weigert de maaier, dan blijft hij op zijn huidige
+basisstation.
 
 > ⚠️ **Een kaart naar een andere maaier kopiëren werkt alleen als beide maaiers hetzelfde RTK-basisstation gebruiken**, omdat
 > de coördinaten van de kaart relatief zijn ten opzichte van de werkelijke positie van dat basisstation. Kopieer een kaart naar een maaier

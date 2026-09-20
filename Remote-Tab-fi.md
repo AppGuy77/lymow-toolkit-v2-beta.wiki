@@ -165,10 +165,16 @@ työnnät ohjaussauvaa. Se ei ole leikkuunopeus — se asetetaan aluekohtaisesti
 Nämä ovat myös virallisessa sovelluksessa, joten ne ovat oikeita leikkuriasetuksia:
 
 - **4G-/mobiiliverkon varayhteys** — kytke leikkurin mobiiliyhteys päälle tai pois.
-- **LED-yövalo** — kytke valot päälle tai pois. Kytkin heijastaa aina sitä, mitä **leikkuri
-  itse** ilmoittaa, ja jokainen komento vahvistetaan leikkurin kanssa ennen kuin kytkin asettuu —
-  joten se ei välähdä päälle ja palaudu sitten hiljaa takaisin.
+- **Valo** — kameran pyöreä 💡-painike sytyttää tai sammuttaa valot. Se näyttää sen, mitä
+  **leikkuri itse** ilmoittaa: napautuksesi pidetään voimassa, kunnes leikkurin oma myöhempi ilmoitus vahvistaa sen, ja jos
+  leikkuri pudottaa komennon, Toolkit lähettää sen uudelleen, enintään kolme kertaa, ennen kuin se näyttää leikkurin
+  tilan ja kertoo siitä tapahtumalokissa. Nopeat napautukset päättyvät siihen, mihin viimeinen napautuksesi jäi, ja painike
+  sykkii, kun komento on matkalla. Katkoviivainen painike tarkoittaa, että leikkuri ei ole vielä ilmoittanut valonsa
+  tilaa ja sitä kysytään. **Kun leikkuri lataa latausasemalla, se pitää oman valonsa sammuksissa**, joten
+  napautukseen vastataan silloin ”Valot pysyvät sammuksissa latauksen aikana” komennon lähettämisen sijaan; Odottaa-tilassa, leikatessa
+  ja kauko-ohjauksessa valo toimii. Leikkuri sytyttää valonsa itse jokaisella matkalla takaisin
+  latausasemalle; Toolkit ei koskaan sammuta sitä — leikkuri tarvitsee sitä nähdäkseen latausaseman. *(v2.6-beta)*
 
-Ajastettuja valoja varten katso **Aja yöllä valot päällä** sivulla **[Asetukset](Settings-Tab-fi)**. Manuaalinen
-napautus voittaa aikataulun, kunnes aikataulu seuraavan kerran vaihtaa tilaa (esimerkiksi seuraava leikkuu siirtyy
-yöikkunaan) — automaatio ei koskaan kumoa sitä, minkä juuri teit.
+Sama painike on leikkurin tilan vieressä **[Yleiskuvassa](Overview-Tab-fi)**. Ajastettuja valoja
+varten katso **Aja yöllä valot päällä** kohdassa **[Asetukset](Settings-Tab-fi)** — se aikataulu on
+tallennettu itse leikkuriin.

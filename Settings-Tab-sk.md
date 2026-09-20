@@ -90,20 +90,30 @@ región. Pozri **[Prvé spustenie a prihlásenie](First-Run-and-Sign-In-sk)**.
 
 ## 🌙 Jazda v noci so svetlami 🧰
 
-Nastavte čas **Od/Do**. Svetlá sa rozsvietia automaticky — **ale len vtedy, keď kosačka
-skutočne kosí alebo jazdí** v rámci tohto okna — a inak sa vypnú. Takže nebude celú noc
-sedieť na stanici a míňať svetlá.
+Toto je vlastný **Režim svetlometov** kosačky (to isté nastavenie ako v aplikácii Lymow), nastavovaný odtiaľto.
+Toolkit zapíše okno **do kosačky**, overí, že ho kosačka prijala, a kosačka ho potom
+vykonáva sama — či je Toolkit otvorený, alebo nie. *(v2.6-beta)*
 
-**Jazda späť do stanice sa počíta ako jazda** (od v1.46.1). Svetlo zostane zapnuté počas celej
-cesty domov, nech trvá akokoľvek dlho, pretože práve vtedy ho kosačka potrebuje najviac — na stanicu
-sa navádza pomocou QR kódu na nej a potme jej kamera nedokáže kód so zhasnutým
-svetlom prečítať. Zhasne, keď kosačka dorazí.
+Vyberte **Režim**:
 
-Tieto časy sú vo vašom **časovom pásme** Toolkitu, ktoré má vlastnú sekciu nižšie. (Pred verziou v1.45.0
-sa pásmo nastavovalo tu, a preto sa tak ťažko hľadalo.)
+- **Pevné časy** — časy Od a Do, ktoré nastavíte.
+- **Od západu do východu slnka** — počíta sa každý deň z vlastnej polohy kosačky (počiatok jej mapy alebo
+  posledný fix GPS), pretože kosačka nemá senzor denného svetla. **Rezerva** pridá minúty tmy na
+  každej strane: okno sa otvorí o toľko minút pred západom slnka a zavrie o toľko minút po východe
+  slnka (20–30 pokryje súmrak a svitanie). Panel zobrazuje dnešný vypočítaný západ slnka, východ slnka a okno.
 
-**Manuálne** ťuknutie na svetlo na **[karte Ovládanie](Remote-Tab-sk)** má na 15 minút prednosť pred týmto
-plánom, aby automatizácia hneď nezvrátila to, čo ste práve urobili.
+V oboch prípadoch sa svetlá zapnú **iba vtedy, keď kosačka skutočne kosí alebo jazdí** v rámci
+okna — nikdy nie keď čaká, nabíja sa alebo stojí v stanici. **Jazda späť do stanice sa počíta ako
+jazda**: kosačka si svieti počas celej cesty domov, pretože práve vtedy potrebuje vidieť
+QR kód stanice, a svetlo zhasne, keď dorazí.
+
+Kosačka uchováva svoje okno v čase UTC; Toolkit ho prevedie z vášho **časového pásma** Toolkitu
+(ďalšia sekcia) v deň zápisu a zapíše ho znova, keď ho zmení letný čas. Riadok
+**Uložené v kosačke** pod plánom ukazuje, čo kosačka skutočne drží, vo vašom čase, a
+uvedie, keď zápis nebol potvrdený. Vypnutie plánu vymaže iba okno, ktoré zapísal
+Toolkit; okno nastavené v aplikácii Lymow sa nechá tak.
+
+**Ručné** ťuknutie na svetlo ho prepne hneď, na kamere alebo na karte **[Prehľad](Overview-Tab-sk)**.
 
 ## 🕐 Časové pásmo 🧰
 

@@ -18,6 +18,12 @@ Tiivis palkki näytön yläreunassa, joka näkyy myös koko näytön kameran ja 
 - **Akun** mittari ja prosentti.
 - **Tila**sana — Leikkaa, Keskeytetty, Palaa latausasemalle, Lataa, Virhe ja niin edelleen.
 - **Wi-Fi**- ja **4G**-kuvakkeet — kumpaa yhteyttä leikkuri oikeasti käyttää.
+
+Kartan alla olevat tilakortit näyttävät samat asiat kokonaisuudessaan. **Tila**-kortissa on
+pyöreä 💡-valopainike, sama kuin kamerassa (valaistu = päällä, tumma = pois, katkoviivainen = leikkuri
+ei ole vielä ilmoittanut valonsa tilaa); napauta sitä kytkeäksesi valon, ja katso **[Kauko-ohjaus-välilehdeltä](Remote-Tab-fi)**,
+miten Toolkit vahvistaa sen leikkurin kanssa. **WiFi / 4G** on yksi kortti: WiFi-rivi ensin,
+4G-rivi sen alla.
 - Nykyisen leikkuun **edistyminen %**.
 - **📡 yhteysnopeus** — reaaliaikaiset bitit sekunnissa RTK-radioyhteydellä.
 

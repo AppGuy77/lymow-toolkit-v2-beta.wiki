@@ -18,6 +18,12 @@ En kompakt linje hen over toppen, som også lægger sig over kameraet i fuld sk�
 - **Batteri**-måler og procent.
 - **Status**-ord — Klipper, På pause, Kører til ladestationen, Oplader, Fejl og så videre.
 - **WiFi**- og **4G**-ikoner — hvilken forbindelse plæneklipperen faktisk bruger.
+
+Statuskortene under kortet viser det samme i fuld længde. **Status**-kortet har den
+runde 💡-lysknap, den samme som på kameraet (lyser = tændt, mørk = slukket, stiplet = plæneklipperen
+har endnu ikke rapporteret sit lys); tryk på den for at tænde eller slukke lyset, og se **[fanen Fjernstyring](Remote-Tab-da)**
+for, hvordan Toolkittet bekræfter det med plæneklipperen. **WiFi / 4G** er ét kort: WiFi-linjen først,
+4G-linjen under den.
 - **Fremgang i %** for den aktuelle klipning.
 - **📡 forbindelseshastighed** — bits per sekund live på RTK-radioforbindelsen.
 

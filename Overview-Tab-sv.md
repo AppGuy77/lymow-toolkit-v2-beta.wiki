@@ -18,6 +18,12 @@ Ett kompakt fält längst upp, som också läggs över helskärmskameran och kar
 - **Batteri**-mätare och procent.
 - **Status**-ord — Klipper, Pausad, Återgår till laddstationen, Laddar, Fel och så vidare.
 - **Wi-Fi**- och **4G**-ikoner — vilken länk klipparen faktiskt använder.
+
+Statuskorten under kartan visar samma saker i sin helhet. **Status**-kortet har den
+runda 💡-belysningsknappen, samma som på kameran (tänd = på, mörk = av, streckad = klipparen
+har inte rapporterat sin belysning ännu); tryck på den för att tända eller släcka, och se **[Fliken Fjärrstyrning](Remote-Tab-sv)**
+för hur Toolkit bekräftar det med klipparen. **WiFi / 4G** är ett enda kort: WiFi-raden först,
+4G-raden under den.
 - **Förlopp i %** för den pågående klippningen.
 - **📡 länkhastighet** — bitar per sekund i realtid på RTK-radiolänken.
 

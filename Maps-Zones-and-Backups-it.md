@@ -49,8 +49,11 @@ mappe. Il Toolkit aggira il problema:
 Dietro le quinte il Toolkit raggruppa le zone per mappa e le mette in sequenza: rientro alla base (un punto sicuro
 comune a tutte le mappe), cambio della mappa attiva, taglio di quel gruppo, e avanti con il successivo.
 
-> **Requisito:** entrambe le mappe devono usare la **stessa base e la stessa stazione base RTK**, altrimenti non
-> coincidono nel mondo reale.
+> **Requisito:** entrambe le mappe devono usare la **stessa base di ricarica**. Possono usare **basi RTK diverse**
+> *(v2.6-beta)*: ogni mappa salvata registra la base con cui è stata creata, e quando la sessione passa a una mappa
+> creata con un'altra base, il Toolkit associa il robot a quella base, aspetta che il robot lo confermi
+> e poi aspetta il collegamento RTK prima di tagliare. Se il robot rifiuta l'associazione, la sessione si ferma e
+> ne spiega il motivo. Una proprietà grande con più basi può essere tagliata in un'unica sessione.
 
 Dato che è il Toolkit a orchestrare tutto, deve restare in esecuzione per l'intera durata. C'è
 un controllo **Interrompi** se hai bisogno di fermarlo a metà.
@@ -63,7 +66,7 @@ In **[Impostazioni](Settings-Tab-it)** → Mappe:
 |---|---|
 | **Fai il backup della mappa attuale** | Salva una copia della mappa attuale del robot |
 | **Dai un nome a un backup** | Scegline uno significativo — «Primavera, prima dell'unione» |
-| **Ripristina** | Rimanda una mappa salvata sul robot |
+| **Ripristina** | Rimanda una mappa salvata sul robot — e associa la base RTK con cui è stata creata, se è diversa da quella associata adesso |
 | **Copia tra robot** | Sposta una mappa su un secondo robot che condivide la stessa stazione base RTK |
 
 Puoi anche scegliere quale **corridoio** usa un backup al momento del ripristino.
@@ -82,6 +85,12 @@ Puoi anche scegliere quale **corridoio** usa un backup al momento del ripristino
 Il ripristino sostituisce la mappa attuale del robot. Il robot dovrebbe essere **inattivo e alla base** quando lo
 fai. Dopo un ripristino, lascia che il Toolkit rilegga la mappa — vedrai le zone ridisegnarsi — prima di
 avviare un taglio.
+
+Ogni backup nell'elenco mostra la **base RTK** con cui è stato creato e se è la base a cui il
+robot è associato adesso *(v2.6-beta)*. Ripristinare una mappa creata con una base diversa associa quella base
+automaticamente, con lo stesso comando che invia l'app Lymow quando abbini una base; il Toolkit aspetta che
+il robot lo confermi e ti comunica il risultato. Se il robot rifiuta, resta sulla sua base
+attuale.
 
 > ⚠️ **Copiare una mappa su un altro robot funziona solo se entrambi i robot usano la stessa stazione base RTK**, perché
 > le coordinate della mappa sono relative alla posizione reale di quella stazione base. Copia una mappa su un robot

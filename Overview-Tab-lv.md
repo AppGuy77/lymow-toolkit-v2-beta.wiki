@@ -18,6 +18,12 @@ Kompakta josla ekrāna augšā, kas pārklāj arī pilnekrāna kameru un karti:
 - **Akumulatora** rādītājs un procenti.
 - **Statusa** vārds — Pļauj, Pauzē, Atgriežas uzlādes stacijā, Uzlādējas, Kļūda un tā tālāk.
 - **Wi-Fi** un **4G** ikonas — kuru savienojumu pļāvējs patiešām izmanto.
+
+Statusa kartītes zem kartes rāda to pašu pilnā apjomā. **Statusa** kartītē ir apaļā
+💡 gaismas poga — tā pati, kas uz kameras (izgaismota = ieslēgta, tumša = izslēgta, ar pārtrauktu līniju = pļāvējs
+vēl nav ziņojis par savu gaismu); pieskarieties tai, lai pārslēgtu gaismu, un skatiet **[cilni “Tālvadība”](Remote-Tab-lv)**,
+lai uzzinātu, kā Toolkit to saskaņo ar pļāvēju. **WiFi / 4G** ir viena kartīte: vispirms WiFi rinda,
+zem tās 4G rinda.
 - **Progress %** pašreizējai pļaušanai.
 - **📡 savienojuma ātrums** — tiešie biti sekundē RTK radiosavienojumā.
 

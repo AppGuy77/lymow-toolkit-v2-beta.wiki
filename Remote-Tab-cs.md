@@ -159,10 +159,16 @@ zatlačíte na joystick. Není to rychlost sekání — ta se nastavuje pro kaž
 Také v oficiální aplikaci, takže tohle jsou skutečná nastavení sekačky:
 
 - **Záložní spojení 4G / mobilní síť** — zapněte nebo vypněte mobilní spojení sekačky.
-- **LED noční světlo** — zapněte nebo vypněte světla. Přepínač vždy odráží to, co hlásí **samotná
-  sekačka**, a každý příkaz se se sekačkou potvrdí, než se přepínač ustálí — takže se nerozsvítí
-  a pak se tiše nevrátí zpět.
+- **Světlo** — kulaté tlačítko 💡 na kameře zapíná nebo vypíná světla. Ukazuje to, co hlásí
+  **samotná sekačka**: vaše klepnutí platí, dokud ho pozdější hlášení samotné sekačky nepotvrdí, a pokud
+  sekačka příkaz zahodí, Toolkit ho odešle znovu, až třikrát, než zobrazí stav sekačky a uvede to
+  v protokolu událostí. Rychlá klepnutí skončí tam, kde je nechalo vaše poslední klepnutí, a tlačítko
+  pulzuje, dokud je příkaz na cestě. Čárkované tlačítko znamená, že sekačka své světlo zatím nenahlásila
+  a právě je o to požádána. **Když se sekačka nabíjí v nabíjecí stanici, nechává si své světlo vypnuté**, takže
+  klepnutí tehdy odpoví „Světla zůstávají během nabíjení vypnutá“ místo odeslání příkazu; ve stavu Čeká se, při
+  sekání a při dálkovém ovládání světlo funguje. Při každé cestě zpět do nabíjecí stanice si sekačka
+  sama rozsvítí; to Toolkit nikdy nevypíná — sekačka to světlo potřebuje, aby stanici viděla. *(v2.6-beta)*
 
-Světla podle časovače najdete v **Jízda v noci se světly** v **[Nastavení](Settings-Tab-cs)**. Ruční
-klepnutí vyhraje nad plánem, dokud plán příště nezmění stav (například další sekání vstupující do
-nočního okna) — automatizace nikdy nevrátí zpět to, co jste právě udělali.
+Stejné tlačítko je i vedle stavu sekačky v **[Přehledu](Overview-Tab-cs)**. Světla podle časovače
+najdete v **Jízda v noci se světly** v **[Nastavení](Settings-Tab-cs)** — tento plán je uložený
+přímo v sekačce.

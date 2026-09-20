@@ -158,10 +158,16 @@ kui sa juhtkangi lükkad. See ei ole niitmiskiirus — see määratakse tsoonip�
 Ka ametlikus rakenduses, nii et need on päris niiduki seaded:
 
 - **4G / mobiilne varuühendus** — lülita niiduki mobiilne ühendus sisse või välja.
-- **LED-öövalgusti** — lülita tuled sisse või välja. Lüliti peegeldab alati seda, mida **niiduk ise**
-  teatab, ja iga käsk kinnitatakse niidukiga enne, kui lüliti paika jääb — nii et see ei sähvata
-  põlema ega pöördu siis vaikselt tagasi.
+- **Tuli** — ümmargune 💡 nupp kaameral lülitab tuled sisse või välja. See näitab seda, mida
+  **niiduk ise** teatab: sinu puudutust hoitakse, kuni niiduki enda hilisem teade sellega nõustub, ja kui
+  niiduk käsu maha jätab, saadab Toolkit selle uuesti, kuni kolm korda, enne kui näitab niiduki
+  olekut ja ütleb seda sündmuste logis. Kiired puudutused lõpevad seal, kuhu sinu viimane puudutus jäi, ja nupp
+  pulseerib, kuni käsk on teel. Katkendjoonega nupp tähendab, et niiduk pole oma tule olekut veel
+  teatanud ja seda küsitakse. **Kui niiduk laeb laadimisjaamas, hoiab ta oma tule ise väljas**, nii et
+  puudutus vastab siis käsu saatmise asemel „Laadimise ajal jäävad tuled välja“; olekus Ootab, niitmise
+  ajal ja kaugjuhtimisel tuli töötab. Niiduk süütab tuled ise igal teekonnal tagasi
+  laadimisjaama; Toolkit ei lülita seda kunagi välja — niiduk vajab seda laadimisjaama nägemiseks. *(v2.6-beta)*
 
-Ajastiga tulede kohta vaata **Öösel sõida tuledega** vahelehel **[Seaded](Settings-Tab-et)**. Käsitsi
-puudutus võidab ajakava üle seni, kuni ajakava järgmine kord olekut muudab (näiteks järgmine niitmine
-öisesse aknasse jõudmisel) — automaatika ei võta kunagi tagasi seda, mida sa just tegid.
+Sama nupp asub niiduki oleku kõrval **[Ülevaate](Overview-Tab-et)** lehel. Ajastiga tulede
+kohta vaata **Öösel sõida tuledega** vahelehel **[Seaded](Settings-Tab-et)** — see ajakava on
+salvestatud niidukisse endasse.

@@ -119,6 +119,17 @@ A **Maximális haladási sebesség** a többi fűnyíró-beállítással együtt
 A hivatalos alkalmazásban is megvan, tehát ezek valódi fűnyíró-beállítások:
 
 - **4G / mobilhálózati tartalék kapcsolat** – kapcsolja be vagy ki a fűnyíró mobilhálózati kapcsolatát.
-- **LED éjszakai fény** – kapcsolja be vagy ki a fényeket. A kapcsoló mindig azt tükrözi, amit **maga a fűnyíró** jelent, és minden parancsot megerősít a fűnyíróval, mielőtt a kapcsoló beáll – így nem fog felvillanni, majd csendben visszaugrani.
+- **Lámpa** – a kamerán lévő kerek 💡 gomb be- vagy kikapcsolja a lámpákat. Azt mutatja, amit
+  **maga a fűnyíró** jelent: a koppintása addig marad érvényben, amíg a fűnyíró saját későbbi jelentése meg nem
+  erősíti, és ha a fűnyíró eldobja a parancsot, a Toolkit legfeljebb háromszor újraküldi, mielőtt a fűnyíró
+  állapotát mutatná, és ezt az eseménynaplóban is jelzi. A gyors koppintások ott végződnek, ahol az utolsó
+  koppintás hagyta, és a gomb pulzál, amíg egy parancs úton van. A szaggatott gomb azt jelenti, hogy a fűnyíró
+  még nem jelentette a lámpája állapotát, és a Toolkit épp lekérdezi. **Amíg a fűnyíró a töltőállomáson tölt,
+  a saját lámpáját kikapcsolva tartja**, ezért ilyenkor a koppintásra a parancs küldése helyett a „Töltés közben
+  a lámpák kikapcsolva maradnak” válasz érkezik; Várakozás állapotban, nyírás közben és távirányítás alatt a
+  lámpa működik. A fűnyíró a töltőállomásra való minden visszaúton magától világít; ezt a Toolkit soha nem
+  kapcsolja ki – a fűnyírónak látnia kell a töltőállomást. *(v2.6-beta)*
 
-Az időzített fényekhez lásd az **Éjszakai vezetés fényekkel** lehetőséget a **[Beállítások](Settings-Tab-hu)** oldalon. Egy kézi koppintás felülírja az ütemezést, amíg az ütemezés legközelebb állapotot nem vált (például a következő nyírás belép az éjszakai időszakba) – az automatizálás soha nem vonja vissza azt, amit épp most tett.
+Ugyanez a gomb az **[Áttekintés](Overview-Tab-hu)** lapon a fűnyíró állapota mellett is megtalálható. Az időzített
+fényekhez lásd az **Éjszakai vezetés fényekkel** lehetőséget a **[Beállítások](Settings-Tab-hu)** lapon – ez az
+ütemezés magán a fűnyírón tárolódik.

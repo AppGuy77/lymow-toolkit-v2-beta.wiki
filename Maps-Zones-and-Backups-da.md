@@ -49,8 +49,11 @@ kort. Toolkit kommer uden om det:
 Bag kulisserne grupperer Toolkit zonerne efter kort og sekvenserer dem: kør til ladestationen (et sikkert punkt,
 der er fælles for alle kort), skift det aktive kort, klip den gruppe, og videre til den næste.
 
-> **Krav:** begge kort skal bruge **samme ladestation og RTK-base**, ellers passer de ikke
-> sammen i den virkelige verden.
+> **Krav:** begge kort skal bruge **samme ladestation**. De må gerne bruge **forskellige RTK-baser**
+> *(v2.6-beta)*: hvert gemt kort registrerer den base, det blev lavet med, og når kørslen skifter til et kort,
+> der er lavet med en anden base, tilknytter Toolkittet plæneklipperen til den base, venter på, at plæneklipperen bekræfter
+> det, og venter derefter på RTK-forbindelsen, før den klipper. Hvis plæneklipperen afviser tilknytningen, stopper kørslen og
+> fortæller hvorfor. En stor grund med flere baser kan klippes i én kørsel.
 
 Fordi det er Toolkit, der orkestrerer det, skal Toolkit blive ved med at køre under hele forløbet. Der er
 et **afbryd**-element, hvis du får brug for at stoppe det undervejs.
@@ -63,7 +66,7 @@ Under **[Indstillinger](Settings-Tab-da)** → Kort:
 |---|---|
 | **Sikkerhedskopiér det aktuelle kort** | Gemmer en kopi af plæneklipperens aktuelle kort |
 | **Navngiv en sikkerhedskopi** | Giv den noget meningsfuldt — "Forår, før fletning" |
-| **Gendan** | Skub et gemt kort tilbage på plæneklipperen |
+| **Gendan** | Skub et gemt kort tilbage på plæneklipperen — og tilknyt den RTK-base, det blev lavet med, hvis den er en anden end den, der er tilknyttet nu |
 | **Kopiér mellem plæneklippere** | Flyt et kort til en anden plæneklipper, der deler samme RTK-base |
 
 Du kan også vælge, hvilken **kanal** en sikkerhedskopi bruger, når du gendanner.
@@ -82,6 +85,12 @@ Du kan også vælge, hvilken **kanal** en sikkerhedskopi bruger, når du gendann
 Gendannelse erstatter plæneklipperens aktuelle kort. Plæneklipperen bør være **inaktiv og i ladestationen**, når du gør
 det. Efter en gendannelse skal du lade Toolkit læse kortet igen — du vil se zonerne blive tegnet på ny — før du
 starter en klipning.
+
+Hver sikkerhedskopi på listen viser den **RTK-base**, den blev lavet med, og om det er den base, plæneklipperen
+er tilknyttet nu *(v2.6-beta)*. Gendannes et kort, der er lavet med en anden base, tilknyttes den base
+automatisk — samme kommando, som Lymow-appen sender, når du parrer en base; Toolkittet venter på, at
+plæneklipperen bekræfter det, og fortæller dig resultatet. Afviser plæneklipperen, bliver den på sin nuværende
+base.
 
 > ⚠️ **Kopiering af et kort til en anden plæneklipper virker kun, hvis begge plæneklippere bruger samme RTK-base**, da
 > kortets koordinater er relative til den bases position i den virkelige verden. Kopierer du et kort til en plæneklipper

@@ -33,8 +33,11 @@ Vejapjovė vienu metu laiko **vieną aktyvų žemėlapį**, todėl oficiali prog
 
 Užkulisiuose Toolkit sugrupuoja zonas pagal žemėlapį ir išrikiuoja jas iš eilės: grįžta į stotelę (visiems žemėlapiams bendrą saugią vietą), perjungia aktyvų žemėlapį, nupjauna tą grupę ir pereina prie kitos.
 
-> **Reikalavimas:** abu žemėlapiai turi naudoti **tą pačią stotelę ir RTK bazę**, kitaip
-> jie realiame pasaulyje nesutaps.
+> **Reikalavimas:** abu žemėlapiai turi naudoti **tą pačią stotelę**. Jie gali naudoti **skirtingas RTK bazes**
+> *(v2.6-beta)*: kiekviename išsaugotame žemėlapyje įrašyta bazė, su kuria jis buvo sukurtas, o kai pjovimas persijungia į žemėlapį,
+> sukurtą su kita baze, Toolkit susieja vejapjovę su ta baze, laukia, kol vejapjovė tai patvirtins,
+> tada prieš pjovimą laukia RTK ryšio. Jei vejapjovė susiejimą atmeta, pjovimas sustabdomas ir
+> nurodoma priežastis. Didelę valdą su keliomis bazėmis galima nupjauti per vieną pjovimą.
 
 Kadangi tai valdo Toolkit, jis turi veikti viso pjovimo metu. Jei reikia sustabdyti įpusėjus, yra valdiklis **Nutraukti**.
 
@@ -46,7 +49,7 @@ Skiltyje **[Nustatymai](Settings-Tab-lt)** → Žemėlapiai:
 |---|---|
 | **Kurti dabartinio žemėlapio kopiją** | Išsaugo vejapjovės dabartinio žemėlapio kopiją |
 | **Pavadinti kopiją** | Suteikite prasmingą pavadinimą — „Pavasaris, prieš sujungimą“ |
-| **Atkurti** | Įrašo išsaugotą žemėlapį atgal į vejapjovę |
+| **Atkurti** | Įrašo išsaugotą žemėlapį atgal į vejapjovę — ir susieja RTK bazę, su kuria jis buvo sukurtas, jei ji skiriasi nuo dabar susietos |
 | **Kopijuoti tarp vejapjovių** | Perkelia žemėlapį į kitą vejapjovę, naudojančią tą pačią RTK bazę |
 
 Taip pat galite pasirinkti, kurį **kanalą** atsarginė kopija naudos atkuriant.
@@ -62,6 +65,12 @@ Taip pat galite pasirinkti, kurį **kanalą** atsarginė kopija naudos atkuriant
 ### Atkūrimas
 
 Atkūrimas pakeičia vejapjovės dabartinį žemėlapį. Tai darant vejapjovė turėtų būti **neveikli ir stotelėje**. Po atkūrimo, prieš pradėdami pjovimą, leiskite Toolkit iš naujo nuskaityti žemėlapį — pamatysite, kaip zonos perpiešiamos.
+
+Prie kiekvienos sąrašo atsarginės kopijos rodoma **RTK bazė**, su kuria ji buvo sukurta, ir ar tai bazė, su kuria
+vejapjovė susieta dabar *(v2.6-beta)*. Atkuriant žemėlapį, sukurtą su kita baze, ta bazė susiejama
+automatiškai — ta pačia komanda, kurią siunčia Lymow programėlė, kai susiejate bazę; Toolkit laukia, kol
+vejapjovė tai patvirtins, ir praneša jums rezultatą. Jei vejapjovė atsisako, ji lieka su dabartine
+baze.
 
 > ⚠️ **Žemėlapio kopijavimas į kitą vejapjovę veikia tik tada, jei abi vejapjovės naudoja tą pačią RTK bazę**, nes
 > žemėlapio koordinatės nurodomos tos bazės padėties realiame pasaulyje atžvilgiu. Nukopijavus žemėlapį į vejapjovę

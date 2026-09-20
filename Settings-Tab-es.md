@@ -90,20 +90,30 @@ región es casi siempre el motivo. Consulta **[Primer arranque e inicio de sesi�
 
 ## 🌙 Conducir de noche con luces 🧰
 
-Fija una hora **De/A**. Las luces se encienden automáticamente —**pero solo mientras el robot está
-realmente cortando o conduciendo** dentro de esa franja— y se apagan el resto del tiempo. Así no se queda en
-la estación gastando las luces toda la noche.
+Este es el **Modo faros** propio del robot (el mismo ajuste que en la aplicación de Lymow), configurado desde aquí.
+El Toolkit escribe la franja **en el robot**, comprueba que el robot la ha aceptado y después el robot
+la ejecuta por sí solo, con el Toolkit abierto o no. *(v2.6-beta)*
 
-**Volver conduciendo a la estación cuenta como conducir** (desde la v1.46.1). La luz permanece encendida durante todo el
-viaje de vuelta, dure lo que dure, porque es cuando el robot más la necesita: se alinea
-con la estación usando el código QR que hay en ella, y en la oscuridad su cámara no puede leer el código con la
-luz apagada. Se apaga en cuanto el robot llega.
+Elige un **Modo**:
 
-Estas horas están en la **zona horaria** de tu Toolkit, que tiene su propia sección más abajo. (Antes de la v1.45.0
-la zona se ajustaba aquí, y por eso costaba tanto encontrarla.)
+- **Horas fijas** — las horas Desde y Hasta que establezcas.
+- **Del anochecer al amanecer** — se calcula cada día a partir de la posición del propio robot (el origen de su mapa o
+  su última posición GPS), porque el robot no tiene sensor de luz diurna. **Margen** añade minutos de oscuridad a
+  cada lado: la franja se abre esos minutos antes del anochecer y se cierra esos minutos después del
+  amanecer (20–30 cubre el crepúsculo y el alba). El panel muestra el anochecer, el amanecer y la franja calculados para hoy.
 
-Un toque **manual** de la luz en la **[pestaña Control remoto](Remote-Tab-es)** prevalece sobre esta programación durante
-15 minutos, para que la automatización no pueda deshacer al instante lo que acabas de hacer.
+En ambos casos las luces se encienden **solo mientras el robot está realmente cortando o conduciendo** dentro de la
+franja, nunca mientras espera, carga o está en la estación. **Volver conduciendo a la estación cuenta como
+conducir**: el robot enciende su luz durante todo el viaje de vuelta, porque es entonces cuando necesita ver
+el código QR de la estación, y la luz se apaga en cuanto llega.
+
+El robot guarda su franja en hora UTC; el Toolkit la convierte desde la **zona horaria** de tu Toolkit
+(sección siguiente) el día en que la escribe, y la reescribe cuando el horario de verano la cambia. La línea
+**Guardada en el robot** bajo la programación muestra lo que el robot tiene realmente, en tu hora, e
+indica cuándo una escritura no se confirmó. Desactivar la programación borra solo una franja que escribió el Toolkit;
+una franja que configuraste en la aplicación de Lymow se deja como está.
+
+Un toque **manual** de la luz la cambia ahora mismo, en la cámara o en el **[Resumen](Overview-Tab-es)**.
 
 ## 🕐 Zona horaria 🧰
 

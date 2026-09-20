@@ -18,6 +18,12 @@ Uma barra compacta no topo, que também aparece sobre a câmara em ecrã inteiro
 - **Bateria** — indicador e percentagem.
 - **Estado** por palavras — A cortar, Em pausa, A regressar à estação, A carregar, Erro, e por aí adiante.
 - Ícones de **Wi-Fi** e **4G** — qual a ligação que o robô está realmente a usar.
+
+Os cartões de estado por baixo do mapa mostram as mesmas coisas por extenso. O cartão **Estado** tem o
+botão redondo da luz 💡, o mesmo que está na câmara (aceso = ligada, escuro = desligada, tracejado = o robô
+ainda não reportou a sua luz); toque nele para mudar a luz, e veja o **[separador Comando](Remote-Tab-pt)**
+para saber como o Toolkit a confirma com o robô. **WiFi / 4G** é um único cartão: a linha do WiFi primeiro,
+a linha do 4G por baixo.
 - **% de progresso** do corte atual.
 - **📡 débito da ligação** — bits por segundo em direto na ligação de rádio RTK.
 

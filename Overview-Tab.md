@@ -21,6 +21,12 @@ A compact bar across the top, which also overlays the fullscreen camera and the 
 - **Battery** gauge and percentage.
 - **Status** word — Mowing, Paused, Returning to dock, Charging, Error, and so on.
 - **Wi-Fi** and **4G** icons — which link the mower is actually using.
+
+The status cards under the map show the same things in full. The **Status** card carries the
+round 💡 light button, the same one as on the camera (lit = on, dark = off, dashed = the mower
+has not reported its light yet); tap it to switch the light, and see **[Remote tab](Remote-Tab)**
+for how the Toolkit confirms it with the mower. **WiFi / 4G** is one card: the WiFi line first,
+the 4G line under it.
 - **Progress %** of the current mow.
 - **📡 link rate** — live bits-per-second on the RTK radio link.
 

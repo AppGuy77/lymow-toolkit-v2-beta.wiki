@@ -70,13 +70,30 @@ Logi sisse **mis tahes piirkonnast** — USA, Euroopa, Sydney, Hongkong — ja p
 
 ## 🌙 Öösel sõida tuledega 🧰
 
-Määra **Alates/Kuni** aeg. Tuled süttivad automaatselt — **kuid ainult siis, kui niiduk tegelikult niidab või sõidab** selle vahemiku sees — ja muidu kustuvad. Nii ei istu ta laadimisjaamas tulesid põletades terve öö.
+See on niiduki enda **Esitulede režiim** (sama seade mis Lymow rakenduses), määratud siit.
+Toolkit kirjutab akna **niidukisse**, kontrollib, et niiduk selle vastu võttis, ja niiduk käitab
+seda seejärel ise — olgu Toolkit lahti või mitte. *(v2.6-beta)*
 
-**Laadimisjaama tagasisõit läheb sõidu arvesse** (alates v1.46.1-st). Tuli jääb kogu koduteeks põlema, ükskõik kui kaua see kestab, sest just siis vajab niiduk seda kõige rohkem — ta joondab end laadimisjaama peal selle küljes oleva QR-koodi järgi ja pimedas ei suuda tema kaamera koodi lugeda, kui tuli on kustunud. See kustub, kui niiduk kohale jõuab.
+Vali **Režiim**:
 
-Need ajad on sinu Toolkiti **ajavööndis**, millel on allpool oma jaotis. (Enne v1.45.0-t seati vöönd siin, ja just seepärast oli seda nii raske leida.)
+- **Fikseeritud ajad** — sinu määratud Alates ja Kuni.
+- **Päikeseloojangust tõusuni** — arvutatakse iga päev niiduki enda asukohast (kaardi lähtepunkt või
+  viimane GPS-fikseering), sest niidukil pole valgusandurit. **Varu** lisab pimedaid minuteid
+  mõlemasse otsa: aken avaneb nii mitu minutit enne päikeseloojangut ja sulgub nii mitu minutit pärast
+  päikesetõusu (20–30 katab videviku ja koidu). Paneel näitab tänast arvutatud päikeseloojangut, -tõusu ja akent.
 
-Tule **käsitsi** puudutus **[Kaugjuhtimise vahekaardil](Remote-Tab-et)** võidab selle ajakava 15 minutiks, nii et automaatika ei saa kohe tühistada seda, mida sa just tegid.
+Mõlemal juhul süttivad tuled **ainult siis, kui niiduk aknas tegelikult niidab või sõidab** —
+mitte kunagi ootamise, laadimise ega laadimisjaamas seismise ajal. **Laadimisjaama tagasisõit läheb
+sõidu arvesse**: niiduk süütab tuled kogu koduteeks, sest just siis peab ta nägema
+laadimisjaama QR-koodi, ja tuli kustub, kui ta kohale jõuab.
+
+Niiduk hoiab oma akent UTC-ajas; Toolkit teisendab selle sinu Toolkiti **ajavööndist**
+(järgmine jaotis) kirjutamise päeval ja kirjutab uuesti, kui suveaeg seda muudab. Rida
+**Niidukisse salvestatud** ajakava all näitab, mida niiduk tegelikult hoiab, sinu ajas, ja
+ütleb, kui kirjutamist ei kinnitatud. Ajakava väljalülitamine kustutab ainult akna, mille Toolkit
+kirjutas; Lymow rakenduses määratud aken jäetakse puutumata.
+
+Tule **käsitsi** puudutus lülitab selle kohe, kaameral või **[Ülevaate](Overview-Tab-et)** lehel.
 
 ## 🕐 Ajavöönd 🧰
 

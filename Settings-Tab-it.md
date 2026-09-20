@@ -90,20 +90,30 @@ il motivo è la regione. Vedi **[Primo avvio e accesso](First-Run-and-Sign-In-it
 
 ## 🌙 Di notte guida con le luci 🧰
 
-Imposta un orario **Da/A**. Le luci si accendono automaticamente — **ma solo mentre il robot sta
-davvero tagliando o guidando** in quella fascia — e altrimenti restano spente. Così non resta sulla
-base con le luci accese tutta la notte.
+Questa è la **modalità Fari** propria del robot (la stessa impostazione dell'app Lymow), impostata da qui.
+Il Toolkit scrive la finestra **sul robot**, verifica che il robot l'abbia accettata, e da quel momento il robot
+la esegue da solo — con il Toolkit aperto o no. *(v2.6-beta)*
 
-**Il rientro alla base conta come guida** (dalla v1.46.1). La luce resta accesa per tutto il
-viaggio di ritorno, per quanto duri, perché è proprio allora che al robot serve di più — si allinea
-alla base usando il codice QR che c'è sopra, e al buio la sua telecamera non riesce a leggere il codice con la
-luce spenta. Si spegne una volta che il robot è arrivato.
+Scegli una **Modalità**:
 
-Questi orari sono nel **fuso orario** del Toolkit, che ha la sua sezione più sotto. (Prima della v1.45.0
-il fuso si impostava qui, ed ecco perché era così difficile da trovare.)
+- **Orari fissi** — gli orari Da e A che imposti.
+- **Dal tramonto all'alba** — calcolata ogni giorno dalla posizione del robot stesso (l'origine della sua mappa o
+  l'ultima posizione GPS), perché il robot non ha un sensore di luce diurna. **Margine** aggiunge minuti di buio su
+  ciascun lato: la finestra si apre quel numero di minuti prima del tramonto e si chiude quel numero di minuti dopo
+  l'alba (20–30 copre il crepuscolo serale e quello mattutino). Il pannello mostra tramonto, alba e finestra calcolati per oggi.
 
-Un tocco **manuale** della luce nella **[scheda Controllo remoto](Remote-Tab-it)** ha la precedenza su questa programmazione per
-15 minuti, così l'automazione non può annullare subito quello che hai appena fatto.
+In entrambi i casi le luci si accendono **solo mentre il robot sta davvero tagliando o guidando** dentro la
+finestra — mai mentre aspetta, è in carica o è fermo sulla base. **Il rientro alla base conta come
+guida**: il robot si illumina per tutto il viaggio di ritorno, perché è proprio allora che deve vedere
+il codice QR della base, e la luce si spegne una volta arrivato.
+
+Il robot conserva la sua finestra sull'orologio UTC; il Toolkit la converte dal **fuso orario** del Toolkit
+(sezione successiva) il giorno in cui la scrive, e la riscrive quando l'ora legale la cambia. La riga
+**Memorizzata sul robot** sotto la programmazione mostra ciò che il robot ha davvero in memoria, nel tuo orario, e
+dice quando una scrittura non è stata confermata. Spegnere la programmazione cancella solo una finestra scritta dal
+Toolkit; una finestra impostata nell'app Lymow viene lasciata com'è.
+
+Un tocco **manuale** della luce la cambia subito, sulla telecamera o nella **[Panoramica](Overview-Tab-it)**.
 
 ## 🕐 Fuso orario 🧰
 

@@ -49,8 +49,11 @@ maps at all. The toolkit works around that:
 Behind the scenes the toolkit groups the zones by map and sequences them: dock (a safe point
 common to all maps), switch the active map, mow that group, and on to the next.
 
-> **Requirement:** both maps must use the **same dock and RTK base**, otherwise they don't line
-> up in the real world.
+> **Requirement:** both maps must use the **same dock**. They may use **different RTK bases**
+> *(v2.6-beta)*: every saved map records the base it was made with, and when the run switches to a map
+> made with another base, the Toolkit binds the mower to that base, waits for the mower to confirm
+> it, then waits for the RTK link before mowing. If the mower refuses the bind, the run stops and
+> says why. A large property with several bases can be mowed in one run.
 
 Because this is toolkit-orchestrated, the toolkit must stay running for the whole run. There's
 an **abort** control if you need to stop it partway.
@@ -63,7 +66,7 @@ In **[Settings](Settings-Tab)** → Maps:
 |---|---|
 | **Back up current map** | Saves a copy of the mower's current map |
 | **Name a backup** | Give it something meaningful — "Spring, before merge" |
-| **Restore** | Push a saved map back onto the mower |
+| **Restore** | Push a saved map back onto the mower — and bind the RTK base it was made with, if that differs from the one bound now |
 | **Copy between mowers** | Move a map to a second mower that shares the same RTK base |
 
 You can also pick which **channel** a backup uses when restoring.
@@ -82,6 +85,12 @@ You can also pick which **channel** a backup uses when restoring.
 Restoring replaces the mower's current map. The mower should be **idle and docked** when you do
 it. After a restore, let the toolkit re-read the map — you'll see the zones redraw — before
 starting a mow.
+
+Each backup in the list shows the **RTK base** it was made with and whether that is the base the
+mower is bound to now *(v2.6-beta)*. Restoring a map made with a different base binds that base
+automatically, the same command the Lymow app sends when you pair a base; the Toolkit waits for
+the mower to confirm it and tells you the result. If the mower refuses, it stays on its current
+base.
 
 > ⚠️ **Copying a map to another mower only works if both mowers use the same RTK base**, since
 > the map's coordinates are relative to that base's real-world position. Copy a map to a mower

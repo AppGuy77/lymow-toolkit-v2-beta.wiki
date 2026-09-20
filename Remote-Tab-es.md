@@ -162,10 +162,16 @@ empujas el joystick. No es la velocidad de corte — esa se fija por zona en
 También están en la aplicación oficial, así que son ajustes reales del robot:
 
 - **Enlace 4G / móvil de respaldo** — activa o desactiva el enlace móvil del robot.
-- **Luz nocturna LED** — enciende o apaga las luces. El interruptor siempre refleja lo que informa el **propio
-  robot**, y cada orden se confirma con el robot antes de que el interruptor se asiente —
-  así no se enciende un instante y luego vuelve atrás en silencio.
+- **Luz** — el botón redondo 💡 de la cámara enciende o apaga las luces. Muestra lo que informa el
+  **propio robot**: tu toque se mantiene hasta que un informe posterior del propio robot coincida, y si el
+  robot pierde la orden el Toolkit la reenvía, hasta tres veces, antes de mostrar el estado del robot
+  e indicarlo en el registro de eventos. Los toques rápidos terminan donde los dejó tu último toque, y el botón
+  late mientras una orden está en camino. Un botón discontinuo significa que el robot aún no ha informado de su luz
+  y se le está preguntando. **Mientras el robot carga en la estación mantiene su propia luz apagada**, así que un
+  toque en ese momento responde «Las luces se quedan apagadas durante la carga» en lugar de enviar la orden; en Esperando, mientras
+  corta y en control remoto la luz funciona. El robot enciende su luz en cada viaje de vuelta a la
+  estación; el Toolkit nunca la apaga: el robot la necesita para ver la estación. *(v2.6-beta)*
 
-Para luces con temporizador, consulta **Conducir de noche con luces** en **[Ajustes](Settings-Tab-es)**. Un
-toque manual prevalece sobre la programación hasta que esta cambie de estado la próxima vez (por ejemplo, el próximo
-corte que entre en la franja nocturna) — la automatización nunca deshace lo que acabas de hacer.
+El mismo botón está junto al estado del robot en el **[Resumen](Overview-Tab-es)**. Para luces
+con temporizador, consulta **Conducir de noche con luces** en **[Ajustes](Settings-Tab-es)** — esa programación
+se guarda en el propio robot.

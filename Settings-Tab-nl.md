@@ -90,20 +90,30 @@ regio bijna altijd de oorzaak. Zie **[Eerste keer starten en inloggen](First-Run
 
 ## 🌙 's Nachts rijden met verlichting 🧰
 
-Stel een tijd **Van/Tot** in. De verlichting gaat automatisch aan — **maar alleen terwijl de maaier binnen dat
-venster ook echt aan het maaien of rijden is** — en gaat anders uit. Hij staat dus niet de hele nacht op het
-laadstation met brandende lampen.
+Dit is de eigen **Headlight Mode** (koplampmodus) van de maaier (dezelfde instelling als in de Lymow-app), vanaf hier ingesteld.
+De Toolkit schrijft het venster **naar de maaier**, controleert of de maaier het heeft overgenomen, en de maaier voert het
+daarna zelf uit — met de Toolkit open of niet. *(v2.6-beta)*
 
-**Terugrijden naar het laadstation telt als rijden** (vanaf v1.46.1). Het licht blijft de hele
-rit naar huis aan, hoe lang die ook duurt, want juist dan heeft de maaier het het hardst nodig — hij lijnt zich
-op het laadstation uit met de QR-code erop, en in het donker kan zijn camera die code niet lezen als het
-licht uit is. Het gaat uit zodra de maaier is aangekomen.
+Kies een **Modus**:
 
-Deze tijden staan in de **tijdzone** van je Toolkit, die hieronder een eigen sectie heeft. (Vóór v1.45.0
-werd de tijdzone hier ingesteld, en daarom was hij zo lastig te vinden.)
+- **Vaste tijden** — de Van en Tot die je instelt.
+- **Zonsondergang tot zonsopgang** — elke dag berekend uit de eigen positie van de maaier (zijn kaartoorsprong of
+  laatste GPS-fix), omdat de maaier geen daglichtsensor heeft. **Marge** voegt minuten duisternis toe aan
+  weerszijden: het venster opent zoveel minuten vóór zonsondergang en sluit zoveel minuten na
+  zonsopgang (20–30 dekt de schemering ’s avonds en ’s ochtends). Het paneel toont de berekende zonsondergang, zonsopgang en het venster van vandaag.
 
-Een **handmatige** tik op het licht in het **[tabblad Afstandsbediening](Remote-Tab-nl)** gaat 15 minuten lang vóór dit
-schema, zodat de automatisering niet meteen ongedaan kan maken wat je net deed.
+In beide gevallen gaan de lampen **alleen aan terwijl de maaier binnen het venster ook echt aan het maaien of rijden is**
+— nooit terwijl hij wacht, oplaadt of op het laadstation staat. **Terugrijden naar het laadstation telt als
+rijden**: de maaier zet zijn lamp zelf aan voor de hele rit naar huis, want juist dan moet hij de
+QR-code van het laadstation kunnen zien, en de lamp gaat uit zodra hij is aangekomen.
+
+De maaier houdt zijn venster bij op de UTC-klok; de Toolkit rekent het om vanuit je Toolkit-**tijdzone**
+(volgende sectie) op de dag dat hij schrijft, en schrijft het opnieuw wanneer de zomertijd het verandert. De regel
+**Opgeslagen op de maaier** onder het schema toont wat de maaier werkelijk bevat, in jouw tijd, en
+meldt wanneer een schrijfactie niet is bevestigd. Het schema uitzetten wist alleen een venster dat de Toolkit
+heeft geschreven; een venster dat je in de Lymow-app hebt ingesteld blijft ongemoeid.
+
+Een **handmatige** tik op de lamp schakelt hem meteen, op de camera of het **[Overzicht](Overview-Tab-nl)**.
 
 ## 🕐 Tijdzone 🧰
 

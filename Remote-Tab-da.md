@@ -168,10 +168,16 @@ du skubber joysticket. Det er ikke klippehastigheden — den sættes per zone i
 Findes også i den officielle app, så det er rigtige plæneklipperindstillinger:
 
 - **4G / mobil reserveforbindelse** — slå plæneklipperens mobilforbindelse til eller fra.
-- **LED-natlys** — tænd eller sluk lyset. Kontakten afspejler altid det, **plæneklipperen
-  selv** melder, og hver kommando bekræftes med plæneklipperen, før kontakten falder til ro —
-  så den blinker ikke til for så stille at falde tilbage.
+- **Lys** — den runde 💡-knap på kameraet tænder eller slukker lyset. Den viser det,
+  **plæneklipperen selv** melder: dit tryk holdes, indtil plæneklipperens egen senere rapport er enig, og taber
+  plæneklipperen kommandoen, sender Toolkittet den igen, op til tre gange, før den viser plæneklipperens
+  tilstand og siger det i hændelsesloggen. Hurtige tryk ender der, hvor dit sidste tryk efterlod det, og knappen
+  pulserer, mens en kommando er på vej. En stiplet knap betyder, at plæneklipperen endnu ikke har rapporteret sit lys
+  og bliver spurgt. **Mens plæneklipperen oplader i ladestationen, holder den selv sit lys slukket**, så et
+  tryk svarer da „Lyset forbliver slukket under opladning“ i stedet for at sende kommandoen; ved Venter, under
+  klipning og i fjernstyring virker lyset. Plæneklipperen tænder selv lyset på hver tur tilbage til
+  ladestationen; det slukker Toolkittet aldrig — plæneklipperen skal bruge det for at se ladestationen. *(v2.6-beta)*
 
-For lys på en timer, se **Kør om natten med lys** under **[Indstillinger](Settings-Tab-da)**. Et
-manuelt tryk vinder over tidsplanen, indtil tidsplanen næste gang skifter tilstand (for eksempel den næste
-klipning, der går ind i natvinduet) — automatikken gør aldrig det om, du lige har gjort.
+Den samme knap sidder ved siden af plæneklipperens status på **[Oversigt](Overview-Tab-da)**. For lys
+på en timer, se **Kør om natten med lys** under **[Indstillinger](Settings-Tab-da)** — den tidsplan
+gemmes på selve plæneklipperen.

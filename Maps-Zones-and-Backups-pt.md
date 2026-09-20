@@ -49,8 +49,11 @@ vários mapas de todo. O Toolkit contorna isso:
 Nos bastidores, o Toolkit agrupa as zonas por mapa e sequencia-as: acopla (um ponto seguro
 comum a todos os mapas), muda o mapa ativo, corta esse grupo e passa ao seguinte.
 
-> **Requisito:** ambos os mapas têm de usar a **mesma estação e a mesma base RTK**, caso contrário não ficam
-> alinhados no mundo real.
+> **Requisito:** ambos os mapas têm de usar a **mesma estação**. Podem usar **bases RTK diferentes**
+> *(v2.6-beta)*: cada mapa guardado regista a base com que foi criado e, quando a execução muda para um mapa
+> feito com outra base, o Toolkit vincula o robô a essa base, espera que o robô o confirme
+> e depois espera pela ligação RTK antes de cortar. Se o robô recusar a vinculação, a execução para e
+> diz porquê. Uma propriedade grande com várias bases pode ser cortada numa só execução.
 
 Como isto é orquestrado pelo Toolkit, o Toolkit tem de continuar a correr durante toda a execução. Há
 um controlo de **abortar** caso precise de a parar a meio.
@@ -63,7 +66,7 @@ Em **[Definições](Settings-Tab-pt)** → Mapas:
 |---|---|
 | **Fazer cópia de segurança do mapa atual** | Guarda uma cópia do mapa atual do robô |
 | **Dar nome a uma cópia de segurança** | Dê-lhe algo com significado — «Primavera, antes de juntar» |
-| **Restaurar** | Repõe um mapa guardado no robô |
+| **Restaurar** | Repõe um mapa guardado no robô — e vincula a base RTK com que foi criado, se for diferente da que está vinculada agora |
 | **Copiar entre robôs** | Move um mapa para um segundo robô que partilhe a mesma base RTK |
 
 Ao restaurar, também pode escolher que **corredor** uma cópia de segurança usa.
@@ -82,6 +85,12 @@ Ao restaurar, também pode escolher que **corredor** uma cópia de segurança us
 Restaurar substitui o mapa atual do robô. O robô deve estar **inativo e acoplado** quando o
 fizer. Depois de um restauro, deixe o Toolkit reler o mapa — verá as zonas a serem redesenhadas — antes de
 iniciar um corte.
+
+Cada cópia de segurança da lista mostra a **base RTK** com que foi criada e se essa é a base a que o
+robô está vinculado agora *(v2.6-beta)*. Restaurar um mapa feito com outra base vincula essa base
+automaticamente, com o mesmo comando que a aplicação Lymow envia quando emparelha uma base; o Toolkit espera
+que o robô a confirme e diz-lhe o resultado. Se o robô recusar, fica na sua base
+atual.
 
 > ⚠️ **Copiar um mapa para outro robô só funciona se ambos os robôs usarem a mesma base RTK**, uma vez que
 > as coordenadas do mapa são relativas à posição real dessa base. Copie um mapa para um robô

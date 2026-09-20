@@ -166,10 +166,16 @@ du trycker joysticken. Det är inte klipphastigheten — den ställs in per zon 
 Finns även i den officiella appen, så det här är riktiga klipparinställningar:
 
 - **4G-/mobildatareservlänk** — slå på eller av klipparens mobildatalänk.
-- **LED-nattbelysning** — slå på eller av lamporna. Reglaget speglar alltid det **klipparen
-  själv** rapporterar, och varje kommando bekräftas med klipparen innan reglaget slår om —
-  så det blinkar inte till och återgår sedan i tysthet.
+- **Belysning** — den runda 💡-knappen på kameran tänder eller släcker belysningen. Den visar vad
+  **klipparen själv** rapporterar: ditt tryck hålls tills klipparens egen senare rapport stämmer överens, och om
+  klipparen tappar kommandot skickar Toolkit om det, upp till tre gånger, innan den visar klipparens
+  läge och säger det i händelseloggen. Snabba tryck slutar där ditt sista tryck lämnade det, och knappen
+  pulserar medan ett kommando är på väg. En streckad knapp betyder att klipparen inte har rapporterat sin belysning
+  ännu och tillfrågas. **Medan klipparen laddar på laddstationen håller den sin egen belysning släckt**, så ett
+  tryck då svarar ”Belysningen förblir släckt under laddning” i stället för att skicka kommandot; vid Väntar, under
+  klippning och i fjärrstyrning fungerar belysningen. Klipparen tänder själv belysningen på varje tur tillbaka till
+  laddstationen; Toolkit släcker aldrig den — klipparen behöver den för att se laddstationen. *(v2.6-beta)*
 
-För belysning på timer, se **Kör på natten med belysning** i **[Inställningar](Settings-Tab-sv)**. Ett
-manuellt tryck vinner över schemat tills schemat nästa gång byter tillstånd (till exempel nästa
-klippning som går in i nattfönstret) — automatiken ångrar aldrig det du just gjorde.
+Samma knapp sitter bredvid klipparens status på fliken **[Översikt](Overview-Tab-sv)**. För belysning
+på timer, se **Kör på natten med belysning** i **[Inställningar](Settings-Tab-sv)** — det schemat
+lagras på själva klipparen.

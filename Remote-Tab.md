@@ -174,10 +174,16 @@ you push the joystick. It is not the mowing speed — that is set per zone in
 Also in the official app, so these are real mower settings:
 
 - **4G / cellular backup link** — turn the mower's cellular link on or off.
-- **LED night light** — turn the lights on or off. The toggle always reflects what the **mower
-  itself** reports, and each command is confirmed with the mower before the toggle settles —
-  so it won't flash on and then quietly revert.
+- **Light** — the round 💡 button on the camera turns the lights on or off. It shows what the
+  **mower itself** reports: your tap is held until the mower's own later report agrees, and if the
+  mower drops the command the Toolkit re-sends it, up to three times, before showing the mower's
+  state and saying so in the event log. Quick taps end where your last tap left it, and the button
+  pulses while a command is on its way. A dashed button means the mower has not reported its light
+  yet and is being asked. **While the mower is charging on the dock it keeps its own light off**, so a
+  tap then answers "Lights stay off during charging" instead of sending the command; on Waiting, while
+  mowing and in remote control the light works. The mower lights itself on every trip back to the
+  dock; the Toolkit never turns that off — the mower needs it to see the dock. *(v2.6-beta)*
 
-For lights on a timer, see **Drive at night with lights** in **[Settings](Settings-Tab)**. A
-manual tap wins over the schedule until the schedule next changes state (for example, the next
-mow entering the night window) — the automation never undoes what you just did.
+The same button sits next to the mower's status on the **[Overview](Overview-Tab)**. For lights
+on a timer, see **Drive at night with lights** in **[Settings](Settings-Tab)** — that schedule is
+stored on the mower itself.

@@ -18,6 +18,12 @@ Kompaktní lišta přes celý horní okraj, která se překrývá i s kamerou na
 - Ukazatel **baterie** a procenta.
 - **Stavové** slovo — Seká, Pozastaveno, Vrací se do stanice, Nabíjí se, Chyba a tak dále.
 - Ikony **Wi-Fi** a **4G** — které spojení sekačka právě používá.
+
+Stavové karty pod mapou ukazují totéž v plném rozsahu. Karta **Stav** nese kulaté tlačítko
+světla 💡, stejné jako na kameře (svítí = zapnuto, tmavé = vypnuto, čárkované = sekačka své
+světlo zatím nenahlásila); klepnutím světlo přepnete a v **[kartě Ovládání](Remote-Tab-cs)** se
+dozvíte, jak si to Toolkit nechá sekačkou potvrdit. **WiFi / 4G** je jedna karta: nejdřív řádek WiFi,
+pod ním řádek 4G.
 - **% postupu** aktuálního sekání.
 - **📡 rychlost spojení** — živý počet bitů za sekundu na rádiovém spoji RTK.
 

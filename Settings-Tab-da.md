@@ -90,20 +90,30 @@ regionen næsten altid grunden. Se **[Første start og login](First-Run-and-Sign
 
 ## 🌙 Kør om natten med lys 🧰
 
-Sæt et **Fra/Til**-tidspunkt. Lyset tændes automatisk — **men kun mens plæneklipperen
-faktisk klipper eller kører** inden for det vindue — og slukkes ellers. Så den sidder ikke i
-ladestationen og brænder lys af hele natten.
+Det er plæneklipperens egen **Lygtetilstand** (samme indstilling som i Lymow-appen), sat herfra.
+Toolkittet skriver vinduet **til plæneklipperen**, kontrollerer, at plæneklipperen tog imod det, og plæneklipperen
+kører det derefter selv — uanset om Toolkittet er åbent eller ej. *(v2.6-beta)*
 
-**Turen tilbage til ladestationen tæller som kørsel** (fra v1.46.1). Lyset bliver tændt under hele
-turen hjem, uanset hvor lang tid den tager, for det er dér, plæneklipperen har mest brug for det — den retter sig
-ind på ladestationen ved hjælp af QR-koden på den, og i mørke kan dens kamera ikke læse koden med
-lyset slukket. Det slukkes, når plæneklipperen er fremme.
+Vælg en **Tilstand**:
 
-Disse tidspunkter er i din Toolkit-**tidszone**, som har sin egen sektion nedenfor. (Før v1.45.0
-blev zonen sat her, og derfor var den så svær at finde.)
+- **Faste tider** — det Fra og Til, du sætter.
+- **Solnedgang til solopgang** — beregnes hver dag ud fra plæneklipperens egen position (kortets nulpunkt eller
+  seneste GPS-fix), fordi plæneklipperen ikke har nogen dagslyssensor. **Margen** lægger minutter af mørke til på
+  hver side: vinduet åbner så mange minutter før solnedgang og lukker så mange minutter efter
+  solopgang (20–30 dækker skumring og daggry). Panelet viser dagens beregnede solnedgang, solopgang og vindue.
 
-Et **manuelt** tryk på lyset i **[fanen Fjernstyring](Remote-Tab-da)** vinder over denne tidsplan i
-15 minutter, så automatikken ikke straks kan ophæve det, du lige gjorde.
+Uanset hvad tændes lyset **kun, mens plæneklipperen faktisk klipper eller kører** inden for
+vinduet — aldrig mens den venter, oplader eller står i ladestationen. **Kørsel tilbage til ladestationen tæller som
+kørsel**: plæneklipperen tænder selv lyset hele vejen hjem, fordi det er der, den skal kunne se
+ladestationens QR-kode, og lyset slukker, når den er fremme.
+
+Plæneklipperen holder sit vindue i UTC-tid; Toolkittet omregner fra din Toolkit-**tidszone**
+(næste afsnit) den dag, den skriver, og skriver igen, når sommertid ændrer det. Linjen
+**Gemt på plæneklipperen** under tidsplanen viser, hvad plæneklipperen faktisk har gemt, i din tid, og
+siger, når en skrivning ikke blev bekræftet. Slår du tidsplanen fra, ryddes kun et vindue, Toolkittet
+skrev; et vindue, du har sat i Lymow-appen, røres ikke.
+
+Et **manuelt** tryk på lyset tænder eller slukker det nu, på kameraet eller på **[Oversigt](Overview-Tab-da)**.
 
 ## 🕐 Tidszone 🧰
 

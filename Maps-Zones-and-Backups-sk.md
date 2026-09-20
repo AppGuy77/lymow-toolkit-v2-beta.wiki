@@ -49,8 +49,11 @@ vôbec. Toolkit to obchádza takto:
 V zákulisí Toolkit zoskupí zóny podľa mapy a zoradí ich: návrat do stanice (bezpečný bod spoločný pre
 všetky mapy), prepnutie aktívnej mapy, pokosenie danej skupiny a ďalej na ďalšiu.
 
-> **Podmienka:** obe mapy musia používať **tú istú nabíjaciu stanicu a základňu RTK**, inak sa v
-> reálnom svete neprekryjú.
+> **Podmienka:** obe mapy musia používať **tú istú nabíjaciu stanicu**. Môžu používať **rôzne základne RTK**
+> *(v2.6-beta)*: každá uložená mapa má zaznamenanú základňu, s ktorou bola vytvorená, a keď beh prepne na mapu
+> vytvorenú s inou základňou, Toolkit spáruje kosačku s touto základňou, počká, kým to kosačka potvrdí,
+> a potom pred kosením počká na spojenie RTK. Ak kosačka párovanie odmietne, beh sa zastaví a
+> uvedie dôvod. Veľký pozemok s niekoľkými základňami sa dá pokosiť v jednom behu.
 
 Keďže toto riadi Toolkit, musí bežať počas celého behu. Ak ho potrebujete zastaviť v polovici, je k
 dispozícii ovládač **prerušenia**.
@@ -63,7 +66,7 @@ V **[Nastaveniach](Settings-Tab-sk)** → Mapy:
 |---|---|
 | **Zálohovať aktuálnu mapu** | Uloží kópiu aktuálnej mapy kosačky |
 | **Pomenovať zálohu** | Dajte jej niečo zmysluplné — „Jar, pred zlúčením“ |
-| **Obnoviť** | Nahrá uloženú mapu späť do kosačky |
+| **Obnoviť** | Nahrá uloženú mapu späť do kosačky — a spáruje základňu RTK, s ktorou bola vytvorená, ak sa líši od tej, ktorá je spárovaná teraz |
 | **Kopírovať medzi kosačkami** | Presunie mapu do druhej kosačky, ktorá zdieľa tú istú základňu RTK |
 
 Pri obnovovaní si tiež môžete vybrať, ktorý **prechod** záloha použije.
@@ -82,6 +85,12 @@ Pri obnovovaní si tiež môžete vybrať, ktorý **prechod** záloha použije.
 Obnovenie nahradí aktuálnu mapu kosačky. Kosačka by mala byť pri tom **nečinná a zadokovaná**. Po
 obnovení nechajte Toolkit znova načítať mapu — uvidíte, ako sa zóny prekreslia — skôr než spustíte
 kosenie.
+
+Každá záloha v zozname ukazuje **základňu RTK**, s ktorou bola vytvorená, a či je to základňa, s ktorou
+je kosačka spárovaná teraz *(v2.6-beta)*. Obnovenie mapy vytvorenej s inou základňou túto základňu spáruje
+automaticky, rovnakým príkazom, aký posiela aplikácia Lymow pri párovaní základne; Toolkit počká, kým
+to kosačka potvrdí, a oznámi vám výsledok. Ak kosačka odmietne, zostane na svojej aktuálnej
+základni.
 
 > ⚠️ **Kopírovanie mapy do inej kosačky funguje iba vtedy, ak obe kosačky používajú tú istú základňu RTK**, keďže
 > súradnice mapy sú vztiahnuté k reálnej polohe tejto základne. Skopírujte mapu do kosačky

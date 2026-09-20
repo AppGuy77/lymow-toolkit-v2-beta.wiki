@@ -90,20 +90,30 @@ priežastis beveik visada yra regionas. Žr. **[Pirmasis paleidimas ir prisijung
 
 ## 🌙 Važiuoti naktį su šviesomis 🧰
 
-Nustatykite **Nuo/Iki** laiką. Šviesos įsijungia automatiškai — **bet tik kol vejapjovė iš tikrųjų
-pjauna arba važiuoja** tame lange — ir kitu atveju išsijungia. Todėl ji nesėdės ant
-stotelės degindama šviesas visą naktį.
+Tai pačios vejapjovės žibintų režimas **Headlight Mode** (tas pats nustatymas kaip Lymow programėlėje), nustatomas iš čia.
+Toolkit įrašo langą **į vejapjovę**, patikrina, ar vejapjovė jį priėmė, ir toliau vejapjovė
+vykdo jį pati — nesvarbu, ar Toolkit atidarytas. *(v2.6-beta)*
 
-**Važiavimas atgal į stotelę laikomas važiavimu** (nuo v1.46.1). Šviesa lieka įjungta visą kelionę
-namo, kad ir kiek ji truktų, nes būtent tada vejapjovei jos labiausiai reikia — ji taikosi
-prie stotelės pagal ant jos esantį QR kodą, o tamsoje jos kamera negali perskaityti kodo su
-išjungta šviesa. Ji išsijungia, kai vejapjovė atvyksta.
+Pasirinkite **Režimą**:
 
-Šie laikai yra jūsų Toolkit **laiko juostoje**, kuri turi savo skiltį žemiau. (Iki v1.45.0
-juosta buvo nustatoma čia, todėl ją buvo taip sunku rasti.)
+- **Fiksuotas laikas** — jūsų nustatyti Nuo ir Iki.
+- **Nuo saulėlydžio iki saulėtekio** — kasdien apskaičiuojama pagal pačios vejapjovės padėtį (jos žemėlapio pradžios
+  tašką arba paskutinę GPS poziciją), nes vejapjovė neturi dienos šviesos jutiklio. **Atsarga** prideda tamsos minučių
+  abiejose pusėse: langas atsidaro tiek minučių prieš saulėlydį ir užsidaro tiek minučių po
+  saulėtekio (20–30 apima prieblandą ir aušrą). Skydelyje rodomi šiandien apskaičiuoti saulėlydis, saulėtekis ir langas.
 
-**Rankinis** šviesos bakstelėjimas **[Nuotolinio valdymo skirtuke](Remote-Tab-lt)** nusveria šį tvarkaraštį
-15 minučių, kad automatika negalėtų iškart atšaukti to, ką ką tik padarėte.
+Bet kuriuo atveju šviesos įsijungia **tik kol vejapjovė iš tikrųjų pjauna arba važiuoja** lango
+metu — niekada, kol ji laukia, kraunasi ar stovi stotelėje. **Grįžimas į stotelę laikomas
+važiavimu**: vejapjovė pati įsijungia šviesą visai kelionei namo, nes būtent tada jai reikia matyti
+stotelės QR kodą, o atvykus šviesa išsijungia.
+
+Vejapjovė savo langą laiko pagal UTC laiką; Toolkit įrašymo dieną perskaičiuoja jį iš jūsų Toolkit **laiko juostos**
+(kitas skyrius) ir perrašo, kai jį pakeičia vasaros laikas. Eilutė
+**Saugoma vejapjovėje** po tvarkaraščiu rodo, ką vejapjovė iš tikrųjų laiko, jūsų laiku, ir
+nurodo, kai įrašymas nebuvo patvirtintas. Išjungus tvarkaraštį išvalomas tik Toolkit
+įrašytas langas; Lymow programėlėje jūsų nustatytas langas paliekamas.
+
+**Rankinis** šviesos mygtuko paspaudimas perjungia ją iš karto — kameroje arba **[Apžvalgoje](Overview-Tab-lt)**.
 
 ## 🕐 Laiko juosta 🧰
 

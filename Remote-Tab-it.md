@@ -162,10 +162,16 @@ spingi il joystick. Non è la velocità di taglio — quella si imposta per zona
 Presenti anche nell'app ufficiale, quindi sono vere impostazioni del robot:
 
 - **Collegamento di riserva 4G / cellulare** — attiva o disattiva il collegamento cellulare del robot.
-- **LED / luce notturna** — accendi o spegni le luci. L'interruttore riflette sempre ciò che il **robot
-  stesso** riporta, e ogni comando viene confermato con il robot prima che l'interruttore si assesti —
-  quindi non lampeggerà acceso per poi tornare indietro di nascosto.
+- **Luce** — il pulsante rotondo 💡 sulla telecamera accende o spegne le luci. Mostra ciò che il
+  **robot stesso** riferisce: il tuo tocco viene mantenuto finché il rapporto successivo del robot non lo conferma, e se il
+  robot scarta il comando il Toolkit lo reinvia, fino a tre volte, prima di mostrare lo stato del
+  robot e dirlo nel registro eventi. Tocchi rapidi finiscono dove li ha lasciati l'ultimo tocco, e il pulsante
+  pulsa mentre un comando è in viaggio. Un pulsante tratteggiato significa che il robot non ha ancora riferito lo stato
+  della luce e gli viene chiesto. **Mentre il robot è in carica sulla base tiene la sua luce spenta**, quindi un
+  tocco in quel momento risponde «Le luci restano spente durante la ricarica» invece di inviare il comando; in Attesa, durante
+  il taglio e in controllo remoto la luce funziona. Il robot si illumina da solo a ogni rientro alla
+  base; il Toolkit non lo spegne mai — al robot serve per vedere la base. *(v2.6-beta)*
 
-Per le luci a orario, vedi **Di notte guida con le luci** in **[Impostazioni](Settings-Tab-it)**. Un
-tocco manuale prevale sulla programmazione finché la programmazione non cambia stato la volta successiva (per esempio, il prossimo
-taglio che entra nella finestra notturna) — l'automazione non annulla mai quello che hai appena fatto.
+Lo stesso pulsante si trova accanto allo stato del robot nella **[Panoramica](Overview-Tab-it)**. Per le luci
+a orario, vedi **Di notte guida con le luci** in **[Impostazioni](Settings-Tab-it)** — quella programmazione è
+memorizzata sul robot stesso.

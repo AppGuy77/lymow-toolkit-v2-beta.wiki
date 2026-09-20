@@ -49,8 +49,11 @@ kartēs. Toolkit to apiet:
 Aizkulisēs Toolkit sagrupē zonas pēc kartes un sarindo tās: dodas uz staciju (drošs punkts,
 kas ir kopīgs visām kartēm), pārslēdz aktīvo karti, nopļauj to grupu un pāriet pie nākamās.
 
-> **Prasība:** abām kartēm jāizmanto **viena un tā pati uzlādes stacija un RTK bāze**, citādi tās nesakrīt
-> reālajā pasaulē.
+> **Prasība:** abām kartēm jāizmanto **viena un tā pati uzlādes stacija**. Tās var izmantot **dažādas RTK bāzes**
+> *(v2.6-beta)*: katrā saglabātajā kartē ir ierakstīta bāze, ar kuru tā tika izveidota, un, kad pļaušana pārslēdzas uz karti,
+> kas veidota ar citu bāzi, Toolkit piesaista pļāvēju šai bāzei, gaida, līdz pļāvējs to apstiprina,
+> un tad pirms pļaušanas gaida RTK savienojumu. Ja pļāvējs piesaisti noraida, pļaušana apstājas un
+> pasaka iemeslu. Lielu īpašumu ar vairākām bāzēm var nopļaut vienā reizē.
 
 Tā kā to organizē Toolkit, tam visa uzdevuma laikā jāpaliek ieslēgtam. Ir
 **pārtraukšanas** vadīkla, ja to vajag apturēt pusceļā.
@@ -63,7 +66,7 @@ Sadaļā **[Iestatījumi](Settings-Tab-lv)** → Kartes:
 |---|---|
 | **Dublēt pašreizējo karti** | Saglabā pļāvēja pašreizējās kartes kopiju |
 | **Nosaukt rezerves kopiju** | Piešķiriet tai kaut ko jēgpilnu — “Pavasaris, pirms apvienošanas” |
-| **Atjaunot** | Nosūta saglabātu karti atpakaļ pļāvējam |
+| **Atjaunot** | Nosūta saglabātu karti atpakaļ pļāvējam — un piesaista RTK bāzi, ar kuru tā tika izveidota, ja tā atšķiras no pašlaik piesaistītās |
 | **Kopēt starp pļāvējiem** | Pārvieto karti uz otru pļāvēju, kuram ir tā pati RTK bāze |
 
 Atjaunojot varat arī izvēlēties, kuru **kanālu** rezerves kopija izmanto.
@@ -82,6 +85,12 @@ Atjaunojot varat arī izvēlēties, kuru **kanālu** rezerves kopija izmanto.
 Atjaunošana aizstāj pļāvēja pašreizējo karti. To darot, pļāvējam jābūt **dīkstāvē un pie stacijas**.
 Pēc atjaunošanas ļaujiet Toolkit no jauna nolasīt karti — jūs redzēsiet, kā zonas pārzīmējas — pirms
 sākat pļaušanu.
+
+Katra rezerves kopija sarakstā rāda **RTK bāzi**, ar kuru tā tika izveidota, un to, vai tā ir bāze, kurai
+pļāvējs pašlaik ir piesaistīts *(v2.6-beta)*. Atjaunojot karti, kas veidota ar citu bāzi, šī bāze tiek piesaistīta
+automātiski — ar to pašu komandu, ko sūta Lymow lietotne, kad savienojat pārī bāzi; Toolkit gaida, līdz
+pļāvējs to apstiprina, un paziņo jums rezultātu. Ja pļāvējs noraida, tas paliek pie savas pašreizējās
+bāzes.
 
 > ⚠️ **Kartes kopēšana uz citu pļāvēju darbojas tikai tad, ja abi pļāvēji izmanto vienu un to pašu RTK bāzi**, jo
 > kartes koordinātas ir relatīvas pret šīs bāzes reālo atrašanās vietu. Nokopējiet karti uz pļāvēju

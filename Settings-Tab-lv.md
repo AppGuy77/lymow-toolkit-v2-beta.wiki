@@ -90,20 +90,30 @@ reģions. Sk. **[Pirmā palaišana un pierakstīšanās](First-Run-and-Sign-In-l
 
 ## 🌙 Naktī braukt ar gaismām 🧰
 
-Iestatiet laiku **No/Līdz**. Gaismas ieslēdzas automātiski — **bet tikai tad, kamēr pļāvējs
-patiešām pļauj vai brauc** šajā logā — un citādi izslēdzas. Tāpēc tas nesēdēs
-stacijā, dedzinot gaismas visu nakti.
+Tas ir pļāvēja paša lukturu režīms **“Headlight Mode”** (tas pats iestatījums, kas Lymow lietotnē), iestatāms no šejienes.
+Toolkit ieraksta laika logu **pļāvējā**, pārbauda, ka pļāvējs to pieņēmis, un pēc tam pļāvējs
+to izpilda pats — neatkarīgi no tā, vai Toolkit ir atvērts. *(v2.6-beta)*
 
-**Braukšana atpakaļ uz staciju skaitās kā braukšana** (sākot ar v1.46.1). Gaisma paliek ieslēgta visu
-ceļu mājās, cik ilgi tas arī neaizņemtu, jo tieši tad pļāvējam tā visvairāk vajadzīga — tas izlīdzinās
-uz stacijas, izmantojot uz tās esošo QR kodu, un tumsā tā kamera nevar nolasīt kodu ar
-izslēgtu gaismu. Tā izslēdzas, tiklīdz pļāvējs ierodas.
+Izvēlieties **Režīmu**:
 
-Šie laiki ir jūsu Toolkit **laika joslā**, kurai ir sava sadaļa zemāk. (Pirms v1.45.0
-josla tika iestatīta šeit, tāpēc to bija tik grūti atrast.)
+- **Fiksēti laiki** — jūsu iestatītie No un Līdz.
+- **No saulrieta līdz saullēktam** — aprēķina katru dienu no pļāvēja paša pozīcijas (tā kartes sākumpunkta vai
+  pēdējās GPS pozīcijas), jo pļāvējam nav dienasgaismas sensora. **Rezerve** pievieno tumsas minūtes
+  abās pusēs: logs atveras tik minūtes pirms saulrieta un aizveras tik minūtes pēc
+  saullēkta (20–30 nosedz krēslu un rītausmu). Panelis rāda šodienas aprēķināto saulrietu, saullēktu un laika logu.
 
-**Manuāls** gaismas pieskāriens **[cilnē “Tālvadība”](Remote-Tab-lv)** uzvar pār šo grafiku uz
-15 minūtēm, tāpēc automatizācija nevar uzreiz atcelt to, ko tikko izdarījāt.
+Abos gadījumos gaismas ieslēdzas **tikai tad, kamēr pļāvējs patiešām pļauj vai brauc** laika loga
+ietvaros — nekad, kamēr tas gaida, uzlādējas vai stāv stacijā. **Braukšana atpakaļ uz staciju skaitās kā
+braukšana**: pļāvējs pats ieslēdz gaismu visam ceļam mājās, jo tieši tad tam jāredz
+stacijas QR kods, un gaisma izslēdzas, tiklīdz tas ierodas.
+
+Pļāvējs savu laika logu glabā pēc UTC pulksteņa; Toolkit to pārrēķina no jūsu Toolkit **laika joslas**
+(nākamā sadaļa) ierakstīšanas dienā un ieraksta no jauna, kad to maina vasaras laiks. Rinda
+**Glabājas pļāvējā** zem grafika rāda, kas pļāvējā patiešām glabājas, jūsu laikā, un
+pasaka, ja ierakstīšana nav apstiprināta. Grafika izslēgšana dzēš tikai to laika logu, ko ierakstīja
+Toolkit; Lymow lietotnē iestatīts logs paliek neskarts.
+
+**Manuāls** gaismas pieskāriens to pārslēdz uzreiz — uz kameras vai **[Pārskatā](Overview-Tab-lv)**.
 
 ## 🕐 Laika josla 🧰
 

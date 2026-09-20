@@ -90,20 +90,31 @@ região é quase sempre o motivo. Consulte **[Primeira execução e início de s
 
 ## 🌙 Conduzir à noite com luzes 🧰
 
-Defina uma hora **De/Até**. As luzes acendem-se automaticamente — **mas só enquanto o robô está
-mesmo a cortar ou a deslocar-se** dentro desse período — e apagam-se fora dele. Assim, não fica na
-estação com as luzes acesas a noite toda.
+Este é o **Modo de faróis** do próprio robô (a mesma definição que existe na aplicação Lymow), definido a partir daqui.
+O Toolkit escreve o período **no robô**, verifica que o robô o aceitou, e o robô depois
+executa-o sozinho — com o Toolkit aberto ou não. *(v2.6-beta)*
 
-**O regresso à estação conta como deslocação** (a partir da v1.46.1). A luz fica acesa durante toda a
-viagem de regresso, demore o que demorar, porque é nessa altura que o robô mais precisa dela — alinha-se
-na estação usando o código QR que esta tem, e no escuro a câmara não consegue ler o código com a
-luz apagada. Apaga-se assim que o robô chega.
+Escolha um **Modo**:
 
-Estas horas são no **fuso horário** do seu Toolkit, que tem a sua própria secção abaixo. (Antes da v1.45.0
-o fuso era definido aqui, o que explica por que era tão difícil de encontrar.)
+- **Horas fixas** — as horas De e Até que definir.
+- **Do pôr ao nascer do sol** — calculado todos os dias a partir da posição do próprio robô (a origem do mapa
+  ou a última posição GPS), porque o robô não tem sensor de luz do dia. A **Margem** acrescenta minutos de
+  escuridão em cada lado: o período abre esse número de minutos antes do pôr do sol e fecha esse número de
+  minutos depois do nascer do sol (20–30 cobre o anoitecer e o amanhecer). O painel mostra o pôr do sol, o
+  nascer do sol e o período calculados para hoje.
 
-Um toque **manual** na luz no **[separador Comando](Remote-Tab-pt)** prevalece sobre este horário durante
-15 minutos, para que a automatização não desfaça de imediato o que acabou de fazer.
+Em qualquer dos casos, as luzes acendem **só enquanto o robô está mesmo a cortar ou a deslocar-se** dentro do
+período — nunca enquanto espera, carrega ou está parado na estação. **O regresso à estação conta como
+deslocação**: o robô acende a luz durante toda a viagem de regresso, porque é nessa altura que precisa de ver
+o código QR da estação, e a luz apaga-se assim que chega.
+
+O robô guarda o seu período no relógio UTC; o Toolkit converte a partir do **fuso horário** do seu Toolkit
+(secção seguinte) no dia em que escreve, e reescreve quando a hora de verão o altera. A linha
+**Guardado no robô** por baixo do agendamento mostra o que o robô realmente tem, na sua hora, e
+indica quando uma escrita não foi confirmada. Desligar o agendamento apaga apenas um período que o Toolkit
+escreveu; um período definido na aplicação Lymow fica intacto.
+
+Um toque **manual** na luz muda-a de imediato, na câmara ou na **[Visão geral](Overview-Tab-pt)**.
 
 ## 🕐 Fuso horário 🧰
 

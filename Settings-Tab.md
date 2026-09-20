@@ -103,20 +103,30 @@ region is almost always why. See **[First Run and Sign-In](First-Run-and-Sign-In
 
 ## 🌙 Drive at night with lights 🧰
 
-Set a **From/To** time. The lights come on automatically — **but only while the mower is
-actually mowing or driving** inside that window — and turn off otherwise. So it won't sit on
-the dock burning its lights all night.
+This is the mower's own **Headlight Mode** (the same setting as in the Lymow app), set from here.
+The Toolkit writes the window **to the mower**, checks that the mower took it, and the mower then
+runs it by itself — Toolkit open or not. *(v2.6-beta)*
 
-**Driving back to the dock counts as driving** (from v1.46.1). The light stays on for the whole
-trip home, however long it takes, because that is when the mower needs it most — it lines itself
-up on the dock using the QR code on it, and in the dark its camera cannot read the code with the
-light off. It goes off once the mower arrives.
+Pick a **Mode**:
 
-These times are in your Toolkit **time zone**, which has its own section below. (Before v1.45.0
-the zone was set here, which is why it was so hard to find.)
+- **Fixed times** — the From and To you set.
+- **Sunset to sunrise** — computed every day from the mower's own position (its map origin or
+  last GPS fix), because the mower has no daylight sensor. **Margin** adds minutes of darkness on
+  each side: the window opens that many minutes before sunset and closes that many minutes after
+  sunrise (20–30 covers dusk and dawn). The panel shows today's computed sunset, sunrise and window.
 
-A **manual** tap of the light in the **[Remote tab](Remote-Tab)** wins over this schedule for
-15 minutes, so the automation can't instantly undo what you just did.
+Either way the lights come on **only while the mower is actually mowing or driving** inside the
+window — never while it waits, charges or sits on the dock. **Driving back to the dock counts as
+driving**: the mower lights itself for the whole trip home, because that is when it needs to see
+the dock's QR code, and the light goes off once it arrives.
+
+The mower keeps its window on the UTC clock; the Toolkit converts from your Toolkit **time zone**
+(next section) on the day it writes, and rewrites when daylight saving changes it. The line
+**Stored on the mower** under the schedule shows what the mower actually holds, in your time, and
+says when a write was not confirmed. Turning the schedule off clears only a window the Toolkit
+wrote; a window you set in the Lymow app is left alone.
+
+A **manual** tap of the light switches it now, on the camera or the **[Overview](Overview-Tab)**.
 
 ## 🕐 Time zone 🧰
 

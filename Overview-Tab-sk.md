@@ -18,6 +18,12 @@ Kompaktný riadok naprieč hornou časťou, ktorý sa prekrýva aj cez celoobraz
 - Ukazovateľ a percento **batérie**.
 - Slovo **stavu** — Kosí, Pozastavené, Vracia sa do stanice, Nabíja sa, Chyba a tak ďalej.
 - Ikony **Wi-Fi** a **4G** — ktoré spojenie kosačka práve používa.
+
+Stavové karty pod mapou zobrazujú tie isté veci v plnom rozsahu. Karta **Stav** nesie okrúhle
+tlačidlo svetla 💡, to isté ako na kamere (svieti = zapnuté, tmavé = vypnuté, čiarkované = kosačka
+ešte nenahlásila stav svetla); ťuknutím naň svetlo prepnete a v **[karte Ovládanie](Remote-Tab-sk)** si
+prečítate, ako si to Toolkit overuje u kosačky. **WiFi / 4G** je jedna karta: najprv riadok WiFi,
+pod ním riadok 4G.
 - **Priebeh v %** aktuálneho kosenia.
 - **📡 rýchlosť spojenia** — živý počet bitov za sekundu na rádiovom spojení RTK.
 

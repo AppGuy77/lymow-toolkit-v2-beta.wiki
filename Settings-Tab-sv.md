@@ -90,20 +90,30 @@ regionen nästan alltid orsaken. Se **[Första start och inloggning](First-Run-a
 
 ## 🌙 Kör på natten med belysning 🧰
 
-Ange en **Från/Till**-tid. Belysningen tänds automatiskt — **men bara medan klipparen
-faktiskt klipper eller kör** inom det fönstret — och släcks annars. Så den står inte på
-laddstationen och bränner belysning hela natten.
+Det här är klipparens eget **Strålkastarläge** (samma inställning som i Lymow-appen), inställt härifrån.
+Toolkit skriver fönstret **till klipparen**, kontrollerar att klipparen tog emot det, och klipparen
+kör det sedan på egen hand — oavsett om Toolkit är öppet eller inte. *(v2.6-beta)*
 
-**Att köra tillbaka till laddstationen räknas som att köra** (från v1.46.1). Belysningen är på under hela
-resan hem, hur lång tid den än tar, för det är då klipparen behöver den som mest — den riktar in sig
-mot laddstationen med hjälp av QR-koden på den, och i mörker kan kameran inte läsa koden med
-belysningen släckt. Den släcks när klipparen har kommit fram.
+Välj ett **Läge**:
 
-De här tiderna anges i Toolkits **tidszon**, som har en egen sektion nedan. (Före v1.45.0
-ställdes tidszonen in här, vilket är varför den var så svår att hitta.)
+- **Fasta tider** — de Från- och Till-tider du anger.
+- **Solnedgång till soluppgång** — beräknas varje dag från klipparens egen position (kartans origo eller
+  senaste GPS-fix), eftersom klipparen inte har någon dagsljussensor. **Marginal** lägger till minuter av mörker på
+  var sida: fönstret öppnar så många minuter före solnedgången och stänger så många minuter efter
+  soluppgången (20–30 täcker skymning och gryning). Panelen visar dagens beräknade solnedgång, soluppgång och fönster.
 
-Ett **manuellt** tryck på belysningen i **[fliken Fjärrstyrning](Remote-Tab-sv)** går före det här schemat i
-15 minuter, så att automatiken inte omedelbart kan ångra det du just gjorde.
+I båda fallen tänds belysningen **bara medan klipparen faktiskt klipper eller kör** inom
+fönstret — aldrig medan den väntar, laddar eller står på laddstationen. **Att köra tillbaka till laddstationen räknas som
+att köra**: klipparen tänder själv belysningen under hela resan hem, för det är då den behöver se
+laddstationens QR-kod, och belysningen släcks när den har kommit fram.
+
+Klipparen håller sitt fönster på UTC-klockan; Toolkit räknar om från din **tidszon** i Toolkit
+(nästa avsnitt) den dag det skrivs, och skriver om när sommartiden ändrar det. Raden
+**Lagrat på klipparen** under schemat visar vad klipparen faktiskt har, i din tid, och
+säger till när en skrivning inte bekräftades. Att stänga av schemat rensar bara ett fönster som Toolkit
+skrev; ett fönster som du har ställt in i Lymow-appen lämnas orört.
+
+Ett **manuellt** tryck på belysningen tänder eller släcker den direkt, på kameran eller på fliken **[Översikt](Overview-Tab-sv)**.
 
 ## 🕐 Tidszon 🧰
 

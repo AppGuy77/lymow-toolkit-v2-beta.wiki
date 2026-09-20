@@ -49,8 +49,11 @@ kartor alls. Toolkit går runt det:
 Bakom kulisserna grupperar Toolkit zonerna per karta och sekvenserar dem: dockar (en säker punkt
 som är gemensam för alla kartor), byter aktiv karta, klipper den gruppen, och vidare till nästa.
 
-> **Krav:** båda kartorna måste använda **samma laddstation och RTK-bas**, annars stämmer de inte
-> överens i verkligheten.
+> **Krav:** båda kartorna måste använda **samma laddstation**. De får använda **olika RTK-baser**
+> *(v2.6-beta)*: varje sparad karta registrerar vilken bas den gjordes med, och när körningen byter till en karta
+> som gjorts med en annan bas kopplar Toolkit klipparen till den basen, väntar på att klipparen bekräftar
+> det, och väntar sedan på RTK-länken innan klippningen. Om klipparen vägrar kopplingen stoppas körningen och
+> talar om varför. En stor tomt med flera baser kan klippas i en enda körning.
 
 Eftersom det här styrs av Toolkit måste Toolkit förbli igång under hela körningen. Det finns
 en **avbryt**-kontroll om du behöver stoppa den halvvägs.
@@ -63,7 +66,7 @@ I **[Inställningar](Settings-Tab-sv)** → Kartor:
 |---|---|
 | **Säkerhetskopiera aktuell karta** | Sparar en kopia av klipparens aktuella karta |
 | **Namnge en säkerhetskopia** | Ge den något meningsfullt — "Vår, före sammanslagning" |
-| **Återställ** | Skjut tillbaka en sparad karta till klipparen |
+| **Återställ** | Skjut tillbaka en sparad karta till klipparen — och koppla den RTK-bas den gjordes med, om den skiljer sig från den som är kopplad nu |
 | **Kopiera mellan klippare** | Flytta en karta till en andra klippare som delar samma RTK-bas |
 
 Du kan också välja vilken **passage** en säkerhetskopia använder vid återställning.
@@ -82,6 +85,12 @@ Du kan också välja vilken **passage** en säkerhetskopia använder vid återst
 Att återställa ersätter klipparens aktuella karta. Klipparen bör vara **inaktiv och dockad** när du gör
 det. Efter en återställning, låt Toolkit läsa om kartan — du ser zonerna ritas om — innan du
 startar en klippning.
+
+Varje säkerhetskopia i listan visar vilken **RTK-bas** den gjordes med och om det är den bas som
+klipparen är kopplad till nu *(v2.6-beta)*. Att återställa en karta som gjorts med en annan bas kopplar den basen
+automatiskt, samma kommando som Lymow-appen skickar när du parar en bas; Toolkit väntar på
+att klipparen bekräftar det och talar om resultatet för dig. Om klipparen vägrar stannar den kvar på sin nuvarande
+bas.
 
 > ⚠️ **Att kopiera en karta till en annan klippare fungerar bara om båda klipparna använder samma RTK-bas**, eftersom
 > kartans koordinater är relativa till den basens position i verkligheten. Kopiera en karta till en klippare

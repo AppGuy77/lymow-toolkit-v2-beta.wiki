@@ -18,6 +18,12 @@ Eine kompakte Leiste am oberen Rand, die auch über der Vollbild-Kamera und der 
 - **Akku**-Anzeige und Prozentwert.
 - **Status**-Wort — Mäht, Pausiert, Kehrt zur Ladestation zurück, Lädt, Fehler und so weiter.
 - **WiFi**- und **4G**-Symbole — welche Verbindung der Mäher gerade tatsächlich nutzt.
+
+Die Statuskarten unter der Karte zeigen dieselben Dinge in voller Länge. Die **Status**-Karte trägt die
+runde 💡-Licht-Schaltfläche, dieselbe wie auf der Kamera (leuchtend = an, dunkel = aus, gestrichelt = der Mäher
+hat sein Licht noch nicht gemeldet); tippe darauf, um das Licht umzuschalten, und sieh im **[Tab Fernsteuerung](Remote-Tab-de)**
+nach, wie das Toolkit es mit dem Mäher bestätigt. **WiFi / 4G** ist eine Karte: die WiFi-Zeile zuerst,
+die 4G-Zeile darunter.
 - **Fortschritt in %** des aktuellen Mähvorgangs.
 - **📡 Verbindungsrate** — die aktuellen Bits pro Sekunde auf der RTK-Funkverbindung.
 

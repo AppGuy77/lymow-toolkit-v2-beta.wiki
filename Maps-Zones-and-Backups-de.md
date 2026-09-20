@@ -49,8 +49,11 @@ hinweg mähen kann. Das Toolkit umgeht das:
 Im Hintergrund gruppiert das Toolkit die Zonen nach Karte und arbeitet sie der Reihe nach ab: zur Ladestation (ein sicherer Punkt,
 den alle Karten gemeinsam haben), aktive Karte wechseln, diese Gruppe mähen, und weiter zur nächsten.
 
-> **Voraussetzung:** Beide Karten müssen **dieselbe Ladestation und RTK-Basisstation** verwenden, sonst passen sie in der
-> echten Welt nicht zusammen.
+> **Voraussetzung:** Beide Karten müssen **dieselbe Ladestation** verwenden. Sie dürfen **verschiedene RTK-Basen** verwenden
+> *(v2.6-beta)*: Jede gespeicherte Karte enthält die Basis, mit der sie erstellt wurde, und wechselt der Lauf zu einer Karte,
+> die mit einer anderen Basis erstellt wurde, bindet das Toolkit den Mäher an diese Basis, wartet auf die Bestätigung
+> des Mähers und dann auf die RTK-Verbindung, bevor gemäht wird. Lehnt der Mäher die Bindung ab, stoppt der Lauf und
+> nennt den Grund. Ein großes Grundstück mit mehreren Basen lässt sich in einem Lauf mähen.
 
 Weil das vom Toolkit gesteuert wird, muss das Toolkit den ganzen Durchlauf über laufen. Es gibt eine
 **Abbrechen**-Schaltfläche, falls du ihn zwischendurch stoppen musst.
@@ -63,7 +66,7 @@ In **[Einstellungen](Settings-Tab-de)** → Karten:
 |---|---|
 | **Aktuelle Karte sichern** | Speichert eine Kopie der aktuellen Karte des Mähers |
 | **Sicherung benennen** | Gib ihr einen aussagekräftigen Namen — „Frühling, vor dem Zusammenführen“ |
-| **Wiederherstellen** | Spielt eine gespeicherte Karte zurück auf den Mäher |
+| **Wiederherstellen** | Spielt eine gespeicherte Karte zurück auf den Mäher — und bindet die RTK-Basis, mit der sie erstellt wurde, falls die von der aktuell gebundenen abweicht |
 | **Zwischen Mähern kopieren** | Überträgt eine Karte auf einen zweiten Mäher, der dieselbe RTK-Basisstation nutzt |
 
 Du kannst beim Wiederherstellen auch auswählen, welchen **Verbindungsweg** eine Sicherung verwendet.
@@ -82,6 +85,12 @@ Du kannst beim Wiederherstellen auch auswählen, welchen **Verbindungsweg** eine
 Wiederherstellen ersetzt die aktuelle Karte des Mähers. Der Mäher sollte dabei **im Ruhezustand und an der Ladestation** sein.
 Lass das Toolkit nach einer Wiederherstellung die Karte neu einlesen — du siehst, wie die Zonen neu gezeichnet werden — bevor du
 einen Mähvorgang startest.
+
+Jede Sicherung in der Liste zeigt die **RTK-Basis**, mit der sie erstellt wurde, und ob das die Basis ist, an die der
+Mäher gerade gebunden ist *(v2.6-beta)*. Das Wiederherstellen einer Karte, die mit einer anderen Basis erstellt wurde, bindet
+diese Basis automatisch, mit demselben Befehl, den die Lymow-App beim Koppeln einer Basis sendet; das Toolkit wartet auf
+die Bestätigung des Mähers und sagt dir das Ergebnis. Lehnt der Mäher ab, bleibt er auf seiner aktuellen
+Basis.
 
 > ⚠️ **Eine Karte auf einen anderen Mäher zu kopieren funktioniert nur, wenn beide Mäher dieselbe RTK-Basisstation verwenden**, denn
 > die Koordinaten der Karte sind relativ zur realen Position dieser Basisstation. Kopierst du eine Karte auf einen Mäher

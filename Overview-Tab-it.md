@@ -18,6 +18,12 @@ Una barra compatta in alto, che compare anche sopra la telecamera a schermo inte
 - Indicatore e percentuale della **batteria**.
 - Parola di **stato** — In taglio, In pausa, Rientro alla base, In carica, Errore e così via.
 - Icone **Wi-Fi** e **4G** — quale collegamento sta usando davvero il robot.
+
+Le schede di stato sotto la mappa mostrano le stesse cose per esteso. La scheda **Stato** contiene il
+pulsante rotondo 💡 della luce, lo stesso della telecamera (acceso = luce accesa, scuro = spenta, tratteggiato = il robot
+non ha ancora riferito lo stato della luce); toccalo per cambiare la luce, e vedi la **[scheda Controllo remoto](Remote-Tab-it)**
+per come il Toolkit la conferma con il robot. **WiFi / 4G** è una sola scheda: prima la riga WiFi,
+sotto quella 4G.
 - **% di avanzamento** del taglio in corso.
 - **📡 velocità del collegamento** — bit al secondo in tempo reale sul collegamento radio RTK.
 

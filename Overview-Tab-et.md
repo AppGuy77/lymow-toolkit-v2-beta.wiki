@@ -18,6 +18,12 @@ Kompaktne riba ülaservas, mis kuvatakse ka täisekraankaamera ja kaardi peal:
 - **Aku** näidik ja protsent.
 - **Oleku**sõna — Niidab, Pausil, Naaseb laadimisjaama, Laeb, Viga jne.
 - **Wi-Fi** ja **4G** ikoonid — millist ühendust niiduk tegelikult kasutab.
+
+Kaardi all olevad olekukaardid näitavad sama asja täies mahus. **Oleku** kaardil on
+ümmargune 💡 tulede nupp, sama mis kaameral (põleb = sees, tume = väljas, katkendjoonega = niiduk
+pole oma tule olekut veel teatanud); puuduta seda tule lülitamiseks ja vaata **[Kaugjuhtimise vahekaardilt](Remote-Tab-et)**,
+kuidas Toolkit seda niidukiga kinnitab. **WiFi / 4G** on üks kaart: kõigepealt WiFi rida,
+selle all 4G rida.
 - Praeguse niitmise **edenemine %**.
 - **📡 ühenduse kiirus** — reaalajas bitti sekundis RTK raadioühendusel.
 

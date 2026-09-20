@@ -161,10 +161,16 @@ jūs spiežat kursorsviru. Tas nav pļaušanas ātrums — tas tiek iestatīts k
 Pieejams arī oficiālajā lietotnē, tāpēc šie ir īsti pļāvēja iestatījumi:
 
 - **4G / mobilā tīkla rezerves savienojums** — ieslēdziet vai izslēdziet pļāvēja mobilā tīkla savienojumu.
-- **LED nakts gaisma** — ieslēdziet vai izslēdziet gaismas. Slēdzis vienmēr atspoguļo to, ko ziņo **pats
-  pļāvējs**, un katra komanda tiek apstiprināta ar pļāvēju, pirms slēdzis nostabilizējas —
-  tāpēc tas neieslēgsies uz mirkli un tad klusi neatgriezīsies atpakaļ.
+- **Gaisma** — apaļā 💡 poga uz kameras ieslēdz vai izslēdz gaismas. Tā rāda to, ko ziņo
+  **pats pļāvējs**: jūsu pieskāriens tiek paturēts, līdz pļāvēja paša vēlākais ziņojums tam piekrīt, un, ja
+  pļāvējs komandu atmet, Toolkit to sūta atkārtoti — līdz trim reizēm —, pirms rāda pļāvēja
+  stāvokli un to pasaka notikumu žurnālā. Ātri pieskārieni beidzas tur, kur tos atstāja jūsu pēdējais pieskāriens, un poga
+  pulsē, kamēr komanda ir ceļā. Poga ar pārtrauktu līniju nozīmē, ka pļāvējs vēl nav ziņojis par savu gaismu
+  un tam tiek jautāts. **Kamēr pļāvējs uzlādējas stacijā, tas savu gaismu tur izslēgtu**, tāpēc
+  pieskāriens tad atbild “Uzlādes laikā gaismas paliek izslēgtas”, nevis sūta komandu; statusā “Gaida”, pļaujot
+  un tālvadībā gaisma darbojas. Pļāvējs pats ieslēdz gaismu katrā braucienā atpakaļ uz
+  staciju; Toolkit to nekad neizslēdz — pļāvējam tā vajadzīga, lai redzētu staciju. *(v2.6-beta)*
 
-Par gaismām pēc taimera sk. **Naktī braukt ar gaismām** sadaļā **[Iestatījumi](Settings-Tab-lv)**.
-Manuāls pieskāriens uzvar pār grafiku, līdz grafiks nākamreiz maina stāvokli (piemēram, nākamā
-pļaušana ieejot nakts logā) — automatizācija nekad neatceļ to, ko tikko izdarījāt.
+Tā pati poga atrodas blakus pļāvēja statusam **[Pārskatā](Overview-Tab-lv)**. Par gaismām
+pēc grafika skatiet **Naktī braukt ar gaismām** sadaļā **[Iestatījumi](Settings-Tab-lv)** — šis grafiks
+glabājas pašā pļāvējā.

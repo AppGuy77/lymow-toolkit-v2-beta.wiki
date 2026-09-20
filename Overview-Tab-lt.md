@@ -18,6 +18,12 @@ Kompaktiška juosta ekrano viršuje, kuri taip pat matoma virš viso ekrano kame
 - **Akumuliatoriaus** matuoklis ir procentai.
 - **Būsenos** žodis — Pjauna, Pristabdyta, Grįžta į stotelę, Kraunasi, Klaida ir t. t.
 - **Wi-Fi** ir **4G** piktogramos — kurį ryšį vejapjovė iš tikrųjų naudoja.
+
+Būsenos kortelės po žemėlapiu rodo tuos pačius dalykus išsamiai. **Būsenos** kortelėje yra
+apvalus 💡 šviesos mygtukas, tas pats kaip ir kameroje (šviečia = įjungta, tamsus = išjungta, brūkšniuotas = vejapjovė
+dar nepranešė savo šviesos būsenos); palieskite jį, kad perjungtumėte šviesą, o kaip Toolkit tai patvirtina su vejapjove,
+žr. **[Nuotolinio valdymo skirtuke](Remote-Tab-lt)**. **WiFi / 4G** yra viena kortelė: pirmiausia WiFi eilutė,
+po ja — 4G eilutė.
 - Esamo pjovimo **eiga %**.
 - **📡 ryšio sparta** — tiesioginiai bitai per sekundę RTK radijo ryšyje.
 

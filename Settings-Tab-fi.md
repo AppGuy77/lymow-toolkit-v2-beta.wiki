@@ -91,20 +91,30 @@ alue. Katso **[Ensimmäinen käyttökerta ja kirjautuminen](First-Run-and-Sign-I
 
 ## 🌙 Aja pimeällä valot päällä 🧰
 
-Aseta **Mistä/Mihin** -aika. Valot syttyvät automaattisesti — **mutta vain silloin, kun leikkuri oikeasti
-leikkaa tai ajaa** tuon ikkunan sisällä — ja sammuvat muuten. Näin se ei istu latausasemalla polttaen valojaan
-koko yötä.
+Tämä on leikkurin oma **Ajovalotila** (sama asetus kuin Lymow-sovelluksessa), asetettuna täältä.
+Toolkit kirjoittaa ikkunan **leikkuriin**, tarkistaa, että leikkuri otti sen vastaan, ja leikkuri
+ajaa sitä sitten itse — oli Toolkit auki tai ei. *(v2.6-beta)*
 
-**Latausasemalle ajaminen lasketaan ajamiseksi** (versiosta v1.46.1). Valo pysyy päällä koko kotimatkan ajan,
-kesti se kuinka kauan tahansa, koska silloin leikkuri tarvitsee sitä eniten — se kohdistaa itsensä
-latausasemalle sen QR-koodin avulla, eikä sen kamera pimeässä pysty lukemaan koodia valo sammuksissa. Se sammuu,
-kun leikkuri saapuu perille.
+Valitse **Tila**:
 
-Nämä ajat ovat Toolkitin **aikavyöhykkeessäsi**, jolla on oma osionsa alempana. (Ennen versiota v1.45.0
-vyöhyke asetettiin täällä, minkä vuoksi sitä oli niin vaikea löytää.)
+- **Kiinteät ajat** — asettamasi Alkaen- ja Asti-ajat.
+- **Auringonlaskusta nousuun** — lasketaan joka päivä leikkurin omasta sijainnista (kartan origosta tai
+  viimeisestä GPS-paikannuksesta), koska leikkurissa ei ole valoisuusanturia. **Marginaali** lisää minuutteja pimeää
+  kumpaankin päähän: ikkuna avautuu niin monta minuuttia ennen auringonlaskua ja sulkeutuu niin monta minuuttia
+  auringonnousun jälkeen (20–30 kattaa ilta- ja aamuhämärän). Paneeli näyttää tälle päivälle lasketun auringonlaskun, auringonnousun ja ikkunan.
 
-**[Kauko-ohjaus-välilehdessä](Remote-Tab-fi)** valon **manuaalinen** napautus voittaa tämän aikataulun 15
-minuutiksi, jottei automaatio pysty heti kumoamaan sitä, minkä juuri teit.
+Kummassakin tapauksessa valot syttyvät **vain, kun leikkuri oikeasti leikkaa tai ajaa** ikkunan
+sisällä — ei koskaan sen odottaessa, ladatessa tai seistessä latausasemalla. **Ajo takaisin latausasemalle lasketaan
+ajamiseksi**: leikkuri sytyttää valonsa koko kotimatkan ajaksi, koska silloin sen on nähtävä
+latausaseman QR-koodi, ja valo sammuu, kun se on perillä.
+
+Leikkuri pitää ikkunansa UTC-ajassa; Toolkit muuntaa sen Toolkitin **aikavyöhykkeestäsi**
+(seuraava osio) kirjoituspäivänä ja kirjoittaa sen uudelleen, kun kesäaika muuttaa sitä. Aikataulun alla oleva rivi
+**Tallennettu leikkuriin** näyttää, mitä leikkurissa oikeasti on, sinun ajassasi, ja
+kertoo, jos kirjoitusta ei vahvistettu. Aikataulun poiskytkeminen tyhjentää vain Toolkitin
+kirjoittaman ikkunan; Lymow-sovelluksessa asettamaasi ikkunaan ei kosketa.
+
+**Manuaalinen** valon napautus kytkee sen heti, kamerassa tai **[Yleiskuvassa](Overview-Tab-fi)**.
 
 ## 🕐 Aikavyöhyke 🧰
 

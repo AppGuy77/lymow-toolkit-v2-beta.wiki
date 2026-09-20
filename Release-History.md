@@ -1,5 +1,25 @@
 # Release History (v2 Beta)
 
+## v2.6.0-beta — 2026-09-20
+
+**Lights you can trust.** The light button — on the camera, on every mower's Status card (in Fleet Mode too),
+in the camera popup and on each camera tile — shows what that mower itself reports. A tap is held until the
+mower's own later report agrees; if the mower drops the command the Toolkit re-sends it, up to three times,
+before showing the mower's state and saying so in the event log. Quick taps end where the last tap left it.
+Each surface follows its own mower, so a light tapped on one mower should no longer flicker because another
+mower's state was painted over it. The mower lights itself on every trip back to the dock; the Toolkit no
+longer turns that off. While a mower is charging on the dock it keeps its light off, so a tap then answers
+"Lights stay off during charging" instead of flashing the lamp. Camera tiles now show their mower's light.
+
+**The night light lives on the mower.** Drive at night with lights is the mower's own Headlight Mode, written
+to the mower and read back, so it runs with the Toolkit closed. A new **Sunset to sunrise** mode computes the
+window every day from each mower's own position, with a margin for dusk and dawn. Fixed times are converted
+from the mower's time zone to its UTC clock on the day they are written.
+
+**An RTK base per map.** Every saved map records the RTK base it was made with. Restoring a map made with a
+different base — by you, or by a multi-map run at each map switch — binds the mower to that base, waits for
+the mower to confirm it, then waits for the RTK link before mowing. WiFi and 4G share one status card.
+
 ## v2.5.5-beta — 2026-09-19
 
 **The Street map background works again.** OpenStreetMap's volunteer-run tile servers now refuse apps like the

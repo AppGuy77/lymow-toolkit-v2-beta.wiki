@@ -161,10 +161,16 @@ je de joystick induwt. Het is niet de maaisnelheid — die stel je per zone in o
 Zitten ook in de officiële app, dus dit zijn echte maaierinstellingen:
 
 - **4G / mobiele back-upverbinding** — zet de mobiele verbinding van de maaier aan of uit.
-- **LED-nachtlampje** — zet de verlichting aan of uit. De schakelaar toont altijd wat de **maaier
-  zelf** meldt, en elke opdracht wordt met de maaier bevestigd voordat de schakelaar zich zet —
-  hij springt dus niet aan om daarna stilletjes weer terug te vallen.
+- **Lamp** — de ronde 💡-knop op de camera zet de verlichting aan of uit. Hij toont wat de
+  **maaier zelf** meldt: je tik wordt aangehouden totdat de eigen latere melding van de maaier ermee overeenkomt, en als de
+  maaier het commando laat vallen, verstuurt de Toolkit het opnieuw, tot drie keer toe, voordat hij de status van de
+  maaier toont en dat in het gebeurtenislogboek vermeldt. Snelle tikken eindigen waar je laatste tik hem liet, en de knop
+  pulseert terwijl een commando onderweg is. Een gestreepte knop betekent dat de maaier zijn lamp nog niet heeft
+  gemeld en ernaar wordt gevraagd. **Terwijl de maaier op het laadstation oplaadt, houdt hij zijn eigen lamp uit**, dus een
+  tik antwoordt dan “Lampen blijven uit tijdens het opladen” in plaats van het commando te versturen; bij Wachten, tijdens
+  het maaien en in de afstandsbediening werkt de lamp. De maaier zet zijn lamp zelf aan bij elke rit terug naar het
+  laadstation; de Toolkit zet die nooit uit — de maaier heeft hem nodig om het laadstation te zien. *(v2.6-beta)*
 
-Voor verlichting op een timer, zie **'s Nachts rijden met verlichting** onder **[Instellingen](Settings-Tab-nl)**. Een
-handmatige tik wint van het schema tot het schema de volgende keer van toestand verandert (bijvoorbeeld de volgende
-maaibeurt die het nachtvenster in gaat) — de automatisering maakt nooit ongedaan wat je zojuist deed.
+Dezelfde knop zit naast de status van de maaier op het **[Overzicht](Overview-Tab-nl)**. Voor verlichting
+op een timer, zie **'s Nachts rijden met verlichting** in **[Instellingen](Settings-Tab-nl)** — dat schema wordt
+op de maaier zelf opgeslagen.

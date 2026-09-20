@@ -162,10 +162,16 @@ empurra o joystick. Não é a velocidade de corte — essa é definida por zona 
 Também estão na aplicação oficial, por isso são definições reais do robô:
 
 - **Ligação de reserva 4G / rede móvel** — ligue ou desligue a ligação móvel do robô.
-- **Luz noturna LED** — ligue ou desligue as luzes. O interruptor reflete sempre o que o **próprio
-  robô** comunica, e cada comando é confirmado com o robô antes de o interruptor assentar —
-  por isso não vai acender e depois reverter discretamente.
+- **Luz** — o botão redondo 💡 na câmara liga ou desliga as luzes. Mostra o que o
+  **próprio robô** reporta: o seu toque é mantido até o relato posterior do próprio robô concordar e, se o
+  robô deixar cair o comando, o Toolkit reenvia-o, até três vezes, antes de mostrar o estado do robô
+  e de o dizer no registo de eventos. Toques rápidos terminam onde o seu último toque ficou, e o botão
+  pulsa enquanto um comando está a caminho. Um botão tracejado significa que o robô ainda não reportou a sua
+  luz e está a ser perguntado. **Enquanto o robô está a carregar na estação, mantém a sua própria luz apagada**,
+  por isso um toque nessa altura responde «As luzes ficam apagadas durante o carregamento» em vez de enviar o
+  comando; no estado A aguardar, enquanto corta e no controlo remoto a luz funciona. O robô acende a luz sozinho
+  em cada regresso à estação; o Toolkit nunca a apaga — o robô precisa dela para ver a estação. *(v2.6-beta)*
 
-Para luzes com temporizador, consulte **Conduzir à noite com luzes** em **[Definições](Settings-Tab-pt)**. Um
-toque manual sobrepõe-se ao horário até o horário mudar de estado da próxima vez (por exemplo, o próximo
-corte a entrar no período noturno) — a automatização nunca desfaz o que acabou de fazer.
+O mesmo botão fica ao lado do estado do robô na **[Visão geral](Overview-Tab-pt)**. Para luzes
+com temporizador, consulte **Conduzir à noite com luzes** em **[Definições](Settings-Tab-pt)** — esse agendamento
+fica guardado no próprio robô.

@@ -18,6 +18,12 @@ Egy tömör sáv a tetején, amely a teljes képernyős kamerára és a térkép
 - **Akkumulátor** kijelző és százalék.
 - **Állapot** szó – Nyírás, Szüneteltetve, Visszatérés a töltőállomásra, Töltés, Hiba és így tovább.
 - **Wi-Fi** és **4G** ikonok – melyik kapcsolatot használja épp a fűnyíró.
+
+A térkép alatti állapotkártyák ugyanezeket mutatják teljes egészében. Az **Állapot** kártyán van a
+kerek 💡 lámpagomb, ugyanaz, mint a kamerán (világít = be, sötét = ki, szaggatott = a fűnyíró
+még nem jelentette a lámpája állapotát); koppintson rá a lámpa kapcsolásához, és a **[Távirányító lapon](Remote-Tab-hu)**
+olvashatja, hogyan erősítteti meg a Toolkit a fűnyíróval. A **WiFi / 4G** egyetlen kártya: elöl a WiFi sora,
+alatta a 4G sora.
 - Az aktuális nyírás **haladása %-ban**.
 - **📡 kapcsolati sebesség** – élő bit/másodperc az RTK-rádiókapcsolaton.
 

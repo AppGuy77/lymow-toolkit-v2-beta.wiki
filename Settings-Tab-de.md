@@ -89,20 +89,30 @@ der Region. Siehe **[Erster Start und Anmeldung](First-Run-and-Sign-In-de)**.
 
 ## 🌙 Nachts mit Licht fahren 🧰
 
-Lege eine Zeit **Von/Bis** fest. Das Licht geht automatisch an — **aber nur, während der Mäher innerhalb dieses
-Fensters tatsächlich mäht oder fährt** — und sonst aus. Es steht also nicht die ganze Nacht mit brennendem Licht auf der
-Ladestation.
+Das ist der eigene **Scheinwerfermodus** des Mähers (dieselbe Einstellung wie in der Lymow-App), von hier aus gesetzt.
+Das Toolkit schreibt das Fenster **auf den Mäher**, prüft, dass der Mäher es übernommen hat, und der Mäher führt es
+dann selbst aus — ob das Toolkit offen ist oder nicht. *(v2.6-beta)*
 
-**Die Rückfahrt zur Ladestation zählt als Fahren** (ab v1.46.1). Das Licht bleibt für die gesamte Heimfahrt an, egal
-wie lange sie dauert, denn genau dann braucht der Mäher es am meisten — er richtet sich mit Hilfe des QR-Codes auf der
-Ladestation aus, und im Dunkeln kann seine Kamera den Code ohne Licht nicht lesen. Es geht aus, sobald der Mäher
-angekommen ist.
+Wähle einen **Modus**:
 
-Diese Zeiten gelten in deiner Toolkit-**Zeitzone**, die weiter unten ihren eigenen Abschnitt hat. (Vor v1.45.0
-wurde die Zeitzone hier eingestellt, weshalb sie so schwer zu finden war.)
+- **Feste Zeiten** — das Von und Bis, das du festlegst.
+- **Sonnenuntergang bis Sonnenaufgang** — täglich aus der eigenen Position des Mähers berechnet (sein Kartenursprung oder
+  letzter GPS-Fix), denn der Mäher hat keinen Tageslichtsensor. **Puffer** fügt auf beiden Seiten Minuten Dunkelheit
+  hinzu: Das Fenster öffnet so viele Minuten vor Sonnenuntergang und schließt so viele Minuten nach
+  Sonnenaufgang (20–30 decken Abend- und Morgendämmerung ab). Das Panel zeigt den heute berechneten Sonnenuntergang, Sonnenaufgang und das Fenster.
 
-Ein **manuelles** Antippen des Lichts im **[Tab „Fernsteuerung“](Remote-Tab-de)** gewinnt 15 Minuten lang gegenüber diesem
-Zeitplan, damit die Automatik nicht sofort rückgängig machen kann, was du gerade getan hast.
+In beiden Fällen gehen die Lichter **nur an, während der Mäher innerhalb des Fensters tatsächlich mäht oder fährt** —
+nie während er wartet, lädt oder auf der Ladestation steht. **Die Rückfahrt zur Ladestation zählt als
+Fahren**: Der Mäher schaltet sein Licht für die ganze Heimfahrt ein, denn genau dann muss er den QR-Code der
+Ladestation sehen, und das Licht geht aus, sobald er angekommen ist.
+
+Der Mäher hält sein Fenster in der UTC-Uhr; das Toolkit rechnet am Tag des Schreibens aus deiner Toolkit-**Zeitzone**
+(nächster Abschnitt) um und schreibt neu, wenn die Sommerzeit es verschiebt. Die Zeile
+**Auf dem Mäher gespeichert** unter dem Zeitplan zeigt, was der Mäher tatsächlich hält, in deiner Zeit, und
+sagt, wenn ein Schreiben nicht bestätigt wurde. Das Ausschalten des Zeitplans löscht nur ein Fenster, das das Toolkit
+geschrieben hat; ein Fenster, das du in der Lymow-App gesetzt hast, bleibt unangetastet.
+
+Ein **manueller** Tipp auf das Licht schaltet es sofort, auf der Kamera oder in der **[Übersicht](Overview-Tab-de)**.
 
 ## 🕐 Zeitzone 🧰
 

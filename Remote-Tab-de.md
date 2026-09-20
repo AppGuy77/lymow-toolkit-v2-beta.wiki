@@ -161,10 +161,17 @@ fährt, wenn du den Joystick bewegst. Sie ist nicht die Mähgeschwindigkeit — 
 Auch in der offiziellen App, das sind also echte Mähereinstellungen:
 
 - **4G-/Mobilfunk-Ersatzverbindung** — schaltet die Mobilfunkverbindung des Mähers ein oder aus.
-- **LED-Nachtlicht** — schaltet die Lichter ein oder aus. Der Schalter zeigt immer das, was der **Mäher
-  selbst** meldet, und jeder Befehl wird mit dem Mäher bestätigt, bevor der Schalter zur Ruhe kommt —
-  er blinkt also nicht an und fällt dann stillschweigend zurück.
+- **Licht** — die runde 💡-Schaltfläche auf der Kamera schaltet die Lichter ein oder aus. Sie zeigt, was der
+  **Mäher selbst** meldet: Dein Tipp wird gehalten, bis die spätere eigene Meldung des Mähers übereinstimmt, und wenn der
+  Mäher den Befehl verwirft, sendet das Toolkit ihn erneut, bis zu dreimal, bevor es den Zustand des Mähers
+  anzeigt und das im Ereignisprotokoll vermerkt. Schnelle Tipps enden dort, wo dein letzter Tipp aufgehört hat, und die
+  Schaltfläche pulsiert, während ein Befehl unterwegs ist. Eine gestrichelte Schaltfläche heißt, dass der Mäher sein Licht
+  noch nicht gemeldet hat und gerade danach gefragt wird. **Während der Mäher auf der Ladestation lädt, hält er sein
+  eigenes Licht aus**, ein Tipp antwortet dann also mit „Lichter bleiben beim Laden aus“, statt den Befehl zu senden; bei
+  Wartet, während des Mähens und in der Fernsteuerung funktioniert das Licht. Der Mäher schaltet sein Licht auf jeder
+  Fahrt zurück zur Ladestation selbst ein; das Toolkit schaltet das nie aus — der Mäher braucht es, um die Ladestation
+  zu sehen. *(v2.6-beta)*
 
-Für Licht nach Zeitplan siehe **Nachts mit Licht fahren** in den **[Einstellungen](Settings-Tab-de)**. Ein
-manueller Tipp gewinnt gegen den Zeitplan, bis der Zeitplan das nächste Mal den Zustand wechselt (zum Beispiel wenn der
-nächste Mähvorgang ins Nachtfenster kommt) — die Automatik macht nie rückgängig, was du gerade getan hast.
+Dieselbe Schaltfläche sitzt neben dem Status des Mähers in der **[Übersicht](Overview-Tab-de)**. Für Licht nach
+Zeitplan siehe **Nachts mit Licht fahren** in den **[Einstellungen](Settings-Tab-de)** — dieser Zeitplan ist
+auf dem Mäher selbst gespeichert.

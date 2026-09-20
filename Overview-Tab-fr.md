@@ -18,6 +18,12 @@ Une barre compacte tout en haut, qui se superpose aussi à la caméra en plein �
 - Jauge de **batterie** et pourcentage.
 - Mot d'**état** — En tonte, En pause, Retour à la station, En charge, Erreur, etc.
 - Icônes **Wi-Fi** et **4G** — la liaison que la tondeuse utilise réellement.
+
+Les cartes d'état sous la carte affichent les mêmes informations en entier. La carte **État** porte le
+bouton rond d'éclairage 💡, le même que sur la caméra (allumé = feux allumés, sombre = éteints, en pointillés = la tondeuse
+n'a pas encore signalé son éclairage) ; appuyez dessus pour allumer ou éteindre, et consultez l'**[onglet Télécommande](Remote-Tab-fr)**
+pour voir comment le Toolkit le confirme avec la tondeuse. **WiFi / 4G** est une seule carte : la ligne WiFi d'abord,
+la ligne 4G en dessous.
 - **% de progression** de la tonte en cours.
 - **📡 débit de liaison** — les bits par seconde en direct sur la liaison radio RTK.
 

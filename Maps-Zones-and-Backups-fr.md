@@ -49,8 +49,11 @@ sur plusieurs cartes. Le Toolkit contourne cela :
 En coulisses, le Toolkit regroupe les zones par carte et les enchaîne : retour à la station (un point sûr
 commun à toutes les cartes), changement de carte active, tonte de ce groupe, puis passage au suivant.
 
-> **Condition :** les deux cartes doivent utiliser la **même station de charge et la même base RTK**, sinon elles ne
-> coïncident pas dans le monde réel.
+> **Condition :** les deux cartes doivent utiliser la **même station**. Elles peuvent utiliser **des bases RTK différentes**
+> *(v2.6-beta)* : chaque carte enregistrée mémorise la base avec laquelle elle a été créée, et quand la tonte passe à une carte
+> créée avec une autre base, le Toolkit lie la tondeuse à cette base, attend que la tondeuse la confirme,
+> puis attend la liaison RTK avant de tondre. Si la tondeuse refuse la liaison, la tonte s'arrête et
+> en indique la raison. Un grand terrain avec plusieurs bases peut être tondu en une seule tonte.
 
 Comme c'est le Toolkit qui orchestre tout cela, il doit rester en marche pendant toute la tonte. Une
 commande **Abandonner** est là si vous devez l'interrompre en cours de route.
@@ -63,7 +66,7 @@ Dans **[Réglages](Settings-Tab-fr)** → Cartes :
 |---|---|
 | **Sauvegarder la carte actuelle** | Enregistre une copie de la carte actuelle de la tondeuse |
 | **Nommer une sauvegarde** | Donnez-lui un nom parlant — « Printemps, avant fusion » |
-| **Restaurer** | Renvoie une carte enregistrée sur la tondeuse |
+| **Restaurer** | Renvoie une carte enregistrée sur la tondeuse — et lie la base RTK avec laquelle elle a été créée, si elle diffère de celle liée actuellement |
 | **Copier d'une tondeuse à l'autre** | Transfère une carte vers une seconde tondeuse qui partage la même base RTK |
 
 Vous pouvez aussi choisir quel **passage** une sauvegarde utilise lors de la restauration.
@@ -82,6 +85,12 @@ Vous pouvez aussi choisir quel **passage** une sauvegarde utilise lors de la res
 Restaurer remplace la carte actuelle de la tondeuse. La tondeuse doit être **en veille et à la station** quand vous le
 faites. Après une restauration, laissez le Toolkit relire la carte — vous verrez les zones se redessiner — avant
 de démarrer une tonte.
+
+Chaque sauvegarde de la liste affiche la **base RTK** avec laquelle elle a été créée et si c'est la base à laquelle la
+tondeuse est liée actuellement *(v2.6-beta)*. Restaurer une carte créée avec une autre base lie cette base
+automatiquement, avec la même commande que celle envoyée par l'application Lymow quand vous appairez une base ; le Toolkit attend que
+la tondeuse la confirme et vous indique le résultat. Si la tondeuse refuse, elle reste sur sa base
+actuelle.
 
 > ⚠️ **Copier une carte vers une autre tondeuse ne fonctionne que si les deux tondeuses utilisent la même base RTK**, car
 > les coordonnées de la carte sont relatives à la position réelle de cette base. Copiez une carte vers une tondeuse
