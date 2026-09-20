@@ -23,7 +23,7 @@ della sessione, tempo e avanzamento, totali complessivi, elenco delle mappe, fir
 **RTK fix** è il verdetto del Toolkit, non l'indicatore grezzo: l'indicatore di posizionamento del robot, alzato dalla lettura recente del ricevitore RTK stesso quando dice Fisso o Float — lo stesso valore che la protezione di precisione giudica (v2.2.2). L'indicatore grezzo resta disponibile come **Position quality**.
 
 Le due più utili sono **Zona attuale** e **Corridoio attuale**. Il robot non riporta nessuna delle due — il
-Toolkit le ricava dalla sua posizione confrontata con la tua mappa. **Nel corridoio di rientro** che si attiva è un
+Toolkit le ricava dalla sua posizione confrontata con la tua mappa. Dove le zone si sovrappongono, Zona attuale è la zona che si sta tagliando — la zona che il taglio in corso ha selezionato e non ha ancora completato — non un poligono qualsiasi che per caso contiene il robot. **Nel corridoio di rientro** che si attiva è un
 ottimo trigger per la porta del garage, molto meglio che indovinare dal solo stato.
 
 Attivare il **controllo** (disattivo per impostazione predefinita) aggiunge: Base, Base e annulla lavoro, Annulla lavoro, Cancella errore,
@@ -114,7 +114,7 @@ continua a funzionare. Riattiva Accesso da fuori e la scheda torna da sola.
 
 ## Notifiche al telefono
 
-Con **Pubblica su Home Assistant** attivo, il Toolkit invia ogni movimento del robot come notifica push all’app Home Assistant sul tuo telefono: taglio avviato, zona raggiunta e taglio iniziato, zona completata, traguardi di avanzamento, taglio completato con i totali, ritorno alla base, di nuovo sulla base, carica completa, in pausa, errori con il nome del guasto, bloccato, sollevato, offline — più ciò che il Toolkit stesso ha fatto (un avvio programmato, una ripresa automatica, una pausa RTK o della guardia del collegamento, un ritorno alla base per batteria scarica, un arresto di sicurezza). Ogni messaggio nomina il robot, quindi con una flotta leggi «Johnny 5: di nuovo sulla base, in carica (62%)».
+Con **Pubblica su Home Assistant** attivo, il Toolkit invia ogni movimento del robot come notifica push all’app Home Assistant sul tuo telefono: taglio avviato, zona selezionata per il taglio raggiunta e taglio iniziato (le zone solo attraversate lungo il percorso non vengono annunciate), zona completata, traguardi di avanzamento, taglio completato con i totali, ritorno alla base, di nuovo sulla base, carica completa, in pausa, errori con il nome del guasto, bloccato, sollevato, offline — più ciò che il Toolkit stesso ha fatto (un avvio programmato, una ripresa automatica, una pausa RTK o della guardia del collegamento, un ritorno alla base per batteria scarica, un arresto di sicurezza). Ogni messaggio nomina il robot, quindi con una flotta leggi «Johnny 5: di nuovo sulla base, in carica (62%)».
 
 Passano da Home Assistant stesso, verso ogni telefono con l’app Home Assistant Companion (nel componente aggiuntivo
 non serve alcun token di accesso). **Impostazioni → Home Assistant → Notifiche al telefono** ti permette di scegliere i

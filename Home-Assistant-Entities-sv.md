@@ -23,7 +23,7 @@ yta, tid och förlopp, livstidstotaler, kartinventering, firmware- och serienumm
 **RTK fix** är Toolkitens utslag, inte den råa flaggan: robotens positioneringsflagga, höjd av RTK-mottagarens egen färska avläsning när den säger Fast eller Flytande — samma värde som precisionsskyddet bedömer (v2.2.2). Den råa flaggan finns kvar som **Position quality**.
 
 De två mest användbara är **Aktuell zon** och **Aktuell passage**. Klipparen rapporterar ingen av dem — det är
-Toolkit som räknar ut dem från sin position mot din karta. **I laddningspassagen** som slås på är en
+Toolkit som räknar ut dem från sin position mot din karta. Där zoner överlappar är Aktuell zon den zon som klipps — den zon som den pågående klippningen valde och inte är klar med — inte vilken polygon som helst som råkar innehålla klipparen. **I laddningspassagen** som slås på är en
 ren utlösare för garageporten, långt bättre än att gissa utifrån enbart status.
 
 Att slå på **styrning** (av som standard) lägger till: Docka, Docka och avbryt uppdrag, Avbryt uppdrag, Kvittera fel,
@@ -114,7 +114,7 @@ fortsätter att fungera. Slå på Bortaåtkomst igen så kommer kortet tillbaka 
 
 ## Telefonaviseringar
 
-Med **Publicera till Home Assistant** på skickar Toolkit varje rörelse klipparen gör som push-avisering till Home Assistant-appen på din telefon: började klippa, nådde en zon och började klippa den, zon klar, framstegsmilstolpar, klippning klar med totalerna, på väg tillbaka till dockan, tillbaka i dockan, fulladdad, pausad, fel med felets namn, fastnat, lyft, offline — plus det Toolkit själv gjorde (en schemalagd start, automatisk återupptagning, en paus för RTK eller länkvakt, dockning vid lågt batteri, ett säkerhetsstopp). Varje meddelande namnger klipparen, så en flotta läses ”Johnny 5: tillbaka i dockan, laddar (62%)”.
+Med **Publicera till Home Assistant** på skickar Toolkit varje rörelse klipparen gör som push-avisering till Home Assistant-appen på din telefon: började klippa, nådde en zon som klippningen valt och började klippa den (zoner den bara kör igenom på vägen meddelas inte), zon klar, framstegsmilstolpar, klippning klar med totalerna, på väg tillbaka till dockan, tillbaka i dockan, fulladdad, pausad, fel med felets namn, fastnat, lyft, offline — plus det Toolkit själv gjorde (en schemalagd start, automatisk återupptagning, en paus för RTK eller länkvakt, dockning vid lågt batteri, ett säkerhetsstopp). Varje meddelande namnger klipparen, så en flotta läses ”Johnny 5: tillbaka i dockan, laddar (62%)”.
 
 De går genom Home Assistant själv till varje telefon med Home Assistant Companion-appen (i tillägget behövs ingen åtkomsttoken). Under **Inställningar → Home Assistant → Telefonaviseringar** väljer du telefonerna, slår på eller av de fyra händelsegrupperna, ställer in framstegsmilstolparna och nivån för fulladdad, och trycker **Skicka en testavisering** för att se exakt vad Home Assistant svarade.
 

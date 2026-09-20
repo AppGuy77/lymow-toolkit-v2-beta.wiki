@@ -23,7 +23,7 @@ sesijas platība, laiks un progress, kopējie rādītāji, karšu inventārs, pr
 **RTK fix** ir Toolkit spriedums, nevis neapstrādātais karodziņš: pļāvēja pozicionēšanas karodziņš, ko paceļ paša RTK uztvērēja svaigais rādījums, kad tas saka Fiksēts vai Float — tā pati vērtība, ko vērtē precizitātes uzraugs (v2.2.2). Neapstrādātais karodziņš joprojām ir pieejams kā **Position quality**.
 
 Divas visnoderīgākās ir **Pašreizējā zona** un **Pašreizējais kanāls**. Pļāvējs neziņo nevienu no tām — Toolkit
-tās aprēķina no tā pozīcijas attiecībā pret jūsu karti. **Stacijas kanālā**, kad tas ieslēdzas, ir tīrs
+tās aprēķina no tā pozīcijas attiecībā pret jūsu karti. Tur, kur zonas pārklājas, Pašreizējā zona ir tā, kas tiek pļauta — zona, kuru notiekošā pļaušana izvēlējās un vēl nav pabeigusi — nevis jebkurš daudzstūris, kurā pļāvējs nejauši atrodas. **Stacijas kanālā**, kad tas ieslēdzas, ir tīrs
 garāžas durvju trigeris — daudz labāks nekā minēšana tikai pēc statusa.
 
 **Vadības** ieslēgšana (pēc noklusējuma izslēgta) pievieno: Uz staciju, Uz staciju un atcelt uzdevumu,
@@ -111,7 +111,7 @@ darboties. Ieslēdziet ārpusmājas piekļuvi atpakaļ, un kartīte atgriežas p
 
 ## Tālruņa paziņojumi
 
-Kad ir ieslēgts **Publicēt uz Home Assistant**, Toolkit sūta katru pļāvēja kustību kā push paziņojumu jūsu tālruņa Home Assistant lietotnē: sākta pļaušana, sasniegta zona un sākta tās pļaušana, zona pabeigta, gaitas atskaites punkti, pļaušana pabeigta ar kopsummām, atgriežas uz staciju, atpakaļ stacijā, pilnībā uzlādēts, pauzē, kļūdas ar kļūmes nosaukumu, iestrēdzis, pacelts, bezsaistē — un to, ko izdarīja pats Toolkit (plānota palaišana, automātiska atsākšana, RTK vai savienojuma sarga pauze, uz staciju pie zema akumulatora, drošības apturēšana). Katra ziņa nosauc pļāvēju, tāpēc flotei lasāms «Johnny 5: atpakaļ stacijā, lādējas (62%)».
+Kad ir ieslēgts **Publicēt uz Home Assistant**, Toolkit sūta katru pļāvēja kustību kā push paziņojumu jūsu tālruņa Home Assistant lietotnē: sākta pļaušana, sasniegta pļaušanai izvēlēta zona un sākta tās pļaušana (zonas, kurām tas pa ceļam tikai brauc cauri, netiek paziņotas), zona pabeigta, gaitas atskaites punkti, pļaušana pabeigta ar kopsummām, atgriežas uz staciju, atpakaļ stacijā, pilnībā uzlādēts, pauzē, kļūdas ar kļūmes nosaukumu, iestrēdzis, pacelts, bezsaistē — un to, ko izdarīja pats Toolkit (plānota palaišana, automātiska atsākšana, RTK vai savienojuma sarga pauze, uz staciju pie zema akumulatora, drošības apturēšana). Katra ziņa nosauc pļāvēju, tāpēc flotei lasāms «Johnny 5: atpakaļ stacijā, lādējas (62%)».
 
 Tie iet caur pašu Home Assistant uz katru tālruni ar Home Assistant Companion lietotni (papildinājumā piekļuves pilnvara nav vajadzīga). Sadaļā **Iestatījumi → Home Assistant → Tālruņa paziņojumi** izvēlaties tālruņus, ieslēdzat vai izslēdzat četras notikumu grupas, iestatāt gaitas atskaites punktus un pilnas uzlādes līmeni un nospiežat **Nosūtīt testa paziņojumu**, lai precīzi redzētu, ko Home Assistant atbildēja.
 

@@ -19,7 +19,7 @@ Jie veikia kartu, ir kiekvieną galite naudoti atskirai. Šis puslapis skirtas a
 
 **RTK fix** yra Toolkit sprendimas, o ne neapdorota žymė: vejapjovės pozicionavimo žymė, pakelta paties RTK imtuvo šviežiu rodmeniu, kai jis sako Fiksuota arba Float — ta pati reikšmė, kurią vertina tikslumo apsauga (v2.2.2). Neapdorota žymė tebėra pasiekiama kaip **Position quality**.
 
-Du naudingiausi yra **Dabartinė zona** ir **Dabartinis koridorius**. Vejapjovė nė vieno iš jų nepraneša — Toolkit juos apskaičiuoja pagal jos padėtį jūsų žemėlapyje. Įsijungiantis **Stotelės koridoriuje** yra puikus garažo vartų paleidiklis, kur kas geresnis nei spėjimas vien iš būsenos.
+Du naudingiausi yra **Dabartinė zona** ir **Dabartinis koridorius**. Vejapjovė nė vieno iš jų nepraneša — Toolkit juos apskaičiuoja pagal jos padėtį jūsų žemėlapyje. Ten, kur zonos persidengia, Dabartinė zona yra ta, kuri šiuo metu pjaunama — zona, kurią vykstantis pjovimas pasirinko ir dar nebaigė — o ne bet kuris daugiakampis, kuriame vejapjovė atsitiktinai yra. Įsijungiantis **Stotelės koridoriuje** yra puikus garažo vartų paleidiklis, kur kas geresnis nei spėjimas vien iš būsenos.
 
 Įjungus **valdymą** (pagal numatymą išjungta) pridedama: Į stotelę, Į stotelę ir atšaukti užduotį, Atšaukti užduotį, Pašalinti klaidą, Savitikra, WiFi/4G jungiklis, Šviesų jungiklis, Pjovimo aukščio valdiklis ir važiavimo mygtukai. **Gamyklinių nustatymų atkūrimas niekada neteikiamas.**
 
@@ -84,7 +84,7 @@ Jei **Prieiga iš išorės** išjungta, nėra jokio `https` adreso, kurį būtų
 
 ## Telefono pranešimai
 
-Kai įjungta **Skelbti į Home Assistant**, Toolkit kiekvieną vejapjovės judesį siunčia kaip tiesioginį pranešimą į jūsų telefono Home Assistant programėlę: pradėjo pjauti, pasiekė zoną ir pradėjo ją pjauti, zona baigta, eigos gairės, pjovimas baigtas su suvestinėmis, grįžta į stotelę, vėl stotelėje, visiškai įkrauta, pristabdyta, klaidos su gedimo pavadinimu, įstrigo, pakelta, neprisijungusi — ir tai, ką padarė pats Toolkit (suplanuotas paleidimas, automatinis tęsimas, RTK arba ryšio sargo pauzė, į stotelę dėl senkančio akumuliatoriaus, saugos sustabdymas). Kiekviena žinutė įvardija vejapjovę, todėl parkui skaitoma „Johnny 5: vėl stotelėje, kraunasi (62%)“.
+Kai įjungta **Skelbti į Home Assistant**, Toolkit kiekvieną vejapjovės judesį siunčia kaip tiesioginį pranešimą į jūsų telefono Home Assistant programėlę: pradėjo pjauti, pasiekė pjovimui pasirinktą zoną ir pradėjo ją pjauti (zonos, per kurias ji pakeliui tik pravažiuoja, neskelbiamos), zona baigta, eigos gairės, pjovimas baigtas su suvestinėmis, grįžta į stotelę, vėl stotelėje, visiškai įkrauta, pristabdyta, klaidos su gedimo pavadinimu, įstrigo, pakelta, neprisijungusi — ir tai, ką padarė pats Toolkit (suplanuotas paleidimas, automatinis tęsimas, RTK arba ryšio sargo pauzė, į stotelę dėl senkančio akumuliatoriaus, saugos sustabdymas). Kiekviena žinutė įvardija vejapjovę, todėl parkui skaitoma „Johnny 5: vėl stotelėje, kraunasi (62%)“.
 
 Jie eina per patį Home Assistant į kiekvieną telefoną su Home Assistant Companion programėle (priede prieigos rakto nereikia). **Nustatymai → Home Assistant → Telefono pranešimai** leidžia pasirinkti telefonus, įjungti ar išjungti keturias įvykių grupes, nustatyti eigos gaires ir visiško įkrovimo lygį bei paspausti **Siųsti bandomąjį pranešimą**, kad tiksliai matytumėte, ką Home Assistant atsakė.
 

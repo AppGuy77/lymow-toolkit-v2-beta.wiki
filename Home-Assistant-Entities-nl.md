@@ -23,7 +23,7 @@ tijd en voortgang van de sessie, totalen over de hele levensduur, kaartoverzicht
 **RTK fix** is het oordeel van de Toolkit, niet de ruwe vlag: de positioneringsvlag van de maaier, verhoogd door de verse eigen meting van de RTK-ontvanger wanneer die Fixed of Float meldt — dezelfde waarde waarop de precisiebewaking oordeelt (v2.2.2). De ruwe vlag is er nog steeds als **Position quality**.
 
 De twee nuttigste zijn **Huidige zone** en **Huidige doorgang**. De maaier meldt geen van beide — de
-Toolkit leidt ze af uit zijn positie op je kaart. **In doorgang naar het laadstation** dat aan gaat is een
+Toolkit leidt ze af uit zijn positie op je kaart. Waar zones overlappen, is Huidige zone de zone die gemaaid wordt — de zone die de lopende maaibeurt heeft gekozen en nog niet af is — niet zomaar de polygoon waar de maaier toevallig in staat. **In doorgang naar het laadstation** dat aan gaat is een
 schone trigger voor de garagedeur, veel beter dan gokken op basis van alleen de status.
 
 **Bediening** aanzetten (standaard uit) voegt toe: Laadstation, Laadstation & annuleren, Taak annuleren, Fout wissen,
@@ -114,7 +114,7 @@ blijft gewoon werken. Zet Toegang onderweg weer aan en de kaart komt vanzelf ter
 
 ## Telefoonmeldingen
 
-Met **Publiceren naar Home Assistant** aan stuurt de Toolkit elke beweging van de maaier als pushmelding naar de Home Assistant-app op je telefoon: begonnen met maaien, zone bereikt en begonnen met maaien, zone klaar, voortgangsmijlpalen, maaien klaar met de totalen, op weg terug naar het laadstation, terug op het laadstation, volledig opgeladen, gepauzeerd, fouten met de naam van de storing, vastgelopen, opgetild, offline — plus wat de Toolkit zelf heeft gedaan (een geplande start, automatisch hervatten, een RTK- of verbindingsbewakingspauze, aankoppelen bij lage batterij, een veiligheidsstop). Elk bericht noemt de maaier, dus bij een vloot lees je ‘Johnny 5: terug op het laadstation, aan het opladen (62%)’.
+Met **Publiceren naar Home Assistant** aan stuurt de Toolkit elke beweging van de maaier als pushmelding naar de Home Assistant-app op je telefoon: begonnen met maaien, een voor de maaibeurt gekozen zone bereikt en begonnen met maaien (zones waar hij onderweg alleen doorheen rijdt, worden niet gemeld), zone klaar, voortgangsmijlpalen, maaien klaar met de totalen, op weg terug naar het laadstation, terug op het laadstation, volledig opgeladen, gepauzeerd, fouten met de naam van de storing, vastgelopen, opgetild, offline — plus wat de Toolkit zelf heeft gedaan (een geplande start, automatisch hervatten, een RTK- of verbindingsbewakingspauze, aankoppelen bij lage batterij, een veiligheidsstop). Elk bericht noemt de maaier, dus bij een vloot lees je ‘Johnny 5: terug op het laadstation, aan het opladen (62%)’.
 
 Ze gaan via Home Assistant zelf naar elke telefoon met de Home Assistant Companion-app (in de add-on is geen
 toegangstoken nodig). Onder **Instellingen → Home Assistant → Telefoonmeldingen** kies je de telefoons, zet je de vier

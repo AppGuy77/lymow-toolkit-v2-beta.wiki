@@ -23,7 +23,7 @@ tempo e progresso da sessão, totais acumulados, inventário de mapas, firmware 
 **RTK fix** é o veredicto do Toolkit, não o indicador em bruto: o indicador de posicionamento do corta-relva, elevado pela leitura recente do próprio recetor RTK quando este diz Fixo ou Flutuante — o mesmo valor que a proteção de precisão avalia (v2.2.2). O indicador em bruto continua disponível como **Position quality**.
 
 As duas mais úteis são **Current zone** e **Current channel**. O robô não comunica nenhuma delas — o
-Toolkit calcula-as a partir da posição dele em relação ao seu mapa. **In dock channel** a ligar-se é um
+Toolkit calcula-as a partir da posição dele em relação ao seu mapa. Onde as zonas se sobrepõem, Current zone é a zona que está a ser cortada — a zona que o corte em curso selecionou e ainda não terminou — e não qualquer polígono que por acaso contenha o robô. **In dock channel** a ligar-se é um
 gatilho limpo para o portão da garagem, muito melhor do que adivinhar só pelo estado.
 
 Ativar o **controlo** (desligado por defeito) acrescenta: Dock, Dock & cancel task, Cancel task, Clear error,
@@ -114,7 +114,7 @@ continua a funcionar. Volte a ligar o Acesso remoto e o cartão regressa por si.
 
 ## Notificações no telemóvel
 
-Com **Publicar no Home Assistant** ligado, o Toolkit envia cada movimento do robô como notificação push para a aplicação Home Assistant no telemóvel: começou a cortar, chegou a uma zona e começou a cortá-la, zona concluída, marcos de progresso, corte concluído com os totais, a regressar à estação, de volta à estação, carga completa, em pausa, erros com o nome da falha, preso, levantado, sem ligação — mais o que o próprio Toolkit fez (um arranque agendado, uma retoma automática, uma pausa por RTK ou por guarda da ligação, um regresso à estação por bateria fraca, uma paragem de segurança). Cada mensagem nomeia o robô, por isso numa frota lê-se «Johnny 5: de volta à estação, a carregar (62%)».
+Com **Publicar no Home Assistant** ligado, o Toolkit envia cada movimento do robô como notificação push para a aplicação Home Assistant no telemóvel: começou a cortar, chegou a uma zona selecionada para o corte e começou a cortá-la (as zonas que apenas atravessa pelo caminho não são anunciadas), zona concluída, marcos de progresso, corte concluído com os totais, a regressar à estação, de volta à estação, carga completa, em pausa, erros com o nome da falha, preso, levantado, sem ligação — mais o que o próprio Toolkit fez (um arranque agendado, uma retoma automática, uma pausa por RTK ou por guarda da ligação, um regresso à estação por bateria fraca, uma paragem de segurança). Cada mensagem nomeia o robô, por isso numa frota lê-se «Johnny 5: de volta à estação, a carregar (62%)».
 
 Passam pelo próprio Home Assistant para cada telemóvel com a aplicação Home Assistant Companion (no add-on não é preciso token de acesso). Em **Definições → Home Assistant → Notificações no telemóvel** escolhe os telemóveis, liga ou desliga os quatro grupos de eventos, define os marcos de progresso e o nível de carga completa, e prime **Enviar uma notificação de teste** para ver exatamente o que o Home Assistant respondeu.
 

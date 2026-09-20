@@ -23,7 +23,7 @@ Fortschritt der Sitzung, Gesamtwerte, Kartenbestand, Firmware- und Seriennummern
 **RTK fix** ist das Urteil des Toolkits, nicht das rohe Flag: das Positionierungs-Flag des Mähers, angehoben durch die aktuelle eigene Messung des RTK-Empfängers, wenn dieser Fixed oder Float meldet — derselbe Wert, den die Präzisionsüberwachung beurteilt (v2.2.2). Das rohe Flag gibt es weiterhin als **Position quality**.
 
 Die zwei nützlichsten sind **Current zone** (aktuelle Zone) und **Current channel** (aktueller Verbindungsweg). Der Mäher meldet keines von beiden —
-das Toolkit ermittelt sie aus seiner Position gegen deine Karte. Wenn **In dock channel** einschaltet, ist das ein
+das Toolkit ermittelt sie aus seiner Position gegen deine Karte. Wo sich Zonen überlappen, ist Current zone die Zone, die gerade gemäht wird — die Zone, die der laufende Mähvorgang ausgewählt und noch nicht beendet hat — nicht irgendein Polygon, in dem der Mäher zufällig steht. Wenn **In dock channel** einschaltet, ist das ein
 sauberer Auslöser für das Garagentor, weit besser als eine Vermutung allein aus dem Status.
 
 Wenn du **Steuerung** einschaltest (standardmäßig aus), kommen hinzu: Ladestation, Andocken & abbrechen, Aufgabe
@@ -115,7 +115,7 @@ funktioniert weiter. Schalte den Fernzugriff wieder ein, und die Karte kommt von
 
 ## Handy-Benachrichtigungen
 
-Ist **An Home Assistant veröffentlichen** an, schickt das Toolkit jede Bewegung des Mähers als Push an die Home Assistant App auf deinem Handy: Mähen gestartet, Zone erreicht und mit dem Mähen begonnen, Zone fertig, Fortschrittsmarken, Mähen beendet mit den Gesamtwerten, fährt zur Ladestation zurück, zurück an der Ladestation, vollständig geladen, pausiert, Fehler mit dem Namen der Störung, festgefahren, angehoben, offline — plus das, was das Toolkit selbst getan hat (geplanter Start, automatisches Fortsetzen, eine RTK- oder Funkverbindungs-Pause, Andocken bei niedrigem Akku, ein Sicherheitsstopp). Jede Nachricht nennt den Mäher, eine Flotte liest sich also als „Johnny 5: zurück an der Ladestation, lädt (62%)“.
+Ist **An Home Assistant veröffentlichen** an, schickt das Toolkit jede Bewegung des Mähers als Push an die Home Assistant App auf deinem Handy: Mähen gestartet, eine vom Mähvorgang ausgewählte Zone erreicht und mit dem Mähen begonnen (Zonen, die er unterwegs nur durchfährt, werden nicht gemeldet), Zone fertig, Fortschrittsmarken, Mähen beendet mit den Gesamtwerten, fährt zur Ladestation zurück, zurück an der Ladestation, vollständig geladen, pausiert, Fehler mit dem Namen der Störung, festgefahren, angehoben, offline — plus das, was das Toolkit selbst getan hat (geplanter Start, automatisches Fortsetzen, eine RTK- oder Funkverbindungs-Pause, Andocken bei niedrigem Akku, ein Sicherheitsstopp). Jede Nachricht nennt den Mäher, eine Flotte liest sich also als „Johnny 5: zurück an der Ladestation, lädt (62%)“.
 
 Sie laufen über Home Assistant selbst an jedes Handy mit der Home Assistant Companion-App (im Add-on ist kein
 Zugangstoken nötig). Unter **Einstellungen → Home Assistant → Handy-Benachrichtigungen** wählst du die Handys,

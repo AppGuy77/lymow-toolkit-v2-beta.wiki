@@ -23,7 +23,7 @@ pinta-ala, aika ja edistyminen, elinaikaiset kokonaismäärät, karttaluettelo, 
 **RTK fix** on Toolkitin tuomio, ei raaka lippu: leikkurin paikannuslippu, jota RTK-vastaanottimen oma tuore lukema nostaa, kun se sanoo Kiinnitetty tai Kelluva — sama arvo, jota tarkkuusvalvonta arvioi (v2.2.2). Raaka lippu on edelleen saatavilla nimellä **Position quality**.
 
 Kaksi hyödyllisintä ovat **Nykyinen alue** ja **Nykyinen käytävä**. Leikkuri ei ilmoita kumpaakaan —
-Toolkit päättelee ne sijainnistaan karttaasi vasten. **Latausaseman käytävässä** -tilan syttyminen on
+Toolkit päättelee ne sijainnistaan karttaasi vasten. Siellä missä alueet menevät päällekkäin, Nykyinen alue on se alue, jota parhaillaan leikataan — alue, jonka käynnissä oleva leikkuu valitsi eikä ole vielä saanut valmiiksi — ei mikä tahansa monikulmio, jonka sisällä leikkuri sattuu olemaan. **Latausaseman käytävässä** -tilan syttyminen on
 siisti autotallin oven avaaja, paljon parempi kuin pelkän tilan arvailu.
 
 **Ohjauksen** kytkeminen päälle (oletuksena pois) lisää: Latausasemalle, Latausasemalle ja peru tehtävä, Peru tehtävä, Kuittaa vika,
@@ -113,7 +113,7 @@ toimii edelleen. Kytke kodin ulkopuolinen käyttö takaisin päälle, niin kortt
 
 ## Puhelinilmoitukset
 
-Kun **Julkaise Home Assistantiin** on päällä, Toolkit lähettää leikkurin jokaisen liikkeen push-ilmoituksena puhelimesi Home Assistant -sovellukseen: leikkuu aloitettu, saapui alueelle ja aloitti sen leikkuun, alue valmis, etenemisen välietapit, leikkuu valmis kokonaismäärineen, palaa latausasemalle, takaisin latausasemalla, täyteen ladattu, keskeytetty, virheet vian nimellä, jumissa, nostettu, ei yhteyttä — sekä sen, mitä Toolkit itse teki (ajastettu käynnistys, automaattinen jatkaminen, RTK- tai yhteysvartijan tauko, latausasemalle akun ollessa vähissä, turvapysäytys). Jokainen viesti nimeää leikkurin, joten laivaston viesti kuuluu ”Johnny 5: takaisin latausasemalla, lataa (62%)”.
+Kun **Julkaise Home Assistantiin** on päällä, Toolkit lähettää leikkurin jokaisen liikkeen push-ilmoituksena puhelimesi Home Assistant -sovellukseen: leikkuu aloitettu, saapui leikkuuseen valitulle alueelle ja aloitti sen leikkuun (alueita, joiden läpi se vain ajaa matkalla, ei ilmoiteta), alue valmis, etenemisen välietapit, leikkuu valmis kokonaismäärineen, palaa latausasemalle, takaisin latausasemalla, täyteen ladattu, keskeytetty, virheet vian nimellä, jumissa, nostettu, ei yhteyttä — sekä sen, mitä Toolkit itse teki (ajastettu käynnistys, automaattinen jatkaminen, RTK- tai yhteysvartijan tauko, latausasemalle akun ollessa vähissä, turvapysäytys). Jokainen viesti nimeää leikkurin, joten laivaston viesti kuuluu ”Johnny 5: takaisin latausasemalla, lataa (62%)”.
 
 Ne kulkevat Home Assistantin itsensä kautta jokaiseen puhelimeen, jossa on Home Assistant Companion -sovellus (lisäosassa käyttötunnusta ei tarvita). Kohdassa **Asetukset → Home Assistant → Puhelinilmoitukset** valitset puhelimet, kytket neljä tapahtumaryhmää päälle tai pois, asetat etenemisen välietapit ja täyteen ladatun tason ja painat **Lähetä testi-ilmoitus** nähdäksesi tarkalleen, mitä Home Assistant vastasi.
 

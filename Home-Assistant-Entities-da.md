@@ -23,7 +23,7 @@ tid og fremdrift for sessionen, totaler for hele levetiden, kortoversigt, firmwa
 **RTK fix** er Toolkittets dom, ikke det rå flag: robottens positioneringsflag, hævet af RTK-modtagerens egen friske måling, når den siger Fast eller Float — den samme værdi, præcisionsovervågningen bedømmer (v2.2.2). Det rå flag findes stadig som **Position quality**.
 
 De to mest nyttige er **Current zone** og **Current channel**. Plæneklipperen rapporterer ingen af dem — 
-Toolkit regner dem ud ud fra sin position i forhold til dit kort. Når **In dock channel** slår til, er det en
+Toolkit regner dem ud ud fra sin position i forhold til dit kort. Hvor zoner overlapper, er Current zone den zone, der klippes — den zone, den kørende klipning har valgt og ikke er færdig med — ikke den polygon, der tilfældigvis indeholder plæneklipperen. Når **In dock channel** slår til, er det en
 ren trigger til garageporten, langt bedre end at gætte ud fra status alene.
 
 Slår du **styring** til (fra som standard), får du desuden: Dock, Dock & cancel task, Cancel task, Clear error,
@@ -114,7 +114,7 @@ fungerer fortsat. Slå Adgang hjemmefra til igen, og kortet kommer tilbage af si
 
 ## Telefonnotifikationer
 
-Med **Udgiv til Home Assistant** slået til sender Toolkit hver bevægelse, plæneklipperen gør, som push-notifikation til Home Assistant-appen på din telefon: begyndt at klippe, nået en zone og begyndt at klippe den, zone færdig, fremgangsmilepæle, klipning færdig med totalerne, på vej tilbage til ladestationen, tilbage på ladestationen, fuldt opladet, på pause, fejl med fejlens navn, sidder fast, løftet, offline — plus det, Toolkit selv har gjort (en planlagt start, automatisk genoptagelse, en RTK- eller forbindelsesvagt-pause, ladestation ved lavt batteri, et sikkerhedsstop). Hver besked nævner plæneklipperen, så en flåde læses som "Johnny 5: tilbage på ladestationen, lader (62%)".
+Med **Udgiv til Home Assistant** slået til sender Toolkit hver bevægelse, plæneklipperen gør, som push-notifikation til Home Assistant-appen på din telefon: begyndt at klippe, nået en zone, som klipningen har valgt, og begyndt at klippe den (zoner, den kører igennem på vejen, meldes ikke), zone færdig, fremgangsmilepæle, klipning færdig med totalerne, på vej tilbage til ladestationen, tilbage på ladestationen, fuldt opladet, på pause, fejl med fejlens navn, sidder fast, løftet, offline — plus det, Toolkit selv har gjort (en planlagt start, automatisk genoptagelse, en RTK- eller forbindelsesvagt-pause, ladestation ved lavt batteri, et sikkerhedsstop). Hver besked nævner plæneklipperen, så en flåde læses som "Johnny 5: tilbage på ladestationen, lader (62%)".
 
 De går gennem Home Assistant selv til hver telefon med Home Assistant Companion-appen (i add-on'et
 kræves intet adgangstoken). Under **Indstillinger → Home Assistant → Telefonnotifikationer** vælger du

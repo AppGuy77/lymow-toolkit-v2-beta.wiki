@@ -22,7 +22,7 @@ ja edenemine, kogusummad, kaartide loend, püsivara ja seerianumbrid.
 **RTK fix** on Toolkiti otsus, mitte toorlipp: niiduki positsioneerimislipp, mida RTK-vastuvõtja enda värske näit tõstab, kui see ütleb Fikseeritud või Ujuv — sama väärtus, mida täpsusvalvur hindab (v2.2.2). Toorlipp on endiselt olemas nimega **Position quality**.
 
 Kaks kõige kasulikumat on **Praegune tsoon** ja **Praegune koridor**. Niiduk ei teata kumbagi — Toolkit
-arvutab need välja oma asukohast sinu kaardil. **Laadimisjaama koridoris**, mis lülitub sisse, on puhas
+arvutab need välja oma asukohast sinu kaardil. Kus tsoonid kattuvad, on Praegune tsoon see, mida parajasti niidetakse — tsoon, mille käimasolev niitmine valis ja pole veel lõpetanud — mitte suvaline hulknurk, kuhu niiduk juhtub jääma. **Laadimisjaama koridoris**, mis lülitub sisse, on puhas
 garaažiukse käivitaja, palju parem kui pelgalt olekust oletamine.
 
 **Juhtimise** sisselülitamine (vaikimisi väljas) lisab: Laadimisjaama, Laadimisjaama ja tühista töö,
@@ -113,7 +113,7 @@ Lülita kaugjuurdepääs uuesti sisse ja kaart tuleb iseenesest tagasi.
 
 ## Telefoniteavitused
 
-Kui **Avalda Home Assistantis** on sees, saadab Toolkit niiduki iga liigutuse tõuketeavitusena sinu telefoni Home Assistanti rakendusse: niitmine alustatud, jõudis alasse ja alustas selle niitmist, ala valmis, edenemise vahe-eesmärgid, niitmine valmis koos kokkuvõtetega, naaseb laadimisjaama, tagasi laadimisjaamas, täis laetud, peatatud, vead koos rikke nimega, kinni, üles tõstetud, võrguühenduseta — pluss see, mida Toolkit ise tegi (ajastatud käivitus, automaatne jätkamine, RTK- või ühendusevalve paus, laadimisjaama tühja aku tõttu, turvaseiskamine). Iga sõnum nimetab niidukit, nii et pargi puhul loed „Johnny 5: tagasi laadimisjaamas, laeb (62%)“.
+Kui **Avalda Home Assistantis** on sees, saadab Toolkit niiduki iga liigutuse tõuketeavitusena sinu telefoni Home Assistanti rakendusse: niitmine alustatud, jõudis niitmiseks valitud alasse ja alustas selle niitmist (alasid, millest ta teel vaid läbi sõidab, ei teatata), ala valmis, edenemise vahe-eesmärgid, niitmine valmis koos kokkuvõtetega, naaseb laadimisjaama, tagasi laadimisjaamas, täis laetud, peatatud, vead koos rikke nimega, kinni, üles tõstetud, võrguühenduseta — pluss see, mida Toolkit ise tegi (ajastatud käivitus, automaatne jätkamine, RTK- või ühendusevalve paus, laadimisjaama tühja aku tõttu, turvaseiskamine). Iga sõnum nimetab niidukit, nii et pargi puhul loed „Johnny 5: tagasi laadimisjaamas, laeb (62%)“.
 
 Need lähevad Home Assistanti enda kaudu igasse telefoni, kus on Home Assistant Companion rakendus (lisandmoodulis pääsutunnust vaja pole). **Seaded → Home Assistant → Telefoniteavitused** all valid telefonid, lülitad neli sündmuste rühma sisse või välja, sead edenemise vahe-eesmärgid ja täis laetud taseme ning vajutad **Saada testteavitus**, et näha täpselt, mida Home Assistant vastas.
 

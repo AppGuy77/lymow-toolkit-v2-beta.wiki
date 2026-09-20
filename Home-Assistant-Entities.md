@@ -25,8 +25,10 @@ receiver's own fresh reading when it says Fixed or Float — the same value the 
 (v2.2.2). The raw flag is still there as **Position quality**.
 
 The two most useful are **Current zone** and **Current channel**. The mower reports neither — the
-Toolkit works them out from its position against your map. **In dock channel** turning on is a
-clean garage-door trigger, far better than guessing from status alone.
+Toolkit works them out from its position against your map. Where zones overlap, Current zone is the
+zone being mowed — the zone the running mow selected and has not finished — not whichever polygon
+happens to contain the mower. **In dock channel** turning on is a clean garage-door trigger, far better
+than guessing from status alone.
 
 Turning **control** on (off by default) adds: Dock, Dock & cancel task, Cancel task, Clear error,
 Self-check, a WiFi/4G switch, a Lights switch, a Cut height control and drive
@@ -117,7 +119,7 @@ carries on working. Turn Away access back on and the card returns by itself.
 ## Phone notifications
 
 With **Publish to Home Assistant** on, the Toolkit pushes every move the mower makes to the Home Assistant app on your
-phone: started mowing, reached a zone and started mowing it, zone finished, progress milestones, mow finished with the
+phone: started mowing, reached a zone the mow selected and started mowing it (zones driven through on the way are not announced), zone finished, progress milestones, mow finished with the
 totals, heading back to the dock, back on the dock, fully charged, paused, errors with the fault name, stuck, lifted,
 offline — plus what the Toolkit itself did (a scheduled start, auto-resume, an RTK or link-guard pause, a low-battery
 dock, a safety stop). Every message names the mower, so a fleet reads "Johnny 5: back on the dock, charging (62%)".

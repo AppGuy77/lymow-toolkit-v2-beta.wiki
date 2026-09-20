@@ -19,7 +19,7 @@ Egy eszközt körülbelül **70 entitással**: akkumulátor, állapot és hibák
 
 Az **RTK fix** a Toolkit ítélete, nem a nyers jelző: a fűnyíró helymeghatározási jelzője, az RTK-vevő saját friss mérésével feljebb emelve, amikor az Fixet vagy Floatot jelent — ugyanaz az érték, amelyet a pontosságőr vizsgál (v2.2.2). A nyers jelző továbbra is elérhető **Position quality** néven.
 
-A két leghasznosabb a **Current zone** (aktuális zóna) és a **Current channel** (aktuális átjáró). Egyiket sem jelenti a fűnyíró – a Toolkit a pozíciójából és a térképéből számítja ki. Amikor az **In dock channel** bekapcsol, az tiszta garázsajtó-indító, sokkal jobb, mint pusztán az állapotból következtetni.
+A két leghasznosabb a **Current zone** (aktuális zóna) és a **Current channel** (aktuális átjáró). Egyiket sem jelenti a fűnyíró – a Toolkit a pozíciójából és a térképéből számítja ki. Ahol a zónák átfedik egymást, a Current zone az éppen nyírt zóna – az, amelyet a futó fűnyírás kiválasztott és még nem fejezett be –, nem pedig bármelyik sokszög, amelyben a fűnyíró éppen áll. Amikor az **In dock channel** bekapcsol, az tiszta garázsajtó-indító, sokkal jobb, mint pusztán az állapotból következtetni.
 
 A **vezérlés** bekapcsolása (alapból ki van kapcsolva) hozzáadja a következőket: Dokkolás, Dokkolás és feladat megszakítása, Feladat megszakítása, Hiba törlése, Önellenőrzés, egy WiFi/4G-kapcsoló, egy Világítás-kapcsoló, egy Vágásmagasság-vezérlő és a vezetőgombok. **A gyári visszaállítás soha nem érhető el.**
 
@@ -84,7 +84,7 @@ Ha a **Távoli elérés** ki van kapcsolva, nincs használható `https`-cím, ez
 
 ## Telefonos értesítések
 
-Ha a **Közzététel a Home Assistantban** be van kapcsolva, a Toolkit a fűnyíró minden mozdulatát push-értesítésként küldi a telefon Home Assistant alkalmazásába: fűnyírás elkezdve, zónát ért el és elkezdte nyírni, zóna kész, haladási mérföldkövek, fűnyírás kész az összesítésekkel, visszatér a dokkolóhoz, visszaért a dokkolóra, teljesen feltöltve, szüneteltetve, hibák a hiba nevével, elakadt, felemelve, offline — plusz azt, amit a Toolkit maga tett (ütemezett indítás, automatikus folytatás, RTK- vagy kapcsolatőri szünet, dokkolás alacsony akkunál, biztonsági leállítás). Minden üzenet megnevezi a fűnyírót, így egy flottánál ez olvasható: „Johnny 5: visszaért a dokkolóra, tölt (62%)”.
+Ha a **Közzététel a Home Assistantban** be van kapcsolva, a Toolkit a fűnyíró minden mozdulatát push-értesítésként küldi a telefon Home Assistant alkalmazásába: fűnyírás elkezdve, a fűnyíráshoz kiválasztott zónát ért el és elkezdte nyírni (az útközben csak átszelt zónákról nincs értesítés), zóna kész, haladási mérföldkövek, fűnyírás kész az összesítésekkel, visszatér a dokkolóhoz, visszaért a dokkolóra, teljesen feltöltve, szüneteltetve, hibák a hiba nevével, elakadt, felemelve, offline — plusz azt, amit a Toolkit maga tett (ütemezett indítás, automatikus folytatás, RTK- vagy kapcsolatőri szünet, dokkolás alacsony akkunál, biztonsági leállítás). Minden üzenet megnevezi a fűnyírót, így egy flottánál ez olvasható: „Johnny 5: visszaért a dokkolóra, tölt (62%)”.
 
 A Home Assistanton keresztül mennek ki minden olyan telefonra, amelyen van Home Assistant Companion alkalmazás (a kiegészítőben nem kell hozzáférési token). A **Beállítások → Home Assistant → Telefonos értesítések** alatt kiválaszthatja a telefonokat, be- vagy kikapcsolhatja a négy eseménycsoportot, beállíthatja a haladási mérföldköveket és a teljes feltöltés szintjét, és a **Tesztértesítés küldése** gombbal pontosan láthatja, mit válaszolt a Home Assistant.
 

@@ -23,7 +23,7 @@ relácie, čas a priebeh, celoživotné súčty, inventár máp, firmvér a sér
 **RTK fix** je verdikt Toolkitu, nie surový príznak: príznak polohovania kosačky, zvýšený čerstvým vlastným údajom RTK prijímača, keď hlási Fixed alebo Float — tá istá hodnota, ktorú posudzuje strážca presnosti (v2.2.2). Surový príznak je ďalej k dispozícii ako **Position quality**.
 
 Dve najužitočnejšie sú **Current zone** a **Current channel**. Kosačka nehlási ani jednu — Toolkit
-ich odvodí z jej polohy oproti vašej mape. Zapnutie **In dock channel** je čistý spúšťač pre garážovú
+ich odvodí z jej polohy oproti vašej mape. Tam, kde sa zóny prekrývajú, je Current zone tá zóna, ktorá sa práve kosí — zóna, ktorú bežiace kosenie vybralo a ešte nedokončilo — nie ktorýkoľvek polygón, v ktorom sa kosačka práve nachádza. Zapnutie **In dock channel** je čistý spúšťač pre garážovú
 bránu, oveľa lepší než odhadovanie zo samotného stavu.
 
 Zapnutie **ovládania** (predvolene vypnuté) pridá: Dock, Dock & cancel task, Cancel task, Clear error,
@@ -114,7 +114,7 @@ funguje ďalej. Zapnite Prístup mimo domova späť a karta sa sama vráti.
 
 ## Upozornenia do telefónu
 
-Keď je zapnuté **Publikovať do Home Assistant**, Toolkit posiela každý pohyb kosačky ako push upozornenie do aplikácie Home Assistant vo vašom telefóne: začala kosiť, prišla do zóny a začala ju kosiť, zóna hotová, míľniky priebehu, kosenie dokončené so súhrnmi, vracia sa do stanice, späť v stanici, plne nabitá, pozastavené, chyby s názvom poruchy, zaseknutá, zdvihnutá, offline — plus to, čo urobil sám Toolkit (plánovaný štart, automatické pokračovanie, pauza kvôli RTK alebo strážcovi spojenia, návrat do stanice pri slabej batérii, bezpečnostné zastavenie). Každá správa uvádza kosačku, takže pri flotile čítate „Johnny 5: späť v stanici, nabíja sa (62%)“.
+Keď je zapnuté **Publikovať do Home Assistant**, Toolkit posiela každý pohyb kosačky ako push upozornenie do aplikácie Home Assistant vo vašom telefóne: začala kosiť, prišla do zóny vybranej na kosenie a začala ju kosiť (zóny, ktorými cestou len prechádza, sa neoznamujú), zóna hotová, míľniky priebehu, kosenie dokončené so súhrnmi, vracia sa do stanice, späť v stanici, plne nabitá, pozastavené, chyby s názvom poruchy, zaseknutá, zdvihnutá, offline — plus to, čo urobil sám Toolkit (plánovaný štart, automatické pokračovanie, pauza kvôli RTK alebo strážcovi spojenia, návrat do stanice pri slabej batérii, bezpečnostné zastavenie). Každá správa uvádza kosačku, takže pri flotile čítate „Johnny 5: späť v stanici, nabíja sa (62%)“.
 
 Idú cez samotný Home Assistant do každého telefónu s aplikáciou Home Assistant Companion (v doplnku nie je potrebný žiadny prístupový token). V **Nastavenia → Home Assistant → Upozornenia do telefónu** vyberiete telefóny, zapnete alebo vypnete štyri skupiny udalostí, nastavíte míľniky priebehu a hodnotu plného nabitia a stlačíte **Odoslať skúšobné upozornenie**, aby ste presne videli, čo Home Assistant odpovedal.
 
